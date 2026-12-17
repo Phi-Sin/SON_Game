@@ -70,6 +70,18 @@ namespace SON.Tests
             Assert.That(r.Position.x + _tuning.colliderSize.x * 0.5f, Is.EqualTo(2.5f).Within(KinematicBody.Skin * 2f));
         }
 
+        [UnityTest]
+        public IEnumerator Body_ReportsWallContactForWallCling()
+        {
+            Block(new Vector3(3f, 10f, 0f), new Vector3(1f, 20f, 4f)); // tường đứng, mặt trái ở x = 2.5
+            yield return new WaitForFixedUpdate();
+            var body = Body(new Vector2(0f, 8f));
+            MoveResult r = body.Move(new Vector2(5f, -0.1f));
+            Assert.That(r.WallContact, Is.EqualTo(1), "sát tường phải");
+            r = body.Move(new Vector2(-1f, 0f));
+            Assert.That(r.WallContact, Is.EqualTo(0), "rời tường");
+        }
+
         /// <summary>Trần có mép phải tại x = mép trái đầu SON + <paramref name="overlap"/>.</summary>
         IEnumerator JumpUnderCeilingEdge(float overlap, System.Action<MoveResult> check)
         {

@@ -128,6 +128,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 150377900}
+  - component: {fileID: 150377901}
   m_Layer: 0
   m_Name: '[Systems]'
   m_TagString: Untagged
@@ -150,6 +151,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &150377901
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 150377899}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35a7dda3d52841a42a31d8699c151417, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SON.Core::SON.Core.TimeScaleDriver
+  hitstopTuning: {fileID: 0}
 --- !u!114 &602718499 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7666878582252327679, guid: 54cdfe4566e4fce4a87aba7b23bd10e5, type: 3}
@@ -319,7 +333,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1606127391
+--- !u!1 &1687495056
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -327,10 +341,10 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1606127394}
-  - component: {fileID: 1606127393}
-  - component: {fileID: 1606127392}
-  - component: {fileID: 1606127395}
+  - component: {fileID: 1687495060}
+  - component: {fileID: 1687495059}
+  - component: {fileID: 1687495058}
+  - component: {fileID: 1687495057}
   m_Layer: 0
   m_Name: CM_FollowCamera
   m_TagString: Untagged
@@ -338,13 +352,26 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1606127392
+--- !u!114 &1687495057
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1606127391}
+  m_GameObject: {fileID: 1687495056}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b880c6423cdbe614bb88bd7a6342b4c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SON.Gameplay::SON.World.FollowCameraWarp
+  player: {fileID: 602718499}
+--- !u!114 &1687495058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687495056}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 886251e9a18ece04ea8e61686c173e1b, type: 3}
@@ -369,13 +396,13 @@ MonoBehaviour:
     Time: 0.25
     Smoothing: 6
     IgnoreY: 1
---- !u!114 &1606127393
+--- !u!114 &1687495059
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1606127391}
+  m_GameObject: {fileID: 1687495056}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f9dfa5b682dcd46bda6128250e975f58, type: 3}
@@ -386,7 +413,7 @@ MonoBehaviour:
     m_Value: 0
   OutputChannel: 1
   StandbyUpdate: 2
-  m_StreamingVersion: 20241001
+  m_StreamingVersion: 0
   m_LegacyPriority: 0
   Target:
     TrackingTarget: {fileID: 1917773696}
@@ -412,34 +439,21 @@ MonoBehaviour:
       BarrelClipping: 0.25
       Anamorphism: 0
   BlendHint: 0
---- !u!4 &1606127394
+--- !u!4 &1687495060
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1606127391}
+  m_GameObject: {fileID: 1687495056}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -30, y: 4.300927, z: -63}
+  m_LocalPosition: {x: -30, y: 1.6, z: -63}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1606127395
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1606127391}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b880c6423cdbe614bb88bd7a6342b4c4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SON.Gameplay::SON.World.FollowCameraWarp
-  player: {fileID: 602718499}
 --- !u!1 &1879086815
 GameObject:
   m_ObjectHideFlags: 0
@@ -636,4 +650,4 @@ SceneRoots:
   - {fileID: 150377900}
   - {fileID: 1486088613}
   - {fileID: 1917773695}
-  - {fileID: 1606127394}
+  - {fileID: 1687495060}

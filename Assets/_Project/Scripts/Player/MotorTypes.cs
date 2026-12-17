@@ -7,10 +7,20 @@ namespace SON.Player
     {
         /// <summary>Trục ngang, −1..1.</summary>
         public float MoveX;
+        /// <summary>Trục dọc, −1..1 (dùng để ngắm Tidal Bash).</summary>
+        public float MoveY;
         /// <summary>Phím nhảy vừa được nhấn kể từ bước trước.</summary>
         public bool JumpPressed;
         /// <summary>Phím nhảy đang được giữ.</summary>
         public bool JumpHeld;
+        /// <summary>Phím Dash vừa được nhấn kể từ bước trước.</summary>
+        public bool DashPressed;
+        /// <summary>Phím Bash vừa được nhấn kể từ bước trước.</summary>
+        public bool BashPressed;
+        /// <summary>Phím Bash đang được giữ.</summary>
+        public bool BashHeld;
+
+        public Vector2 Move => new Vector2(MoveX, MoveY);
 
         public static MotorInput None => default;
     }
@@ -23,6 +33,8 @@ namespace SON.Player
         public bool HitCeiling;
         public bool HitWallLeft;
         public bool HitWallRight;
+        /// <summary>Tường đang sát bên sau khi di chuyển: −1 trái, 1 phải, 0 không có.</summary>
+        public int WallContact;
         /// <summary>Độ dời ngang do ledge corner correction (0 nếu không có).</summary>
         public float LedgeCorrectionApplied;
     }

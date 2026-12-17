@@ -12,6 +12,7 @@ namespace SON.Player
     {
         public const float Skin = 0.015f;
         const float GroundProbeDistance = 0.06f;
+        const float WallProbeDistance = 0.06f;
         const float HalfDepth = 0.45f;
         const float CorrectionStep = 1f / 16f; // 1 px ở 16 PPU
 
@@ -44,6 +45,14 @@ namespace SON.Player
 
         /// <summary>Kiểm tra có nền ngay dưới chân không, không di chuyển.</summary>
         public bool ProbeGround() => Cast(Position, Vector2.down, GroundProbeDistance + Skin, out _);
+
+        /// <summary>Tường sát bên tại vị trí chân <paramref name="feet"/>: −1 trái, 1 phải, 0 không có.</summary>
+        public int ProbeWall(Vector2 feet)
+        {
+            if (Cast(feet, Vector2.right, WallProbeDistance + Skin, out _)) return 1;
+            if (Cast(feet, Vector2.left, WallProbeDistance + Skin, out _)) return -1;
+            return 0;
+        }
 
         public MoveResult Move(Vector2 delta)
         {
@@ -96,6 +105,7 @@ namespace SON.Player
                 result.Grounded = true;
             }
 
+            result.WallContact = ProbeWall(pos);
             _transform.position = new Vector3(pos.x, pos.y, _transform.position.z);
             result.Position = pos;
             return result;

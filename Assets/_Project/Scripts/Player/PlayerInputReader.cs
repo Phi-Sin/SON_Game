@@ -10,37 +10,58 @@ namespace SON.Player
     }
 
     /// <summary>
-    /// Đọc Input System trong Update và gom lại cho FixedUpdate, để không nuốt phím nhảy
-    /// khi khung hình hiển thị nhanh hơn 60 Hz (spec §4.1: jump buffering).
+    /// Đọc Input System trong Update và gom lại cho FixedUpdate, để không nuốt phím
+    /// khi khung hình hiển thị nhanh hơn 60 Hz (spec §4.1: jump & action buffering).
     /// </summary>
     public class PlayerInputReader : MonoBehaviour, IMotorInputSource
     {
         [SerializeField] InputActionReference move;
         [SerializeField] InputActionReference jump;
+        [SerializeField] InputActionReference dash;
+        [SerializeField] InputActionReference bash;
 
         bool _jumpPressedLatched;
+        bool _dashPressedLatched;
+        bool _bashPressedLatched;
 
         void OnEnable()
         {
-            move?.action?.Enable();
-            jump?.action?.Enable();
+            Enable(move);
+            Enable(jump);
+            Enable(dash);
+            Enable(bash);
         }
+
+        static void Enable(InputActionReference r) => r?.action?.Enable();
+
+        static bool Pressed(InputActionReference r) => r != null && r.action != null && r.action.WasPressedThisFrame();
+
+        static bool Held(InputActionReference r) => r != null && r.action != null && r.action.IsPressed();
 
         void Update()
         {
-            if (jump != null && jump.action != null && jump.action.WasPressedThisFrame())
-                _jumpPressedLatched = true;
+            // Đọc trong Update (không bị slow-motion của Bash làm trễ), gom tới bước vật lý kế tiếp
+            if (Pressed(jump)) _jumpPressedLatched = true;
+            if (Pressed(dash)) _dashPressedLatched = true;
+            if (Pressed(bash)) _bashPressedLatched = true;
         }
 
         public MotorInput ConsumeFixedInput()
         {
+            Vector2 m = move != null && move.action != null ? move.action.ReadValue<Vector2>() : Vector2.zero;
             var input = new MotorInput
             {
-                MoveX = move != null && move.action != null ? move.action.ReadValue<Vector2>().x : 0f,
+                MoveX = m.x,
+                MoveY = m.y,
                 JumpPressed = _jumpPressedLatched,
-                JumpHeld = jump != null && jump.action != null && jump.action.IsPressed(),
+                JumpHeld = Held(jump),
+                DashPressed = _dashPressedLatched,
+                BashPressed = _bashPressedLatched,
+                BashHeld = Held(bash),
             };
             _jumpPressedLatched = false;
+            _dashPressedLatched = false;
+            _bashPressedLatched = false;
             return input;
         }
     }

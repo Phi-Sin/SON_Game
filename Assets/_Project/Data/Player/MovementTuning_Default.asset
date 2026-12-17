@@ -27,5 +27,18 @@ MonoBehaviour:
   maxFallGravityMultiplier: 2.4
   fallGravityRampTime: 0.7
   maxFallSpeed: 40
+  wallSlideSpeed: 2.5
+  wallJumpHeight: 3.6
+  wallJumpHorizontalSpeed: 7.5
+  wallJumpControlLock: 0.14
+  wallCoyoteTime: 0.1
+  dashDistance: 4.5
+  dashDuration: 0.16
+  dashCooldown: 0.5
+  bashRadius: 3.5
+  bashTimeScale: 0.15
+  bashMaxHoldTime: 1.2
+  bashLaunchSpeed: 30
+  bashControlLock: 0.25
   colliderSize: {x: 1.5, y: 3.2}
   ledgeCorrection: 0.375

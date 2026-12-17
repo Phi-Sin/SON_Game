@@ -54,9 +54,9 @@ Spec: §4 (Game Feel), §8.2 (trục Z), §9.1, §9.4.
 - [x] P1-06 EditMode/PlayMode test cho coyote time, buffer, chiều cao nhảy
 
 **Tuần 2 – Traversal nền tảng**
-- [ ] P1-07 Wall-cling + wall-jump (bản Kim cơ bản), Dash (hồi 0.5 s, reset khi chạm đất)
-- [ ] P1-08 Tidal Bash prototype (làm chậm thời gian 85%, chọn hướng 360°) — để thử cảm giác sớm, khóa lại ở bản build
-- [ ] P1-09 Hitstop service (35 ms / 85 ms)
+- [x] P1-07 Wall-cling + wall-jump (bản Kim cơ bản), Dash (hồi 0.5 s, reset khi chạm đất)
+- [x] P1-08 Tidal Bash prototype (làm chậm thời gian 85%, chọn hướng 360°) — để thử cảm giác sớm, khóa lại ở bản build
+- [x] P1-09 Hitstop service (35 ms / 85 ms)
 
 **Tuần 3 – Camera & thế giới 2.5D**
 - [x] P1-10 Camera perspective FOV 28–32°, khung tương đương 960×540 @ 16 PPU

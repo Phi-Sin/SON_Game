@@ -18,8 +18,11 @@ namespace SON.Player
         [SerializeField] PlayerInputReader inputReader;
         [Tooltip("Phần hình ảnh (sprite/mesh) được nội suy giữa các bước vật lý.")]
         [SerializeField] Transform visual;
+        [Tooltip("Bật Tidal Bash prototype (P1-08). Bản build phát hành luôn tắt cho tới khi mở khóa ở Vùng 4.")]
+        [SerializeField] bool tidalBashPrototype = true;
 
         PlayerMotor _motor;
+        TidalBash _bash;
         KinematicBody _body;
         IMotorInputSource _input;
         Vector3 _previousPosition;
@@ -27,9 +30,15 @@ namespace SON.Player
         Vector3 _visualOffset;
 
         public PlayerMotor Motor => _motor;
+        public TidalBash Bash => _bash;
         public KinematicBody Body => _body;
         public PlayerStateMachine StateMachine { get; } = new PlayerStateMachine();
         public MovementTuningSO Tuning => tuning;
+
+        // Prototype chỉ chạy trong Editor và bản build debug
+        bool TidalBashAllowed => tidalBashPrototype && (Application.isEditor || Debug.isDebugBuild);
+
+        void OnDisable() => _bash?.Cancel(_motor);
 
         /// <summary>Thay nguồn input (test, cutscene, replay).</summary>
         public void SetInputSource(IMotorInputSource source) => _input = source;
@@ -53,6 +62,7 @@ namespace SON.Player
         {
             _body = new KinematicBody(transform, tuning.colliderSize, collisionMask, tuning.ledgeCorrection);
             _motor = new PlayerMotor(tuning);
+            _bash = new TidalBash(tuning, BashTarget.Query) { Enabled = TidalBashAllowed };
             _motor.Reset(transform.position, _body.ProbeGround());
             _previousPosition = _currentPosition = transform.position;
             if (visual != null) _visualOffset = visual.position - transform.position;
@@ -64,6 +74,7 @@ namespace SON.Player
             Vector3 old = transform.position;
             transform.position = new Vector3(feetPosition.x, feetPosition.y, old.z);
             Physics.SyncTransforms();
+            _bash?.Cancel(_motor);
             _motor?.Reset(feetPosition, _body != null && _body.ProbeGround());
             _previousPosition = _currentPosition = transform.position;
             if (visual != null) visual.position = transform.position + _visualOffset;
@@ -78,6 +89,10 @@ namespace SON.Player
             if (_motor == null) return;
             float dt = Time.fixedDeltaTime;
             MotorInput input = _input != null ? _input.ConsumeFixedInput() : MotorInput.None;
+
+            float realDt = Time.timeScale > 0f ? dt / Time.timeScale : dt;
+            Vector2 center = (Vector2)transform.position + Vector2.up * (tuning.colliderSize.y * 0.5f);
+            _bash.Tick(input, _motor, center, realDt);
 
             Vector2 delta = _motor.Step(input, dt);
             MoveResult result = _body.Move(delta);

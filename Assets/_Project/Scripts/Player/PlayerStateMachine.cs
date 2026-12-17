@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace SON.Player
 {
-    /// <summary>Trạng thái của SON (P1-01). WallCling/Dash/Bash được bật ở P1-07, P1-08.</summary>
+    /// <summary>Trạng thái của SON (P1-01, P1-07, P1-08).</summary>
     public enum PlayerState
     {
         Idle,
@@ -22,17 +22,25 @@ namespace SON.Player
         public readonly Vector2 Velocity;
         public readonly float MoveInput;
         public readonly bool Jumped;
+        public readonly bool WallClinging;
+        public readonly bool Dashing;
+        public readonly bool BashAiming;
 
-        public PlayerStateContext(bool grounded, Vector2 velocity, float moveInput, bool jumped)
+        public PlayerStateContext(bool grounded, Vector2 velocity, float moveInput, bool jumped,
+            bool wallClinging = false, bool dashing = false, bool bashAiming = false)
         {
             Grounded = grounded;
             Velocity = velocity;
             MoveInput = moveInput;
             Jumped = jumped;
+            WallClinging = wallClinging;
+            Dashing = dashing;
+            BashAiming = bashAiming;
         }
 
         public static PlayerStateContext From(PlayerMotor motor, float moveInput) =>
-            new PlayerStateContext(motor.Grounded, motor.Velocity, moveInput, motor.JumpedThisStep);
+            new PlayerStateContext(motor.Grounded, motor.Velocity, moveInput, motor.JumpedThisStep,
+                motor.IsWallClinging, motor.IsDashing, motor.IsBashAiming);
     }
 
     /// <summary>
@@ -77,6 +85,9 @@ namespace SON.Player
 
         public static PlayerState Evaluate(in PlayerStateContext ctx)
         {
+            if (ctx.BashAiming) return PlayerState.Bash;
+            if (ctx.Dashing) return PlayerState.Dash;
+            if (ctx.WallClinging) return PlayerState.WallCling;
             if (ctx.Grounded)
             {
                 bool moving = Mathf.Abs(ctx.Velocity.x) > RunSpeedThreshold || Mathf.Abs(ctx.MoveInput) > 0.01f;

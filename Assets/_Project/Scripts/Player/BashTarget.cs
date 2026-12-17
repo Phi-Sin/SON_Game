@@ -1,0 +1,87 @@
+using System.Collections.Generic;
+using Unity.Scripting.LifecycleManagement;
+using UnityEngine;
+
+namespace SON.Player
+{
+    /// <summary>
+    /// Mục tiêu Tidal Bash đặt trong màn (bản prototype: giọt sương lơ lửng).
+    /// Bị Bash thì giật ngược theo hướng ngược lại rồi trôi về chỗ cũ.
+    /// </summary>
+    [NoAutoStaticsCleanup] // danh sách tự dọn qua OnEnable/OnDisable
+    public class BashTarget : MonoBehaviour, IBashTarget
+    {
+        static readonly List<BashTarget> s_active = new List<BashTarget>(32);
+
+        [Tooltip("Sau khi bị Bash, chờ bao lâu mới Bash lại được.")]
+        [SerializeField, Min(0f)] float rebashDelay = 0.35f;
+        [Tooltip("Khoảng giật ngược khi bị Bash.")]
+        [SerializeField, Min(0f)] float recoilDistance = 1.2f;
+        [Tooltip("Thời gian trôi về chỗ cũ.")]
+        [SerializeField, Min(0.01f)] float returnTime = 0.5f;
+        [Tooltip("Biên độ nhấp nhô lơ lửng.")]
+        [SerializeField, Min(0f)] float bobAmplitude = 0.15f;
+
+        Vector3 _home;
+        Vector3 _recoil;
+        float _cooldown;
+        float _phase;
+
+        public static IReadOnlyList<BashTarget> Active => s_active;
+        public static readonly IBashTargetQuery Query = new Registry();
+
+        public Vector2 Position => transform.position;
+        public bool CanBeBashed => _cooldown <= 0f && isActiveAndEnabled;
+
+        void Awake()
+        {
+            _home = transform.position;
+            _phase = _home.x * 0.37f;
+        }
+
+        void OnEnable() => s_active.Add(this);
+        void OnDisable() => s_active.Remove(this);
+
+        public void OnBashed(Vector2 launchDirection)
+        {
+            _cooldown = rebashDelay;
+            _recoil = -(Vector3)(launchDirection.normalized * recoilDistance);
+        }
+
+        void Update()
+        {
+            float dt = Time.deltaTime;
+            _cooldown -= dt;
+            _recoil = Vector3.MoveTowards(_recoil, Vector3.zero, recoilDistance / returnTime * dt);
+            float bob = Mathf.Sin(Time.time * 2.2f + _phase) * bobAmplitude;
+            transform.position = _home + _recoil + Vector3.up * bob;
+        }
+
+        sealed class Registry : IBashTargetQuery
+        {
+            public bool TryFindNearest(Vector2 center, float radius, out IBashTarget target)
+            {
+                target = null;
+                float best = radius * radius;
+                for (int i = 0; i < s_active.Count; i++)
+                {
+                    BashTarget t = s_active[i];
+                    if (!t.CanBeBashed) continue;
+                    float d = (t.Position - center).sqrMagnitude;
+                    if (d <= best)
+                    {
+                        best = d;
+                        target = t;
+                    }
+                }
+                return target != null;
+            }
+        }
+
+        void OnDrawGizmosSelected()
+        {
+            Gizmos.color = new Color(0.4f, 0.9f, 1f, 0.6f);
+            Gizmos.DrawWireSphere(transform.position, 0.5f);
+        }
+    }
+}

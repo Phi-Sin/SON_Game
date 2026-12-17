@@ -12,6 +12,7 @@ Game Metroidvania 2.5D (pixel 32-bit + 3D), Unity 6 LTS, URP 3D. Solo dev: Phi. 
 - Code game trong `Assets/_Project/Scripts/<Core|Player|Combat|Enemies|Progression|World>/`, namespace `SON.<Module>`.
 - Assembly Definition: `SON.Core` (`Scripts/Core`), `SON.Gameplay` (phần còn lại của `Scripts/`, gồm Player/Combat/Enemies/Progression/World), `SON.Editor` (`_Project/Editor`, namespace `SON.EditorTools` để không đè tên lớp `UnityEditor.Editor`), `SON.Tests.EditMode` / `SON.Tests.PlayMode` trong `Assets/_Project/Tests/{EditMode,PlayMode}`. Tách thêm asmdef cho một module khi nó lớn.
 - Unity 6.7 LTS (`6000.7.1f1`). Scene làm việc: menu **SON → Scenes → Open Sandbox** (mở `PersistentCore` + `Sandbox_Greybox` additive).
+- Phím thử (tạm, chốt lại ở GĐ3 khi có Bánh xe Ngũ Hành): di chuyển WASD/mũi tên/cần trái · nhảy Space/A · Dash Left Shift/B · Tidal Bash giữ chuột phải hoặc L / LT, ngắm bằng hướng di chuyển.
 - Điều khiển Editor: `unity status`, `unity command test run --mode editor --filter SON --filter-type Assembly`, `unity command script eval --file <file.cs>`.
 - **Không hardcode thông số**: dùng ScriptableObject trong `Assets/_Project/Data/`.
 - Vật lý di chuyển chạy trong `FixedUpdate` 60 Hz. Thông số Game Feel theo spec §4.1.
