@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 672f92af14b58a845a4706ca2df21f41, type: 3}
+  m_Name: ParallaxDepthTable_Default
+  m_EditorClassIdentifier: SON.Gameplay::SON.World.ParallaxDepthTableSO
+  entries:
+  - group: 0
+    z: 120
+    cameraFollow: 1
+    verticalFollow: 1
+    driftSpeed: 0
+  - group: 1
+    z: 95
+    cameraFollow: 0.015
+    verticalFollow: 0.6
+    driftSpeed: 0.6
+  - group: 2
+    z: 65
+    cameraFollow: 0.03
+    verticalFollow: 0.4
+    driftSpeed: 0
+  - group: 3
+    z: 35
+    cameraFollow: 0.06
+    verticalFollow: 0.3
+    driftSpeed: 0
+  - group: 4
+    z: 15
+    cameraFollow: 0.09
+    verticalFollow: 0.2
+    driftSpeed: 0
+  - group: 5
+    z: 0
+    cameraFollow: 0
+    verticalFollow: 0
+    driftSpeed: 0
+  - group: 6
+    z: -8
+    cameraFollow: -0.28
+    verticalFollow: 1
+    driftSpeed: 0

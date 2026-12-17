@@ -6,10 +6,12 @@ namespace SON.Player
     /// Lõi di chuyển kiểu Ori (spec §4.1, §4.2), thuần C# và tất định để test được ở EditMode.
     /// Mỗi bước FixedUpdate: <see cref="Step"/> tính độ dời, thân nhân vật di chuyển,
     /// rồi <see cref="ApplyResult"/> nhận kết quả va chạm.
-    /// Gồm chạy, nhảy biến thiên, bám/bật tường, Dash và phần vật lý của Tidal Bash.
+    /// Gồm chạy, nhảy biến thiên, nhảy trên không, bám/leo/bật tường, Dash và phần vật lý của Tidal Bash.
     /// </summary>
     public class PlayerMotor
     {
+        const float AxisThreshold = 0.3f;
+
         readonly MovementTuningSO _tuning;
 
         Vector2 _velocity;
@@ -24,10 +26,13 @@ namespace SON.Player
         float _dashTimer;
         float _dashCooldownTimer;
         bool _airDashAvailable = true;
+        int _airJumpsLeft;
+        bool _clungPrevStep;
 
         public PlayerMotor(MovementTuningSO tuning)
         {
             _tuning = tuning;
+            _airJumpsLeft = tuning.maxAirJumps;
         }
 
         public MovementTuningSO Tuning => _tuning;
@@ -37,19 +42,25 @@ namespace SON.Player
         public bool IsJumping { get; private set; }
         public float CoyoteTimer => _coyoteTimer;
         public float JumpBufferTimer => _jumpBufferTimer;
-        /// <summary>Hệ số trọng lực đã dùng ở bước gần nhất (1, 1 − apex, fast fall, hoặc 0 khi dash/ngắm Bash).</summary>
+        /// <summary>Hệ số trọng lực đã dùng ở bước gần nhất (1, 1 − apex, fast fall, hoặc 0 khi dash/bám/ngắm Bash).</summary>
         public float GravityScale { get; private set; } = 1f;
         /// <summary>Thời gian đã rơi nhanh (ngoài vùng đỉnh), dùng để tăng dần trọng lực.</summary>
         public float FallTime { get; private set; }
         /// <summary>1 = quay phải, −1 = quay trái.</summary>
         public int Facing { get; private set; } = 1;
-        /// <summary>Vừa bật nhảy (từ đất hoặc từ tường) ở bước gần nhất.</summary>
+        /// <summary>Vừa bật nhảy (từ đất, từ tường hoặc trên không) ở bước gần nhất.</summary>
         public bool JumpedThisStep { get; private set; }
+        public bool AirJumpedThisStep { get; private set; }
+        /// <summary>Số lần nhảy trên không còn lại.</summary>
+        public int AirJumpsLeft => _airJumpsLeft;
 
         /// <summary>Tường sát bên: −1 trái, 1 phải, 0 không có.</summary>
         public int WallSide { get; private set; }
+        /// <summary>Đang bám tường (giữ Ctrl): không trọng lực, lên/xuống để leo.</summary>
         public bool IsWallClinging { get; private set; }
         public bool WallJumpedThisStep { get; private set; }
+        /// <summary>Vừa trèo qua mép trên của tường.</summary>
+        public bool MantledThisStep { get; private set; }
 
         public bool IsDashing { get; private set; }
         public int DashDirection { get; private set; } = 1;
@@ -76,10 +87,14 @@ namespace SON.Player
             _dashTimer = 0f;
             _dashCooldownTimer = 0f;
             _airDashAvailable = true;
+            _airJumpsLeft = _tuning.maxAirJumps;
             Grounded = grounded;
+            _clungPrevStep = false;
             IsJumping = false;
             JumpedThisStep = false;
+            AirJumpedThisStep = false;
             WallJumpedThisStep = false;
+            MantledThisStep = false;
             DashedThisStep = false;
             BashLaunchedThisStep = false;
             IsDashing = false;
@@ -94,7 +109,9 @@ namespace SON.Player
         public Vector2 Step(in MotorInput input, float dt)
         {
             JumpedThisStep = false;
+            AirJumpedThisStep = false;
             WallJumpedThisStep = false;
+            MantledThisStep = false;
             DashedThisStep = false;
             BashLaunchedThisStep = false;
 
@@ -122,16 +139,22 @@ namespace SON.Player
             _wallCoyoteTimer -= dt;
 
             float move = Mathf.Clamp(input.MoveX, -1f, 1f);
+            float moveY = Mathf.Clamp(input.MoveY, -1f, 1f);
             bool controlLocked = _controlLockTimer > 0f;
-            if (!controlLocked && !IsDashing && Mathf.Abs(move) > 0.01f) Facing = move > 0f ? 1 : -1;
+            if (!controlLocked && !IsDashing && !IsWallClinging && Mathf.Abs(move) > 0.01f) Facing = move > 0f ? 1 : -1;
 
-            // --- Dash ---
-            if (_dashBufferTimer > 0f && CanDash) StartDash(move);
+            // --- Dash: theo phím hướng, không có thì theo hướng mặt; tường chắn ngay trước thì không dash ---
+            if (_dashBufferTimer > 0f && CanDash)
+            {
+                int dir = Mathf.Abs(move) > AxisThreshold ? (move > 0f ? 1 : -1) : Facing;
+                if (WallSide != dir) StartDash(dir);
+            }
 
             if (IsDashing)
             {
-                bool canGroundJump = Grounded || _coyoteTimer > 0f;
-                if (_jumpBufferTimer > 0f && canGroundJump)
+                bool wantsJump = _jumpBufferTimer > 0f &&
+                                 (Grounded || _coyoteTimer > 0f || WallSide != 0 || _airJumpsLeft > 0);
+                if (wantsJump)
                 {
                     EndDash(); // nhảy cắt ngang dash, giữ hướng với tốc độ chạy tối đa
                 }
@@ -149,9 +172,36 @@ namespace SON.Player
                 }
             }
 
-            // --- Chạy ngang (khóa ngắn sau bật tường / Bash để giữ quán tính) ---
-            if (!controlLocked)
+            // --- Bám & leo tường: giữ Ctrl khi sát tường (trên đất thì cần ấn lên) ---
+            bool wasClinging = _clungPrevStep;
+            IsWallClinging = input.GrabHeld && WallSide != 0 && !controlLocked && (!Grounded || moveY > AxisThreshold);
+            _clungPrevStep = IsWallClinging;
+            if (IsWallClinging)
             {
+                _lastWallSide = WallSide;
+                _wallCoyoteTimer = _tuning.wallCoyoteTime;
+                _airDashAvailable = true;
+                _airJumpsLeft = _tuning.maxAirJumps;
+                IsJumping = false;
+                Facing = WallSide;
+                _velocity.x = 0f;
+                _velocity.y = moveY > AxisThreshold ? _tuning.climbUpSpeed
+                            : moveY < -AxisThreshold ? -_tuning.climbDownSpeed
+                            : 0f;
+            }
+            else if (wasClinging && WallSide == 0 && input.GrabHeld && moveY > AxisThreshold && !Grounded)
+            {
+                // Leo hết tường: bật nhẹ lên và nhích vào trong để trèo qua mép
+                _velocity.y = _tuning.MantleVelocity;
+                _velocity.x = _lastWallSide * _tuning.maxRunSpeed;
+                _controlLockTimer = _tuning.wallJumpControlLock;
+                controlLocked = true;
+                Facing = _lastWallSide;
+                MantledThisStep = true;
+            }
+            else if (!controlLocked)
+            {
+                // --- Chạy ngang (khóa ngắn sau bật tường / Bash để giữ quán tính) ---
                 float target = move * _tuning.maxRunSpeed;
                 bool accelerating = Mathf.Abs(target) > 0.01f &&
                                     (Mathf.Abs(_velocity.x) < 0.01f || Mathf.Sign(target) == Mathf.Sign(_velocity.x)) &&
@@ -161,28 +211,7 @@ namespace SON.Player
                 _velocity.x = Mathf.MoveTowards(_velocity.x, target, rate * dt);
             }
 
-            // --- Bám tường: trên không, đang rơi, ấn vào tường; đã bám thì giữ chặt tới khi ấn ra ---
-            if (Grounded || WallSide == 0 || IsJumping)
-            {
-                IsWallClinging = false;
-            }
-            else if (_velocity.y <= 0f)
-            {
-                bool pressingInto = move * WallSide > 0.3f;
-                bool pressingAway = move * WallSide < -0.3f;
-                if (pressingAway) IsWallClinging = false;
-                else if (!controlLocked && (pressingInto || IsWallClinging)) IsWallClinging = true;
-            }
-            if (IsWallClinging)
-            {
-                _wallCoyoteTimer = _tuning.wallCoyoteTime;
-                _lastWallSide = WallSide;
-                _airDashAvailable = true;
-                _velocity.x = 0f;
-                Facing = -WallSide; // quay mặt ra ngoài, sẵn sàng bật
-            }
-
-            // --- Bật nhảy: ưu tiên từ đất (buffer + coyote), sau đó bật tường ---
+            // --- Bật nhảy: từ đất (buffer + coyote) → bật tường → nhảy trên không ---
             bool canJump = Grounded || _coyoteTimer > 0f;
             if (_jumpBufferTimer > 0f && canJump && !IsJumping)
             {
@@ -198,8 +227,16 @@ namespace SON.Player
                 _wallCoyoteTimer = 0f;
                 Facing = -side;
                 IsWallClinging = false;
+                _clungPrevStep = false;
                 BeginJump();
                 WallJumpedThisStep = true;
+            }
+            else if (_jumpBufferTimer > 0f && !Grounded && _airJumpsLeft > 0)
+            {
+                _airJumpsLeft--;
+                _velocity.y = _tuning.AirJumpVelocity;
+                BeginJump();
+                AirJumpedThisStep = true;
             }
 
             // --- Nhảy biến thiên: thả phím sớm thì cắt vận tốc đi lên ---
@@ -212,16 +249,23 @@ namespace SON.Player
                 if (_velocity.y > cut) _velocity.y = cut;
             }
 
-            // --- Trọng lực: apex hang, fast fall tăng dần, trượt tường ---
+            // Đang bám tường: không trọng lực, đi theo tốc độ leo
+            if (IsWallClinging)
+            {
+                GravityScale = 0f;
+                FallTime = 0f;
+                return new Vector2(0f, _velocity.y * dt);
+            }
+
+            // --- Trọng lực: apex hang, fast fall tăng dần ---
             float scale = 1f;
-            float maxFall = IsWallClinging ? _tuning.wallSlideSpeed : _tuning.maxFallSpeed;
             if (!Grounded)
             {
                 if (Mathf.Abs(_velocity.y) < _tuning.apexVelocityThreshold)
                 {
                     scale = 1f - _tuning.apexGravityReduction;
                 }
-                else if (_velocity.y < 0f && !IsWallClinging)
+                else if (_velocity.y < 0f)
                 {
                     // Rơi càng lâu (càng cao) trọng lực càng tăng, tới mức trần
                     float ramp = Mathf.Clamp01(FallTime / _tuning.fallGravityRampTime);
@@ -229,17 +273,17 @@ namespace SON.Player
                     FallTime += dt;
                 }
             }
-            if (Grounded || IsWallClinging || _velocity.y >= 0f) FallTime = 0f;
+            if (Grounded || _velocity.y >= 0f) FallTime = 0f;
             GravityScale = scale;
             float g = _tuning.Gravity * scale;
 
             // Tích phân chính xác cho gia tốc không đổi trong bước: Δy = v·dt − ½·g·dt²
             float dy = _velocity.y * dt - 0.5f * g * dt * dt;
             _velocity.y -= g * dt;
-            if (_velocity.y < -maxFall)
+            if (_velocity.y < -_tuning.maxFallSpeed)
             {
-                _velocity.y = -maxFall;
-                dy = Mathf.Max(dy, -maxFall * dt);
+                _velocity.y = -_tuning.maxFallSpeed;
+                dy = Mathf.Max(dy, -_tuning.maxFallSpeed * dt);
             }
             if (IsJumping && _velocity.y <= 0f) IsJumping = false;
 
@@ -257,9 +301,9 @@ namespace SON.Player
             FallTime = 0f;
         }
 
-        void StartDash(float move)
+        void StartDash(int dir)
         {
-            int dir = IsWallClinging ? -WallSide : (Mathf.Abs(move) > 0.3f ? (move > 0f ? 1 : -1) : Facing);
+            _clungPrevStep = false;
             DashDirection = dir;
             Facing = dir;
             IsDashing = true;
@@ -288,11 +332,12 @@ namespace SON.Player
             IsDashing = false;
             IsJumping = false;
             IsWallClinging = false;
+            _clungPrevStep = false;
             _velocity = Vector2.zero;
             FallTime = 0f;
         }
 
-        /// <summary>Phóng theo hướng đã chọn; hồi Dash ngay (spec §4.2).</summary>
+        /// <summary>Phóng theo hướng đã chọn; hồi Dash và lượt nhảy trên không ngay (spec §4.2).</summary>
         public void LaunchBash(Vector2 direction)
         {
             IsBashAiming = false;
@@ -302,6 +347,7 @@ namespace SON.Player
             _controlLockTimer = _tuning.bashControlLock;
             _dashCooldownTimer = 0f;
             _airDashAvailable = true;
+            _airJumpsLeft = _tuning.maxAirJumps;
             _coyoteTimer = 0f;
             Grounded = false;
             FallTime = 0f;
@@ -333,12 +379,9 @@ namespace SON.Player
                 IsJumping = false;
                 IsWallClinging = false;
                 FallTime = 0f;
-                if (!wasGrounded)
-                {
-                    // Chạm đất: hồi dash ngay (spec §4.2)
-                    _dashCooldownTimer = 0f;
-                    _airDashAvailable = true;
-                }
+                _airDashAvailable = true;
+                _airJumpsLeft = _tuning.maxAirJumps;
+                if (!wasGrounded && _tuning.landingResetsDashCooldown) _dashCooldownTimer = 0f;
             }
             if (WallSide == 0) IsWallClinging = false;
         }

@@ -27,15 +27,20 @@ MonoBehaviour:
   maxFallGravityMultiplier: 2.4
   fallGravityRampTime: 0.7
   maxFallSpeed: 40
-  wallSlideSpeed: 2.5
+  maxAirJumps: 2
+  airJumpHeight: 3.2
+  climbUpSpeed: 5
+  climbDownSpeed: 7
+  mantleHeight: 1.3
   wallJumpHeight: 3.6
   wallJumpHorizontalSpeed: 7.5
   wallJumpControlLock: 0.14
   wallCoyoteTime: 0.1
-  dashDistance: 4.5
-  dashDuration: 0.16
-  dashCooldown: 0.5
-  bashRadius: 3.5
+  dashDistance: 9
+  dashDuration: 0.25
+  dashCooldown: 1
+  landingResetsDashCooldown: 0
+  bashRadius: 4.5
   bashTimeScale: 0.15
   bashMaxHoldTime: 1.2
   bashLaunchSpeed: 30

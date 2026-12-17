@@ -10,6 +10,8 @@ namespace SON.Player
         bool CanBeBashed { get; }
         /// <summary>SON phóng theo <paramref name="launchDirection"/>; mục tiêu bị hất ngược lại.</summary>
         void OnBashed(Vector2 launchDirection);
+        /// <summary>Sáng lên khi SON đang trong tầm Bash, để người chơi biết có thể Bash.</summary>
+        void SetHighlighted(bool on);
     }
 
     /// <summary>Tìm mục tiêu Bash gần nhất (bản thật: <see cref="BashTarget"/>; test dùng bản giả).</summary>
@@ -46,6 +48,8 @@ namespace SON.Player
         /// <summary>Thời gian thực còn lại trước khi tự phóng.</summary>
         public float AimTimeRemaining => IsAiming ? Mathf.Max(0f, _tuning.bashMaxHoldTime - _aimTime) : 0f;
         public bool LaunchedThisStep { get; private set; }
+        /// <summary>Mục tiêu gần nhất đang trong tầm (chưa ngắm), null nếu không có.</summary>
+        public IBashTarget Candidate { get; private set; }
 
         /// <summary>
         /// Gọi mỗi bước FixedUpdate trước <see cref="PlayerMotor.Step"/>.
@@ -60,11 +64,12 @@ namespace SON.Player
                 if (input.BashPressed) _pressBuffer = _tuning.jumpBufferTime;
                 else _pressBuffer -= realDt;
 
-                if (Enabled && _pressBuffer > 0f && input.BashHeld && !motor.IsBashAiming &&
-                    _query != null && _query.TryFindNearest(center, _tuning.bashRadius, out IBashTarget target))
-                {
+                IBashTarget target = null;
+                if (Enabled && _query != null) _query.TryFindNearest(center, _tuning.bashRadius, out target);
+                SetCandidate(target);
+
+                if (target != null && _pressBuffer > 0f && input.BashHeld && !motor.IsBashAiming)
                     Begin(motor, center, target);
-                }
                 return;
             }
 
@@ -73,6 +78,14 @@ namespace SON.Player
 
             _aimTime += realDt;
             if (!input.BashHeld || _aimTime >= _tuning.bashMaxHoldTime) Launch(motor);
+        }
+
+        void SetCandidate(IBashTarget target)
+        {
+            if (ReferenceEquals(target, Candidate)) return;
+            Candidate?.SetHighlighted(false);
+            Candidate = target;
+            Candidate?.SetHighlighted(true);
         }
 
         void Begin(PlayerMotor motor, Vector2 center, IBashTarget target)
@@ -107,6 +120,7 @@ namespace SON.Player
 
         void End()
         {
+            SetCandidate(null);
             IsAiming = false;
             Target = null;
             _aimTime = 0f;

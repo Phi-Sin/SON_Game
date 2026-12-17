@@ -43,6 +43,7 @@ namespace SON.Tests
         public void SetUp()
         {
             _tuning = ScriptableObject.CreateInstance<MovementTuningSO>();
+            _tuning.maxAirJumps = 0; // test nền tảng: chỉ nhảy từ đất; nhảy trên không test ở TraversalTests
             _body = new FlatGroundBody(Vector2.zero);
             _motor = new PlayerMotor(_tuning);
             _motor.Reset(Vector2.zero, grounded: true);

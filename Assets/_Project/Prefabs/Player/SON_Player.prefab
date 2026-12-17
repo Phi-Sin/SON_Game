@@ -299,6 +299,7 @@ MonoBehaviour:
   jump: {fileID: -2099379676528639254, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   dash: {fileID: -3072405102054997809, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   bash: {fileID: -3400430032622144391, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  grab: {fileID: 6639622461540257108, guid: 052faaac586de48259a63d0c4782560b, type: 3}
 --- !u!114 &7666878582252327679
 MonoBehaviour:
   m_ObjectHideFlags: 0

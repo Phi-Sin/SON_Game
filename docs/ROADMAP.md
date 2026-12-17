@@ -60,9 +60,9 @@ Spec: §4 (Game Feel), §8.2 (trục Z), §9.1, §9.4.
 
 **Tuần 3 – Camera & thế giới 2.5D**
 - [x] P1-10 Camera perspective FOV 28–32°, khung tương đương 960×540 @ 16 PPU
-- [ ] P1-11 Cinemachine 3: `CinemachinePositionComposer` (look-ahead) + `CinemachineConfiner3D` theo phòng — đã có camera bám SON (PositionComposer + look-ahead), còn Confiner theo phòng
-- [ ] P1-12 `VistaZoneTrigger` (zoom lùi 25–35%)
-- [ ] P1-13 `Parallax3DAdapter` đặt các lớp backwall/midwall/nearwall theo bảng Z ở spec §8.2
+- [x] P1-11 Cinemachine 3: `CinemachinePositionComposer` (look-ahead) + `CinemachineConfiner3D` theo phòng — `CameraDirector` + `CameraRoom` (đổi phòng mượt 0.6 s)
+- [x] P1-12 `VistaZoneTrigger` (zoom lùi 25–35%)
+- [x] P1-13 `Parallax3DAdapter` đặt các lớp backwall/midwall/nearwall theo bảng Z ở spec §8.2 — nền tạm sinh bằng code, thay khi có art + manifest.json (P1-14)
 
 **Tuần 4 – Công cụ & greybox**
 - [ ] P1-14 `WorldManifestImporter.cs` (Editor): đọc `manifest.json` v2 → prefab nền, `SpriteAnimator`, đèn, particle

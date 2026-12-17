@@ -19,6 +19,8 @@ namespace SON.Player
         public bool BashPressed;
         /// <summary>Phím Bash đang được giữ.</summary>
         public bool BashHeld;
+        /// <summary>Phím bám tường (Ctrl) đang được giữ.</summary>
+        public bool GrabHeld;
 
         public Vector2 Move => new Vector2(MoveX, MoveY);
 

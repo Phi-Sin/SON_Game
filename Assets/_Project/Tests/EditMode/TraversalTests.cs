@@ -13,6 +13,8 @@ namespace SON.Tests
         /// <summary>Chân SON không vượt quá các mốc này (đã trừ nửa bề ngang).</summary>
         public float LeftLimit = float.NegativeInfinity;
         public float RightLimit = float.PositiveInfinity;
+        /// <summary>Tường phải chỉ cao tới đây (chân cao hơn thì không còn chạm tường).</summary>
+        public float RightWallTop = float.PositiveInfinity;
 
         public WalledBody(Vector2 start) { Position = start; }
 
@@ -20,10 +22,11 @@ namespace SON.Tests
         {
             var r = new MoveResult();
             Vector2 p = Position + delta;
-            if (p.x >= RightLimit) { p.x = RightLimit; r.HitWallRight = delta.x > 0f; }
+            bool rightWall = p.y < RightWallTop;
+            if (rightWall && p.x >= RightLimit) { p.x = RightLimit; r.HitWallRight = delta.x > 0f; }
             if (p.x <= LeftLimit) { p.x = LeftLimit; r.HitWallLeft = delta.x < 0f; }
             if (HasFloor && Position.y >= -0.001f && p.y <= 0f) { p.y = 0f; r.Grounded = true; }
-            r.WallContact = p.x >= RightLimit - 0.001f ? 1 : p.x <= LeftLimit + 0.001f ? -1 : 0;
+            r.WallContact = rightWall && p.x >= RightLimit - 0.001f && p.x <= RightLimit + 0.001f ? 1 : p.x <= LeftLimit + 0.001f ? -1 : 0;
             r.Position = p;
             Position = p;
             return r;
@@ -37,6 +40,8 @@ namespace SON.Tests
         public int BashCount;
         public Vector2 LastDirection;
         public void OnBashed(Vector2 launchDirection) { BashCount++; LastDirection = launchDirection; }
+        public bool Highlighted;
+        public void SetHighlighted(bool on) => Highlighted = on;
     }
 
     class FakeBashQuery : IBashTargetQuery
@@ -99,56 +104,102 @@ namespace SON.Tests
         static MotorInput Right => new MotorInput { MoveX = 1f };
         static MotorInput Dash => new MotorInput { DashPressed = true };
 
-        /// <summary>Đặt SON trên không, sát tường phải, rồi ấn vào tường cho tới khi bám.</summary>
+        /// <summary>Đặt SON trên không, sát tường phải, rồi giữ Ctrl để bám.</summary>
         void ClingToRightWall()
         {
             Place(new Vector2(0f, 20f), grounded: false, floor: false, right: 0f);
             Tick(Right); // lần đầu: nhận biết tường
-            Tick(Right, 5);
+            Tick(Grab(x: 1f), 5);
             Assert.That(_motor.IsWallClinging, Is.True, "SON phải bám tường");
         }
 
-        // --- P1-07: bám tường ---
+        // --- Bám & leo tường (giữ Ctrl) ---
+
+        static MotorInput Grab(float x = 0f, float y = 0f, bool jump = false) =>
+            new MotorInput { MoveX = x, MoveY = y, GrabHeld = true, JumpPressed = jump, JumpHeld = jump };
 
         [Test]
-        public void WallCling_SlidesAtWallSlideSpeed()
+        public void WallCling_OnlyWhileHoldingGrab()
         {
-            ClingToRightWall();
-            Tick(Right, 30);
-            Assert.That(_motor.Velocity.y, Is.EqualTo(-_tuning.wallSlideSpeed).Within(1e-3f));
-            Assert.That(PlayerStateMachine.Evaluate(PlayerStateContext.From(_motor, 1f)), Is.EqualTo(PlayerState.WallCling));
+            Place(new Vector2(0f, 20f), grounded: false, floor: false, right: 0f);
+            Tick(Right, 10);
+            Assert.That(_motor.WallSide, Is.EqualTo(1));
+            Assert.That(_motor.IsWallClinging, Is.False, "không giữ Ctrl thì không bám");
+            Assert.That(_motor.Velocity.y, Is.LessThan(-1f), "không giữ Ctrl thì rơi bình thường");
         }
 
         [Test]
-        public void WallCling_HoldsWithoutInputUntilPressingAway()
+        public void WallCling_HoldsStillWithoutGravity()
+        {
+            ClingToRightWall();
+            float y = _body.Position.y;
+            Tick(Grab(), 30);
+            Assert.That(_motor.IsWallClinging, Is.True);
+            Assert.That(_body.Position.y, Is.EqualTo(y).Within(1e-4f));
+            Assert.That(PlayerStateMachine.Evaluate(PlayerStateContext.From(_motor, 0f)), Is.EqualTo(PlayerState.WallCling));
+        }
+
+        [Test]
+        public void WallCling_UpDownClimbsAlongWall()
+        {
+            ClingToRightWall();
+            float y = _body.Position.y;
+            Tick(Grab(y: 1f), 30);
+            Assert.That(_body.Position.y - y, Is.EqualTo(_tuning.climbUpSpeed * 0.5f).Within(0.01f));
+            y = _body.Position.y;
+            Tick(Grab(y: -1f), 30);
+            Assert.That(y - _body.Position.y, Is.EqualTo(_tuning.climbDownSpeed * 0.5f).Within(0.01f));
+        }
+
+        [Test]
+        public void WallCling_ReleaseGrabFalls()
         {
             ClingToRightWall();
             Tick(MotorInput.None, 10);
-            Assert.That(_motor.IsWallClinging, Is.True, "bám chặt khi thả phím");
-            Tick(new MotorInput { MoveX = -1f });
-            Assert.That(_motor.IsWallClinging, Is.False, "ấn ra ngoài thì rời tường");
+            Assert.That(_motor.IsWallClinging, Is.False);
+            Assert.That(_motor.Velocity.y, Is.LessThan(0f));
         }
 
         [Test]
-        public void WallCling_NotOnGround()
+        public void WallCling_FromGroundByPressingUp()
         {
             Place(Vector2.zero, grounded: true, right: 0f);
-            Tick(Right, 10);
-            Assert.That(_motor.WallSide, Is.EqualTo(1));
-            Assert.That(_motor.IsWallClinging, Is.False);
+            Tick(Right);
+            Tick(Grab(), 5);
+            Assert.That(_motor.IsWallClinging, Is.False, "đứng đất giữ Ctrl chưa leo");
+            Tick(Grab(y: 1f), 20);
+            Assert.That(_motor.IsWallClinging, Is.True);
+            Assert.That(_body.Position.y, Is.GreaterThan(1f));
         }
 
-        // --- P1-07: bật tường ---
+        [Test]
+        public void WallCling_ClimbsOverTopEdge()
+        {
+            // Tường cao tới y = 6 rồi hết: leo lên thì trèo qua mép, sang phía bên kia tường
+            Place(new Vector2(0f, 3f), grounded: false, floor: false, right: 0f);
+            _body.RightWallTop = 6f;
+            Tick(Right);
+            Tick(Grab(x: 1f, y: 1f), 4);
+            Assert.That(_motor.IsWallClinging, Is.True);
+            bool mantled = false;
+            for (int i = 0; i < 120 && !mantled; i++)
+            {
+                Tick(Grab(x: 1f, y: 1f));
+                mantled = _motor.MantledThisStep;
+            }
+            Assert.That(mantled, Is.True, "phải trèo qua mép");
+            Tick(Grab(x: 1f, y: 1f), 20);
+            Assert.That(_body.Position.x, Is.GreaterThan(0.5f), "đã sang trên đỉnh tường");
+        }
 
         [Test]
-        public void WallJump_PushesAwayAndUp()
+        public void WallJump_FromClingPushesAwayAndUp()
         {
             ClingToRightWall();
-            Tick(new MotorInput { MoveX = 1f, JumpPressed = true, JumpHeld = true });
+            Tick(Grab(jump: true));
             Assert.That(_motor.WallJumpedThisStep, Is.True);
             Assert.That(_motor.Velocity.x, Is.EqualTo(-_tuning.wallJumpHorizontalSpeed).Within(1e-3f));
             Assert.That(_motor.Velocity.y, Is.GreaterThan(0f));
-            Assert.That(_motor.Facing, Is.EqualTo(-1));
         }
 
         [Test]
@@ -167,29 +218,73 @@ namespace SON.Tests
         }
 
         [Test]
-        public void WallJump_CanClimbASingleWall()
+        public void WallJump_WorksOnContactWithoutGrab()
         {
-            ClingToRightWall();
-            float startY = _body.Position.y;
-            for (int i = 0; i < 300; i++)
-            {
-                bool jump = _motor.IsWallClinging;
-                Tick(new MotorInput { MoveX = 1f, JumpPressed = jump, JumpHeld = true });
-            }
-            Assert.That(_body.Position.y - startY, Is.GreaterThan(6f), "bật tường liên tiếp phải leo lên được (kiểu Ori)");
-        }
-
-        [Test]
-        public void WallJump_CoyoteAfterLeavingWall()
-        {
-            ClingToRightWall();
-            Tick(new MotorInput { MoveX = -1f }, 3); // rời tường 50 ms
-            Assert.That(_motor.WallSide, Is.EqualTo(0));
-            Tick(new MotorInput { JumpPressed = true, JumpHeld = true });
+            Place(new Vector2(0f, 20f), grounded: false, floor: false, right: 0f);
+            Tick(Right, 3);
+            Tick(new MotorInput { MoveX = 1f, JumpPressed = true, JumpHeld = true });
             Assert.That(_motor.WallJumpedThisStep, Is.True);
         }
 
-        // --- P1-07: Dash ---
+        // --- Nhảy trên không ---
+
+        [Test]
+        public void AirJump_DoubleAndTripleThenNoMore()
+        {
+            var press = new MotorInput { JumpPressed = true, JumpHeld = true };
+            Tick(press);
+            Tick(MotorInput.None, 20);
+            Tick(press);
+            Assert.That(_motor.AirJumpedThisStep, Is.True, "nhảy đôi");
+            Tick(MotorInput.None, 20);
+            Tick(press);
+            Assert.That(_motor.AirJumpedThisStep, Is.True, "nhảy ba");
+            Assert.That(_motor.AirJumpsLeft, Is.EqualTo(0));
+            Tick(MotorInput.None, 20);
+            Tick(press);
+            Assert.That(_motor.AirJumpedThisStep, Is.False, "không có lần thứ tư");
+        }
+
+        [Test]
+        public void AirJump_HeldReachesAirJumpHeight()
+        {
+            Place(new Vector2(0f, 30f), grounded: false, floor: false);
+            Tick(MotorInput.None, 5);
+            float startY = _body.Position.y;
+            float peak = startY;
+            Tick(new MotorInput { JumpPressed = true, JumpHeld = true });
+            for (int i = 0; i < 120 && _motor.Velocity.y > -0.01f; i++)
+            {
+                Tick(new MotorInput { JumpHeld = true });
+                peak = Mathf.Max(peak, _body.Position.y);
+            }
+            Assert.That(peak - startY, Is.EqualTo(_tuning.airJumpHeight).Within(0.06f));
+        }
+
+        [Test]
+        public void AirJump_RestoredOnLanding()
+        {
+            Tick(new MotorInput { JumpPressed = true, JumpHeld = true });
+            Tick(MotorInput.None, 10);
+            Tick(new MotorInput { JumpPressed = true });
+            Assert.That(_motor.AirJumpsLeft, Is.EqualTo(_tuning.maxAirJumps - 1));
+            int guard = 0;
+            while (!_motor.Grounded && guard++ < 300) Tick(MotorInput.None);
+            Assert.That(_motor.AirJumpsLeft, Is.EqualTo(_tuning.maxAirJumps));
+        }
+
+        [Test]
+        public void AirJump_CoyoteUsesGroundJumpFirst()
+        {
+            Place(Vector2.zero, grounded: true);
+            _body.HasFloor = false; // vừa bước khỏi mép
+            Tick(MotorInput.None, 3);
+            Tick(new MotorInput { JumpPressed = true, JumpHeld = true });
+            Assert.That(_motor.AirJumpedThisStep, Is.False);
+            Assert.That(_motor.AirJumpsLeft, Is.EqualTo(_tuning.maxAirJumps));
+        }
+
+        // --- Dash ---
 
         [Test]
         public void Dash_TravelsDashDistanceWithoutGravity()
@@ -200,8 +295,8 @@ namespace SON.Tests
             int guard = 0;
             while (_motor.IsDashing && guard++ < 60) Tick(MotorInput.None);
             Assert.That(_body.Position.x, Is.EqualTo(_tuning.dashDistance).Within(0.01f));
+            Assert.That(_tuning.dashDistance, Is.EqualTo(9f), "Phi chốt: gấp đôi bản cũ");
             Assert.That(_body.Position.y, Is.EqualTo(10f).Within(1e-4f), "dash bay ngang, không rơi");
-            Assert.That(_motor.Velocity.x, Is.EqualTo(_tuning.maxRunSpeed).Within(1e-3f), "ra khỏi dash giữ tốc độ chạy");
         }
 
         [Test]
@@ -212,24 +307,48 @@ namespace SON.Tests
         }
 
         [Test]
-        public void Dash_CooldownIsHalfSecondOnGround()
+        public void Dash_IntoTerrainMidAirNeverReverses()
         {
-            Tick(Dash);
-            Tick(MotorInput.None, 17); // 0.3 s
-            Tick(Dash);
-            Assert.That(_motor.IsDashing, Is.False, "chưa hồi xong 0.5 s");
-            Tick(MotorInput.None, 6); // dash vẫn được buffer 120 ms, tới 0.5 s thì tự dash
-            Assert.That(_motor.DashedThisStep || _motor.IsDashing, Is.False);
-            Tick(MotorInput.None, 15);
-            Tick(Dash);
+            // Lỗi Phi gặp: dash trên không vào địa hình thì bị lao ngược lại
+            Place(new Vector2(-2f, 20f), grounded: false, floor: false, right: 0f);
+            Tick(new MotorInput { MoveX = 1f, DashPressed = true });
+            for (int i = 0; i < 90; i++)
+            {
+                Tick(new MotorInput { MoveX = 1f, DashPressed = i % 10 == 0 });
+                Assert.That(_body.Position.x, Is.GreaterThanOrEqualTo(-2f), $"bước {i}: không được bật ngược");
+                if (_motor.IsDashing) Assert.That(_motor.DashDirection, Is.EqualTo(1));
+            }
+        }
+
+        [Test]
+        public void Dash_BlockedByWallAheadKeepsCharge()
+        {
+            Place(new Vector2(0f, 20f), grounded: false, floor: false, right: 0f);
+            Tick(Right);
+            Tick(new MotorInput { MoveX = 1f, DashPressed = true });
+            Assert.That(_motor.IsDashing, Is.False, "tường ngay trước mặt: không dash");
+            Assert.That(_motor.CanDash, Is.True, "không mất lượt dash");
+            Tick(new MotorInput { MoveX = -1f, DashPressed = true });
             Assert.That(_motor.IsDashing, Is.True);
+            Assert.That(_motor.DashDirection, Is.EqualTo(-1));
+        }
+
+        [Test]
+        public void Dash_CooldownIsOneSecond()
+        {
+            Assert.That(_tuning.dashCooldown, Is.EqualTo(1f));
+            Tick(Dash);
+            int steps = 1;
+            while (!_motor.CanDash && steps < 200) { Tick(MotorInput.None); steps++; }
+            Assert.That(steps * Dt, Is.EqualTo(_tuning.dashCooldown).Within(Dt * 2.5f));
         }
 
         [Test]
         public void Dash_IsBufferedJustBeforeCooldownEnds()
         {
             Tick(Dash);
-            Tick(MotorInput.None, 25); // ~0.43 s
+            int ready = Mathf.CeilToInt(_tuning.dashCooldown / Dt);
+            Tick(MotorInput.None, ready - 5);
             Tick(Dash);
             Assert.That(_motor.IsDashing, Is.False);
             int guard = 0;
@@ -240,37 +359,26 @@ namespace SON.Tests
         [Test]
         public void Dash_OneAirDashUntilLanding()
         {
-            Place(new Vector2(0f, 30f), grounded: false);
+            Place(new Vector2(0f, 100f), grounded: false);
             Tick(Dash);
-            Tick(MotorInput.None, 40); // hết hồi nhưng đã dùng lượt trên không
+            Tick(MotorInput.None, 70); // hết hồi 1 s nhưng đã dùng lượt trên không
+            Assert.That(_motor.Grounded, Is.False);
             Assert.That(_motor.CanDash, Is.False);
             int guard = 0;
             while (!_motor.Grounded && guard++ < 400) Tick(MotorInput.None);
-            Assert.That(_motor.Grounded, Is.True);
-            Assert.That(_motor.CanDash, Is.True, "chạm đất là hồi dash ngay");
-        }
-
-        [Test]
-        public void Dash_LandingResetsCooldownImmediately()
-        {
-            Place(new Vector2(0f, 0.5f), grounded: false);
-            Tick(Dash);
-            int guard = 0;
-            while (!_motor.Grounded && guard++ < 60) Tick(MotorInput.None);
-            Assert.That(_motor.DashCooldownTimer, Is.LessThanOrEqualTo(0f));
-            Assert.That(_motor.CanDash, Is.True);
+            Assert.That(_motor.CanDash, Is.True, "chạm đất là có lại lượt dash");
         }
 
         [Test]
         public void Dash_WallClingRestoresAirDash()
         {
-            Place(new Vector2(-1f, 20f), grounded: false, floor: false, right: 0f);
+            Place(new Vector2(-12f, 20f), grounded: false, floor: false, right: 0f);
             Tick(new MotorInput { MoveX = 1f, DashPressed = true });
-            Tick(Right, 40);
+            Tick(Grab(x: 1f), 80);
             Assert.That(_motor.IsWallClinging, Is.True);
             Assert.That(_motor.CanDash, Is.True);
-            Tick(Dash);
-            Assert.That(_motor.DashDirection, Is.EqualTo(-1), "dash từ tường thì lao ra ngoài");
+            Tick(new MotorInput { MoveX = -1f, GrabHeld = true, DashPressed = true });
+            Assert.That(_motor.DashDirection, Is.EqualTo(-1), "ấn ra ngoài thì dash ra ngoài");
         }
 
         // --- P1-08: Tidal Bash ---

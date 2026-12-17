@@ -45,9 +45,19 @@ namespace SON.Player
         [Tooltip("Tốc độ rơi tối đa.")]
         [Min(1f)] public float maxFallSpeed = 40f;
 
-        [Header("Bám tường & bật tường (P1-07, Kim cơ bản)")]
-        [Tooltip("Tốc độ trượt xuống tối đa khi đang bám tường (trượt chậm, không tốn stamina).")]
-        [Min(0f)] public float wallSlideSpeed = 2.5f;
+        [Header("Nhảy trên không (nhảy đôi / nhảy ba)")]
+        [Tooltip("Số lần nhảy thêm khi đang trên không: 1 = nhảy đôi, 2 = nhảy ba. Hồi khi chạm đất, bám tường hoặc Bash.")]
+        [Range(0, 3)] public int maxAirJumps = 2;
+        [Tooltip("Độ cao mỗi lần nhảy trên không khi giữ nhảy.")]
+        [Min(0.1f)] public float airJumpHeight = 3.2f;
+
+        [Header("Bám & leo tường (giữ Ctrl)")]
+        [Tooltip("Tốc độ leo lên khi bám tường và giữ phím lên.")]
+        [Min(0f)] public float climbUpSpeed = 5f;
+        [Tooltip("Tốc độ tụt xuống khi bám tường và giữ phím xuống.")]
+        [Min(0f)] public float climbDownSpeed = 7f;
+        [Tooltip("Leo tới mép trên của tường thì bật lên độ cao này để trèo qua mép.")]
+        [Min(0f)] public float mantleHeight = 1.3f;
         [Tooltip("Độ cao của cú bật tường khi giữ nhảy.")]
         [Min(0.1f)] public float wallJumpHeight = 3.6f;
         [Tooltip("Vận tốc ngang bật ra khỏi tường.")]
@@ -59,15 +69,17 @@ namespace SON.Player
 
         [Header("Dash (P1-07)")]
         [Tooltip("Quãng đường một cú dash.")]
-        [Min(0.1f)] public float dashDistance = 4.5f;
+        [Min(0.1f)] public float dashDistance = 9f;
         [Tooltip("Thời gian một cú dash (bay ngang, không trọng lực).")]
-        [Min(0.02f)] public float dashDuration = 0.16f;
-        [Tooltip("Thời gian hồi dash (spec §4.2: 0.5 s). Chạm đất, bám tường hoặc Bash thì hồi ngay.")]
-        [Min(0f)] public float dashCooldown = 0.5f;
+        [Min(0.02f)] public float dashDuration = 0.25f;
+        [Tooltip("Thời gian hồi dash (Phi chốt 1 s, spec gốc 0.5 s). Bash hồi ngay; chạm đất / bám tường chỉ trả lại lượt dash trên không.")]
+        [Min(0f)] public float dashCooldown = 1f;
+        [Tooltip("Bật thì chạm đất cũng xóa thời gian hồi (như spec gốc).")]
+        public bool landingResetsDashCooldown = false;
 
         [Header("Tidal Bash (P1-08, prototype)")]
         [Tooltip("Bán kính tìm mục tiêu Bash quanh tâm SON.")]
-        [Min(0.1f)] public float bashRadius = 3.5f;
+        [Min(0.1f)] public float bashRadius = 4.5f;
         [Tooltip("Tỉ lệ thời gian khi ngắm Bash (0.15 = chậm 85%).")]
         [Range(0.01f, 1f)] public float bashTimeScale = 0.15f;
         [Tooltip("Giữ ngắm tối đa (giây thực), hết giờ thì tự phóng.")]
@@ -99,6 +111,12 @@ namespace SON.Player
             JumpMath.LaunchVelocity(wallJumpHeight, Gravity, apexVelocityThreshold, apexGravityReduction);
 
         public float DashSpeed => dashDistance / dashDuration;
+
+        public float AirJumpVelocity =>
+            JumpMath.LaunchVelocity(airJumpHeight, Gravity, apexVelocityThreshold, apexGravityReduction);
+
+        public float MantleVelocity =>
+            JumpMath.LaunchVelocity(Mathf.Max(0.05f, mantleHeight), Gravity, apexVelocityThreshold, apexGravityReduction);
 
         public float Acceleration => maxRunSpeed / accelerationTime;
         public float Deceleration => maxRunSpeed / decelerationTime;

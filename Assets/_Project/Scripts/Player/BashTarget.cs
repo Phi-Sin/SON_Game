@@ -21,6 +21,16 @@ namespace SON.Player
         [SerializeField, Min(0.01f)] float returnTime = 0.5f;
         [Tooltip("Biên độ nhấp nhô lơ lửng.")]
         [SerializeField, Min(0f)] float bobAmplitude = 0.15f;
+        [Tooltip("Phóng to khi SON trong tầm Bash.")]
+        [SerializeField, Min(1f)] float highlightScale = 1.45f;
+        [Tooltip("Màu khi SON trong tầm Bash.")]
+        [SerializeField] Color highlightColor = new Color(1f, 0.95f, 0.55f);
+
+        static readonly int BaseColorId = Shader.PropertyToID("_BaseColor");
+        Renderer _renderer;
+        MaterialPropertyBlock _block;
+        Vector3 _baseScale;
+        bool _highlighted;
 
         Vector3 _home;
         Vector3 _recoil;
@@ -36,11 +46,24 @@ namespace SON.Player
         void Awake()
         {
             _home = transform.position;
+            _baseScale = transform.localScale;
+            _renderer = GetComponent<Renderer>();
+            _block = new MaterialPropertyBlock();
             _phase = _home.x * 0.37f;
         }
 
         void OnEnable() => s_active.Add(this);
         void OnDisable() => s_active.Remove(this);
+
+        public void SetHighlighted(bool on)
+        {
+            if (_highlighted == on) return;
+            _highlighted = on;
+            if (_renderer == null) return;
+            _block.Clear();
+            if (on) _block.SetColor(BaseColorId, highlightColor);
+            _renderer.SetPropertyBlock(_block);
+        }
 
         public void OnBashed(Vector2 launchDirection)
         {
@@ -55,6 +78,8 @@ namespace SON.Player
             _recoil = Vector3.MoveTowards(_recoil, Vector3.zero, recoilDistance / returnTime * dt);
             float bob = Mathf.Sin(Time.time * 2.2f + _phase) * bobAmplitude;
             transform.position = _home + _recoil + Vector3.up * bob;
+            float pulse = _highlighted ? highlightScale + Mathf.Sin(Time.unscaledTime * 10f) * 0.08f : 1f;
+            transform.localScale = _baseScale * pulse;
         }
 
         sealed class Registry : IBashTargetQuery

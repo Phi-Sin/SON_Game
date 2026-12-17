@@ -19,6 +19,7 @@ namespace SON.Player
         [SerializeField] InputActionReference jump;
         [SerializeField] InputActionReference dash;
         [SerializeField] InputActionReference bash;
+        [SerializeField] InputActionReference grab;
 
         bool _jumpPressedLatched;
         bool _dashPressedLatched;
@@ -30,6 +31,7 @@ namespace SON.Player
             Enable(jump);
             Enable(dash);
             Enable(bash);
+            Enable(grab);
         }
 
         static void Enable(InputActionReference r) => r?.action?.Enable();
@@ -58,6 +60,7 @@ namespace SON.Player
                 DashPressed = _dashPressedLatched,
                 BashPressed = _bashPressedLatched,
                 BashHeld = Held(bash),
+                GrabHeld = Held(grab),
             };
             _jumpPressedLatched = false;
             _dashPressedLatched = false;
