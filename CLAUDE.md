@@ -1,0 +1,24 @@
+# SON — hướng dẫn cho Claude Code
+
+Game Metroidvania 2.5D (pixel 32-bit + 3D), Unity 6 LTS, URP 3D. Solo dev: Phi. Trả lời bằng **tiếng Việt**.
+
+## Tài liệu nguồn
+- Đặc tả đầy đủ: `docs/son_game_spec.md` (GDD + Tech Spec). Đọc mục liên quan trước khi code một hệ thống.
+- Lộ trình & tiến độ: `docs/ROADMAP.md`. Mỗi việc gắn mã `Px-yy`; xong thì đánh dấu `[x]` trong cùng commit.
+- Cài môi trường: `docs/SETUP_WINDOWS.md`.
+
+## Quy ước kỹ thuật
+- Repo gốc = thư mục project Unity (`Assets/`, `Packages/`, `ProjectSettings/`).
+- Code game trong `Assets/_Project/Scripts/<Core|Player|Combat|Enemies|Progression|World>/`, namespace `SON.<Module>`.
+- Mỗi module có Assembly Definition; test trong `Assets/_Project/Tests/{EditMode,PlayMode}`.
+- **Không hardcode thông số**: dùng ScriptableObject trong `Assets/_Project/Data/`.
+- Vật lý di chuyển chạy trong `FixedUpdate` 60 Hz. Thông số Game Feel theo spec §4.1.
+- Pixel art: 16 PPU, Filter Point, Compression None. Nhân vật SON 40×56 px.
+- Gameplay không cấp phát GC: dùng object pool cho đạn, VFX, số sát thương.
+- Tên enum nguyên tố: `ElementType { None, Kim, Moc, Tho, Thuy, Hoa }` (không dấu).
+- Luôn để `.meta` đi kèm file; không sửa tay file `.unity`/`.prefab` khi có Editor mở — điều khiển Editor qua Unity CLI (`unity command ...`, skill `using-unity` → `unity-cli`) hoặc MCP for Unity.
+
+## Git
+- Nhánh `feat/Px-yy-ten-ngan`, commit `feat(Px-yy): mô tả`. `main` phải luôn mở được, không lỗi console.
+- Ảnh, âm thanh, model 3D đi qua Git LFS (đã cấu hình trong `.gitattributes`). Không commit `Library/`, `Temp/`, `Logs/`, `UserSettings/`.
+- Trước khi commit: không lỗi compile, test EditMode liên quan chạy qua.
