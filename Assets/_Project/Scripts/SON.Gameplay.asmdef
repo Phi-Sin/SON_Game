@@ -2,7 +2,8 @@
     "name": "SON.Gameplay",
     "rootNamespace": "SON",
     "references": [
-        "SON.Core"
+        "SON.Core",
+        "Unity.InputSystem"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

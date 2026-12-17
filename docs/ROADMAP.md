@@ -46,12 +46,12 @@ Mục tiêu: một project Unity 6 URP chạy được, quản lý bằng git, C
 Spec: §4 (Game Feel), §8.2 (trục Z), §9.1, §9.4.
 
 **Tuần 1 – Bộ điều khiển nhân vật**
-- [ ] P1-01 `PlayerStateMachine` (Idle, Run, Jump, Fall, WallCling, Dash, Bash) — `Scripts/Player/`
-- [ ] P1-02 `OriMovementController` trên `FixedUpdate` 60 Hz: chạy max 7.5 u/s, tăng tốc 0.08 s, dừng 0.06 s
-- [ ] P1-03 Nhảy biến thiên (2.2 → 4.5 u), coyote 110 ms, jump buffer 120 ms
-- [ ] P1-04 Apex hang (−40% trọng lực trong [−1.5, 1.5] u/s), fast fall ×1.45, ledge correction 4–6 px
-- [ ] P1-05 Mọi thông số nằm trong `MovementTuningSO` (ScriptableObject), không hardcode
-- [ ] P1-06 EditMode/PlayMode test cho coyote time, buffer, chiều cao nhảy
+- [x] P1-01 `PlayerStateMachine` (Idle, Run, Jump, Fall, WallCling, Dash, Bash) — `Scripts/Player/`
+- [x] P1-02 `OriMovementController` trên `FixedUpdate` 60 Hz: chạy max 7.5 u/s, tăng tốc 0.08 s, dừng 0.06 s
+- [x] P1-03 Nhảy biến thiên (2.2 → 4.5 u), coyote 110 ms, jump buffer 120 ms
+- [x] P1-04 Apex hang (−40% trọng lực trong [−1.5, 1.5] u/s), fast fall ×1.45, ledge correction 4–6 px
+- [x] P1-05 Mọi thông số nằm trong `MovementTuningSO` (ScriptableObject), không hardcode
+- [x] P1-06 EditMode/PlayMode test cho coyote time, buffer, chiều cao nhảy
 
 **Tuần 2 – Traversal nền tảng**
 - [ ] P1-07 Wall-cling + wall-jump (bản Kim cơ bản), Dash (hồi 0.5 s, reset khi chạm đất)
@@ -148,7 +148,7 @@ Spec: §3.2 (Vùng 0, Vùng 1), §2.4, §6.3, §7, §8.
 
 | Hệ thống (spec) | Lớp / thư mục dự kiến | Giai đoạn | Trạng thái |
 | :--- | :--- | :---: | :---: |
-| Di chuyển kiểu Ori (§4.1) | `Scripts/Player/OriMovementController` | 1 | Chưa có |
+| Di chuyển kiểu Ori (§4.1) | `Scripts/Player/OriMovementController`, `PlayerMotor` | 1 | Đã có (P1-01..06) |
 | Traversal 5 hệ (§4.2) | `Scripts/Player/Abilities/*` | 1, 4, 5 | Chưa có |
 | Camera 2.5D + Vista (§8.1, §9.1) | `Scripts/World/VistaTrigger`, Cinemachine | 1 | Chưa có |
 | Import `manifest.json` (§9.4) | `Editor/WorldManifestImporter` | 1 | Chưa có |

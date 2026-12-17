@@ -1,0 +1,102 @@
+using UnityEngine;
+
+namespace SON.Player
+{
+    /// <summary>
+    /// Bộ điều khiển di chuyển của SON (P1-02): chạy <see cref="PlayerMotor"/> trong FixedUpdate 60 Hz,
+    /// va chạm qua <see cref="KinematicBody"/>, cập nhật <see cref="PlayerStateMachine"/>,
+    /// và nội suy phần hình ảnh trong Update để mượt trên màn hình 120/144 Hz.
+    /// </summary>
+    [DisallowMultipleComponent]
+    [DefaultExecutionOrder(-50)]
+    public class OriMovementController : MonoBehaviour
+    {
+        [SerializeField] MovementTuningSO tuning;
+        [Tooltip("Các layer mà SON va chạm (địa hình). Không chọn layer Player.")]
+        [SerializeField] LayerMask collisionMask = ~0;
+        [Tooltip("Nguồn input; để trống sẽ tự tìm PlayerInputReader trên cùng GameObject.")]
+        [SerializeField] PlayerInputReader inputReader;
+        [Tooltip("Phần hình ảnh (sprite/mesh) được nội suy giữa các bước vật lý.")]
+        [SerializeField] Transform visual;
+
+        PlayerMotor _motor;
+        KinematicBody _body;
+        IMotorInputSource _input;
+        Vector3 _previousPosition;
+        Vector3 _currentPosition;
+        Vector3 _visualOffset;
+
+        public PlayerMotor Motor => _motor;
+        public KinematicBody Body => _body;
+        public PlayerStateMachine StateMachine { get; } = new PlayerStateMachine();
+        public MovementTuningSO Tuning => tuning;
+
+        /// <summary>Thay nguồn input (test, cutscene, replay).</summary>
+        public void SetInputSource(IMotorInputSource source) => _input = source;
+
+        /// <summary>Gán thông số khi tạo nhân vật bằng code (test, công cụ).</summary>
+        public void Configure(MovementTuningSO movementTuning, LayerMask mask)
+        {
+            tuning = movementTuning;
+            collisionMask = mask;
+            Initialize();
+        }
+
+        void Awake()
+        {
+            if (inputReader == null) inputReader = GetComponent<PlayerInputReader>();
+            if (_input == null) _input = inputReader;
+            if (tuning != null) Initialize();
+        }
+
+        void Initialize()
+        {
+            _body = new KinematicBody(transform, tuning.colliderSize, collisionMask, tuning.ledgeCorrection);
+            _motor = new PlayerMotor(tuning);
+            _motor.Reset(transform.position, _body.ProbeGround());
+            _previousPosition = _currentPosition = transform.position;
+            if (visual != null) _visualOffset = visual.position - transform.position;
+        }
+
+        /// <summary>Đặt nhân vật tới vị trí mới, xóa vận tốc (spawn, hồi sinh, dịch chuyển).</summary>
+        public void Teleport(Vector2 feetPosition)
+        {
+            transform.position = new Vector3(feetPosition.x, feetPosition.y, transform.position.z);
+            _motor?.Reset(feetPosition, _body.ProbeGround());
+            _previousPosition = _currentPosition = transform.position;
+        }
+
+        void FixedUpdate()
+        {
+            if (_motor == null) return;
+            float dt = Time.fixedDeltaTime;
+            MotorInput input = _input != null ? _input.ConsumeFixedInput() : MotorInput.None;
+
+            Vector2 delta = _motor.Step(input, dt);
+            MoveResult result = _body.Move(delta);
+            _motor.ApplyResult(result);
+            StateMachine.Tick(PlayerStateContext.From(_motor, input.MoveX), dt);
+
+            _previousPosition = _currentPosition;
+            _currentPosition = transform.position;
+        }
+
+        void LateUpdate()
+        {
+            if (visual == null || _motor == null) return;
+            float alpha = Mathf.Clamp01((Time.time - Time.fixedTime) / Time.fixedDeltaTime);
+            visual.position = Vector3.Lerp(_previousPosition, _currentPosition, alpha) + _visualOffset;
+            Vector3 scale = visual.localScale;
+            scale.x = Mathf.Abs(scale.x) * _motor.Facing;
+            visual.localScale = scale;
+        }
+
+        void OnDrawGizmos()
+        {
+            if (tuning == null) return;
+            Gizmos.color = _motor != null && _motor.Grounded ? Color.green : Color.cyan;
+            Vector3 size = new Vector3(tuning.colliderSize.x, tuning.colliderSize.y, 0.9f);
+            Gizmos.DrawWireCube(transform.position + Vector3.up * size.y * 0.5f, size);
+        }
+    }
+}

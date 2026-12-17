@@ -128,7 +128,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 150377900}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Greybox
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -169,7 +169,7 @@ GameObject:
   - component: {fileID: 201203499}
   - component: {fileID: 201203498}
   - component: {fileID: 201203497}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Step_Low
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -281,7 +281,7 @@ GameObject:
   - component: {fileID: 223445907}
   - component: {fileID: 223445906}
   - component: {fileID: 223445905}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Wall_Left
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -393,7 +393,7 @@ GameObject:
   - component: {fileID: 932810678}
   - component: {fileID: 932810677}
   - component: {fileID: 932810676}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Platform_Mid
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -505,7 +505,7 @@ GameObject:
   - component: {fileID: 1224170757}
   - component: {fileID: 1224170756}
   - component: {fileID: 1224170755}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: WallJump_Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -648,7 +648,7 @@ GameObject:
   - component: {fileID: 1879086819}
   - component: {fileID: 1879086818}
   - component: {fileID: 1879086817}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Platform_High
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -760,7 +760,7 @@ GameObject:
   - component: {fileID: 1984854412}
   - component: {fileID: 1984854411}
   - component: {fileID: 1984854410}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Ground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -872,7 +872,7 @@ GameObject:
   - component: {fileID: 2039698448}
   - component: {fileID: 2039698447}
   - component: {fileID: 2039698446}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Wall_Right
   m_TagString: Untagged
   m_Icon: {fileID: 0}

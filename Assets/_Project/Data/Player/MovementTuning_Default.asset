@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04124c2d7ecd54b4fa99410de9fd3b80, type: 3}
+  m_Name: MovementTuning_Default
+  m_EditorClassIdentifier: SON.Gameplay::SON.Player.MovementTuningSO
+  maxRunSpeed: 7.5
+  accelerationTime: 0.08
+  decelerationTime: 0.06
+  airControl: 0.85
+  minJumpHeight: 2.2
+  maxJumpHeight: 4.5
+  timeToApex: 0.4
+  coyoteTime: 0.11
+  jumpBufferTime: 0.12
+  apexVelocityThreshold: 1.5
+  apexGravityReduction: 0.4
+  fastFallMultiplier: 1.45
+  maxFallSpeed: 20
+  colliderSize: {x: 1.5, y: 3.2}
+  ledgeCorrection: 0.375
