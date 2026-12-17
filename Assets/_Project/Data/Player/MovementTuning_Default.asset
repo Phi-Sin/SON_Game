@@ -24,6 +24,8 @@ MonoBehaviour:
   apexVelocityThreshold: 1.5
   apexGravityReduction: 0.4
   fastFallMultiplier: 1.45
-  maxFallSpeed: 20
+  maxFallGravityMultiplier: 2.4
+  fallGravityRampTime: 0.7
+  maxFallSpeed: 40
   colliderSize: {x: 1.5, y: 3.2}
   ledgeCorrection: 0.375

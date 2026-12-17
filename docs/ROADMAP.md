@@ -59,8 +59,8 @@ Spec: §4 (Game Feel), §8.2 (trục Z), §9.1, §9.4.
 - [ ] P1-09 Hitstop service (35 ms / 85 ms)
 
 **Tuần 3 – Camera & thế giới 2.5D**
-- [ ] P1-10 Camera perspective FOV 28–32°, khung tương đương 960×540 @ 16 PPU
-- [ ] P1-11 Cinemachine 3: `CinemachinePositionComposer` (look-ahead) + `CinemachineConfiner3D` theo phòng
+- [x] P1-10 Camera perspective FOV 28–32°, khung tương đương 960×540 @ 16 PPU
+- [ ] P1-11 Cinemachine 3: `CinemachinePositionComposer` (look-ahead) + `CinemachineConfiner3D` theo phòng — đã có camera bám SON (PositionComposer + look-ahead), còn Confiner theo phòng
 - [ ] P1-12 `VistaZoneTrigger` (zoom lùi 25–35%)
 - [ ] P1-13 `Parallax3DAdapter` đặt các lớp backwall/midwall/nearwall theo bảng Z ở spec §8.2
 

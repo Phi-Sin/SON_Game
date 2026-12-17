@@ -31,6 +31,8 @@ namespace SON.Player
         public float JumpBufferTimer => _jumpBufferTimer;
         /// <summary>Hệ số trọng lực đã dùng ở bước gần nhất (1, 1 − apex, hoặc fast fall).</summary>
         public float GravityScale { get; private set; } = 1f;
+        /// <summary>Thời gian đã rơi nhanh (ngoài vùng đỉnh), dùng để tăng dần trọng lực.</summary>
+        public float FallTime { get; private set; }
         /// <summary>1 = quay phải, −1 = quay trái.</summary>
         public int Facing { get; private set; } = 1;
         /// <summary>Vừa bật nhảy ở bước gần nhất.</summary>
@@ -47,6 +49,7 @@ namespace SON.Player
             IsJumping = false;
             JumpedThisStep = false;
             GravityScale = 1f;
+            FallTime = 0f;
         }
 
         /// <summary>Tính độ dời cho một bước vật lý dài <paramref name="dt"/> giây.</summary>
@@ -99,9 +102,19 @@ namespace SON.Player
             float scale = 1f;
             if (!Grounded)
             {
-                if (Mathf.Abs(_velocity.y) < _tuning.apexVelocityThreshold) scale = 1f - _tuning.apexGravityReduction;
-                else if (_velocity.y < 0f) scale = _tuning.fastFallMultiplier;
+                if (Mathf.Abs(_velocity.y) < _tuning.apexVelocityThreshold)
+                {
+                    scale = 1f - _tuning.apexGravityReduction;
+                }
+                else if (_velocity.y < 0f)
+                {
+                    // Rơi càng lâu (càng cao) trọng lực càng tăng, tới mức trần
+                    float ramp = Mathf.Clamp01(FallTime / _tuning.fallGravityRampTime);
+                    scale = Mathf.Lerp(_tuning.fastFallMultiplier, _tuning.maxFallGravityMultiplier, ramp);
+                    FallTime += dt;
+                }
             }
+            if (Grounded || _velocity.y >= 0f) FallTime = 0f;
             GravityScale = scale;
             float g = _tuning.Gravity * scale;
 
@@ -131,6 +144,7 @@ namespace SON.Player
             {
                 _velocity.y = 0f;
                 IsJumping = false;
+                FallTime = 0f;
             }
         }
     }

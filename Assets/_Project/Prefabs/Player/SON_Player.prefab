@@ -101,6 +101,7 @@ GameObject:
   - component: {fileID: 1483046511487252102}
   - component: {fileID: 1090944249697361858}
   - component: {fileID: 7666878582252327679}
+  - component: {fileID: 9118860711959888343}
   m_Layer: 6
   m_Name: SON_Player
   m_TagString: Untagged
@@ -156,3 +157,17 @@ MonoBehaviour:
     m_Bits: 4294967231
   inputReader: {fileID: 1090944249697361858}
   visual: {fileID: 3971186138499871862}
+--- !u!114 &9118860711959888343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061436114045160872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54ecd1a2b97142b41b41166b1b83a03c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SON.Gameplay::SON.Player.PlayerFallRespawn
+  killY: -40
+  safeGroundTime: 0.25

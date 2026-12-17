@@ -218,12 +218,56 @@ namespace SON.Tests
             Assert.That(_motor.GravityScale, Is.EqualTo(0.6f).Within(1e-4f));
         }
 
-        [Test]
-        public void Gravity_FastFallWhenDescending()
+        /// <summary>Rơi tới khi vừa ra khỏi vùng đỉnh (bước rơi nhanh đầu tiên).</summary>
+        void FallUntilFastFall()
         {
-            FallFrom(10f);
-            Tick(MotorInput.None, 20);
-            Assert.That(_motor.Velocity.y, Is.LessThan(-_tuning.apexVelocityThreshold));
+            int guard = 0;
+            while (_motor.Velocity.y > -_tuning.apexVelocityThreshold && guard++ < 60) Tick(MotorInput.None);
+            Tick(MotorInput.None);
+        }
+
+        [Test]
+        public void Gravity_FastFallStartsAt1_45()
+        {
+            FallFrom(30f);
+            FallUntilFastFall();
+            Assert.That(_motor.GravityScale, Is.EqualTo(1.45f).Within(1e-4f));
+        }
+
+        [Test]
+        public void Gravity_IncreasesTheLongerSONFalls()
+        {
+            FallFrom(60f);
+            FallUntilFastFall();
+            float previous = _motor.GravityScale;
+            for (int i = 0; i < 20; i++)
+            {
+                Tick(MotorInput.None);
+                Assert.That(_motor.GravityScale, Is.GreaterThan(previous), $"bước {i}");
+                previous = _motor.GravityScale;
+            }
+        }
+
+        [Test]
+        public void Gravity_FallRampCapsAtMax()
+        {
+            FallFrom(200f);
+            FallUntilFastFall();
+            Tick(MotorInput.None, 60); // 1 s > thời gian tăng 0.6 s
+            Assert.That(_motor.GravityScale, Is.EqualTo(_tuning.maxFallGravityMultiplier).Within(1e-4f));
+        }
+
+        [Test]
+        public void Gravity_RampResetsAfterLanding()
+        {
+            FallFrom(20f);
+            int guard = 0;
+            while (!_motor.Grounded && guard++ < 300) Tick(MotorInput.None);
+            Assert.That(_motor.FallTime, Is.EqualTo(0f));
+            Tick(new MotorInput { JumpPressed = true }); // nhảy ngắn rồi rơi lại: bắt đầu lại từ 1.45
+            guard = 0;
+            while (_motor.Velocity.y > -_tuning.apexVelocityThreshold && guard++ < 120) Tick(MotorInput.None);
+            Tick(MotorInput.None);
             Assert.That(_motor.GravityScale, Is.EqualTo(1.45f).Within(1e-4f));
         }
 

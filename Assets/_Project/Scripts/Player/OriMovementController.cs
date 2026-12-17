@@ -61,10 +61,17 @@ namespace SON.Player
         /// <summary>Đặt nhân vật tới vị trí mới, xóa vận tốc (spawn, hồi sinh, dịch chuyển).</summary>
         public void Teleport(Vector2 feetPosition)
         {
-            transform.position = new Vector3(feetPosition.x, feetPosition.y, transform.position.z);
-            _motor?.Reset(feetPosition, _body.ProbeGround());
+            Vector3 old = transform.position;
+            transform.position = new Vector3(feetPosition.x, feetPosition.y, old.z);
+            Physics.SyncTransforms();
+            _motor?.Reset(feetPosition, _body != null && _body.ProbeGround());
             _previousPosition = _currentPosition = transform.position;
+            if (visual != null) visual.position = transform.position + _visualOffset;
+            Teleported?.Invoke(transform.position - old);
         }
+
+        /// <summary>Phát sau khi dịch chuyển tức thời, kèm độ dời (để camera nhảy theo, không lướt qua cả map).</summary>
+        public event System.Action<Vector3> Teleported;
 
         void FixedUpdate()
         {

@@ -36,10 +36,14 @@ namespace SON.Player
         [Min(0f)] public float apexVelocityThreshold = 1.5f;
         [Tooltip("Phần trăm trọng lực giảm ở đỉnh (0.4 = giảm 40%).")]
         [Range(0f, 0.95f)] public float apexGravityReduction = 0.4f;
-        [Tooltip("Nhân trọng lực khi đang rơi (ngoài vùng đỉnh).")]
+        [Tooltip("Nhân trọng lực lúc bắt đầu rơi (ngoài vùng đỉnh).")]
         [Min(1f)] public float fastFallMultiplier = 1.45f;
+        [Tooltip("Nhân trọng lực tối đa khi đã rơi đủ lâu: rơi càng cao càng nặng.")]
+        [Min(1f)] public float maxFallGravityMultiplier = 2.4f;
+        [Tooltip("Thời gian rơi để trọng lực tăng từ fastFallMultiplier lên maxFallGravityMultiplier.")]
+        [Min(0.01f)] public float fallGravityRampTime = 0.6f;
         [Tooltip("Tốc độ rơi tối đa.")]
-        [Min(1f)] public float maxFallSpeed = 20f;
+        [Min(1f)] public float maxFallSpeed = 28f;
 
         [Header("Va chạm")]
         [Tooltip("Hộp va chạm của SON (sprite 40×56 px = 2.5×3.5 u, hitbox hẹp hơn một chút).")]

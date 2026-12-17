@@ -3,7 +3,8 @@
     "rootNamespace": "SON",
     "references": [
         "SON.Core",
-        "Unity.InputSystem"
+        "Unity.InputSystem",
+        "Unity.Cinemachine"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
