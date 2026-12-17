@@ -7,7 +7,7 @@
 
 | Hạng mục | Hiện trạng |
 | :--- | :--- |
-| Repo `Phi-Sin/SON_Game` | Mới có `README.md` (commit "Initial commit"). **Chưa có project Unity.** |
+| Repo `Phi-Sin/SON_Game` | Project Unity 6.7 LTS (6000.7.1f1) – URP 3D ở gốc repo; xong Giai đoạn 0 (17/12/2026). |
 | Đặc tả (GDD + Tech Spec) | Hoàn chỉnh, 641 dòng, ở `E:\Code\SON\Specification\son_game_spec.md` |
 | Tài sản | `E:\Code\SON\images\icon` (icon game), `sound\`, `Src tham khao\` (ảnh tham chiếu Ori, Dave the Diver) |
 | Bộ tài sản web (`manifest.json` v2, 7 lớp parallax 960×540, 16 PPU) | Có trên dothephi.com/projects, chưa đưa vào repo |
@@ -29,13 +29,13 @@ Mục tiêu: một project Unity 6 URP chạy được, quản lý bằng git, C
 - [x] P0-01 `.gitignore` chuẩn Unity + `.gitattributes` (Git LFS cho ảnh/âm thanh/3D, UnityYAMLMerge cho scene/prefab)
 - [x] P0-02 `docs/ROADMAP.md`, `docs/SETUP_WINDOWS.md`, `CLAUDE.md` (quy ước cho Claude Code)
 - [x] P0-03 `.claude/settings.json` gợi ý plugin Unity chính thức + Superpowers khi mở repo bằng Claude Code
-- [ ] P0-04 Cài công cụ trên Windows theo `docs/SETUP_WINDOWS.md` (Git LFS, Unity Hub, Unity 6 LTS, Unity CLI, plugin Claude Code)
-- [ ] P0-05 Tạo project **Unity 6 LTS – Universal 3D (URP)** ngay tại thư mục gốc repo (cùng cấp `Assets/`, `Packages/`, `ProjectSettings/`)
-- [ ] P0-06 Project Settings: *Asset Serialization = Force Text*, *Version Control = Visible Meta Files*, Fixed Timestep `0.016667` (60 Hz), Input System (New) only
-- [ ] P0-07 Cài package: Input System, Cinemachine 3, Addressables, 2D Aseprite Importer, 2D Sprite, Test Framework, (tùy chọn) VFX Graph
-- [ ] P0-08 Cài cầu nối AI ↔ Editor: `com.unity.pipeline` (qua Unity CLI) **hoặc** MCP for Unity (mã nguồn mở, MIT)
-- [ ] P0-09 Dựng cây thư mục `Assets/_Project/...` theo spec §9.2 + Assembly Definitions (`SON.Core`, `SON.Gameplay`, `SON.Editor`, `SON.Tests`)
-- [ ] P0-10 Scene `PersistentCore` + scene `Sandbox_Greybox`; commit đầu tiên của project Unity
+- [x] P0-04 Cài công cụ trên Windows theo `docs/SETUP_WINDOWS.md` (Git LFS, Unity Hub, Unity 6 LTS, Unity CLI, plugin Claude Code)
+- [x] P0-05 Tạo project **Unity 6 LTS – Universal 3D (URP)** ngay tại thư mục gốc repo (cùng cấp `Assets/`, `Packages/`, `ProjectSettings/`) — Unity 6.7.1f1 LTS
+- [x] P0-06 Project Settings: *Asset Serialization = Force Text*, *Version Control = Visible Meta Files*, Fixed Timestep `0.016667` (60 Hz), Input System (New) only
+- [x] P0-07 Cài package: Input System, Cinemachine 3, Addressables, 2D Aseprite Importer, 2D Sprite, Test Framework (VFX Graph để sau, khi cần)
+- [x] P0-08 Cài cầu nối AI ↔ Editor: `com.unity.pipeline` (qua Unity CLI) **hoặc** MCP for Unity (mã nguồn mở, MIT) — đã chọn Unity CLI + Pipeline
+- [x] P0-09 Dựng cây thư mục `Assets/_Project/...` theo spec §9.2 + Assembly Definitions (`SON.Core`, `SON.Gameplay`, `SON.Editor`, `SON.Tests.EditMode`, `SON.Tests.PlayMode`)
+- [x] P0-10 Scene `PersistentCore` + scene `Sandbox_Greybox`; commit đầu tiên của project Unity
 
 **Xong khi:** mở repo trên máy khác, `git lfs pull` + mở bằng Unity Hub là chạy được scene greybox, không lỗi console.
 

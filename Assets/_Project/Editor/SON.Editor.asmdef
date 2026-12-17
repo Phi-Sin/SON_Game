@@ -1,0 +1,19 @@
+{
+    "name": "SON.Editor",
+    "rootNamespace": "SON.EditorTools",
+    "references": [
+        "SON.Core",
+        "SON.Gameplay"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

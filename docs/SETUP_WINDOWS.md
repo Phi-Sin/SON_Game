@@ -28,8 +28,13 @@ git lfs pull
 winget install --id Unity.UnityHub -e
 ```
 
-Trong Unity Hub → **Installs → Install Editor** → chọn bản **Unity 6 có nhãn LTS mới nhất**, kèm module:
+Dự án dùng **Unity 6.7 LTS (`6000.7.1f1`)**. Cách nhanh nhất là cài bằng Unity CLI (mục 5) rồi chạy
+`unity install 6000.7.1f1 -m windows-il2cpp documentation` (Hub 4 tự thấy bản vừa cài; trình cài sẽ hỏi quyền admin).
+Hoặc trong Unity Hub → **Installs → Install Editor** → chọn bản **Unity 6 có nhãn LTS mới nhất**, kèm module:
 *Windows Build Support (IL2CPP)*, *Microsoft Visual Studio Community* (hoặc dùng Rider/VS Code), *Documentation*.
+
+> Project đã có sẵn trong repo (GĐ0 xong). Máy mới chỉ cần clone, `git lfs pull`, rồi Hub → **Projects → Add → Add project from disk** chọn `E:\Code\SON_Game`
+> (hoặc `unity projects add E:\Code\SON_Game`). Lần mở đầu tiên Unity sẽ hỏi chấp nhận *Software Terms*. Đoạn dưới chỉ để tham khảo cách project được tạo.
 
 Tạo project: **Projects → New project → Universal 3D (URP)**, *Location* = `E:\Code`, *Project name* = `SON_Game`
 (tức là tạo ngay trong thư mục repo đã clone; Unity sẽ thêm `Assets/`, `Packages/`, `ProjectSettings/` bên cạnh `docs/`).
