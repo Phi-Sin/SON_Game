@@ -8,9 +8,72 @@ using UnityEngine;
 
 namespace SON.Tests
 {
+    /// <summary>
+    /// Bộ tranh tham khảo không nằm trong game (Phi chốt đồ họa map sau), nên các test dựng một manifest v2 thu nhỏ
+    /// cùng cấu trúc vào thư mục tạm rồi xoá sau khi chạy.
+    /// </summary>
     public class WorldManifestTests
     {
-        static WorldManifest Load() => WorldManifest.Parse(File.ReadAllText(WorldManifestImporter.DefaultManifest));
+        const string TempRoot = "Assets/_SONTestTemp";
+        const string FixtureDir = TempRoot + "/MiniWorld";
+        const string FixturePrefab = TempRoot + "/MiniWorld.prefab";
+        static readonly string[] LayerNames = { "sky", "clouds", "far", "mid", "valley", "midwall", "nearwall" };
+
+        const string FixtureJson = @"{
+  ""name"": ""Mini"", ""version"": 2, ""size"": [960, 540], ""pixelsPerUnit"": 16,
+  ""sun"": { ""x"": 432, ""y"": 246 }, ""hero"": { ""x"": 708, ""y"": 300 }, ""focus"": { ""x"": 640, ""y"": 300 },
+  ""layers"": [
+    { ""name"": ""sky"", ""src"": ""sky.png"", ""group"": ""backwall"", ""depth"": 0.0 },
+    { ""name"": ""clouds"", ""src"": ""clouds.png"", ""group"": ""backwall"", ""depth"": 0.015, ""drift"": 240 },
+    { ""name"": ""far"", ""src"": ""far.png"", ""group"": ""backwall"", ""depth"": 0.03 },
+    { ""name"": ""mid"", ""src"": ""mid.png"", ""group"": ""backwall"", ""depth"": 0.06 },
+    { ""name"": ""valley"", ""src"": ""valley.png"", ""group"": ""backwall"", ""depth"": 0.09 },
+    { ""name"": ""midwall"", ""src"": ""midwall.png"", ""group"": ""midwall"", ""depth"": 0.16 },
+    { ""name"": ""nearwall"", ""src"": ""nearwall.png"", ""group"": ""nearwall"", ""depth"": 0.28 }
+  ],
+  ""animations"": [
+    { ""name"": ""smoke"", ""src"": ""smoke.png"", ""x"": 600, ""y"": 0, ""w"": 30, ""h"": 14, ""frames"": 8, ""fps"": 5, ""after"": ""far"" },
+    { ""name"": ""falls"", ""src"": ""falls.png"", ""x"": 354, ""y"": 236, ""w"": 24, ""h"": 126, ""frames"": 6, ""fps"": 10, ""after"": ""mid"" },
+    { ""name"": ""hero"", ""src"": ""hero.png"", ""x"": 688, ""y"": 246, ""w"": 40, ""h"": 56, ""frames"": 8, ""fps"": 6, ""after"": ""midwall"" }
+  ],
+  ""lights"": [
+    { ""name"": ""sun"", ""x"": 432, ""y"": 246, ""size"": 0.9, ""color"": ""#ffe2b0"", ""alpha"": 0.5, ""anim"": ""pulse"", ""after"": ""valley"" },
+    { ""name"": ""lava"", ""x"": 846, ""y"": 140, ""size"": 0.2, ""color"": ""#ff6a2a"", ""alpha"": 0.6, ""anim"": ""flicker"", ""after"": ""far"" },
+    { ""name"": ""hero"", ""x"": 704, ""y"": 270, ""size"": 0.07, ""color"": ""#ffe08a"", ""alpha"": 0.5, ""anim"": ""pulse"", ""after"": ""midwall"" }
+  ],
+  ""rays"": { ""x"": 432, ""y"": 246, ""after"": ""valley"" },
+  ""emitters"": [
+    { ""kind"": ""embers"", ""x"": 820, ""y"": 126, ""w"": 52, ""h"": 8, ""count"": 28, ""after"": ""mid"" },
+    { ""kind"": ""petals"", ""x"": 0, ""y"": 0, ""w"": 380, ""h"": 140, ""count"": 34, ""after"": ""nearwall"" }
+  ]
+}";
+
+        static WorldManifest Load() => WorldManifest.Parse(FixtureJson);
+
+        [OneTimeSetUp]
+        public void WriteFixture()
+        {
+            WorldManifestImporter.EnsureFolder(FixtureDir);
+            File.WriteAllText(FixtureDir + "/manifest.json", FixtureJson);
+            foreach (var n in LayerNames) Png(n + ".png", 16, 9);
+            Png("smoke.png", 30 * 8, 14);
+            Png("falls.png", 24 * 6, 126);
+            Png("hero.png", 40 * 8, 56);
+            AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+        }
+
+        [OneTimeTearDown]
+        public void DeleteFixture() => AssetDatabase.DeleteAsset(TempRoot);
+
+        static void Png(string name, int w, int h)
+        {
+            var t = new Texture2D(w, h, TextureFormat.RGBA32, false);
+            var px = new Color32[w * h];
+            for (int i = 0; i < px.Length; i++) px[i] = new Color32(200, 180, 220, 255);
+            t.SetPixels32(px);
+            File.WriteAllBytes(FixtureDir + "/" + name, t.EncodeToPNG());
+            Object.DestroyImmediate(t);
+        }
 
         [Test]
         public void Manifest_ParsesV2WithAllSevenLayers()
@@ -20,12 +83,11 @@ namespace SON.Tests
             Assert.That(m.Width, Is.EqualTo(960));
             Assert.That(m.Height, Is.EqualTo(540));
             Assert.That(m.pixelsPerUnit, Is.EqualTo(16));
-            CollectionAssert.AreEqual(new[] { "sky", "clouds", "far", "mid", "valley", "midwall", "nearwall" },
-                m.layers.Select(l => l.name).ToArray());
+            CollectionAssert.AreEqual(LayerNames, m.layers.Select(l => l.name).ToArray());
             Assert.That(m.layers[1].drift, Is.EqualTo(240f));
-            Assert.That(m.animations.Length, Is.EqualTo(8));
-            Assert.That(m.lights.Length, Is.EqualTo(6));
-            Assert.That(m.emitters.Length, Is.EqualTo(8));
+            Assert.That(m.animations.Length, Is.EqualTo(3));
+            Assert.That(m.lights.Length, Is.EqualTo(3));
+            Assert.That(m.emitters.Length, Is.EqualTo(2));
             Assert.That(m.rays.after, Is.EqualTo("valley"));
             foreach (var l in m.layers) Assert.That(WorldManifest.TryMapGroup(l.name, out _), Is.True, l.name);
         }
@@ -74,8 +136,7 @@ namespace SON.Tests
         [Test]
         public void Importer_BuildsLayersAtSpecDepthAndPixelExactSize()
         {
-            var prefab = WorldManifestImporter.Import(WorldManifestImporter.DefaultManifest,
-                "Assets/_Project/Prefabs/World/Vista_NguHanh.prefab", new WorldManifestImporter.Options());
+            var prefab = WorldManifestImporter.Import(FixtureDir + "/manifest.json", FixturePrefab, new WorldManifestImporter.Options());
             var table = AssetDatabase.LoadAssetAtPath<ParallaxDepthTableSO>(WorldManifestImporter.DefaultDepthTable);
             var layers = prefab.GetComponentsInChildren<ParallaxLayer>(true);
             Assert.That(layers.Length, Is.EqualTo(7));
@@ -91,9 +152,9 @@ namespace SON.Tests
                 float shown = image.localScale.x / mat.GetTextureScale("_BaseMap").x;
                 Assert.That(shown, Is.EqualTo(60f * k).Within(1e-3f), l.name);
             }
-            Assert.That(prefab.GetComponentsInChildren<SpriteAnimator>(true).Length, Is.EqualTo(7), "8 hoạt ảnh trừ hero giữ chỗ");
-            Assert.That(prefab.GetComponentsInChildren<Light>(true).Length, Is.EqualTo(5), "6 đèn trừ đèn hero");
-            Assert.That(prefab.GetComponentsInChildren<ParticleSystem>(true).Length, Is.EqualTo(8));
+            Assert.That(prefab.GetComponentsInChildren<SpriteAnimator>(true).Length, Is.EqualTo(2), "bỏ nhân vật giữ chỗ trong tranh");
+            Assert.That(prefab.GetComponentsInChildren<Light>(true).Length, Is.EqualTo(2), "bỏ đèn của nhân vật giữ chỗ");
+            Assert.That(prefab.GetComponentsInChildren<ParticleSystem>(true).Length, Is.EqualTo(2));
             var clouds = layers.First(l => l.group == ParallaxGroup.Clouds);
             Assert.That(clouds.driftSpeed, Is.LessThan(0f), "mây trôi sang trái như bản web");
         }
@@ -157,6 +218,16 @@ namespace SON.Tests
             }
             Assert.That(GreyboxKit.Load(GreyboxKit.Stairs).GetComponents<BoxCollider>().Length, Is.EqualTo(3));
             Assert.That(GreyboxKit.Load(GreyboxKit.DewDrop).GetComponent<SON.Player.BashTarget>(), Is.Not.Null);
+
+            // dốc pixel: 8 bậc cao đúng 4 px, đi lên rồi đi xuống
+            var up = GreyboxKit.Load(GreyboxKit.RampUp).GetComponents<BoxCollider>();
+            var down = GreyboxKit.Load(GreyboxKit.RampDown).GetComponents<BoxCollider>();
+            Assert.That(up.Length, Is.EqualTo(8));
+            for (int i = 0; i < 8; i++)
+            {
+                Assert.That(up[i].size.y, Is.EqualTo((i + 1) * 0.25f).Within(1e-5f), "bậc lên " + i);
+                Assert.That(down[i].size.y, Is.EqualTo((8 - i) * 0.25f).Within(1e-5f), "bậc xuống " + i);
+            }
         }
     }
 }

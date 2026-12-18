@@ -35,6 +35,8 @@ namespace SON.EditorTools.World
         };
 
         public const string Stairs = "Stairs_3";
+        /// <summary>Dốc pixel: 8 bậc, mỗi bậc rộng 0.5 u cao 0.25 u (4 px) — SON đi bộ lên/xuống không cần nhảy.</summary>
+        public const string RampUp = "RampUp_4x2", RampDown = "RampDown_4x2";
         public const string DewDrop = "DewDrop";
 
         [MenuItem("SON/Greybox/Rebuild Kit (bộ khối bậc thang)")]
@@ -64,8 +66,28 @@ namespace SON.EditorTools.World
             }
             SavePrefab(Stairs, stairBoxes, front, back, stairCols.ToArray());
 
+            Ramp(RampUp, true, front, back);
+            Ramp(RampDown, false, front, back);
+
             SaveDewDrop();
             AssetDatabase.SaveAssets();
+        }
+
+        static void Ramp(string name, bool up, Material front, Material back)
+        {
+            const int steps = 8;
+            const float stepW = 0.5f, stepH = 0.25f;
+            var boxes = new List<(Vector3, Vector3, int)>();
+            var cols = new List<(Vector2, Vector2)>();
+            for (int i = 0; i < steps; i++)
+            {
+                float h = (up ? i + 1 : steps - i) * stepH;
+                float x0 = i * stepW, x1 = x0 + stepW;
+                boxes.Add((new Vector3(x0, 0, FrontMin), new Vector3(x1, h, FrontMax), 0));
+                boxes.Add((new Vector3(x0, 0, FrontMax), new Vector3(x1, h + BackRise, BackMax), 1));
+                cols.Add((new Vector2(x0 + stepW * 0.5f, h * 0.5f), new Vector2(stepW, h)));
+            }
+            SavePrefab(name, boxes, front, back, cols.ToArray());
         }
 
         public static GameObject Load(string name) => AssetDatabase.LoadAssetAtPath<GameObject>($"{PrefabDir}/{name}.prefab");

@@ -16,8 +16,6 @@ namespace SON.EditorTools.World
     /// </summary>
     public static class WorldManifestImporter
     {
-        public const string DefaultManifest = "Assets/_Project/Art/World/Vista_NguHanh/manifest.json";
-        public const string DefaultPrefab = "Assets/_Project/Prefabs/World/Vista_NguHanh.prefab";
         public const string DefaultDepthTable = "Assets/_Project/Data/World/ParallaxDepthTable_Default.asset";
 
         const int QueueBase = 3000; // Transparent
@@ -35,12 +33,30 @@ namespace SON.EditorTools.World
 
         enum Blend { Alpha, Additive }
 
-        [MenuItem("SON/World/Import World Manifest (Toàn cảnh Ngũ Hành)")]
-        static void ImportDefault()
+        public const string PrefabDir = "Assets/_Project/Prefabs/World";
+
+        [MenuItem("SON/World/Import World Manifest...")]
+        static void ImportPicked()
         {
-            var prefab = Import(DefaultManifest, DefaultPrefab, new Options());
+            string abs = EditorUtility.OpenFilePanel("Chọn manifest.json (v2) nằm trong Assets", Application.dataPath, "json");
+            if (string.IsNullOrEmpty(abs)) return;
+            string root = Path.GetFullPath(Application.dataPath + "/..").Replace('\\', '/') + "/";
+            abs = Path.GetFullPath(abs).Replace('\\', '/');
+            if (!abs.StartsWith(root + "Assets/"))
+            {
+                EditorUtility.DisplayDialog("SON", "manifest.json và ảnh các lớp phải nằm trong thư mục Assets của project.", "OK");
+                return;
+            }
+            ImportToPrefabDir(abs.Substring(root.Length));
+        }
+
+        static void ImportToPrefabDir(string manifestPath)
+        {
+            string folder = Path.GetFileName(Path.GetDirectoryName(manifestPath));
+            string prefabPath = $"{PrefabDir}/{folder}.prefab";
+            var prefab = Import(manifestPath, prefabPath, new Options());
             EditorGUIUtility.PingObject(prefab);
-            Debug.Log($"[SON] Đã dựng {DefaultPrefab} từ {DefaultManifest}");
+            Debug.Log($"[SON] Đã dựng {prefabPath} từ {manifestPath}");
         }
 
         [MenuItem("Assets/SON/Import World Manifest", true)]
@@ -48,13 +64,7 @@ namespace SON.EditorTools.World
             Selection.activeObject is TextAsset && AssetDatabase.GetAssetPath(Selection.activeObject).EndsWith("manifest.json");
 
         [MenuItem("Assets/SON/Import World Manifest")]
-        static void ImportSelected()
-        {
-            string path = AssetDatabase.GetAssetPath(Selection.activeObject);
-            string folder = Path.GetFileName(Path.GetDirectoryName(path));
-            var prefab = Import(path, $"Assets/_Project/Prefabs/World/{folder}.prefab", new Options());
-            EditorGUIUtility.PingObject(prefab);
-        }
+        static void ImportSelected() => ImportToPrefabDir(AssetDatabase.GetAssetPath(Selection.activeObject));
 
         public static GameObject Import(string manifestPath, string prefabPath, Options options)
         {
@@ -341,7 +351,7 @@ namespace SON.EditorTools.World
             return m;
         }
 
-        internal static void EnsureFolder(string path)
+        public static void EnsureFolder(string path)
         {
             if (AssetDatabase.IsValidFolder(path)) return;
             string parent = Path.GetDirectoryName(path).Replace('\\', '/');

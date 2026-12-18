@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using SON.World;
@@ -10,8 +9,8 @@ using UnityEngine.SceneManagement;
 namespace SON.EditorTools.World
 {
     /// <summary>
-    /// P1-15: scene thử 4 phòng nối nhau dựng từ bộ khối greybox, nền là tranh toàn cảnh nhập từ manifest.json.
-    /// Phòng 1 chính là khung tranh: SON đứng trên mỏm đá đúng chỗ nhân vật trong tranh (camera đứng yên, tranh khớp 960×540).
+    /// P1-15: scene thử 4 phòng nối nhau dựng hoàn toàn từ bộ khối greybox (chưa có đồ họa map — Phi chốt sau, xem ROADMAP).
+    /// Phòng 1 khởi đầu: dốc pixel bậc 4 px lên/xuống một mỏm cao 4 u.
     /// Phòng 2 bậc thang (nhảy đôi, leo Ctrl, Bash), phòng 3 giếng đứng (bám/bật tường, nhảy ba), phòng 4 hành lang ngắm cảnh (dash, chuỗi Bash, zoom lùi).
     /// Chạy lại là dựng lại từ đầu.
     /// </summary>
@@ -20,9 +19,6 @@ namespace SON.EditorTools.World
         public const string ScenePath = "Assets/_Project/Scenes/Greybox_Rooms.unity";
         public const string CorePath = "Assets/_Project/Scenes/PersistentCore.unity";
 
-        /// <summary>Chỗ camera đứng khi tranh khớp khung = tâm phòng 1.</summary>
-        public static readonly Vector2 VistaAnchor = new Vector2(0f, 2f);
-        const float HalfViewW = 30f, HalfViewH = 16.875f;
 
         [MenuItem("SON/Greybox/Build Test Rooms (4 phòng)")]
         public static void BuildMenu()
@@ -34,12 +30,6 @@ namespace SON.EditorTools.World
         public static Scene Build()
         {
             GreyboxKit.Build();
-            var vista = AssetDatabase.LoadAssetAtPath<GameObject>(WorldManifestImporter.DefaultPrefab);
-            if (vista == null)
-            {
-                WorldManifestImporter.Import(WorldManifestImporter.DefaultManifest, WorldManifestImporter.DefaultPrefab, new WorldManifestImporter.Options());
-                vista = AssetDatabase.LoadAssetAtPath<GameObject>(WorldManifestImporter.DefaultPrefab);
-            }
 
             EditorSceneManager.OpenScene(CorePath, OpenSceneMode.Single);
             Scene scene = File.Exists(ScenePath)
@@ -49,15 +39,25 @@ namespace SON.EditorTools.World
 
             var b = new Builder(scene);
 
-            // ---------- Nền: tranh toàn cảnh ----------
-            var v = (GameObject)PrefabUtility.InstantiatePrefab(vista, scene);
-            v.transform.position = new Vector3(VistaAnchor.x, VistaAnchor.y, 0f);
+            const float g2 = 0f; // mặt đất chung phòng 1–3
+            for (float x = -32f; x < 158f; x += 16f) b.Place("Ground_16x4", x, g2 - 4f);
 
-            // ---------- Phòng 1: mỏm đá trong tranh ----------
-            var cliffTops = b.CliffFromMidwall(WorldManifestImporter.DefaultManifest);
-            float g2 = cliffTops[cliffTops.Count - 1].top; // độ cao mép phải mỏm đá = nền phòng 2
-            b.Room("Room_1_Overlook", -HalfViewW, HalfViewW, VistaAnchor.y - HalfViewH, VistaAnchor.y + HalfViewH);
-            b.Spawn(new Vector2(14.25f, cliffTops.Where(c => c.x0 <= 14.25f && c.x1 > 14.25f).Select(c => c.top).DefaultIfEmpty(0f).First() + 0.5f));
+            // ---------- Phòng 1: khởi đầu, dốc pixel ----------
+            b.Room("Room_1_Start", -32f, 30f, g2 - 6f, g2 + 28f);
+            b.Place("Wall_1x6", -32f, g2);
+            b.Place("Wall_1x6", -32f, g2 + 6f);
+            b.Spawn(new Vector2(-24f, g2 + 0.5f));
+            b.Place(GreyboxKit.RampUp, -18f, g2);          // 0 → 2 u, mỗi bậc 4 px
+            b.Place("Block_2x2", -14f, g2);
+            b.Place("Block_2x2", -12f, g2);
+            b.Place("Block_2x2", -10f, g2);
+            b.Place(GreyboxKit.RampUp, -12f, g2 + 2f);     // 2 → 4 u
+            b.Place("Slab_8x1", -8f, g2 + 3f);             // mỏm cao 4 u
+            b.Place("Block_2x2", -2f, g2);
+            b.Place("Block_2x2", 0f, g2);
+            b.Place("Block_2x2", 2f, g2);
+            b.Place(GreyboxKit.RampDown, 0f, g2 + 2f);     // 4 → 2 u
+            b.Place(GreyboxKit.RampDown, 4f, g2);          // 2 → 0 u
 
             // ---------- Phòng 2: bậc thang ----------
             float x2 = 30f;
@@ -176,84 +176,6 @@ namespace SON.EditorTools.World
                 go.AddComponent<PlayerSpawnPoint>();
             }
 
-            /// <summary>
-            /// Va chạm vô hình bám theo mép trên mỏm đá trong <c>midwall.png</c>: mỗi cột 8 px lấy trung vị đỉnh khối đặc
-            /// (bỏ qua thân cây mảnh), gộp các đoạn cùng độ cao. Toạ độ khớp chỗ tranh hiện trên màn hình khi camera ở <see cref="VistaAnchor"/>.
-            /// </summary>
-            public List<(float x0, float x1, float top)> CliffFromMidwall(string manifestPath)
-            {
-                var m = WorldManifest.Parse(File.ReadAllText(manifestPath));
-                string dir = Path.GetDirectoryName(manifestPath);
-                var layer = m.layers.First(l => l.name == "midwall");
-                var tex = new Texture2D(2, 2, TextureFormat.RGBA32, false);
-                tex.LoadImage(File.ReadAllBytes(Path.Combine(dir, layer.src)));
-                int w = tex.width, h = tex.height;
-                float ppu = m.pixelsPerUnit;
-                Color32[] px = tex.GetPixels32();
-                Object.DestroyImmediate(tex);
-
-                // đỉnh của khối đặc nối liền từ đáy tranh lên (toạ độ pixel tính từ trên xuống)
-                int TopOf(int x)
-                {
-                    int y = h - 1;
-                    if (px[(h - 1 - y) * w + x].a < 128) return -1;
-                    while (y > 0 && px[(h - 1 - (y - 1)) * w + x].a >= 128) y--;
-                    return y;
-                }
-
-                const int seg = 4, startX = 560;
-                var raw = new List<(float x0, float x1, float top)>();
-                for (int x = startX; x < w; x += seg)
-                {
-                    var tops = new List<int>();
-                    for (int i = x; i < Mathf.Min(w, x + seg); i++) { int t = TopOf(i); if (t >= 0) tops.Add(t); }
-                    if (tops.Count < seg / 2) continue;
-                    tops.Sort();
-                    int median = tops[tops.Count / 2];
-                    float wx0 = VistaAnchor.x + (x - w * 0.5f) / ppu;
-                    float wx1 = VistaAnchor.x + (Mathf.Min(w, x + seg) - w * 0.5f) / ppu;
-                    float wy = VistaAnchor.y + (h * 0.5f - median) / ppu;
-                    raw.Add((wx0, wx1, wy));
-                }
-
-                // bỏ gai mảnh (thân cây, ngọn cỏ cao): đoạn nhô hơn cả hai bên quá 6 px thì hạ về bên cao hơn
-                for (int i = 1; i + 1 < raw.Count; i++)
-                {
-                    float side = Mathf.Max(raw[i - 1].top, raw[i + 1].top);
-                    if ((raw[i].top - side) * ppu > 6f) raw[i] = (raw[i].x0, raw[i].x1, side);
-                }
-
-                // làm mượt sườn thoải (trung bình 3 đoạn, làm tròn 1 px) để mỗi bậc ≤ 4 px: đi bộ lên xuống được;
-                // vách dốc (chênh > 8 px) giữ nguyên để thành tường bám được
-                var smooth = new List<(float x0, float x1, float top)>(raw);
-                for (int i = 1; i + 1 < raw.Count; i++)
-                {
-                    float a = raw[i - 1].top, b0 = raw[i].top, c = raw[i + 1].top;
-                    if (Mathf.Abs(b0 - a) * ppu > 8f || Mathf.Abs(c - b0) * ppu > 8f) continue;
-                    smooth[i] = (raw[i].x0, raw[i].x1, Mathf.Round((a + b0 + c) / 3f * ppu) / ppu);
-                }
-                raw = smooth;
-
-                // gộp đoạn liền nhau cùng độ cao
-                var merged = new List<(float x0, float x1, float top)>();
-                foreach (var r in raw)
-                {
-                    if (merged.Count > 0 && Mathf.Approximately(merged[^1].top, r.top) && Mathf.Approximately(merged[^1].x1, r.x0))
-                        merged[^1] = (merged[^1].x0, r.x1, r.top);
-                    else merged.Add(r);
-                }
-
-                var root = new GameObject("Cliff_Collision (midwall)") { layer = GreyboxKit.WorldLayer, isStatic = true };
-                root.transform.SetParent(_geometry, false);
-                float bottom = VistaAnchor.y - HalfViewH - 4f;
-                foreach (var r in merged)
-                {
-                    var col = root.AddComponent<BoxCollider>();
-                    col.center = new Vector3((r.x0 + r.x1) * 0.5f, (r.top + bottom) * 0.5f, 0f);
-                    col.size = new Vector3(r.x1 - r.x0, r.top - bottom, 4f);
-                }
-                return merged;
-            }
         }
     }
 }
