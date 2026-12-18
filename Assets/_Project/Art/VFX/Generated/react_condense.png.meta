@@ -1,0 +1,1089 @@
+fileFormatVersion: 2
+guid: bd245cdaedd54b9469c586a36c4d95b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1995514458984680934
+    second: react_condense_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: react_condense_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd2394fd2d7d8f4a9b4afbef6437a4a
+      internalID: 571792235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_001
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa90adec94d4e6a4382a8458d530b39a
+      internalID: -1460748560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_002
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18a152da561e89d479d4553c290c71c7
+      internalID: 501768769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_003
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f565f6fb2d0bbc64fb43f7da59c6e1c5
+      internalID: 1743760799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_004
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e2ae13a7f6ecb549a2439aa3402e214
+      internalID: -1188587755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_005
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3ac536b2a22742419895f3615455a4b
+      internalID: -1756583632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_006
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d9df9f170a4d4746bf9d1c07c05e147
+      internalID: 328596475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cc5faeaa28b15f4da61866fed3a4977
+      internalID: 1141548280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_008
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54a2f3ba508b02b41a06687fb4a1ce41
+      internalID: -432289702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_009
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd6eaadbe839f4b48b03f17a7b4045df
+      internalID: 247890838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_010
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48f8d2b87b1bbf8428df07aa6b7eb7b2
+      internalID: -790477865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_011
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d5b35dc6c7696e409a9e55aa484811e
+      internalID: -577373068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_012
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a40fce8cc6ca1ef41be501e5f45653dc
+      internalID: -473006604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_013
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2d4100926c95f746b32f76ecb8611d8
+      internalID: 753186297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c353248db0e0924eac55b3c60c4fad3
+      internalID: 1215462797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_015
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55dee474019400945b7a8ce86eea05c9
+      internalID: 1750311294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_016
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e5df777780b1eb4a9f4e02d52643859
+      internalID: 1630585260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_017
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e930f6e44b9120d4592fab9bfa1e8b0f
+      internalID: 1592397884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_018
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8462cba12f802241abe16ddb50f7a75
+      internalID: -1307982140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_019
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f9803c9ec4daf143956dcadc6fca601
+      internalID: -578777396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_020
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ba46d6a914a9c846b7784f6de33347c
+      internalID: -1783710962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf519c46fca49fa46bec9a3f9a2f936d
+      internalID: 550311783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_022
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1e7ce9a38c30874192ded190bc562de
+      internalID: 1396087212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_023
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfd8b309bab33bc45bdf83a5fd5f8c75
+      internalID: -365154526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_024
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 445358fdaf22c6b489500cd7e59dcb9d
+      internalID: 760664968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_025
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb555ae828c264d48884ea975cdbfb38
+      internalID: -1759106711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_026
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f67a8d2151f24498066c6089383fc2
+      internalID: 457771674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_027
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59f1033aea7d27f48b0ad174160e5e77
+      internalID: 1004705006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59c43700c507e89419ee0f9094b21bea
+      internalID: 1161087953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_029
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f15570b9c52b274b83c9c58ed37c1f3
+      internalID: -472880542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_030
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7056e71ed83ca244a5baf9ae629ba57
+      internalID: 321306648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_031
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214ccdf27613df344870a8c8c1ddb72e
+      internalID: 247791061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_032
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 538f366d725fd624095f9c598e32cc8e
+      internalID: 612745182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_033
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9b2e786f2503204ba6156c87585fb6a
+      internalID: -420914933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_034
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7294f9121cd5ec4a98ecfc48b92f702
+      internalID: 212613194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ee8a8f377e0a9f48b7092a2c10fb4a8
+      internalID: 1629502913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_036
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab421aa9711c7a04083c1675444d9d2b
+      internalID: -987284119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_037
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3aa197f5fdc2041bf80128889be166
+      internalID: -898154871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_038
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a52de808f2ab66043a35dceef8d5c74b
+      internalID: 1358971645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_039
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22a047b47b1f89244afe5b06c0dec6c1
+      internalID: 715028389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_040
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11628b63b540f5b4982572ff5e4bcbeb
+      internalID: 1997114238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_condense_041
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ab8b14018cc3f24eaffebe83a793f0d
+      internalID: 1228707466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: af6cc8c2c3e95974e8fe281fc04718d3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      react_condense_000: 571792235
+      react_condense_001: -1460748560
+      react_condense_002: 501768769
+      react_condense_003: 1743760799
+      react_condense_004: -1188587755
+      react_condense_005: -1756583632
+      react_condense_006: 328596475
+      react_condense_007: 1141548280
+      react_condense_008: -432289702
+      react_condense_009: 247890838
+      react_condense_010: -790477865
+      react_condense_011: -577373068
+      react_condense_012: -473006604
+      react_condense_013: 753186297
+      react_condense_014: 1215462797
+      react_condense_015: 1750311294
+      react_condense_016: 1630585260
+      react_condense_017: 1592397884
+      react_condense_018: -1307982140
+      react_condense_019: -578777396
+      react_condense_020: -1783710962
+      react_condense_021: 550311783
+      react_condense_022: 1396087212
+      react_condense_023: -365154526
+      react_condense_024: 760664968
+      react_condense_025: -1759106711
+      react_condense_026: 457771674
+      react_condense_027: 1004705006
+      react_condense_028: 1161087953
+      react_condense_029: -472880542
+      react_condense_030: 321306648
+      react_condense_031: 247791061
+      react_condense_032: 612745182
+      react_condense_033: -420914933
+      react_condense_034: 212613194
+      react_condense_035: 1629502913
+      react_condense_036: -987284119
+      react_condense_037: -898154871
+      react_condense_038: 1358971645
+      react_condense_039: 715028389
+      react_condense_040: 1997114238
+      react_condense_041: 1228707466
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

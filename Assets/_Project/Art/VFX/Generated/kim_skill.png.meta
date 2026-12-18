@@ -1,0 +1,813 @@
+fileFormatVersion: 2
+guid: 44729972d78a98d42afe12d48331a312
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7755569831881409973
+    second: kim_skill_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kim_skill_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85cbd9ea6e871d740af851ae86064b3f
+      internalID: 550733574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_001
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 520
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d206f458494f23d46999ad9207db4c9b
+      internalID: -1206317549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_002
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 520
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbb6f267830b2b6418be34745b4af4db
+      internalID: 156283779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_003
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 520
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29ff8fdd1d326d54991c9a384acc83ca
+      internalID: -272684918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_004
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 520
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5747027d22a9674b9518b859405ac88
+      internalID: 32166874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa2f5e9e483006c499e7be23a07a95f1
+      internalID: 1492495745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_006
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47736411451c43846b8710d4bf4a849f
+      internalID: 288804725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_007
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf13104ca39a52f458b523cc7448d026
+      internalID: -1379437005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_008
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fe39b62c4842574d821a4273e72a796
+      internalID: 1071575428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_009
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83ea40a46cef8f54d986e4d075d29e46
+      internalID: -1746979704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a76ba306b23c6c2469b7b1ea1a44e7d5
+      internalID: 646677782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_011
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5629f32d745d3c04b870404c615ac269
+      internalID: -1731755913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_012
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45637ef38387c79408b7325124c915bf
+      internalID: -86253794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_013
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6c92e35647fbd4faf6d0122551a813
+      internalID: 1026638229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_014
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a3ef7d323ddf649893d60c18107256
+      internalID: -342705775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7477b2fd386592e4585b48d96cd0cfb4
+      internalID: -1511813025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_016
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 036ab03c7ce8a0641a5c0340f8626e93
+      internalID: -2111031571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_017
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab79ec62f3b8a6468c98cac165841ba
+      internalID: -1466149934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_018
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47478ff36b63b0641b2186b5f886b594
+      internalID: -178159920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_019
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5080e01b2a7c17b42a8af3bb3899b4c1
+      internalID: -2117060638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f037dc25a60c3d04f8464be6eff685e6
+      internalID: 1334905516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_021
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 804de059f5a90b545939626ad40c03af
+      internalID: 912378891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_022
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da216c1c8295fba4187e955bd1688391
+      internalID: 1475114465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_023
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc373b7595d51b6459fa2fbc3763fed1
+      internalID: 869066664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_024
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a28528e84d38c4419946679e7a5f0c6
+      internalID: -786526111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b839f37c71abbd0459f6be1149ed77c9
+      internalID: 1505803101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_026
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d95ef75b9743e164a865cfaeca1655b8
+      internalID: 788870574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_027
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf5d7f8a96223164ab259764aa22bf41
+      internalID: -859422146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_028
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db53a5b99f3878c458fb56f0a35b2c21
+      internalID: -1954779365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_skill_029
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.24324325, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c942df9ea61bdb40903cfd609ec82a6
+      internalID: 783386454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 20e792003ddec3647a641e945413cc60
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kim_skill_000: 550733574
+      kim_skill_001: -1206317549
+      kim_skill_002: 156283779
+      kim_skill_003: -272684918
+      kim_skill_004: 32166874
+      kim_skill_005: 1492495745
+      kim_skill_006: 288804725
+      kim_skill_007: -1379437005
+      kim_skill_008: 1071575428
+      kim_skill_009: -1746979704
+      kim_skill_010: 646677782
+      kim_skill_011: -1731755913
+      kim_skill_012: -86253794
+      kim_skill_013: 1026638229
+      kim_skill_014: -342705775
+      kim_skill_015: -1511813025
+      kim_skill_016: -2111031571
+      kim_skill_017: -1466149934
+      kim_skill_018: -178159920
+      kim_skill_019: -2117060638
+      kim_skill_020: 1334905516
+      kim_skill_021: 912378891
+      kim_skill_022: 1475114465
+      kim_skill_023: 869066664
+      kim_skill_024: -786526111
+      kim_skill_025: 1505803101
+      kim_skill_026: 788870574
+      kim_skill_027: -859422146
+      kim_skill_028: -1954779365
+      kim_skill_029: 783386454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

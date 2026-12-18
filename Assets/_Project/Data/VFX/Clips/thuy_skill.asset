@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: thuy_skill
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 162391125, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -855778407, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -211566403, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 1086460934, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -184315260, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -106168276, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 748621288, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 1153965720, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 293803744, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -503328913, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 580663064, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 156527240, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -1832543814, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -432456975, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 120782408, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -746048192, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -1693983569, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 2037106617, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 1551619623, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 8070564, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -1165922819, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -1552416872, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 1417323323, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -1971002181, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -1268073063, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 580253627, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -1975500553, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 1311097968, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: 999086079, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  - {fileID: -1203697600, guid: e20de55d69d06884ab949d8cbedb01f9, type: 3}
+  fps: 30
+  loop: 1
+  source: water/water-jet

@@ -53,18 +53,32 @@ namespace SON.Combat
         public float bloomHealPercent = 0.1f;
         public float bloomRoot = 1.5f;
 
-        [Header("Đòn cơ bản (P2-06, combo 3 nhịp làm ở P2-07)")]
+        [Header("Đòn thường (P2-06..07). Sát thương / tầm từng nhịp combo nằm trong ElementMovesetSO của mỗi hệ")]
+        [Tooltip("Sát thương gốc; nhịp combo, kỹ năng nhân với hệ số riêng.")]
         public float basicDamage = 10f;
+        [Tooltip("Bấm tiếp trong khoảng này sau khi nhịp trước xong thì nối sang nhịp kế; quá thì về nhịp 1.")]
+        public float comboWindow = 0.45f;
+        [Tooltip("Gom phím tấn công bấm sớm (giây).")]
+        public float attackBuffer = 0.15f;
         public float basicCooldown = 0.28f;
         [Tooltip("Vùng chém trước mặt: rộng × cao (u).")]
         public Vector2 basicReach = new Vector2(2.6f, 2.6f);
         public float baseCritChance = 0.05f;
         public float critMultiplier = 1.5f;
         public float spiritPerHit = 4f;
+        [Tooltip("Tàn lửa của nhịp chém Hỏa: thiêu đốt mỗi giây.")]
+        public float emberDps = 2f;
+        [Tooltip("Khóa đòn thường sau khi tung kỹ năng / tuyệt kỹ (giây).")]
+        public float castLockout = 0.3f;
 
         [Header("SON")]
         public float playerMaxHp = 100f;
         public float playerMaxSpirit = 100f;
+        [Tooltip("Nộ Hoa: đầy 100% mới dùng được Tuyệt kỹ Lõi (§5.4). Spec chưa ghi cách tích — giá trị đề xuất.")]
+        public float playerMaxBloom = 100f;
+        public float bloomPerHit = 3f;
+        public float bloomPerShatter = 15f;
+        public float bloomPerReaction = 8f;
 
         [Header("Đổi hệ §5.4")]
         [Tooltip("Bánh xe Ngũ Hành làm chậm thời gian 70% → tỉ lệ 0.3.")]

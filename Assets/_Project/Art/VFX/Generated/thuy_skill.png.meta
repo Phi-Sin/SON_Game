@@ -1,0 +1,813 @@
+fileFormatVersion: 2
+guid: e20de55d69d06884ab949d8cbedb01f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3059190551130270446
+    second: thuy_skill_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: thuy_skill_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c1601741eb7e3a42b0801f9b2a23681
+      internalID: 162391125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_001
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 560
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 393c524797a96424e8f405ff1cfb9813
+      internalID: -855778407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_002
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 560
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbbef560fb70c3a4ea2c63a78589e53b
+      internalID: -211566403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_003
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 560
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1772bac4676c4014d929dbcfcabaca4d
+      internalID: 1086460934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6f332d00fd755f43b9da8274a2303ac
+      internalID: -184315260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_005
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 480
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcd5a57d65d30e6488f5a241927d2364
+      internalID: -106168276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_006
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 480
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d6a29196398d54e972c648788b561f
+      internalID: 748621288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_007
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 480
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85bab5835d21b3846b921ec3be16705d
+      internalID: 1153965720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7d6178f0d025074c937464a058c060b
+      internalID: 293803744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_009
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 400
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa25a787c0de4e146b4336d1f8270891
+      internalID: -503328913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_010
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 400
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4909e92b71744047926b7701c8827a4
+      internalID: 580663064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_011
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 400
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00d1e14ab0cf6d84ab5f82ad939f0032
+      internalID: 156527240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e670f38409faf6d4293faa09694d1711
+      internalID: -1832543814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_013
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 320
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40330c8a6f901664380386924f0bf753
+      internalID: -432456975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_014
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 320
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3d7798e801e8524bb77e2131c9e5f10
+      internalID: 120782408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_015
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 320
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0405fc480b596e4590624d52531af81
+      internalID: -746048192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0685fefb2cdeef4408e1a797d50dc318
+      internalID: -1693983569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_017
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 240
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7367a919a4fc66b4485ce84ac42dbf3f
+      internalID: 2037106617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_018
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 240
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8efee0692442db94bb64a4572c6517c9
+      internalID: 1551619623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_019
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 240
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10953f194ccc1b842a83101ef8c5b7f3
+      internalID: 8070564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13a54e2e99d78da4aa19bc4ab552b39a
+      internalID: -1165922819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_021
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 160
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b54f61ff58e7ff4b9e28334c480a395
+      internalID: -1552416872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_022
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 160
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be47f5b671649d74b9ebd0d7c1a525b1
+      internalID: 1417323323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_023
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 160
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f61bcc37ea58d594d845e9e2f65f8bd2
+      internalID: -1971002181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1c85426ea3ed5945a2328b9a637665d
+      internalID: -1268073063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_025
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 80
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37566859a2b68434fa42834454836048
+      internalID: 580253627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_026
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 80
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 769f268c154b3cb4681ef4733ea9e8c8
+      internalID: -1975500553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_027
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 80
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da9261eaffcc7eb4c86941daa710d5e9
+      internalID: 1311097968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 434d981ca53bb654f9b9240aa59175aa
+      internalID: 999086079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_skill_029
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 0
+        width: 188
+        height: 80
+      alignment: 9
+      pivot: {x: 0.07446808, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 520122607f02d3d41b2e78d23a3d252f
+      internalID: -1203697600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fbcc5ab6dab7e964fac7c66a6c7ce432
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      thuy_skill_000: 162391125
+      thuy_skill_001: -855778407
+      thuy_skill_002: -211566403
+      thuy_skill_003: 1086460934
+      thuy_skill_004: -184315260
+      thuy_skill_005: -106168276
+      thuy_skill_006: 748621288
+      thuy_skill_007: 1153965720
+      thuy_skill_008: 293803744
+      thuy_skill_009: -503328913
+      thuy_skill_010: 580663064
+      thuy_skill_011: 156527240
+      thuy_skill_012: -1832543814
+      thuy_skill_013: -432456975
+      thuy_skill_014: 120782408
+      thuy_skill_015: -746048192
+      thuy_skill_016: -1693983569
+      thuy_skill_017: 2037106617
+      thuy_skill_018: 1551619623
+      thuy_skill_019: 8070564
+      thuy_skill_020: -1165922819
+      thuy_skill_021: -1552416872
+      thuy_skill_022: 1417323323
+      thuy_skill_023: -1971002181
+      thuy_skill_024: -1268073063
+      thuy_skill_025: 580253627
+      thuy_skill_026: -1975500553
+      thuy_skill_027: 1311097968
+      thuy_skill_028: 999086079
+      thuy_skill_029: -1203697600
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

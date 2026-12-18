@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: tho_shield
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1777726992, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 762112877, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1125212056, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1191681776, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -468057984, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1563370651, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1243601043, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1792471960, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -560466919, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1021124936, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -388799237, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1875421566, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -163951609, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 374439460, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -2141332710, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 889998080, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1193472878, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1563813930, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1188730332, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1040664706, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 21504026, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1860094391, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 173185307, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1565544050, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -609804790, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -348310541, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1548518537, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 47172765, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1359601879, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1860553839, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 2044816531, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1181745774, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -196761949, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1819495507, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1691832570, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1882315190, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -61362625, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1032505366, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1494308310, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1297327692, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1701630796, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1364766649, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1777487038, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1820139543, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 1682330089, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -354905329, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: -1650066605, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  - {fileID: 623158940, guid: 8b2843654bd898d4cb329cb2f1faafbb, type: 3}
+  fps: 20
+  loop: 1
+  source: holy/divine-shield

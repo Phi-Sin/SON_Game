@@ -1,0 +1,698 @@
+fileFormatVersion: 2
+guid: 299a13e32ab38f1479292604a95c9ce2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5152254204564003971
+    second: kim_double_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kim_double_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 496690426fc0bcb4c91ac8c0d302baaa
+      internalID: -1049600157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_001
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 039caa2e82e13d948be6d0f29c691833
+      internalID: 1179950601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_002
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 524c09ca45204a248992f48e04e5067c
+      internalID: -633983915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_003
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13bac810ddb92ec47bb20b48ed6970f3
+      internalID: 1895678581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_004
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6353c656287d044aee43d680566d42
+      internalID: 748180096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8789fc2c641936d42b4331f230e95d7d
+      internalID: -1879313945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_006
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f5d126ed906d754ebdec182c2f9f5ce
+      internalID: 506658294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_007
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bd8ba11390d9ae45bb3594039b7260d
+      internalID: -107649767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_008
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8144a1530265c6844afefb5e29aed548
+      internalID: -1863227778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_009
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3b38e3bf7b9fd54db54331fd000a9fd
+      internalID: 1494876896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aff97c7165c2fd4e992800928d7808e
+      internalID: 1575041368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_011
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 687756bdafce50c4cae7662014c25ecb
+      internalID: 476450857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_012
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a46b5bec6bf6af4a9248faaf9772259
+      internalID: -1486670804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_013
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5444f5418e473b24f819d2e1a3648876
+      internalID: 2020016424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_014
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baca2a6119b1d55469cdec082606357e
+      internalID: 1580685842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 460db83d65a3af144b2dec0df90d6b25
+      internalID: 1352736393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_016
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da57f5b47b5a2d347a7a698893c5f5b9
+      internalID: 482283252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_017
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d1aa70ab314d94a998edb5e4822255
+      internalID: 423867685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_018
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12aa730af709d274d8c4be045a5a64c2
+      internalID: -1616315554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_019
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28334c8e10cf887418e5ec2084bdec85
+      internalID: 771467534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2da57638a9bb94296eea89756bf78b
+      internalID: -42467229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_021
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcb2c4b501e1f0e459b28314ae85fd41
+      internalID: 1192545936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_022
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8a8d2b8683639446b7f310f7bd095b1
+      internalID: 477173155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_023
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2eecb936eca4084296be2cc9b7eca90
+      internalID: 842822039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_double_024
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0435fd342156f048a51c974b33f7f0b
+      internalID: -1787056927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5d4d10abba71af44881330ad52bc76a5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kim_double_000: -1049600157
+      kim_double_001: 1179950601
+      kim_double_002: -633983915
+      kim_double_003: 1895678581
+      kim_double_004: 748180096
+      kim_double_005: -1879313945
+      kim_double_006: 506658294
+      kim_double_007: -107649767
+      kim_double_008: -1863227778
+      kim_double_009: 1494876896
+      kim_double_010: 1575041368
+      kim_double_011: 476450857
+      kim_double_012: -1486670804
+      kim_double_013: 2020016424
+      kim_double_014: 1580685842
+      kim_double_015: 1352736393
+      kim_double_016: 482283252
+      kim_double_017: 423867685
+      kim_double_018: -1616315554
+      kim_double_019: 771467534
+      kim_double_020: -42467229
+      kim_double_021: 1192545936
+      kim_double_022: 477173155
+      kim_double_023: 842822039
+      kim_double_024: -1787056927
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

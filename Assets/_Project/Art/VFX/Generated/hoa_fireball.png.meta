@@ -1,0 +1,951 @@
+fileFormatVersion: 2
+guid: 5a01a7c1cd1e18747bf3581c038b181c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1832745735857333889
+    second: hoa_fireball_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hoa_fireball_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa2b628278df8f34d8d2918b140861ac
+      internalID: 1448879549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 448
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0f72fa05f6b3f84f8db35e12bc11f91
+      internalID: -847810682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 448
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cb5b5ec7a1bd1b48b1b0550a49579d4
+      internalID: 595892952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_003
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 448
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbe8cfa16ca26704187886e01fb5de20
+      internalID: 994246209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 392
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2da8d74498c04e46bfa5247fec6d741
+      internalID: -512435565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_005
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 392
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82f66a3ba6a973e489f1ac395b06bb48
+      internalID: 2119642191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_006
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 392
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35820b1f39a9ffc47a825ff351af878a
+      internalID: -2129502910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_007
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 392
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b99c9783ad6b414b9db2a0577e08f15
+      internalID: -486970549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44376543edcea6c4ab5ea2de01c89361
+      internalID: -922542296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_009
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 336
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c53524d92b8f34fb9e635eb42f9742
+      internalID: -661341992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_010
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 336
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f16e9a7f333f6946aa2875f3bef9e9e
+      internalID: 1170678614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_011
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 336
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6552128e0eee04a47bb83d2962337961
+      internalID: -1986467717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55c37f0f74370494782f7e084beacab3
+      internalID: -1860691343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_013
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 280
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b42b23166fb8de44995e6c486b6a9bb6
+      internalID: 1022100730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_014
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 280
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f89df12a28e50f24ab1d977e4be3b9d4
+      internalID: 673798975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_015
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 280
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b639b69351df1d45a18cccf48a62b33
+      internalID: -856764647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e42370348e150d44b9d09d35130aee48
+      internalID: 1012749512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_017
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 224
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b990ffe45addc8c4a899ce6ecbb1ee6d
+      internalID: 1608002404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_018
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 224
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 999430a3a9a37084aadebcc110b91224
+      internalID: 995990692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_019
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 224
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3124a5190a9746d40b56cff9df8627bf
+      internalID: 325118306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18e84a1e9576e6c46b800fb6f2f304ea
+      internalID: 1080640869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_021
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 168
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4248ae10b2ed42f44a4e9fb295157b82
+      internalID: 636654642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_022
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 168
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d306d61eb3d7d7247b8b3d466b540b45
+      internalID: 816326943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_023
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 168
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e643c5c330ed6a7488e523eda51c86f2
+      internalID: -639368417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c10c4cb596d498845ab04d88606bd002
+      internalID: 1013757714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_025
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 112
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75acfafd031654f42a79f506540dae70
+      internalID: 1445462492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_026
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 112
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29776f757daa03043b4df5d99748a2b2
+      internalID: -1383493669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_027
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 112
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26fe217a553f7cd4982e9a0ca7b5a750
+      internalID: -1887894632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 56
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48201e01e78751a498da9cc7f26fdcb3
+      internalID: 1424249568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_029
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 56
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49d08e31d1b41184e842d7d0c4d9d0e2
+      internalID: -1566449277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_030
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 56
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2379e50082c639f4fae8683fdeb94a94
+      internalID: -2118860804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_031
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 56
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4fe0ac2441f1684ebe8119831dd12d4
+      internalID: -1233881192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54ce23f67b211d5468eedf2daee64d2b
+      internalID: 1779421362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_033
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b375c774b1f8c4399d9169da471df6
+      internalID: -1704223644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_034
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8a2dcd37c1a36048a2af54e23bcf3a7
+      internalID: 2097735188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hoa_fireball_035
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 136
+        height: 56
+      alignment: 9
+      pivot: {x: 0.8235294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 324b6f6b4acf8f649a684a4aa1ead23b
+      internalID: 352197580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4d9fe3118607537409c873fdeb4c1fdc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hoa_fireball_000: 1448879549
+      hoa_fireball_001: -847810682
+      hoa_fireball_002: 595892952
+      hoa_fireball_003: 994246209
+      hoa_fireball_004: -512435565
+      hoa_fireball_005: 2119642191
+      hoa_fireball_006: -2129502910
+      hoa_fireball_007: -486970549
+      hoa_fireball_008: -922542296
+      hoa_fireball_009: -661341992
+      hoa_fireball_010: 1170678614
+      hoa_fireball_011: -1986467717
+      hoa_fireball_012: -1860691343
+      hoa_fireball_013: 1022100730
+      hoa_fireball_014: 673798975
+      hoa_fireball_015: -856764647
+      hoa_fireball_016: 1012749512
+      hoa_fireball_017: 1608002404
+      hoa_fireball_018: 995990692
+      hoa_fireball_019: 325118306
+      hoa_fireball_020: 1080640869
+      hoa_fireball_021: 636654642
+      hoa_fireball_022: 816326943
+      hoa_fireball_023: -639368417
+      hoa_fireball_024: 1013757714
+      hoa_fireball_025: 1445462492
+      hoa_fireball_026: -1383493669
+      hoa_fireball_027: -1887894632
+      hoa_fireball_028: 1424249568
+      hoa_fireball_029: -1566449277
+      hoa_fireball_030: -2118860804
+      hoa_fireball_031: -1233881192
+      hoa_fireball_032: 1779421362
+      hoa_fireball_033: -1704223644
+      hoa_fireball_034: 2097735188
+      hoa_fireball_035: 352197580
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

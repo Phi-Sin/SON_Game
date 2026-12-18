@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: react_bloom
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1674743323, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1721590700, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -1240620528, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -708235315, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1854088638, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1394196274, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -1808755770, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -1963959210, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 208532904, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1399043365, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -2028625533, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1226975464, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -907629025, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1142850195, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 686732192, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -1602390715, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -1857469675, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1986994214, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -710413501, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -1181675482, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1715597837, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 492673066, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1386350812, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -1477072981, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -1343056589, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -599438647, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 706042496, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1954934488, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1249115487, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 2145929934, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -88805449, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -688933548, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 937260251, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1938450518, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -1213571545, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -606746697, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: -426891748, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 1988139934, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  - {fileID: 690300633, guid: aea935abbc36c154ca0dcef116390a3e, type: 3}
+  fps: 20
+  loop: 0
+  source: holy/heal

@@ -1,0 +1,1572 @@
+fileFormatVersion: 2
+guid: 1964a648c6998c5479bf19ce5cc91384
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3587823175734665653
+    second: tho_skill_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tho_skill_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6f3d3d4c1f6f5d45b63aa8ef016216e
+      internalID: 973552606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_001
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59de9196f0e5d1b43ad48aee2bc39e81
+      internalID: -912534829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_002
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a86245bf8270934485d8c6e417b3fa8
+      internalID: -984913112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_003
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e61915581b674f94eab1d18bd895b73e
+      internalID: -843407908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1248
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08d25019ce58e6745ba9d690e5755cf4
+      internalID: 1799068139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5a2f96f2b73fa347a0f695aabef1ebe
+      internalID: 705358764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_006
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49f452d89a8e97c469cb0a4ec8648939
+      internalID: 101678815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_007
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e383e33d8894d5b48ae633f8b057b0b8
+      internalID: 1035264621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_008
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dd42801a9794b2439d91f85fead0c7f
+      internalID: -813990147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_009
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1144
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20bc8c2e4a7d87c499086198bcab932a
+      internalID: 2084939384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56d34b0e7e17d084b9b5bea94e099740
+      internalID: 1115656053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_011
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf359722946bc2e44b1dcc5778105eae
+      internalID: -958577083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_012
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be11e2109edb8b842b31a74e7154f4b3
+      internalID: -450845349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_013
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee8f41d02c07449468effcd1fcd1f6a2
+      internalID: -800210795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_014
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1040
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d31ed5d406770a049af07d2e0fae3f7c
+      internalID: -932967188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85583481e89e0324190f4e1741f2b7fd
+      internalID: -1698966345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_016
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e41df7059591ba541b3d92aa9203502c
+      internalID: -1725829757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_017
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd180204a68057c41afe045112f2eb60
+      internalID: -1682554177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_018
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1d84496f38f8be4994957233663f9bb
+      internalID: -1564010878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_019
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 936
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d20580de454b6469464b76cf3aa82b
+      internalID: -810259737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 547619031057dd04c9bdce2154e838c1
+      internalID: -1928862807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_021
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 678a978dbf0c91d4e8a5361c907e62e2
+      internalID: -333077878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_022
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29837bd848c21b64a8e34e7eb9fc69d1
+      internalID: 429597047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_023
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31d032fcbfac4f0469010743d8ed5324
+      internalID: -972412529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_024
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 832
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7c59a6bfe7e10246987b3e286486b8d
+      internalID: 1940246773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46cef6721920eb645b0690cdc9f37855
+      internalID: -2095607048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_026
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee79ee1da2103c44b23a98f9188cf3b
+      internalID: -2098307188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_027
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb8c15b8f4c92154f81b6289a48c4392
+      internalID: 318938297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_028
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a134dda3d59b5224cbb2086bdf0c1b3d
+      internalID: -1282723442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_029
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 728
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16ae487254bd29d438d5e9581749ab2a
+      internalID: -69477378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9a44d46d6d9744e904e3fc834f0cdf
+      internalID: -1547496090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_031
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2bead2f90bf944085fe4d85786882c
+      internalID: 866998711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_032
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e46106c56ae2b3e4c9f06586f44f28e6
+      internalID: -1063613357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_033
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c39f52d6f0ee2f468aefdc2d9669d66
+      internalID: -884977637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_034
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 624
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 706eec98ba18e26498048ec00fc755d2
+      internalID: -1878655339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 161f52ec3a820f3448f98ba91d0220b1
+      internalID: 456377499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_036
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7de892e9cf24fa4a865f81d8eb2483a
+      internalID: -863111385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_037
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90ef279773238a74c97832313df2a230
+      internalID: 1897430365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_038
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbf71a60f1a54574886187e182ed43d0
+      internalID: 1160535264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_039
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 520
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb2148f4d06eb3e459602285a35ae8fe
+      internalID: -72513464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cbdc72cc5973b941bd48525581b7f55
+      internalID: 1237026937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_041
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e5406a2a405a434cb575b473e0137fc
+      internalID: 275508749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_042
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 883da3db767e947429e56a5b98ee73b2
+      internalID: -1248516076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_043
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 980045e2f0c5888488d6420c014804bd
+      internalID: -1610167198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_044
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 416
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac900f43d1a4d0545b51bd0ef0bf690b
+      internalID: -177367647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deb3ac07d7ec14d4790c7384f9078a4c
+      internalID: 1073281608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_046
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 804b3766ca398e94a94027ddd92e9ff8
+      internalID: -291170805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_047
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fd0eecfd3e464543adcef15268ea65e
+      internalID: -292520667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_048
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df90507bee3a5ee4fab11c6cb680fec7
+      internalID: -421280385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_049
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 312
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a14fc7edd080a1b44bb46e7f9393838f
+      internalID: -971031806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fb3189a907831e48abd8e6c97edb694
+      internalID: -1848527878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_051
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25674c61efbd4424293d119a4537be0c
+      internalID: 1160402186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_052
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b79f5a8f6147c26428a91daa69ec41bd
+      internalID: 1714018237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_053
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10d91295bdc3d82439aba7be3f42179d
+      internalID: 68318746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_054
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 208
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81cce3a2b78453f488179fb04e3841bf
+      internalID: 246363847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d409d66319232384aaee4ff9bec957c9
+      internalID: 1220574305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_056
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b080fac0114460f49bd6918fad122441
+      internalID: 1365779049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_057
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ad5765af0a3374cba1f4df3e8d369a
+      internalID: 1619929178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_058
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 840059a62590442469aa5bad5e987f8f
+      internalID: -1638097103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_059
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 104
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8c1d46fa40e94349810b4a8e21dafde
+      internalID: -1369524305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fa6805b2c259574c932b1c84309f8f7
+      internalID: 854662530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_061
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 760ae2ca083709d47b9339a8bbbabcef
+      internalID: -1309554797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tho_skill_062
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 288
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b24a31574a873d746b6ff8af7b7dee01
+      internalID: 498854994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 562c3b12061e1664bbe2904aa0ecb130
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tho_skill_000: 973552606
+      tho_skill_001: -912534829
+      tho_skill_002: -984913112
+      tho_skill_003: -843407908
+      tho_skill_004: 1799068139
+      tho_skill_005: 705358764
+      tho_skill_006: 101678815
+      tho_skill_007: 1035264621
+      tho_skill_008: -813990147
+      tho_skill_009: 2084939384
+      tho_skill_010: 1115656053
+      tho_skill_011: -958577083
+      tho_skill_012: -450845349
+      tho_skill_013: -800210795
+      tho_skill_014: -932967188
+      tho_skill_015: -1698966345
+      tho_skill_016: -1725829757
+      tho_skill_017: -1682554177
+      tho_skill_018: -1564010878
+      tho_skill_019: -810259737
+      tho_skill_020: -1928862807
+      tho_skill_021: -333077878
+      tho_skill_022: 429597047
+      tho_skill_023: -972412529
+      tho_skill_024: 1940246773
+      tho_skill_025: -2095607048
+      tho_skill_026: -2098307188
+      tho_skill_027: 318938297
+      tho_skill_028: -1282723442
+      tho_skill_029: -69477378
+      tho_skill_030: -1547496090
+      tho_skill_031: 866998711
+      tho_skill_032: -1063613357
+      tho_skill_033: -884977637
+      tho_skill_034: -1878655339
+      tho_skill_035: 456377499
+      tho_skill_036: -863111385
+      tho_skill_037: 1897430365
+      tho_skill_038: 1160535264
+      tho_skill_039: -72513464
+      tho_skill_040: 1237026937
+      tho_skill_041: 275508749
+      tho_skill_042: -1248516076
+      tho_skill_043: -1610167198
+      tho_skill_044: -177367647
+      tho_skill_045: 1073281608
+      tho_skill_046: -291170805
+      tho_skill_047: -292520667
+      tho_skill_048: -421280385
+      tho_skill_049: -971031806
+      tho_skill_050: -1848527878
+      tho_skill_051: 1160402186
+      tho_skill_052: 1714018237
+      tho_skill_053: 68318746
+      tho_skill_054: 246363847
+      tho_skill_055: 1220574305
+      tho_skill_056: 1365779049
+      tho_skill_057: 1619929178
+      tho_skill_058: -1638097103
+      tho_skill_059: -1369524305
+      tho_skill_060: 854662530
+      tho_skill_061: -1309554797
+      tho_skill_062: 498854994
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

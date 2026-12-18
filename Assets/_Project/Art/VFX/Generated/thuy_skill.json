@@ -1,0 +1,704 @@
+{
+ "frames": [
+  {
+   "filename": "thuy_skill 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 1",
+   "frame": {
+    "x": 188,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 2",
+   "frame": {
+    "x": 376,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 3",
+   "frame": {
+    "x": 564,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 4",
+   "frame": {
+    "x": 0,
+    "y": 80,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 5",
+   "frame": {
+    "x": 188,
+    "y": 80,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 6",
+   "frame": {
+    "x": 376,
+    "y": 80,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 7",
+   "frame": {
+    "x": 564,
+    "y": 80,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 8",
+   "frame": {
+    "x": 0,
+    "y": 160,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 9",
+   "frame": {
+    "x": 188,
+    "y": 160,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 10",
+   "frame": {
+    "x": 376,
+    "y": 160,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 11",
+   "frame": {
+    "x": 564,
+    "y": 160,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 12",
+   "frame": {
+    "x": 0,
+    "y": 240,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 13",
+   "frame": {
+    "x": 188,
+    "y": 240,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 14",
+   "frame": {
+    "x": 376,
+    "y": 240,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 15",
+   "frame": {
+    "x": 564,
+    "y": 240,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 16",
+   "frame": {
+    "x": 0,
+    "y": 320,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 17",
+   "frame": {
+    "x": 188,
+    "y": 320,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 18",
+   "frame": {
+    "x": 376,
+    "y": 320,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 19",
+   "frame": {
+    "x": 564,
+    "y": 320,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 20",
+   "frame": {
+    "x": 0,
+    "y": 400,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 21",
+   "frame": {
+    "x": 188,
+    "y": 400,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 22",
+   "frame": {
+    "x": 376,
+    "y": 400,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 23",
+   "frame": {
+    "x": 564,
+    "y": 400,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 24",
+   "frame": {
+    "x": 0,
+    "y": 480,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 25",
+   "frame": {
+    "x": 188,
+    "y": 480,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 26",
+   "frame": {
+    "x": 376,
+    "y": 480,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 27",
+   "frame": {
+    "x": 564,
+    "y": 480,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 28",
+   "frame": {
+    "x": 0,
+    "y": 560,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  },
+  {
+   "filename": "thuy_skill 29",
+   "frame": {
+    "x": 188,
+    "y": 560,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "thuy_skill.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 752,
+   "h": 640
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "thuy_skill",
+    "from": 0,
+    "to": 29,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "water/water-jet",
+   "name": "Water jet",
+   "fps": 30,
+   "loop": true,
+   "frames": 30,
+   "frameSize": [
+    188,
+    80
+   ],
+   "pivot": [
+    14,
+    32
+   ],
+   "columns": 4,
+   "son": {
+    "name": "thuy_skill",
+    "source": "water/water-jet",
+    "palette": "thuy"
+   }
+  }
+ }
+}

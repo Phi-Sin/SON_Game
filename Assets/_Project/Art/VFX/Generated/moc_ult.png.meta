@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: 315837a945acfb04fbb801ea0d5f0341
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4606263624108705682
+    second: moc_ult_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: moc_ult_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 263daaa965dfb654e88a9dfbd950ded4
+      internalID: 453429015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_001
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f319aacf6503554aa82b08608efd935
+      internalID: 1119087676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_002
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4e8aeac869ea7e478edb99cac675d57
+      internalID: 1030863874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_003
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e29cc6a75c7fb54eaaaf6d0903363e8
+      internalID: 1106779685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_004
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b608d512535612844aa554c920afd61b
+      internalID: -1550403524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_005
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e27d76d9db87724fb2a9430cbbafb6b
+      internalID: -1399447610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_006
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c38d231527ec18479c7511a64178339
+      internalID: 4187681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_007
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76f062d686db8bf4c8351e4a666366bd
+      internalID: 477290649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_008
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0236b11933992b42a4c0eae749ca4d0
+      internalID: -1677163906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 067245dc29a216546a35ad0223929fcf
+      internalID: -1134679986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_010
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ca707b59f6329847a125b6ba00e8bef
+      internalID: 798830456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_011
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec5d6c0d264ed9b4a99baed0da24c9b4
+      internalID: 115811755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_012
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56619ce0364626e4698853089be64420
+      internalID: -764196507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_013
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8c143e8938a734c9d8c6eb462810d9
+      internalID: -1144928059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_014
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b7ffd38cffff794b884a8f93b048b56
+      internalID: -148368315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_015
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc1fba59f4925184b9c33730af25f020
+      internalID: -1269170933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_016
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54986301497c429428968753942535ec
+      internalID: -320102210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_017
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ae0906e230a6b949b26d2319d7151c6
+      internalID: 152729859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 485fcb79948512a4f8020f0e74f94900
+      internalID: -664903783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_019
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5077f9b89e0388a4399bc98cde603ea3
+      internalID: 1223769010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_020
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e5350e23e8ca144cb24ca2e721ae652
+      internalID: -129633627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_021
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff45125793968684baad94512c8e49ac
+      internalID: 501120023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_022
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9086db45ad514284ba080bafde8e2dd5
+      internalID: 356728645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_023
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 231865c2fa8264d4ba00be1e2b0a2b7f
+      internalID: 1434796272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_024
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a28caa1d801c4542af0264a8d616f59
+      internalID: 86920973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_025
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac53d19db0565a45b943c26231fc9d7
+      internalID: -1050416415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_026
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f065ec7af85edaf4791ff1f621ba303e
+      internalID: 150190301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2aadd0321b181a4ab51dc0ccdd3d9d0
+      internalID: 1822527658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_028
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 615b7c6d579242243a76de69b3b5df1b
+      internalID: 1566162663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_029
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ba3655709ca4cf4f8f1399af804d013
+      internalID: 325926004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_030
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4b9bd97b7bbd0b419caf350304e8471
+      internalID: -149558053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_031
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7c7fc3ed21103f4b8cdb7a8e7a99abc
+      internalID: -194773283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_032
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb15e818179e4c4fb0ee3cdda5ff5d0
+      internalID: -619665593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_033
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd52d4239f8d754fa4ddf4eec841c98
+      internalID: -1885542573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_034
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0965b033f0ff13469af14e43c491209
+      internalID: 1613035757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_035
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed28edce2d5e80f4e92ffcfa74333a06
+      internalID: -1137962731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79be7f4b55eb85d4e94efa73a7fabb42
+      internalID: 495287778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_037
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6fbd6a910f79154f85149d9a4e3aa13
+      internalID: 1949190769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_038
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d2d36fec2e12341b7aa3b0550a9b16
+      internalID: -180434755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_039
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fbb6d078a3dc8a41a67fdae1ce71e7c
+      internalID: -1130577358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_040
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8848996d457ed4741a92d6acbbb10f4f
+      internalID: 1854550386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_041
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cbb8db502c05134a82b1ec19cb261c3
+      internalID: 1248855013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_042
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb32d7468c00e87458a577bb235b6bcd
+      internalID: -999067836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_043
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ea4b6e72df0e9c498194dfebcc9ebc8
+      internalID: -218456007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_044
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8be77cd8a7fa822459171c62d90468a0
+      internalID: -1523477122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee24f7bfda400604ea4bde05b63d54e1
+      internalID: -98492682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_046
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d862347ac84700d45889594f267ad226
+      internalID: 18103798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_047
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 120190d53934e284ebed29e542b06742
+      internalID: -1127385572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_048
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5ba415f9fc00234e8754e46dbf57d4f
+      internalID: -1799422901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_049
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d265a5ef00b1824cb3fd201ad434f93
+      internalID: 2051586531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_050
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4bec7baadd00e04497bd7546150a54a
+      internalID: -1269042997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_051
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c8c1140f307084d869c726503a4f14
+      internalID: -1356589442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_052
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0482e11f49daba742a71edbc1e060f58
+      internalID: -1960178737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_053
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7251baf89e975be4b8c1a38d5c331186
+      internalID: -364339928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53e9acaaa9c4a6141bbee79714e66b78
+      internalID: 1784073543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_055
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9f6b4854e042a94dae8d8e8fd5b2860
+      internalID: -1923562914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_056
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe71e7a585df4eb4cb2d502a58506f4a
+      internalID: 1048449954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_057
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e2f047765522b444aca0dad95674c10
+      internalID: 1103911952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_058
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab81000f5cb75e4bb5fb91c03d4a4ba
+      internalID: -101533633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_059
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b084da0a3d4cbf34aa42e013332dcc0d
+      internalID: -1599568899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_060
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5968f9f4b2a591498b1dc7c3444fc6c
+      internalID: 590390078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_061
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd6da65d7995ea419a6e4bea7774946
+      internalID: -557755245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_062
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e13b20dfe836ef648b179679fb326bd9
+      internalID: -768904657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 107d66dbc6ca6224c8177a5921dbd6c4
+      internalID: 1098719871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_064
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce05db574c5927549af7da2ac87cd05c
+      internalID: 943315889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_065
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeb22dbb4afa32e458d575c015e9d099
+      internalID: -171015586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_ult_066
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91ce2e8f0207a434583f7d48aa391bff
+      internalID: -142804994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b1ad47dce21065d49b32018b3716ba40
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      moc_ult_000: 453429015
+      moc_ult_001: 1119087676
+      moc_ult_002: 1030863874
+      moc_ult_003: 1106779685
+      moc_ult_004: -1550403524
+      moc_ult_005: -1399447610
+      moc_ult_006: 4187681
+      moc_ult_007: 477290649
+      moc_ult_008: -1677163906
+      moc_ult_009: -1134679986
+      moc_ult_010: 798830456
+      moc_ult_011: 115811755
+      moc_ult_012: -764196507
+      moc_ult_013: -1144928059
+      moc_ult_014: -148368315
+      moc_ult_015: -1269170933
+      moc_ult_016: -320102210
+      moc_ult_017: 152729859
+      moc_ult_018: -664903783
+      moc_ult_019: 1223769010
+      moc_ult_020: -129633627
+      moc_ult_021: 501120023
+      moc_ult_022: 356728645
+      moc_ult_023: 1434796272
+      moc_ult_024: 86920973
+      moc_ult_025: -1050416415
+      moc_ult_026: 150190301
+      moc_ult_027: 1822527658
+      moc_ult_028: 1566162663
+      moc_ult_029: 325926004
+      moc_ult_030: -149558053
+      moc_ult_031: -194773283
+      moc_ult_032: -619665593
+      moc_ult_033: -1885542573
+      moc_ult_034: 1613035757
+      moc_ult_035: -1137962731
+      moc_ult_036: 495287778
+      moc_ult_037: 1949190769
+      moc_ult_038: -180434755
+      moc_ult_039: -1130577358
+      moc_ult_040: 1854550386
+      moc_ult_041: 1248855013
+      moc_ult_042: -999067836
+      moc_ult_043: -218456007
+      moc_ult_044: -1523477122
+      moc_ult_045: -98492682
+      moc_ult_046: 18103798
+      moc_ult_047: -1127385572
+      moc_ult_048: -1799422901
+      moc_ult_049: 2051586531
+      moc_ult_050: -1269042997
+      moc_ult_051: -1356589442
+      moc_ult_052: -1960178737
+      moc_ult_053: -364339928
+      moc_ult_054: 1784073543
+      moc_ult_055: -1923562914
+      moc_ult_056: 1048449954
+      moc_ult_057: 1103911952
+      moc_ult_058: -101533633
+      moc_ult_059: -1599568899
+      moc_ult_060: 590390078
+      moc_ult_061: -557755245
+      moc_ult_062: -768904657
+      moc_ult_063: 1098719871
+      moc_ult_064: 943315889
+      moc_ult_065: -171015586
+      moc_ult_066: -142804994
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

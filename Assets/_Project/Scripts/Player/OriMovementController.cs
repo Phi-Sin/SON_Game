@@ -34,6 +34,7 @@ namespace SON.Player
         public KinematicBody Body => _body;
         public PlayerStateMachine StateMachine { get; } = new PlayerStateMachine();
         public MovementTuningSO Tuning => tuning;
+        public LayerMask CollisionMask => collisionMask;
 
         // Prototype chỉ chạy trong Editor và bản build debug
         bool TidalBashAllowed => tidalBashPrototype && (Application.isEditor || Debug.isDebugBuild);

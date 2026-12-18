@@ -1,0 +1,1089 @@
+fileFormatVersion: 2
+guid: 1b0aeea3fb6f7954c901876d4672233f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -416193957503744947
+    second: react_tempered_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: react_tempered_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226638808d81bb149b726233ef5f4ea2
+      internalID: 148277273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_001
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fc9ee98e047d8d42957a32d88f18ee4
+      internalID: -1325260471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_002
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c78035a986185b48a3c995bca695898
+      internalID: 1827231498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_003
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3a97b45c68d8284cb8d1bd77e4e3ac3
+      internalID: 440749387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_004
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bde9304581e1ced44b1c941563292735
+      internalID: 1001630101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_005
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2411b744ec039f41840fbd4f8505c58
+      internalID: 971988044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_006
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 540
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8b57786a72af7d45b7a2591a88b2aea
+      internalID: -436004354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecfe5a6422dd69a4bbc7feebfad25bb8
+      internalID: -1675825700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_008
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d502c4f45353ec444a3fb37e03f4ef02
+      internalID: 1191426536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_009
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0343c5af57b93c7439496734e3916794
+      internalID: -595434988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_010
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27aaad1322e00754b83c93007abbb76f
+      internalID: -1687532480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_011
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d585218785f2654db56726c0a8b9384
+      internalID: -99453861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_012
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fa16ecb2a2766345a0aa05067d7e585
+      internalID: 864799359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_013
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 432
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 652d18a9412a2854b8c34fb4fc5a52f0
+      internalID: 1358776826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e10bd3f6a5b136745833712c3eedb86b
+      internalID: -1899709962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_015
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 414689594a7f85e4f8da1189022ae411
+      internalID: 1442152003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_016
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0040882716b95b4998745dba7c59e26
+      internalID: -1034338743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_017
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fd1768544661694c9afe520c5738f88
+      internalID: 1560138209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_018
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c3672312956aec478ab98f9ab87eea7
+      internalID: 403081354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_019
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52a1158d6ce1e4844823af5dcdc475fb
+      internalID: -1853113041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_020
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 324
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d89d624e16d70ba4fb6e2fd3c20d21ac
+      internalID: -1279797241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02edaa408c11416419203f061da7979f
+      internalID: 790840148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_022
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69ef917ae2834c840b6f48e893d2da98
+      internalID: -360556935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_023
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49dee798e99a59948937a43ceb3f83d8
+      internalID: 496491260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_024
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b70ace58b014284c860d959dc74c431
+      internalID: 718838531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_025
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82f7c93e17f747646ac28d91f6e2e6e2
+      internalID: 549671880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_026
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a85ee65819290434bb909fe56b774f6c
+      internalID: 762210666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_027
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 216
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 054cb20f2e9fd5246a5f3eb38b7806e1
+      internalID: -1155222204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd839905f27cbb04e93856624c7e35c0
+      internalID: 1751793134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_029
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0ce0e8046a15e742b0c0bb3832d37f8
+      internalID: 1431403264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_030
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86e795ec50e7095448550a1f9ee68d05
+      internalID: -1744319904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_031
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 268c6e6bfcec46345986c95af514a8b1
+      internalID: -1418430453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_032
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b7409016a2f0b041bd931b17c5386ff
+      internalID: 963696946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_033
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 472a24e38f0ebac46a9426a41bca6c16
+      internalID: -1239376141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_034
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 108
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45aef8fb96027884bb47e38fa1ae76bf
+      internalID: -1088850992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d09558a65c314c341b71810a079c129c
+      internalID: 586270233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_036
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a169356c97f909b43a64c3ad2fbb9852
+      internalID: -1221122962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_037
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aab2f6d36dc2d84eb963f9bf549a85f
+      internalID: 1622917806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_038
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5efdabcee9bc9b4e9059a1d8df00d14
+      internalID: -448884110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_039
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c63958fb9b61586458d9aba5c7cef99c
+      internalID: -27437496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_040
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131f6aab26ba8c84e94bc0e779c0728a
+      internalID: -1659370050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: react_tempered_041
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 112
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12962963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7597a78c9713bdd43b8133589ff5484b
+      internalID: 1117705084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cbd6889f253dba64392209a1a78e742d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      react_tempered_000: 148277273
+      react_tempered_001: -1325260471
+      react_tempered_002: 1827231498
+      react_tempered_003: 440749387
+      react_tempered_004: 1001630101
+      react_tempered_005: 971988044
+      react_tempered_006: -436004354
+      react_tempered_007: -1675825700
+      react_tempered_008: 1191426536
+      react_tempered_009: -595434988
+      react_tempered_010: -1687532480
+      react_tempered_011: -99453861
+      react_tempered_012: 864799359
+      react_tempered_013: 1358776826
+      react_tempered_014: -1899709962
+      react_tempered_015: 1442152003
+      react_tempered_016: -1034338743
+      react_tempered_017: 1560138209
+      react_tempered_018: 403081354
+      react_tempered_019: -1853113041
+      react_tempered_020: -1279797241
+      react_tempered_021: 790840148
+      react_tempered_022: -360556935
+      react_tempered_023: 496491260
+      react_tempered_024: 718838531
+      react_tempered_025: 549671880
+      react_tempered_026: 762210666
+      react_tempered_027: -1155222204
+      react_tempered_028: 1751793134
+      react_tempered_029: 1431403264
+      react_tempered_030: -1744319904
+      react_tempered_031: -1418430453
+      react_tempered_032: 963696946
+      react_tempered_033: -1239376141
+      react_tempered_034: -1088850992
+      react_tempered_035: 586270233
+      react_tempered_036: -1221122962
+      react_tempered_037: 1622917806
+      react_tempered_038: -448884110
+      react_tempered_039: -27437496
+      react_tempered_040: -1659370050
+      react_tempered_041: 1117705084
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

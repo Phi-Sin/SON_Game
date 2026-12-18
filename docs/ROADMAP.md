@@ -97,9 +97,11 @@ Spec: §5, §9.3, §10 (đọc thuộc tính không cần chữ). Toàn bộ b�
 > Xong tuần 1 (18/12/2026): mở `SON/Scenes/Open Combat Arena`. Phím 1–5 theo vòng Tương Sinh (1 Mộc, 2 Hỏa, 3 Thổ, 4 Kim, 5 Thủy); Tương tác chuyển sang F để Q/E đổi hệ; LT dùng chung với Tidal Bash (có giọt sương trong tầm thì là Bash, không thì mở bánh xe; bàn phím: Tab). Giáp mọc lại 4 s sau khi hết choáng, 25%/s (spec chưa ghi, chỉnh trong `CombatTuning_Default`). Đổi hệ không độ trễ; SON đứng yên khi bánh xe mở.
 
 **Tuần 2 – Đòn & kỹ năng**
-- [ ] P2-07 Combo thường 3 nhịp cho 5 hệ (hitbox, tích Spirit), gắn Hitstop
-- [ ] P2-08 Kỹ năng Nguyên Tố (tiêu Spirit) và Tuyệt kỹ Lõi (tiêu Nộ Hoa) — bản cơ chế cho 5 hệ
-- [ ] P2-09 Object pool cho đạn, số sát thương, hiệu ứng giữ chỗ (mục tiêu 0 GC alloc lúc chơi)
+- [x] P2-07 Combo thường 3 nhịp cho 5 hệ (hitbox, tích Spirit), gắn Hitstop
+- [x] P2-08 Kỹ năng Nguyên Tố (tiêu Spirit) và Tuyệt kỹ Lõi (tiêu Nộ Hoa) — bản cơ chế cho 5 hệ
+- [x] P2-09 Object pool cho đạn, số sát thương, hiệu ứng giữ chỗ (mục tiêu 0 GC alloc lúc chơi)
+
+> Xong tuần 2 (18/12/2026): hiệu ứng chiêu lấy từ thư viện **pixelfx** (MIT, Patch & Hugo Duprez) theo yêu cầu của Phi: 44 hiệu ứng tô lại bằng bảng màu Ngũ Hành §8.3, xuất sprite sheet bằng `Tools/pixelfx/export.mjs` (danh sách trong `Tools/pixelfx/vfx.json`), nạp bằng `SON/VFX/Import Pixelfx Sheets` (16 PPU, Point, không nén). Số sát thương là chữ pixel 5×7 từ font của pixelfx. Phím: K / Y kỹ năng (tốn Spirit), U / RT tuyệt kỹ (đầy Nộ Hoa); Tương tác trên tay cầm chuyển từ Y sang D-pad lên; RT dùng chung với bám tường (sát tường thì RT là bám). Nộ Hoa tích theo đòn trúng / vỡ giáp / phản ứng Tương Sinh (spec chưa ghi, chỉnh trong `CombatTuning_Default`). Số liệu 5 bộ chiêu ở `Data/Elements/Movesets` (giá trị đề xuất). Phòng thử: F3 nạp đầy Spirit + Nộ Hoa. Liên Trảm Bạc dùng cú dash có sẵn của SON để lướt xuyên mục tiêu.
 
 **Tuần 3 – Kẻ địch**
 - [ ] P2-10 Khung AI quái: state machine, telegraph 0.4–0.6 s, nhận đòn / choáng / đẩy lùi
@@ -227,6 +229,8 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 | Ma trận Ngũ Hành (§5.1, §9.3) | `Scripts/Core/Elements`, `Scripts/Combat/ElementalMatrixSO` | 2 | Đã có (P2-01) |
 | Giáp & Kích Hệ (§5.2) | `Scripts/Combat/DamageResolver`, `ElementalArmor`, `CombatTarget` | 2 | Đã có (P2-02..03) |
 | Chuỗi Tương Sinh (§5.3) | `Scripts/Combat/SynergyTracker`, `PlayerCombat` | 2 | Đã có (P2-04); đổi hệ + đòn thử (P2-05..06) |
+| Combo, Kỹ năng, Tuyệt kỹ 5 hệ (§5.4) | `Scripts/Combat/PlayerCombat*`, `ElementMovesetSO`, `Data/Elements/Movesets` | 2 | Bản cơ chế (P2-07..08) |
+| Hiệu ứng chiêu, số sát thương, pool (§8.2) | `Scripts/VFX/*`, `Art/VFX/Generated` (pixelfx), `Editor/VFX/PixelfxImporter` | 2 | Đã có (P2-09) |
 | Quái & Boss (§5.5) | `Scripts/Enemies/*` | 2 (cơ chế), 5–6 (hình), 7–8 (nội dung) | Chưa có |
 | Save JSON (§9.3) | `Scripts/Core/SaveSystem` | 4 | Chưa có |
 | Chế tạo tuyến tính (§6) | `Scripts/Progression/LinearCraftingService` | 4 | Chưa có |

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using SON.Core;
+using SON.VFX;
 using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
@@ -9,7 +10,8 @@ namespace SON.Combat
     /// <summary>
     /// Thứ đánh được có Giáp Nguyên Tố (P2-03): hình nộm trong phòng thử, sau này là quái Bacterian.
     /// Vùng trúng đòn là hình chữ nhật trên mặt chơi Z = 0, gốc ở chân. Nhận các trạng thái của phản ứng Tương Sinh
-    /// (thiêu đốt, làm chậm, trói chân). Hình nộm tự hồi sinh sau khi bị hạ.
+    /// (thiêu đốt, làm chậm, trói chân) và của kỹ năng (choáng, đẩy lùi). Hình nộm tự hồi sinh sau khi bị hạ
+    /// và tự trôi về chỗ cũ sau khi bị đẩy.
     /// </summary>
     [NoAutoStaticsCleanup] // danh sách tự dọn qua OnEnable/OnDisable
     public class CombatTarget : MonoBehaviour
@@ -29,6 +31,10 @@ namespace SON.Combat
         [SerializeField, Min(0f)] float respawnDelay = 2f;
 
         const float BurnTick = 0.5f;
+        const float KnockDecay = 10f;
+        const float HomeDelay = 0.8f;
+        const float HomeSpeed = 4f;
+        float _knockVelocity, _homeTimer, _homeX;
         float _burnDps, _burnAccum, _burnTickTimer;
         float _deadTimer;
 
@@ -43,10 +49,15 @@ namespace SON.Combat
         public float SlowAmount { get; private set; }
         public float RootRemaining { get; private set; }
         public float HitFlash { get; private set; }
+        public bool IsStunned => Armor != null && Armor.IsStunned;
 
         /// <summary>Mỗi đòn trúng (kể cả hấp thụ / dội bật).</summary>
         public event Action<CombatTarget, HitReport> Hit;
         public event Action<CombatTarget> Revived;
+        /// <summary>Vừa vỡ giáp (để phát hiệu ứng vỡ theo hệ giáp).</summary>
+        public event Action<CombatTarget> Shattered;
+        /// <summary>Vừa bị trói chân.</summary>
+        public event Action<CombatTarget> Rooted;
 
         public Vector2 Center => (Vector2)transform.position + Vector2.up * (size.y * 0.5f);
         public Rect Bounds => new Rect((Vector2)transform.position - new Vector2(size.x * 0.5f, 0f), size);
@@ -65,21 +76,63 @@ namespace SON.Combat
         void Awake()
         {
             if (Armor == null && tuning != null) Armor = new ElementalArmor(element, maxArmor, maxHp, tuning);
+            _homeX = transform.position.x;
         }
 
         void OnEnable() => s_active.Add(this);
         void OnDisable() => s_active.Remove(this);
 
-        public HitReport TakeHit(ElementType attacker, float damage, bool critical)
+        public HitReport TakeHit(ElementType attacker, float damage, bool critical) => TakeHit(attacker, damage, critical, 1f);
+
+        /// <summary><paramref name="armorScale"/>: nhân riêng phần trừ giáp (Kỹ năng Nguyên Tố).</summary>
+        public HitReport TakeHit(ElementType attacker, float damage, bool critical, float armorScale)
         {
             if (!IsAlive) return default;
-            HitReport r = Armor.ApplyHit(attacker, damage);
+            HitReport r = Armor.ApplyHit(attacker, damage, armorScale);
             r.Critical = critical;
             HitFlash = 0.1f;
             Push(r);
             Hit?.Invoke(this, r);
-            if (r.Shattered) ShatterWave();
+            if (r.Shattered) OnShattered();
             return r;
+        }
+
+        /// <summary>Phá giáp tức thì, kèm sóng nổ (Hải Lưu Tịnh Hóa với giáp Hỏa).</summary>
+        public bool ForceShatter(ElementType attacker)
+        {
+            if (!IsAlive || !Armor.ForceShatter()) return false;
+            HitFlash = 0.1f;
+            CombatFeed.Push(new FeedEntry { Position = Center + Vector2.up, Kind = FeedKind.Shatter, Element = attacker, Time = Time.time });
+            OnShattered();
+            return true;
+        }
+
+        void OnShattered()
+        {
+            Shattered?.Invoke(this);
+            ShatterWave();
+        }
+
+        /// <summary>Choáng ngắn (hất tung của Địa Chấn Hổ Phách).</summary>
+        public void ApplyStun(float duration)
+        {
+            if (IsAlive) Armor.ApplyStun(duration);
+        }
+
+        /// <summary>Đẩy lùi <paramref name="distance"/> u theo hướng <paramref name="direction"/> (±1). Bị trói chân thì đứng yên.</summary>
+        public void Knockback(float distance, int direction)
+        {
+            if (!IsAlive || distance <= 0f || RootRemaining > 0f) return;
+            // quãng trượt = v0 / decay
+            _knockVelocity = direction * distance * KnockDecay;
+            _homeTimer = HomeDelay;
+        }
+
+        /// <summary>Dập lửa (Thác Cuốn Xoáy).</summary>
+        public void Extinguish()
+        {
+            BurnRemaining = 0f;
+            _burnDps = _burnAccum = 0f;
         }
 
         /// <summary>Sát thương thẳng vào máu (sóng nổ, thiêu đốt).</summary>
@@ -91,6 +144,7 @@ namespace SON.Combat
             {
                 Position = Center, Kind = kind, Value = amount, Element = element, Time = Time.time,
             });
+            DamageNumbers.Spawn(Center + Vector2.up * 0.6f, amount, kind == FeedKind.Burn ? Elements.Color(ElementType.Hoa) : CoreColor);
         }
 
         void ShatterWave()
@@ -123,7 +177,10 @@ namespace SON.Combat
         public void ApplyRoot(float duration)
         {
             if (!IsAlive || !rootable) return;
+            bool fresh = RootRemaining <= 0f;
             RootRemaining = Mathf.Max(RootRemaining, duration);
+            _knockVelocity = 0f;
+            if (fresh) Rooted?.Invoke(this);
         }
 
         void Update()
@@ -142,6 +199,7 @@ namespace SON.Combat
 
             Armor.Tick(dt);
             if (RootRemaining > 0f) RootRemaining -= dt;
+            UpdateKnockback(dt);
             if (SlowRemaining > 0f && (SlowRemaining -= dt) <= 0f) SlowAmount = 0f;
             if (BurnRemaining > 0f)
             {
@@ -159,12 +217,35 @@ namespace SON.Combat
             }
         }
 
+        void UpdateKnockback(float dt)
+        {
+            Vector3 p = transform.position;
+            if (_knockVelocity != 0f)
+            {
+                p.x += _knockVelocity * dt;
+                _knockVelocity -= _knockVelocity * Mathf.Min(1f, KnockDecay * dt);
+                if (Mathf.Abs(_knockVelocity) < 0.05f) _knockVelocity = 0f;
+            }
+            else if (trainingDummy && p.x != _homeX)
+            {
+                // hình nộm tự trôi về chỗ cũ
+                if ((_homeTimer -= dt) > 0f) return;
+                p.x = Mathf.MoveTowards(p.x, _homeX, HomeSpeed * dt);
+            }
+            else return;
+            transform.position = p;
+        }
+
         public void Revive()
         {
             _deadTimer = 0f;
             BurnRemaining = SlowRemaining = RootRemaining = 0f;
             _burnDps = _burnAccum = 0f;
             Armor.ResetFull();
+            _knockVelocity = 0f;
+            Vector3 p = transform.position;
+            p.x = _homeX;
+            transform.position = p;
             Revived?.Invoke(this);
         }
 
@@ -185,7 +266,25 @@ namespace SON.Combat
             });
             if (r.Shattered)
                 CombatFeed.Push(new FeedEntry { Position = Center + Vector2.up, Kind = FeedKind.Shatter, Element = r.AttackerElement, Time = Time.time });
+
+            // số sát thương pixel (pool): vàng = đúng hệ khắc, hồng = lõi trần, xám tím = bị khắc, màu hệ + = hấp thụ
+            Vector3 at = Center + Vector2.up * 0.6f;
+            if (kind == FeedKind.Absorb)
+                DamageNumbers.Spawn(at, r.Outcome.ArmorHeal, Elements.Color(element), false, '+');
+            else
+                DamageNumbers.Spawn(at, r.Outcome.HpDamage + r.Outcome.ArmorDamage, NumberColor(r), r.Critical);
         }
+
+        static readonly Color CoreColor = new Color(0.957f, 0.549f, 0.749f);   // #f48cbf Hoa Kháng Thể
+        static readonly Color CounterColor = new Color(1f, 0.827f, 0.416f);    // #ffd36a Ánh Sáng Lõi
+        static readonly Color ResistColor = new Color(0.545f, 0.525f, 0.776f); // #8b86c6 Sương Khí Quyển
+        static readonly Color PlainColor = new Color(0.92f, 0.92f, 0.96f);
+
+        static Color NumberColor(in HitReport r) =>
+            r.Outcome.BareCore ? CoreColor
+            : r.Outcome.Relation == ElementRelation.Counter ? CounterColor
+            : r.Outcome.Relation == ElementRelation.Resisted ? ResistColor
+            : PlainColor;
 
         /// <summary>Các mục tiêu còn sống chạm vùng <paramref name="area"/>; không cấp phát.</summary>
         public static int Overlap(Rect area, CombatTarget[] results)

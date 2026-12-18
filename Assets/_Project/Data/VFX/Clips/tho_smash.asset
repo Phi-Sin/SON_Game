@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: tho_smash
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1943935526, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -744583888, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -746327718, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 1364350704, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 215109498, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 2123914851, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -852756062, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 927361686, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1867875779, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -2072063117, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1977182139, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -933675495, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1011865743, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 973463844, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1603521556, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1657063370, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 260415068, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -717446937, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1787721011, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 33944816, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1644025086, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1828096093, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 1137348151, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 1142348644, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -717540222, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 505427887, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 1685959660, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 458861486, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 1075396741, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 426835422, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 1894795127, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1291620112, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 665547811, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 1483390245, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1098192902, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 383485700, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -821247396, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 1250159351, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: 1235414291, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1172659755, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  - {fileID: -1586635810, guid: f0e1bc2f631c30c45954b949051b8e99, type: 3}
+  fps: 20
+  loop: 0
+  source: melee/hammer-smash

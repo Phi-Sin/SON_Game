@@ -349,9 +349,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: SON.Gameplay::SON.Combat.PlayerCombat
   tuning: {fileID: 11400000, guid: 45cf59d15f3caa246b831ca45ed83d15, type: 2}
+  vfx: {fileID: 11400000, guid: a639036b8cea1e0468239e249ab1b7e9, type: 2}
+  movesets:
+  - {fileID: 11400000, guid: 9c804eaa79f8b1742ac7f15d4e2989d3, type: 2}
+  - {fileID: 11400000, guid: 3aec4a6c76e86a646a9fc2a1f45b7237, type: 2}
+  - {fileID: 11400000, guid: 32016d5163a1dc74e8014266d6f95d22, type: 2}
+  - {fileID: 11400000, guid: a91b2b6aff98b8049a04818548c82d02, type: 2}
+  - {fileID: 11400000, guid: 34329e851cc816b46a100a63bce10cde, type: 2}
   startElement: 5
   unlockAllElements: 1
   attack: {fileID: 1120369429361536294, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  skill: {fileID: -5837286697741188885, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  ultimate: {fileID: 5378217123894674972, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   elementPrevious: {fileID: 2411907206095950430, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   elementNext: {fileID: 7476244043514120974, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   elementWheel: {fileID: 5037242002583642822, guid: 052faaac586de48259a63d0c4782560b, type: 3}

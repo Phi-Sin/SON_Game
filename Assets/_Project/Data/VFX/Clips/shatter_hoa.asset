@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: shatter_hoa
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1781968809, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -2064470231, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 466304034, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -2062609157, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -56259359, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1240135209, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 971907234, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1187010294, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -68476068, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1719014580, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1822116303, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -3025809, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1917886352, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -2035554898, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 167124721, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1314599127, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1545949376, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 285798185, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 536600467, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -1936405105, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -1904268257, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 280067000, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -479883383, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -354078297, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -1593689383, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -326348929, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 82572011, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -738093286, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 544089075, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -1479245265, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 135137675, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 2089823492, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1144912666, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -450935966, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 771093820, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1640111457, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -890516417, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1202192271, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -1506466542, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 2122308921, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: -960916750, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 281288523, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  - {fileID: 1421793172, guid: 0bd1149ecc2445e4ea8b920435b3de46, type: 3}
+  fps: 20
+  loop: 0
+  source: ice/ice-shatter

@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d70f88ed1bba2c4a820ac5387ee5766, type: 3}
+  m_Name: Moveset_Tho
+  m_EditorClassIdentifier: SON.Gameplay::SON.Combat.ElementMovesetSO
+  element: 3
+  style: "Ch\u1EADm, n\u1EB7ng: \u0111\u1EADp h\u1ED5 ph\xE1ch, \u0111\u1EA9y l\xF9i m\u1EA1nh"
+  combo:
+  - damage: 1.2
+    reach: {x: 2.6, y: 2.8}
+    lockout: 0.4
+    knockback: 0.5
+    embers: 0
+    vfx: {fileID: 11400000, guid: 0ccdd2867adada64681c6de3d7227a64, type: 2}
+    vfxOffset: {x: 1.9, y: 0}
+    projectile: 0
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  - damage: 1.2
+    reach: {x: 2.6, y: 2.8}
+    lockout: 0.4
+    knockback: 0.5
+    embers: 0
+    vfx: {fileID: 11400000, guid: 0ccdd2867adada64681c6de3d7227a64, type: 2}
+    vfxOffset: {x: 1.9, y: 0}
+    projectile: 0
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  - damage: 2
+    reach: {x: 3.4, y: 3}
+    lockout: 0.6
+    knockback: 2
+    embers: 0
+    vfx: {fileID: 11400000, guid: b2fcf7c8ae503114b8a4e9427e0b326e, type: 2}
+    vfxOffset: {x: 0, y: 0}
+    projectile: 0
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  skill:
+    displayName: "\u0110\u1ECBa Ch\u1EA5n H\u1ED5 Ph\xE1ch"
+    cost: 35
+    cooldown: 4
+    damage: 1.5
+    armorScale: 2
+    range: 7
+    radius: 0
+    height: 3
+    hits: 0
+    interval: 0
+    delay: 0.2
+    duration: 5
+    status: 1.2
+    percent: 0.2
+    knockback: 0
+    burn: 0
+    vfx: {fileID: 11400000, guid: 67097ec66e50df04488a14dabc5cc87f, type: 2}
+    vfxExtra: {fileID: 0}
+    vfxOffset: {x: 0, y: 0}
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  ultimate:
+    displayName: "Thi\xEAn Th\u1EA1ch Tinh Th\u1EC3"
+    cost: 100
+    cooldown: 0
+    damage: 3
+    armorScale: 2
+    range: 3.2
+    radius: 1.8
+    height: 5
+    hits: 3
+    interval: 0.3
+    delay: 0.5
+    duration: 0
+    status: 1.5
+    percent: 0
+    knockback: 0
+    burn: 0
+    vfx: {fileID: 11400000, guid: 359ddd1c3a20cdd4d83c081af6392548, type: 2}
+    vfxExtra: {fileID: 0}
+    vfxOffset: {x: 0, y: 0}
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}

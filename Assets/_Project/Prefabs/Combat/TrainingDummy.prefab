@@ -101,6 +101,7 @@ GameObject:
   - component: {fileID: 551276814669117629}
   - component: {fileID: 6402890338057877831}
   - component: {fileID: 1483882031842614247}
+  - component: {fileID: 2191429079550236801}
   m_Layer: 0
   m_Name: TrainingDummy
   m_TagString: Untagged
@@ -157,3 +158,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: SON.Gameplay::SON.Combat.CombatTargetView
   body: {fileID: 0}
+--- !u!114 &2191429079550236801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8963981977610775638}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e805ee5a5892a734b9cd1f8c8a401045, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SON.Gameplay::SON.Combat.CombatTargetFx

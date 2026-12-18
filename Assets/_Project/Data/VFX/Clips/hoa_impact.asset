@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: hoa_impact
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1840185809, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -64446036, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 1716450936, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -1311649763, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 121756123, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 625556900, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 1486258569, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -52971613, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -1357421049, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -1260290725, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 957184672, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -712978655, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 2040818976, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -742502570, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 736749740, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -1724358477, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 722922634, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -2044711122, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -541574495, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 194131337, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 1411175274, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 743425082, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -1170039956, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 1164786641, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 1678502130, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -1263343125, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: -184257486, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  - {fileID: 1122740986, guid: 0dd0cc2624c645c4387c51a575a8fda2, type: 3}
+  fps: 30
+  loop: 0
+  source: impacts/blunt-hit

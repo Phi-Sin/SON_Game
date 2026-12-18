@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: kim_thrust
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1152412884, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: -807868010, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 94430123, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 1001275349, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: -1069420769, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 987174484, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 969229829, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: -67358677, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: -1599876865, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 1141575845, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 1075808399, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: -1271307064, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 2012965161, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: -448912029, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 639117432, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: -92184429, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: -268234858, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: -1879702877, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 252179122, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 276668652, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 813690759, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: -210582760, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 2056912538, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  - {fileID: 1083095820, guid: 987a77a46b50aa5429412f89f5c82228, type: 3}
+  fps: 30
+  loop: 0
+  source: melee/thrust

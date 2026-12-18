@@ -316,6 +316,16 @@ namespace SON.Player
             DashedThisStep = true;
         }
 
+        /// <summary>
+        /// Lướt do kỹ năng (Liên Trảm Bạc): bỏ qua hồi chiêu dash và lượt dash trên không, vì kỹ năng đã tốn Spirit.
+        /// </summary>
+        public bool ForceDash(int dir)
+        {
+            if (IsBashAiming || IsDashing) return false;
+            StartDash(dir);
+            return true;
+        }
+
         void EndDash()
         {
             IsDashing = false;

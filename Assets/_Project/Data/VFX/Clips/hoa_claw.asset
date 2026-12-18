@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: hoa_claw
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1010409550, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -1663915177, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 415098855, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 1818750937, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -1283031458, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -1681837301, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 1643737852, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -1462145955, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 1348001746, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -701566932, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -481794991, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -123987326, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -1224575573, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 1286306444, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 2025979196, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 207452772, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -1514963605, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 1989866959, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -603832787, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 738363028, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -149330291, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -1396994248, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -1193350370, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -861685736, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -446912441, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 505054160, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: -781419760, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  - {fileID: 607690228, guid: 2b45becf6028bba4db5c684cbe25f7c5, type: 3}
+  fps: 30
+  loop: 0
+  source: melee/claw-swipe

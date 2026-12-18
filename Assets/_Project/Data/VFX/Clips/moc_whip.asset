@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: moc_whip
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -771554559, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 1499641806, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -2050207022, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -587572197, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -1902172147, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -260138377, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 2078132095, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 971021311, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -1330626984, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 294729354, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -10138402, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -2104406281, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 890532007, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 1285774332, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -1920542514, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -1751386064, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 586227169, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 1332713753, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 1337823306, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -2080052918, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 1474537912, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -1071772821, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: 1471849985, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -380709366, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -1117953044, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -200844417, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  - {fileID: -1106686818, guid: 30f73562c68560b4e898d5c44679f1b2, type: 3}
+  fps: 30
+  loop: 0
+  source: melee/whip-crack

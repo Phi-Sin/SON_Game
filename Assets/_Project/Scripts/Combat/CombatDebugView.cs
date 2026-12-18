@@ -4,9 +4,10 @@ using UnityEngine;
 namespace SON.Combat
 {
     /// <summary>
-    /// Hiển thị giữ chỗ cho chiến đấu Ngũ Hành (chỉ Editor / bản debug), vẽ bằng IMGUI cho tới khi có HUD Đóa Hoa (P4-06)
-    /// và số sát thương dùng pool (P2-09):
-    /// - góc phải: hệ đang cầm, 5 ô phím 1–5, gợi ý E → hệ Tương Sinh kế tiếp, cửa sổ 4 s, máu / lá chắn / Spirit;
+    /// Hiển thị giữ chỗ cho chiến đấu Ngũ Hành (chỉ Editor / bản debug), vẽ bằng IMGUI cho tới khi có HUD Đóa Hoa (P4-06).
+    /// Số sát thương đã là chữ pixel có pool (<see cref="SON.VFX.DamageNumbers"/>); ở đây chỉ còn chữ giải thích:
+    /// - góc phải: hệ đang cầm, 5 ô phím 1–5, gợi ý E → hệ Tương Sinh kế tiếp, cửa sổ 4 s, máu / lá chắn / Spirit / Nộ Hoa,
+    ///   hồi chiêu kỹ năng; F3 nạp đầy Spirit + Nộ Hoa;
     /// - trên đầu mỗi mục tiêu: thanh giáp màu hệ + thanh máu lõi, CHOÁNG / LÕI TRẦN, dấu ◆ vàng nhấp nháy khi đang cầm hệ khắc;
     /// - chữ bay: số sát thương, HẤP THỤ, DỘI BẬT, KÍCH HỆ PHÁ GIÁP!, tên phản ứng;
     /// - bánh xe Ngũ Hành khi giữ Tab / LT.
@@ -30,7 +31,9 @@ namespace SON.Combat
         void Update()
         {
             var kb = UnityEngine.InputSystem.Keyboard.current;
-            if (kb != null && kb.f2Key.wasPressedThisFrame) visible = !visible;
+            if (kb == null) return;
+            if (kb.f2Key.wasPressedThisFrame) visible = !visible;
+            if (kb.f3Key.wasPressedThisFrame && player != null) player.DebugFillMeters();
         }
 
         void OnGUI()
@@ -116,10 +119,13 @@ namespace SON.Combat
         {
             float now = Time.time;
             int callouts = 0;
+            bool pixelNumbers = CombatFx.Library != null && CombatFx.Library.digits != null;
             for (int i = 0; i < CombatFeed.Count; i++)
             {
                 ref readonly FeedEntry e = ref CombatFeed.Get(i);
-                bool callout = e.Kind == FeedKind.Shatter || e.Kind == FeedKind.Reaction;
+                // số đã có chữ pixel bay lên
+                if ((e.Kind == FeedKind.Damage || e.Kind == FeedKind.Burn) && pixelNumbers) continue;
+                bool callout = e.Kind == FeedKind.Shatter || e.Kind == FeedKind.Reaction || e.Kind == FeedKind.Ability;
                 float life = callout ? CalloutLife : FeedLife;
                 float age = now - e.Time;
                 if (age < 0f || age > life) continue;
@@ -140,10 +146,14 @@ namespace SON.Combat
                         text = "KÍCH HỆ PHÁ GIÁP!"; c = new Color(1f, 0.83f, 0.42f); style = _big; break;
                     case FeedKind.Reaction:
                         text = SynergyTracker.DisplayName(e.Reaction) + "!"; c = new Color(0.96f, 0.55f, 0.75f); style = _big; break;
+                    case FeedKind.Ability:
+                        text = e.Label; c = Elements.Color(player.Stance.Current); style = _big; break;
+                    case FeedKind.Denied:
+                        text = e.Label; c = new Color(1f, 0.45f, 0.45f); break;
                     case FeedKind.Absorb:
-                        text = $"HẤP THỤ +{e.Value:0}"; c = Elements.Color(e.Element); break;
+                        text = pixelNumbers ? "HẤP THỤ" : $"HẤP THỤ +{e.Value:0}"; c = Elements.Color(e.Element); break;
                     case FeedKind.Recoil:
-                        text = $"DỘI BẬT {e.Value:0}"; c = new Color(0.6f, 0.6f, 0.65f); break;
+                        text = pixelNumbers ? "DỘI BẬT" : $"DỘI BẬT {e.Value:0}"; c = new Color(0.6f, 0.6f, 0.65f); break;
                     case FeedKind.Burn:
                         text = $"{e.Value:0}"; c = Elements.Color(ElementType.Hoa); break;
                     case FeedKind.Heal:
@@ -176,7 +186,7 @@ namespace SON.Combat
             const float w = 560f;
             float x = vw - w - 16f, y = 16f;
             GUI.color = new Color(0f, 0f, 0f, 0.6f);
-            GUI.DrawTexture(new Rect(x, y, w, 300f), Texture2D.whiteTexture);
+            GUI.DrawTexture(new Rect(x, y, w, 372f), Texture2D.whiteTexture);
             GUI.color = Color.white;
             x += 12f; y += 8f;
 
@@ -222,6 +232,20 @@ namespace SON.Combat
             y += 24f;
             GUI.Label(new Rect(x, y, 90f, 24f), "Spirit", _small);
             Bar(new Rect(x + 90f, y + 4f, w - 120f, 16f), v.Spirit / v.MaxSpirit, Elements.Color(ElementType.Thuy));
+            y += 24f;
+            GUI.Label(new Rect(x, y, 90f, 24f), "Nộ Hoa", _small);
+            Bar(new Rect(x + 90f, y + 4f, w - 120f, 16f), v.Bloom / v.MaxBloom, v.BloomFull ? new Color(1f, 0.83f, 0.42f) : new Color(0.96f, 0.55f, 0.75f));
+            y += 28f;
+
+            ElementMovesetSO set = player.Moveset(cur);
+            string skillName = set != null ? set.skill.displayName : "—";
+            string ultName = set != null ? set.ultimate.displayName : "—";
+            string cd = player.SkillCooldown > 0f ? $" <color=#ff8080>{player.SkillCooldown:0.0}s</color>" : "";
+            string full = v.BloomFull ? " <color=#ffd36a>SẴN SÀNG</color>" : "";
+            GUI.Label(new Rect(x, y, w, 24f), $"K {skillName}{cd}   ·   U {ultName}{full}", _small);
+            y += 22f;
+            string storm = player.BladeStormRemaining > 0f ? $"   ·   Bão kiếm {player.BladeStormRemaining:0.0}s" : "";
+            GUI.Label(new Rect(x, y, w, 24f), $"Combo nhịp {player.ComboIndex + 1}/3   ·   F3 nạp đầy{storm}", _small);
         }
 
         void DrawWheel(float vw)

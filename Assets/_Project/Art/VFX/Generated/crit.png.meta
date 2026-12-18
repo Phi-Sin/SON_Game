@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: f402f991e2c89544395f14adf9cdd8da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -53506877100141143
+    second: crit_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crit_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee5441cdbd4279944b3c6180a1f10262
+      internalID: 332666659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_001
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 680
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28e55c5e32adc78458d96d7e5db56dc3
+      internalID: 389547317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_002
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 680
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39a7440505069834f8a4c5478661ee16
+      internalID: 557846156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_003
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 680
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c002291f3cfd27a4c893e2010ee570cb
+      internalID: 1503028275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_004
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 680
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce88c33023dc03246b7fa34598742fd5
+      internalID: -260215223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd8b25d234d25f540862e61b47a8244d
+      internalID: 559104484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_006
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 544
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d8f50e11735be04587bf58e03d4e404
+      internalID: -1185253867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_007
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 544
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de497b0b0da15784ba9b7d42fde6a05c
+      internalID: 648762633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_008
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 544
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a12cdee9b204cc646954869ba008b569
+      internalID: 1818418973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_009
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 544
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93c5ed047f8039a4b9bed7dce1f39d0d
+      internalID: 634239395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2292eadf1bcc0441924bc39df9cc93c
+      internalID: -214490455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_011
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 408
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2459698b72f30a4690a4f88bb81f63c
+      internalID: 653086184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_012
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 408
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a08e5c76f38c9e74c98c2a3b0d41477c
+      internalID: 999615121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_013
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 408
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88e5b3ae0d168db4c935d282c353d1e3
+      internalID: -57850808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_014
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 408
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b000f524e01e5794d8431d2fca24b7e7
+      internalID: 1910866860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcdc116b62ab02a40ad0b408a6c0d22b
+      internalID: -1714008421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_016
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 272
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9959db03de2b78247b5cd66d9cb88c17
+      internalID: 2064468346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_017
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 272
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69d168c9ea7156c449513a6d03913410
+      internalID: -1665465436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_018
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 272
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7f061a2220fea34db95e79a66cc1673
+      internalID: -288302522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_019
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 272
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73f07671583d09f45a614d71dcc2b844
+      internalID: -566176774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9b67407ca24a4f4eb9e329d02362cbc
+      internalID: 2139601397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_021
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 136
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5650ec93f6fb2cd41afda75c42d8ef52
+      internalID: 1216542287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_022
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 136
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f85c55d3838386448477274b57923e8
+      internalID: -548739685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_023
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 136
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd946e4340f7ee24bb75c2dc8f71cb0b
+      internalID: 44979906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_024
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 136
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42edc01d6fd534a448e902060e164dd6
+      internalID: 1934312390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c4c88302f15afd4eabe05728e3d45ea
+      internalID: 94552636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_026
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 0
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cddced43a201ad14fb479121e2f2ef7c
+      internalID: 865405843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crit_027
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90a8b8405846547468eac3bf33a48c23
+      internalID: -575170675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ec509ce4e78764e48aa2cc878fb38d2a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      crit_000: 332666659
+      crit_001: 389547317
+      crit_002: 557846156
+      crit_003: 1503028275
+      crit_004: -260215223
+      crit_005: 559104484
+      crit_006: -1185253867
+      crit_007: 648762633
+      crit_008: 1818418973
+      crit_009: 634239395
+      crit_010: -214490455
+      crit_011: 653086184
+      crit_012: 999615121
+      crit_013: -57850808
+      crit_014: 1910866860
+      crit_015: -1714008421
+      crit_016: 2064468346
+      crit_017: -1665465436
+      crit_018: -288302522
+      crit_019: -566176774
+      crit_020: 2139601397
+      crit_021: 1216542287
+      crit_022: -548739685
+      crit_023: 44979906
+      crit_024: 1934312390
+      crit_025: 94552636
+      crit_026: 865405843
+      crit_027: -575170675
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

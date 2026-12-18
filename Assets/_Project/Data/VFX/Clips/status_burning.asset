@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: status_burning
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1541558577, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -1164242414, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 274609420, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -1741132094, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 1346048287, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -921992902, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -72525950, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 808216474, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 1621852374, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 1572097666, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -1878869818, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -2141673012, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -986588939, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 965407570, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -1717689164, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -772842792, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -140280427, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -1877848412, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 1829593953, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 1970636367, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -82252744, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -1431621158, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -1677293819, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -273319595, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 1854144857, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 1372033319, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 961631385, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -20828921, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 53283054, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 1819399254, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 599460848, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 1396617135, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -238372094, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: -1511069849, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 348587618, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  - {fileID: 1307477589, guid: 039418c15cd702947962b29fbf887a57, type: 3}
+  fps: 30
+  loop: 1
+  source: status/burning

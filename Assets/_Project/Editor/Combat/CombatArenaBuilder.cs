@@ -2,6 +2,7 @@ using System.IO;
 using System.Linq;
 using SON.Combat;
 using SON.Core;
+using SON.EditorTools.VFX;
 using SON.EditorTools.World;
 using SON.Player;
 using UnityEditor;
@@ -14,8 +15,9 @@ using UnityEngine.SceneManagement;
 namespace SON.EditorTools.Combat
 {
     /// <summary>
-    /// GĐ2 tuần 1: dựng phòng thử chiến đấu (hình nộm 5 hệ + cụm 3 hình nộm Kim để thử sóng nổ / thiêu đốt / chém xuyên),
-    /// tạo dữ liệu (<c>CombatTuning_Default</c>, <c>ElementalMatrix</c>), prefab hình nộm, và gắn chiến đấu vào prefab SON.
+    /// GĐ2: dựng phòng thử chiến đấu (hình nộm 5 hệ + cụm 3 hình nộm Kim để thử sóng nổ / thiêu đốt / chém xuyên / chiêu diện rộng),
+    /// nạp hiệu ứng pixelfx, tạo dữ liệu (<c>CombatTuning_Default</c>, <c>ElementalMatrix</c>, 5 bộ chiêu, thư viện hiệu ứng),
+    /// prefab hình nộm, và gắn chiến đấu vào prefab SON.
     /// Chạy lại là dựng lại từ đầu.
     /// </summary>
     public static class CombatArenaBuilder
@@ -89,13 +91,14 @@ namespace SON.EditorTools.Combat
                 var target = root.AddComponent<CombatTarget>();
                 target.Configure(tuning, ElementType.Kim, 60f, 150f);
                 root.AddComponent<CombatTargetView>();
+                root.AddComponent<CombatTargetFx>();
                 return PrefabUtility.SaveAsPrefabAsset(root, DummyPath);
             }
             finally { Object.DestroyImmediate(root); }
         }
 
         /// <summary>Gắn PlayerCombat + bảng hiển thị chiến đấu vào prefab SON, nối các phím trong InputSystem_Actions.</summary>
-        public static void EnsurePlayerCombat(CombatTuningSO tuning)
+        public static void EnsurePlayerCombat(CombatTuningSO tuning, CombatVfxSO vfx, ElementMovesetSO[] movesets)
         {
             var refs = AssetDatabase.LoadAllAssetsAtPath(InputPath).OfType<InputActionReference>().ToArray();
             InputActionReference Ref(string action)
@@ -130,7 +133,13 @@ namespace SON.EditorTools.Combat
 
                 var so = new SerializedObject(combat);
                 so.FindProperty("tuning").objectReferenceValue = tuning;
+                so.FindProperty("vfx").objectReferenceValue = vfx;
+                var sets = so.FindProperty("movesets");
+                sets.arraySize = movesets.Length;
+                for (int i = 0; i < movesets.Length; i++) sets.GetArrayElementAtIndex(i).objectReferenceValue = movesets[i];
                 so.FindProperty("attack").objectReferenceValue = Ref("Attack");
+                so.FindProperty("skill").objectReferenceValue = Ref("Skill");
+                so.FindProperty("ultimate").objectReferenceValue = Ref("Ultimate");
                 so.FindProperty("elementPrevious").objectReferenceValue = Ref("Previous");
                 so.FindProperty("elementNext").objectReferenceValue = Ref("Next");
                 so.FindProperty("elementWheel").objectReferenceValue = Ref("ElementWheel");
@@ -150,8 +159,11 @@ namespace SON.EditorTools.Combat
         {
             GreyboxKit.Build();
             var tuning = EnsureTuning();
+            PixelfxImporter.ImportAll();
+            var vfx = CombatContentBuilder.EnsureVfxLibrary();
+            var movesets = CombatContentBuilder.EnsureMovesets(false);
             var dummy = EnsureDummyPrefab(tuning);
-            EnsurePlayerCombat(tuning);
+            EnsurePlayerCombat(tuning, vfx, movesets);
             AssetDatabase.SaveAssets();
 
             EditorSceneManager.OpenScene(GreyboxRoomsBuilder.CorePath, OpenSceneMode.Single);

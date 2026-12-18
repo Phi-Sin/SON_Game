@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: moc_skill
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 885272671, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -1080600150, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 697086263, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 2122994432, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -859611349, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 1943117270, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 1225177353, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 1342647623, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -1740229971, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -923935047, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 1665885735, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -2075752725, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 1589714131, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 567613252, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 1507558724, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 735719178, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -702162739, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -1199333102, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -1957259559, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -1072828800, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 928643881, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -773734782, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 1915589936, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -923533292, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -1269120694, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 1705203581, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 551955692, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -34708571, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -2040529686, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -984011114, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -1995040085, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -139326057, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 580084548, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 500150044, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 37623971, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -420844178, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 204101589, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 1635057889, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 750674907, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 65015201, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -624644977, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -1022255278, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -2012968430, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -891147782, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 206885276, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -710634795, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: 2016182243, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -1884544904, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  - {fileID: -1495675927, guid: 51a194d58c5eead43871828b06a688b9, type: 3}
+  fps: 20
+  loop: 0
+  source: nature/thorns

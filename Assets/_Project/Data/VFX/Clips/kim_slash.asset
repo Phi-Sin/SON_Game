@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: kim_slash
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1386851078, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: -1140011083, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 306907162, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 34281350, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: -1769572588, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 348026997, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: -115459418, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 1481336903, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 30424955, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: -692229106, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 1485196864, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: -1219529676, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 1756562832, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 426228651, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 2036526748, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: -1267860150, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: -241824338, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 1062596105, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: -858553156, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 200587807, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: -275576887, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: -38038179, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 1243132942, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  - {fileID: 511579448, guid: f9e4acb9a93c0d74bb237d2de09858c0, type: 3}
+  fps: 30
+  loop: 0
+  source: melee/sword-slash

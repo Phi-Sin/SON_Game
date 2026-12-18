@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: kim_skill
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 550733574, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -1206317549, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 156283779, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -272684918, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 32166874, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 1492495745, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 288804725, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -1379437005, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 1071575428, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -1746979704, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 646677782, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -1731755913, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -86253794, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 1026638229, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -342705775, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -1511813025, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -2111031571, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -1466149934, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -178159920, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -2117060638, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 1334905516, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 912378891, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 1475114465, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 869066664, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -786526111, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 1505803101, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 788870574, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -859422146, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: -1954779365, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  - {fileID: 783386454, guid: 44729972d78a98d42afe12d48331a312, type: 3}
+  fps: 30
+  loop: 0
+  source: melee/dagger-flurry

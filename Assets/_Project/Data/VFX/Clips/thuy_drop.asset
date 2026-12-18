@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: thuy_drop
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1825157482, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 561070952, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 1742915523, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 1200773308, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 403323834, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: -1754096893, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 1866338717, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: -1379801676, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 847153873, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: -2022044393, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 100614950, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 141125118, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 2115736332, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 251300286, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 367720387, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 458018300, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 13546156, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 1185059864, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: -892989386, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 966142668, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: 1372781702, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: -22106097, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: -511320735, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  - {fileID: -964471422, guid: 27ca1e2168d91ac47b5636f84425e45f, type: 3}
+  fps: 30
+  loop: 1
+  source: projectiles/plasma-shot

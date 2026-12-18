@@ -15,6 +15,10 @@ namespace SON.Combat
         Heal,
         Shield,
         Spirit,
+        /// <summary>Tên kỹ năng / tuyệt kỹ vừa dùng (chữ lớn).</summary>
+        Ability,
+        /// <summary>Không đủ Spirit / Nộ Hoa, hoặc đang hồi chiêu.</summary>
+        Denied,
     }
 
     /// <summary>Một dòng phản hồi chiến đấu (số sát thương, "HẤP THỤ", "KÍCH HỆ PHÁ GIÁP!"...).</summary>
@@ -29,6 +33,8 @@ namespace SON.Combat
         public bool Critical;
         public bool BareCore;
         public float Time;
+        /// <summary>Chữ có sẵn (tên kỹ năng trong ElementMovesetSO): chỉ giữ tham chiếu, không tạo chuỗi mới.</summary>
+        public string Label;
     }
 
     /// <summary>

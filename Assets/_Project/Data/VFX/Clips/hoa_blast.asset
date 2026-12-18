@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: hoa_blast
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1205188003, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 685620817, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -1978935045, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 329467859, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -828233306, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 317182519, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -1622350867, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -1418490945, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -120149695, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -1965734683, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -2123310378, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -803916238, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -333611464, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -1046446477, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -1988976249, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -36005622, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 1192634721, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 1529990870, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 1641520321, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -266335072, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -366042375, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 1988363477, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -1384175393, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -647435000, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 357722492, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -1762734190, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 119281641, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 1202341987, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -1743479556, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 1032843278, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: 857411677, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -482446246, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -968831856, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -1132742373, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  - {fileID: -219990350, guid: 272b3635e474d3f4eb09cd3da978a0c5, type: 3}
+  fps: 20
+  loop: 0
+  source: explosions/plasma-explosion

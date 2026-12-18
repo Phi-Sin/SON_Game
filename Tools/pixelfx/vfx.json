@@ -1,0 +1,430 @@
+{
+ "_doc": "Hiệu ứng chiến đấu xuất từ pixelfx (MIT, github.com/patch-gg/pixelfx). Mỗi mục: tên trong game -> id pixelfx + bảng màu Ngũ Hành (spec §8.3) + tùy chọn. Chạy: node Tools/pixelfx/export.mjs [tên...] Trường: pal (bảng màu chính + tia lửa cùng hệ), fps, from (bỏ các khung trước giây này), opts (tùy chọn riêng của hiệu ứng).",
+ "palettes": {
+  "kim": [
+   "#0c0e14",
+   "#2e3648",
+   "#4a5468",
+   "#6e7a90",
+   "#9aa6ba",
+   "#dde3ea",
+   "#ffffff"
+  ],
+  "moc": [
+   "#0c1a0e",
+   "#163418",
+   "#225224",
+   "#357530",
+   "#5db536",
+   "#a8e070",
+   "#e4ffb0"
+  ],
+  "tho": [
+   "#140e0a",
+   "#47321e",
+   "#8e6638",
+   "#d6a35c",
+   "#ffc451",
+   "#ffe6a0",
+   "#fff8e0"
+  ],
+  "thuy": [
+   "#081830",
+   "#14508c",
+   "#1c76bc",
+   "#38aee6",
+   "#8fe6ff",
+   "#d4f6ff",
+   "#ffffff"
+  ],
+  "hoa": [
+   "#1f0b10",
+   "#4a1118",
+   "#8c1d1c",
+   "#ff6a2a",
+   "#f48a22",
+   "#ffae35",
+   "#ffe27a",
+   "#fff8d6"
+  ],
+  "core": [
+   "#2a1c08",
+   "#5a3e10",
+   "#9a6c18",
+   "#d8a428",
+   "#ffd36a",
+   "#fff09a",
+   "#fffbe6",
+   "#ffffff"
+  ]
+ },
+ "effects": [
+  {
+   "name": "kim_slash",
+   "id": "melee/sword-slash",
+   "pal": "kim"
+  },
+  {
+   "name": "kim_double",
+   "id": "melee/double-slash",
+   "pal": "kim"
+  },
+  {
+   "name": "kim_thrust",
+   "id": "melee/thrust",
+   "pal": "kim",
+   "opts": {
+    "reach": 80
+   }
+  },
+  {
+   "name": "moc_whip",
+   "id": "melee/whip-crack",
+   "pal": "moc"
+  },
+  {
+   "name": "moc_thrust",
+   "id": "melee/thrust",
+   "pal": "moc",
+   "opts": {
+    "reach": 90
+   }
+  },
+  {
+   "name": "tho_blunt",
+   "id": "impacts/blunt-hit",
+   "pal": "tho",
+   "opts": {
+    "warm": "#ffc451",
+    "dust": "#b89f78",
+    "clod": "#6e5a40",
+    "height": 24
+   }
+  },
+  {
+   "name": "tho_smash",
+   "id": "melee/hammer-smash",
+   "pal": "tho",
+   "fps": 20,
+   "opts": {
+    "stone": "#6e5a40"
+   }
+  },
+  {
+   "name": "thuy_slash",
+   "id": "melee/sword-slash",
+   "pal": "thuy"
+  },
+  {
+   "name": "thuy_drop",
+   "id": "projectiles/plasma-shot",
+   "pal": "thuy",
+   "opts": {
+    "size": 5
+   }
+  },
+  {
+   "name": "thuy_splash",
+   "id": "water/splash",
+   "pal": "thuy",
+   "fps": 20,
+   "opts": {
+    "stone": false
+   }
+  },
+  {
+   "name": "hoa_slash",
+   "id": "melee/sword-slash",
+   "pal": "hoa"
+  },
+  {
+   "name": "hoa_claw",
+   "id": "melee/claw-swipe",
+   "pal": "hoa"
+  },
+  {
+   "name": "hoa_impact",
+   "id": "impacts/blunt-hit",
+   "pal": "hoa",
+   "opts": {
+    "warm": "#ff8a2a",
+    "dust": "#5b5566",
+    "clod": "#4a2c1c",
+    "height": 0
+   }
+  },
+  {
+   "name": "hit_kim",
+   "id": "impacts/hit-spark",
+   "pal": "kim",
+   "opts": {
+    "height": 0
+   }
+  },
+  {
+   "name": "hit_moc",
+   "id": "impacts/hit-spark",
+   "pal": "moc",
+   "opts": {
+    "height": 0
+   }
+  },
+  {
+   "name": "hit_tho",
+   "id": "impacts/hit-spark",
+   "pal": "tho",
+   "opts": {
+    "height": 0
+   }
+  },
+  {
+   "name": "hit_thuy",
+   "id": "impacts/hit-spark",
+   "pal": "thuy",
+   "opts": {
+    "height": 0
+   }
+  },
+  {
+   "name": "hit_hoa",
+   "id": "impacts/hit-spark",
+   "pal": "hoa",
+   "opts": {
+    "height": 0
+   }
+  },
+  {
+   "name": "crit",
+   "id": "impacts/crit-hit",
+   "pal": "core",
+   "opts": {
+    "height": 0
+   }
+  },
+  {
+   "name": "shatter_kim",
+   "id": "ice/ice-shatter",
+   "pal": "kim",
+   "fps": 20,
+   "from": 0.68
+  },
+  {
+   "name": "shatter_moc",
+   "id": "ice/ice-shatter",
+   "pal": "moc",
+   "fps": 20,
+   "from": 0.68
+  },
+  {
+   "name": "shatter_tho",
+   "id": "ice/ice-shatter",
+   "pal": "tho",
+   "fps": 20,
+   "from": 0.68
+  },
+  {
+   "name": "shatter_thuy",
+   "id": "ice/ice-shatter",
+   "pal": "thuy",
+   "fps": 20,
+   "from": 0.68
+  },
+  {
+   "name": "shatter_hoa",
+   "id": "ice/ice-shatter",
+   "pal": "hoa",
+   "fps": 20,
+   "from": 0.68
+  },
+  {
+   "name": "status_burning",
+   "id": "status/burning",
+   "pal": "hoa"
+  },
+  {
+   "name": "status_stunned",
+   "id": "status/stunned",
+   "pal": "core",
+   "fps": 20
+  },
+  {
+   "name": "status_root",
+   "id": "nature/root-snare",
+   "fps": 20
+  },
+  {
+   "name": "kim_skill",
+   "id": "melee/dagger-flurry",
+   "pal": "kim"
+  },
+  {
+   "name": "moc_skill",
+   "id": "nature/thorns",
+   "fps": 20
+  },
+  {
+   "name": "tho_skill",
+   "id": "nature/quake",
+   "pal": "tho",
+   "fps": 20,
+   "opts": {
+    "glow": [
+     "#47321e",
+     "#8e6638",
+     "#d6a35c",
+     "#ffc451",
+     "#fff8e0"
+    ]
+   }
+  },
+  {
+   "name": "tho_shield",
+   "id": "holy/divine-shield",
+   "pal": "tho",
+   "fps": 20,
+   "opts": {
+    "radius": 34
+   }
+  },
+  {
+   "name": "thuy_skill",
+   "id": "water/water-jet",
+   "pal": "thuy",
+   "opts": {
+    "length": 150
+   }
+  },
+  {
+   "name": "hoa_fireball",
+   "id": "fire/fireball",
+   "pal": "hoa"
+  },
+  {
+   "name": "kim_ult",
+   "id": "melee/spin-slash",
+   "pal": "kim"
+  },
+  {
+   "name": "moc_ult",
+   "id": "nature/healing-bloom",
+   "fps": 20,
+   "opts": {
+    "petal": [
+     "#4a1a3a",
+     "#a8406e",
+     "#f48cbf",
+     "#ffd8e8"
+    ]
+   }
+  },
+  {
+   "name": "moc_ult_ring",
+   "id": "holy/heal-aoe",
+   "pal": "moc",
+   "fps": 20
+  },
+  {
+   "name": "tho_ult",
+   "id": "ice/icicle-fall",
+   "pal": "tho",
+   "fps": 20,
+   "from": 0.55
+  },
+  {
+   "name": "thuy_ult",
+   "id": "water/wave-crash",
+   "pal": "thuy",
+   "fps": 20,
+   "from": 0.5
+  },
+  {
+   "name": "hoa_ult",
+   "id": "shadow/eclipse",
+   "pal": "hoa",
+   "fps": 20,
+   "opts": {
+    "pearl": [
+     "#8c1d1c",
+     "#f48a22",
+     "#ffe27a",
+     "#fff8d6"
+    ]
+   }
+  },
+  {
+   "name": "hoa_blast",
+   "id": "explosions/plasma-explosion",
+   "pal": "hoa",
+   "fps": 20,
+   "opts": {
+    "accent": [
+     "#4a1118",
+     "#8c1d1c",
+     "#ff6a2a",
+     "#ffae35",
+     "#fff8d6"
+    ]
+   }
+  },
+  {
+   "name": "react_wildfire",
+   "id": "fire/fire-ring",
+   "pal": "hoa",
+   "fps": 20
+  },
+  {
+   "name": "react_bloom",
+   "id": "holy/heal",
+   "pal": "moc",
+   "fps": 20
+  },
+  {
+   "name": "react_tempered",
+   "id": "pickups/collect-burst",
+   "pal": "kim"
+  },
+  {
+   "name": "react_condense",
+   "id": "pickups/collect-burst",
+   "pal": "thuy"
+  }
+ ],
+ "sparks": {
+  "kim": [
+   "#ffffff",
+   "#dde3ea",
+   "#9aa6ba",
+   "#6e7a90"
+  ],
+  "moc": [
+   "#e4ffb0",
+   "#a8e070",
+   "#5db536",
+   "#357530"
+  ],
+  "tho": [
+   "#fff8e0",
+   "#ffc451",
+   "#d6a35c",
+   "#8e6638"
+  ],
+  "thuy": [
+   "#ffffff",
+   "#8fe6ff",
+   "#38aee6",
+   "#1c76bc"
+  ],
+  "hoa": [
+   "#fff3a6",
+   "#ffe26b",
+   "#ff8a2a",
+   "#f2561d"
+  ],
+  "core": [
+   "#fffbe6",
+   "#ffd36a",
+   "#d8a428",
+   "#9a6c18"
+  ]
+ }
+}

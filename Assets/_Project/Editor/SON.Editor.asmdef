@@ -4,7 +4,8 @@
     "references": [
         "SON.Core",
         "SON.Gameplay",
-        "Unity.InputSystem"
+        "Unity.InputSystem",
+        "Unity.2D.Sprite.Editor"
     ],
     "includePlatforms": [
         "Editor"

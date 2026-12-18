@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: hit_hoa
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1872358217, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: -111569789, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: -25518076, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: 1359699752, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: 1887256963, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: -965716744, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: 173304453, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: 5412952, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: 455510982, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: 1112510916, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: 42532273, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: -704804097, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: 1409605944, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: 1351918745, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: 1749682416, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  - {fileID: -666137209, guid: 2dfe2f838c0a85843b4654abb5c5a710, type: 3}
+  fps: 30
+  loop: 0
+  source: impacts/hit-spark

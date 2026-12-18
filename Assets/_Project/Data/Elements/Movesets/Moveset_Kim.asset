@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d70f88ed1bba2c4a820ac5387ee5766, type: 3}
+  m_Name: Moveset_Kim
+  m_EditorClassIdentifier: SON.Gameplay::SON.Combat.ElementMovesetSO
+  element: 1
+  style: "Nhanh, ch\xEDnh x\xE1c: 3 nh\xE1t ch\xE9m b\u1EA1c, nh\xE1t cu\u1ED1i t\u1EA1o s\xF3ng c\u1EAFt ng\u1EAFn"
+  combo:
+  - damage: 0.9
+    reach: {x: 2.6, y: 2.4}
+    lockout: 0.22
+    knockback: 0
+    embers: 0
+    vfx: {fileID: 11400000, guid: 72af1638675928e4687eafb99cf5f46a, type: 2}
+    vfxOffset: {x: 0, y: 0}
+    projectile: 0
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  - damage: 0.9
+    reach: {x: 2.8, y: 2.4}
+    lockout: 0.22
+    knockback: 0
+    embers: 0
+    vfx: {fileID: 11400000, guid: f64ae7e57fb0c9f49b810e39571e3860, type: 2}
+    vfxOffset: {x: 0, y: 0}
+    projectile: 0
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  - damage: 1.4
+    reach: {x: 4.4, y: 1.8}
+    lockout: 0.34
+    knockback: 0.6
+    embers: 0
+    vfx: {fileID: 11400000, guid: 63d1b7703ac27fc4d844d47f81456a17, type: 2}
+    vfxOffset: {x: 0, y: 0}
+    projectile: 0
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  skill:
+    displayName: "Li\xEAn Tr\u1EA3m B\u1EA1c"
+    cost: 30
+    cooldown: 2.5
+    damage: 1.2
+    armorScale: 2
+    range: 9
+    radius: 0
+    height: 0
+    hits: 3
+    interval: 0.08
+    delay: 0.12
+    duration: 0
+    status: 0
+    percent: 0
+    knockback: 0
+    burn: 0
+    vfx: {fileID: 11400000, guid: d7dca286a90661d48b5bc3f0d67fe63c, type: 2}
+    vfxExtra: {fileID: 0}
+    vfxOffset: {x: 1.2, y: 0.4}
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  ultimate:
+    displayName: "B\xE3o Ki\u1EBFm C\xE1nh B\u1EA1c"
+    cost: 100
+    cooldown: 0
+    damage: 0.8
+    armorScale: 1.5
+    range: 0
+    radius: 3.4
+    height: 4.2
+    hits: 0
+    interval: 0.35
+    delay: 0
+    duration: 6
+    status: 0
+    percent: 0
+    knockback: 0
+    burn: 0
+    vfx: {fileID: 11400000, guid: b52e3d8a00537c64ea1a39c6aa817f80, type: 2}
+    vfxExtra: {fileID: 0}
+    vfxOffset: {x: 0, y: 0.4}
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}

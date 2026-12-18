@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d70f88ed1bba2c4a820ac5387ee5766, type: 3}
+  m_Name: Moveset_Hoa
+  m_EditorClassIdentifier: SON.Gameplay::SON.Combat.ElementMovesetSO
+  element: 5
+  style: "B\xF9ng n\u1ED5: qu\xE9t l\u1EEDa, nh\xE1t cu\u1ED1i \u0111\u1EC3 l\u1EA1i t\xE0n l\u1EEDa"
+  combo:
+  - damage: 0.9
+    reach: {x: 2.8, y: 2.6}
+    lockout: 0.24
+    knockback: 0
+    embers: 0
+    vfx: {fileID: 11400000, guid: 6b610a9e42fdb4c4bb5fb916d8145b94, type: 2}
+    vfxOffset: {x: 0, y: 0}
+    projectile: 0
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  - damage: 0.9
+    reach: {x: 2.8, y: 2.6}
+    lockout: 0.24
+    knockback: 0
+    embers: 0
+    vfx: {fileID: 11400000, guid: 344f1dad3d2beaa4ca51ddfbc7b29fc8, type: 2}
+    vfxOffset: {x: 0, y: 0}
+    projectile: 0
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  - damage: 1.3
+    reach: {x: 3.2, y: 2.8}
+    lockout: 0.34
+    knockback: 0
+    embers: 2
+    vfx: {fileID: 11400000, guid: 6b610a9e42fdb4c4bb5fb916d8145b94, type: 2}
+    vfxOffset: {x: 0, y: 0}
+    projectile: 0
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+  skill:
+    displayName: "C\u1EA7u Dung Nham"
+    cost: 30
+    cooldown: 2.5
+    damage: 2
+    armorScale: 2.5
+    range: 0
+    radius: 0
+    height: 0
+    hits: 0
+    interval: 0
+    delay: 0
+    duration: 0
+    status: 3
+    percent: 0
+    knockback: 0
+    burn: 3
+    vfx: {fileID: 0}
+    vfxExtra: {fileID: 0}
+    vfxOffset: {x: 0, y: 0}
+    shot:
+      speed: 18
+      range: 16
+      radius: 0.6
+      blastRadius: 2.6
+      muzzleHeight: 1.7
+      flight: {fileID: 11400000, guid: 023dd069c38119c4e828166135f9b2ed, type: 2}
+      impact: {fileID: 11400000, guid: c75ed7e8a883cd54795e2d664296a43e, type: 2}
+  ultimate:
+    displayName: "Nh\u1EADt Th\u1EF1c N\u1EDF Hoa"
+    cost: 100
+    cooldown: 0
+    damage: 4
+    armorScale: 1.5
+    range: 0
+    radius: 7
+    height: 7
+    hits: 0
+    interval: 0
+    delay: 1.2
+    duration: 0
+    status: 4
+    percent: 0
+    knockback: 1
+    burn: 5
+    vfx: {fileID: 11400000, guid: 14a16eb1c550bac46b5d3d8a0d028b05, type: 2}
+    vfxExtra: {fileID: 11400000, guid: 4d34913f13dd74f429a51e1aa6f83aba, type: 2}
+    vfxOffset: {x: 0, y: 1.6}
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}

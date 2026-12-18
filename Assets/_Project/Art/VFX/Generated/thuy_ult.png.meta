@@ -1,0 +1,1388 @@
+fileFormatVersion: 2
+guid: 2e60c88f97380a145bdea5ee3becdd1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8820168737985177351
+    second: thuy_ult_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: thuy_ult_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfbe42ffeb3f0314c93021663aa58744
+      internalID: 385047166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_001
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 936
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5737da615357fc45bd55b75b2a6241c
+      internalID: -1405373737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_002
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 936
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d74190651d5a69b4fa436fa5d93de2e4
+      internalID: 761724678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_003
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 936
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da70831cab001c0449bf259a8015ebaf
+      internalID: -864461073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_004
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 936
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2faa32b6c589ea54484203a13b8f19d0
+      internalID: 159778145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_005
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 936
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153786c9c70103e459728ba9b16184d7
+      internalID: -943697149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c20f2c48f6f91304d8486989efb8d223
+      internalID: -1032404212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_007
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 832
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e2530a8fa8c0e48850b5a3172fcb4e
+      internalID: -1121395979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_008
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 832
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f02d8c92405c16f47ac5f0078dac1d07
+      internalID: 839238484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_009
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 832
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccafcc1acb3991f4abf81c90d8f73417
+      internalID: -738513249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_010
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 832
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7cee4cb377e44245a0b258bcba261c7
+      internalID: 900969831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_011
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 832
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a52eeb4c00d574144a870194da780956
+      internalID: 849116891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 728
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93f985f4c85ea1440a0650bbffee8d2e
+      internalID: 141852686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_013
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 728
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66202dcaaff76b24c8687680a241997f
+      internalID: -210959230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_014
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 728
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d41fee6234ff4d419ca4fbdcd9df255
+      internalID: 1157022668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_015
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 728
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7958d7586eadf894ba185bb96e1758a6
+      internalID: 347493564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_016
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 728
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7893f50693da22f41af172045421aa17
+      internalID: 1717366874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_017
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 728
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd0759664f7707d408f76cc71f19cb16
+      internalID: -965365810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8601c95a0a953f84da8d5bb9bf12130c
+      internalID: -390773158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_019
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 624
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3532b1b557de2d04181d267850cafc21
+      internalID: -303723494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_020
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 624
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f04642d7756e1364f97f8aae679d4b7b
+      internalID: 670874153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_021
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 624
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 201f6c9a694a8d74c817556e28bf7279
+      internalID: -1011732270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_022
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 624
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98bc3aeef6fb10c48aa339bcc56fd232
+      internalID: 334606318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_023
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 624
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e30deac3ff6874fab029ba389b97d8
+      internalID: 1449913942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 220767243917d414ea0cb1f25d8d04b0
+      internalID: 1683321770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_025
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 520
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 801a78886d91ec4439391bb6ccec4f12
+      internalID: 1166568957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_026
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 520
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91fac5c4f8644f3418c5e01511cbef90
+      internalID: -360759050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_027
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 520
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7c64ce71be7f7a4d82db6027709ddc9
+      internalID: 1408402204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_028
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 520
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcc2a07129d3e604fa31a884f3a7ed65
+      internalID: -84262929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_029
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 520
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b36f97aa0f4e74e45850f3b89f00b139
+      internalID: 209634167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8eb3c04ce9fd904bb67ef1241417ac8
+      internalID: 1378835046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_031
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 416
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922d8ab4e33663246bbaa03e331964f5
+      internalID: 404986998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_032
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 416
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c3e5ac988b29204da116c11e4e247f0
+      internalID: 646074738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_033
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 416
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c2b7d3749d456c43bcb03116f9fdf53
+      internalID: 1135863750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_034
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 416
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84ebf37f8d3a6414fa0c5d032cd92b67
+      internalID: 751518417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_035
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 416
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea1f1d952fe3213459a5333987fd5620
+      internalID: -483758411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19b4b9d72677a884480e4048e5601463
+      internalID: 1710382485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_037
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 312
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcedb7ed9863b184cb662b8e2f0fde34
+      internalID: 1769888120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_038
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 312
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a9e7fce31625084598c6d2d6a732898
+      internalID: -578458246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_039
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 312
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c71c42d085e7c16439c38c51e08bbbf1
+      internalID: -1024846811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_040
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 312
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c9e96688de9f25488ca68704e4669c7
+      internalID: -1147923379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_041
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 312
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aad54f748e877d46a4a05e27c89ddb2
+      internalID: -961882247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2a3d96c3b3c45743ac1479327f945ff
+      internalID: -210783771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_043
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 208
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f597aa4a850c55447b60b807eba7d5bd
+      internalID: 572127974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_044
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 208
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d23974230db58ad46b86a7859f2e17d5
+      internalID: 141870510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_045
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 208
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6efbfa07b36cbae45b3553d5d6e2659d
+      internalID: -100907207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_046
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 208
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35f428f7f4a19034da6d3a5ce57fe703
+      internalID: 710000239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_047
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 208
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8e3790dfd2dc8749b3a3503631476d3
+      internalID: 58037027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7b0fbc5e6701a242bce31726c95c59b
+      internalID: -1733475229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_049
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 104
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56407fe0435b9a548a4bfcb432a6c7ca
+      internalID: -2077474618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_050
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 104
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2b8fbcf66356f4439e0b8eef8e6c600
+      internalID: 235799220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_051
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 104
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a381261d8aa54546b56c8c4afea10d1
+      internalID: -1734725916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_052
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 104
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd6255a3bcea2734bb142e0dd9f20a9e
+      internalID: -1380207843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_053
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 104
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fd26c11dbe3f6d449d830e53b22653c
+      internalID: -1848726473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thuy_ult_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17307693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa7c6f91fa5c56d4c814f6dde97dc2f0
+      internalID: 1005526798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 49c87085b1bbfe349a0c9527cdebc739
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      thuy_ult_000: 385047166
+      thuy_ult_001: -1405373737
+      thuy_ult_002: 761724678
+      thuy_ult_003: -864461073
+      thuy_ult_004: 159778145
+      thuy_ult_005: -943697149
+      thuy_ult_006: -1032404212
+      thuy_ult_007: -1121395979
+      thuy_ult_008: 839238484
+      thuy_ult_009: -738513249
+      thuy_ult_010: 900969831
+      thuy_ult_011: 849116891
+      thuy_ult_012: 141852686
+      thuy_ult_013: -210959230
+      thuy_ult_014: 1157022668
+      thuy_ult_015: 347493564
+      thuy_ult_016: 1717366874
+      thuy_ult_017: -965365810
+      thuy_ult_018: -390773158
+      thuy_ult_019: -303723494
+      thuy_ult_020: 670874153
+      thuy_ult_021: -1011732270
+      thuy_ult_022: 334606318
+      thuy_ult_023: 1449913942
+      thuy_ult_024: 1683321770
+      thuy_ult_025: 1166568957
+      thuy_ult_026: -360759050
+      thuy_ult_027: 1408402204
+      thuy_ult_028: -84262929
+      thuy_ult_029: 209634167
+      thuy_ult_030: 1378835046
+      thuy_ult_031: 404986998
+      thuy_ult_032: 646074738
+      thuy_ult_033: 1135863750
+      thuy_ult_034: 751518417
+      thuy_ult_035: -483758411
+      thuy_ult_036: 1710382485
+      thuy_ult_037: 1769888120
+      thuy_ult_038: -578458246
+      thuy_ult_039: -1024846811
+      thuy_ult_040: -1147923379
+      thuy_ult_041: -961882247
+      thuy_ult_042: -210783771
+      thuy_ult_043: 572127974
+      thuy_ult_044: 141870510
+      thuy_ult_045: -100907207
+      thuy_ult_046: 710000239
+      thuy_ult_047: 58037027
+      thuy_ult_048: -1733475229
+      thuy_ult_049: -2077474618
+      thuy_ult_050: 235799220
+      thuy_ult_051: -1734725916
+      thuy_ult_052: -1380207843
+      thuy_ult_053: -1848726473
+      thuy_ult_054: 1005526798
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

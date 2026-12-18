@@ -1,27 +1,36 @@
 using System;
 using SON.Core;
 using SON.Player;
+using SON.VFX;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 namespace SON.Combat
 {
     /// <summary>
-    /// Chiến đấu của SON (GĐ2): hệ đang cầm (<see cref="ElementalStance"/>), đòn cơ bản theo hệ, chuỗi Tương Sinh
-    /// (<see cref="SynergyTracker"/>) và 5 phản ứng. Đổi hệ: phím 1–5 (theo vòng Tương Sinh), Q/E hoặc LB/RB xoay vòng,
-    /// giữ Tab / LT mở bánh xe Ngũ Hành (làm chậm 70%). LT chỉ mở bánh xe khi không có mục tiêu Tidal Bash trong tầm.
-    /// Combo 3 nhịp, kỹ năng nguyên tố và tuyệt kỹ làm ở P2-07..08; nhận sát thương ở P2-12.
+    /// Chiến đấu của SON (GĐ2): hệ đang cầm (<see cref="ElementalStance"/>), combo thường 3 nhịp theo bộ chiêu của hệ
+    /// (<see cref="ElementMovesetSO"/>), Kỹ năng Nguyên Tố (K / Y, tiêu Spirit), Tuyệt kỹ Lõi (U / RT, tiêu 100% Nộ Hoa),
+    /// chuỗi Tương Sinh (<see cref="SynergyTracker"/>) và 5 phản ứng. Đổi hệ: phím 1–5 (theo vòng Tương Sinh),
+    /// Q/E hoặc LB/RB xoay vòng, giữ Tab / LT mở bánh xe Ngũ Hành (làm chậm 70%). LT chỉ mở bánh xe khi không có
+    /// mục tiêu Tidal Bash trong tầm; RT là Tuyệt kỹ khi không sát tường (sát tường thì RT là bám tường).
+    /// Hiệu ứng: sprite sheet pixelfx qua <see cref="CombatFx"/> / <see cref="VfxPool"/>. Nhận sát thương ở P2-12.
     /// </summary>
     [RequireComponent(typeof(OriMovementController))]
-    public class PlayerCombat : MonoBehaviour
+    public partial class PlayerCombat : MonoBehaviour
     {
         [SerializeField] CombatTuningSO tuning;
+        [Tooltip("Hiệu ứng chung (trúng đòn, vỡ giáp, trạng thái, phản ứng) + vật liệu sprite + chữ số pixel.")]
+        [SerializeField] CombatVfxSO vfx;
+        [Tooltip("Bộ chiêu theo thứ tự ElementType: Kim, Mộc, Thổ, Thủy, Hỏa. Thiếu thì dùng đòn cơ bản.")]
+        [SerializeField] ElementMovesetSO[] movesets = new ElementMovesetSO[Elements.Count];
         [SerializeField] ElementType startElement = ElementType.Hoa;
         [Tooltip("Bản thử: mở cả 5 hệ. Khi có SaveSystem (P4-01) sẽ đọc từ save.")]
         [SerializeField] bool unlockAllElements = true;
 
         [Header("Input")]
         [SerializeField] InputActionReference attack;
+        [SerializeField] InputActionReference skill;
+        [SerializeField] InputActionReference ultimate;
         [SerializeField] InputActionReference elementPrevious;
         [SerializeField] InputActionReference elementNext;
         [SerializeField] InputActionReference elementWheel;
@@ -29,14 +38,15 @@ namespace SON.Combat
         [SerializeField] InputActionReference[] elementSlots = new InputActionReference[5];
 
         [Header("Hình giữ chỗ")]
-        [Tooltip("Vệt chém tạm (quad), tô màu hệ.")]
+        [Tooltip("Vệt chém tạm (quad) khi nhịp combo chưa có hiệu ứng.")]
         [SerializeField] Renderer slash;
         [Tooltip("Prefab giọt sương (BashTarget) cho phản ứng Ngưng Sương Hồi Năng.")]
         [SerializeField] BashTarget dewPrefab;
 
-        const float AttackBuffer = 0.12f;
         const float SlashTime = 0.12f;
         const int DewPoolSize = 3;
+        /// <summary>Hiệu ứng cận chiến vẽ quanh nhân vật mẫu 24×38 px của pixelfx; nâng lên cho khớp thân SON.</summary>
+        static readonly Vector2 MeleeVfxLift = new Vector2(0f, 0.4f);
 
         static readonly int BaseColorId = Shader.PropertyToID("_BaseColor");
         readonly CombatTarget[] _hits = new CombatTarget[16];
@@ -45,29 +55,41 @@ namespace SON.Combat
         OriMovementController _controller;
         PlayerInputReader _reader;
         MaterialPropertyBlock _block;
+        Action<Projectile, CombatTarget> _onProjectileHit;
         float _attackBuffer;
         float _slashTimer;
-        bool _wheelFromBashButton;
+        float _comboResetTimer;
 
         public CombatTuningSO Tuning => tuning;
+        public CombatVfxSO Vfx => vfx;
         public ElementalStance Stance { get; private set; }
         public SynergyTracker Synergy { get; private set; }
         public PlayerVitals Vitals { get; private set; }
         public float AttackCooldown { get; private set; }
+        /// <summary>Nhịp combo kế tiếp (0..2).</summary>
+        public int ComboIndex { get; private set; }
         public bool WheelOpen { get; private set; }
         public ElementType WheelPick { get; private set; }
         /// <summary>Tinh Luyện Bạc Sắc đang chờ đòn Kim kế tiếp.</summary>
         public bool TemperedEdgeReady { get; private set; }
         public Rect LastAttackArea { get; private set; }
+        public int Facing => _controller != null && _controller.Motor != null ? _controller.Motor.Facing : 1;
 
         /// <summary>Phản ứng Tương Sinh vừa kích (phản ứng, vị trí mục tiêu).</summary>
         public event Action<SynergyReaction, Vector3> ReactionTriggered;
 
         /// <summary>Cấu hình bằng code (test).</summary>
-        public void Configure(CombatTuningSO combatTuning)
+        public void Configure(CombatTuningSO combatTuning, ElementMovesetSO[] elementMovesets = null)
         {
             tuning = combatTuning;
+            if (elementMovesets != null) movesets = elementMovesets;
             Initialize();
+        }
+
+        public ElementMovesetSO Moveset(ElementType e)
+        {
+            int i = (int)e - 1;
+            return movesets != null && i >= 0 && i < movesets.Length ? movesets[i] : null;
         }
 
         void Awake()
@@ -75,6 +97,8 @@ namespace SON.Combat
             _controller = GetComponent<OriMovementController>();
             _reader = GetComponent<PlayerInputReader>();
             _block = new MaterialPropertyBlock();
+            _onProjectileHit = OnProjectileHit;
+            if (vfx != null) CombatFx.Install(vfx);
             if (tuning != null) Initialize();
             if (slash != null) slash.enabled = false;
         }
@@ -83,12 +107,16 @@ namespace SON.Combat
         {
             Stance = new ElementalStance(startElement, unlockAllElements ? Elements.AllMask : Elements.Bit(startElement));
             Synergy = new SynergyTracker(tuning.synergyWindow);
-            Vitals = new PlayerVitals(tuning.playerMaxHp, tuning.playerMaxSpirit);
+            Vitals = new PlayerVitals(tuning.playerMaxHp, tuning.playerMaxSpirit, tuning.playerMaxBloom);
+            ComboIndex = 0;
+            ResetAbilities();
         }
 
         void OnEnable()
         {
             Enable(attack);
+            Enable(skill);
+            Enable(ultimate);
             Enable(elementPrevious);
             Enable(elementNext);
             Enable(elementWheel);
@@ -98,11 +126,11 @@ namespace SON.Combat
         void OnDisable()
         {
             if (WheelOpen) CloseWheel(false);
+            EndChannels();
         }
 
         static void Enable(InputActionReference r) => r?.action?.Enable();
         static bool Pressed(InputActionReference r) => r != null && r.action != null && r.action.WasPressedThisFrame();
-        static bool Released(InputActionReference r) => r != null && r.action != null && r.action.WasReleasedThisFrame();
 
         void Update()
         {
@@ -111,21 +139,35 @@ namespace SON.Combat
             Vitals.Tick(dt);
             if (AttackCooldown > 0f) AttackCooldown -= dt;
             if (_attackBuffer > 0f) _attackBuffer -= Time.unscaledDeltaTime;
+            if (_comboResetTimer > 0f && (_comboResetTimer -= dt) <= 0f) ComboIndex = 0;
             UpdateDews();
             UpdateSlash(dt);
+            UpdateAbilities(dt);
 
             ReadElementInput();
             UpdateWheel();
 
-            if (Pressed(attack)) _attackBuffer = AttackBuffer;
+            if (Pressed(attack)) _attackBuffer = tuning.attackBuffer;
             if (_attackBuffer > 0f && CanAttack)
             {
                 _attackBuffer = 0f;
                 Attack();
             }
+            if (Pressed(skill) && CanCast) CastSkill();
+            // RT dùng chung với bám tường: sát tường thì nhường cho bám
+            if (Pressed(ultimate) && CanCast && !UltimateButtonIsGrab()) CastUltimate();
         }
 
-        bool CanAttack => AttackCooldown <= 0f && !WheelOpen && (_controller.Bash == null || !_controller.Bash.IsAiming);
+        bool BashBusy => _controller.Bash != null && _controller.Bash.IsAiming;
+        bool CanAttack => AttackCooldown <= 0f && !WheelOpen && !BashBusy && !Channeling;
+        bool CanCast => Stance != null && !WheelOpen && !BashBusy && !Channeling;
+
+        bool UltimateButtonIsGrab()
+        {
+            InputAction a = ultimate.action;
+            bool gamepad = a.activeControl != null && a.activeControl.device is Gamepad;
+            return gamepad && _controller.Motor != null && _controller.Motor.WallSide != 0;
+        }
 
         void ReadElementInput()
         {
@@ -147,7 +189,7 @@ namespace SON.Combat
                 // LT dùng chung với Tidal Bash: có giọt sương trong tầm thì nhường cho Bash
                 TidalBash bash = _controller.Bash;
                 bool bashBusy = bash != null && bash.Enabled && (bash.IsAiming || bash.Candidate != null);
-                if (!bashBusy) OpenWheel();
+                if (!bashBusy && !Channeling) OpenWheel();
             }
             if (!WheelOpen) return;
 
@@ -172,45 +214,105 @@ namespace SON.Combat
             WheelPick = ElementType.None;
         }
 
-        // ---------- Đòn đánh ----------
+        // ---------- Combo thường 3 nhịp (P2-07) ----------
 
-        /// <summary>Chém một nhát trước mặt bằng hệ đang cầm. Trả về số mục tiêu trúng.</summary>
+        /// <summary>Đánh nhịp combo kế tiếp bằng hệ đang cầm. Trả về số mục tiêu trúng (nhịp bắn đạn: 0, trúng sau).</summary>
         public int Attack()
         {
             if (Stance == null) return 0;
             ElementType e = Stance.Current;
-            int facing = _controller.Motor != null ? _controller.Motor.Facing : 1;
-            Vector2 body = _controller.Tuning != null ? _controller.Tuning.colliderSize : new Vector2(1f, 3f);
+            int dir = Facing;
+            ElementMovesetSO set = Moveset(e);
+
+            ComboStep step;
+            if (set != null && set.combo != null && set.combo.Length > 0)
+            {
+                step = set.combo[ComboIndex % set.combo.Length];
+                ComboIndex = (ComboIndex + 1) % set.combo.Length;
+            }
+            else
+            {
+                step = new ComboStep { damage = 1f, reach = tuning.basicReach, lockout = tuning.basicCooldown };
+                ComboIndex = 0;
+            }
+            AttackCooldown = step.lockout;
+            _comboResetTimer = step.lockout + tuning.comboWindow;
+
+            if (step.projectile)
+            {
+                Vector2 muzzle = (Vector2)transform.position + new Vector2(dir * BodySize.x * 0.5f, step.shot.muzzleHeight);
+                if (step.vfx != null) PlayVfx(step.vfx, step.vfxOffset + MeleeVfxLift, dir);
+                ProjectilePool.Fire(step.shot, muzzle, dir, e, tuning.basicDamage * step.damage, 1f, false, WorldMask, _onProjectileHit);
+                LastAttackArea = new Rect(muzzle, Vector2.zero);
+                return 0;
+            }
 
             bool tempered = TemperedEdgeReady && e == ElementType.Kim;
-            Vector2 reach = tuning.basicReach;
+            Vector2 reach = step.reach;
             if (tempered) reach.x *= tuning.temperedReachMultiplier;
-
-            Vector2 feet = transform.position;
-            float x0 = facing > 0 ? feet.x + body.x * 0.5f - 0.3f : feet.x - body.x * 0.5f + 0.3f - reach.x;
-            var area = new Rect(x0, feet.y + body.y * 0.5f - reach.y * 0.5f, reach.x, reach.y);
+            Rect area = FrontArea(reach, dir);
             LastAttackArea = area;
-            AttackCooldown = tuning.basicCooldown;
-            ShowSlash(area, e);
+            if (step.vfx != null) PlayVfx(step.vfx, step.vfxOffset + MeleeVfxLift, dir);
+            else ShowSlash(area, e);
 
-            int n = CombatTarget.Overlap(area, _hits);
+            float critBonus = tempered ? tuning.temperedCritBonus : 0f;
+            int n = Strike(area, e, step.damage, 1f, critBonus, step.knockback, dir, out _);
             if (n == 0) return 0;
             if (tempered) TemperedEdgeReady = false;
+            if (step.embers > 0f)
+                for (int i = 0; i < n; i++) _hits[i].ApplyBurn(tuning.emberDps, step.embers);
+            Vitals.GainSpirit(tuning.spiritPerHit);
+            RegisterSynergy(e, n);
+            return n;
+        }
 
-            float crit = tuning.baseCritChance + (tempered ? tuning.temperedCritBonus : 0f);
-            bool shattered = false;
+        /// <summary>
+        /// Đánh mọi mục tiêu trong <paramref name="area"/>: chí mạng, tia trúng đòn, đẩy lùi, tích Nộ Hoa. Kết quả nằm trong
+        /// <see cref="_hits"/>[0..n). Không tự đăng ký Tương Sinh.
+        /// </summary>
+        int Strike(Rect area, ElementType e, float damageScale, float armorScale, float critBonus, float knockback, int dir, out int shatters)
+        {
+            shatters = 0;
+            int n = CombatTarget.Overlap(area, _hits);
             for (int i = 0; i < n; i++)
             {
-                bool isCrit = UnityEngine.Random.value < crit;
-                float dmg = tuning.basicDamage * (isCrit ? tuning.critMultiplier : 1f);
-                shattered |= _hits[i].TakeHit(e, dmg, isCrit).Shattered;
+                int side = _hits[i].Center.x >= area.center.x ? 1 : -1;
+                shatters += HitTarget(_hits[i], e, damageScale, armorScale, critBonus, knockback, dir != 0 ? dir : side) ? 1 : 0;
             }
-            if (!shattered) HitstopService.Light();
-            Vitals.GainSpirit(tuning.spiritPerHit);
-
-            SynergyReaction reaction = Synergy.RegisterHit(e, Time.time);
-            if (reaction != SynergyReaction.None) ApplyReaction(reaction, n);
+            if (n == 0) return 0;
+            if (shatters == 0) HitstopService.Light();
+            Vitals.GainBloom(tuning.bloomPerHit + shatters * tuning.bloomPerShatter);
             return n;
+        }
+
+        /// <summary>Đánh một mục tiêu. Trả về true nếu vừa vỡ giáp.</summary>
+        bool HitTarget(CombatTarget t, ElementType e, float damageScale, float armorScale, float critBonus, float knockback, int dir)
+        {
+            bool crit = UnityEngine.Random.value < tuning.baseCritChance + critBonus;
+            float dmg = tuning.basicDamage * damageScale * (crit ? tuning.critMultiplier : 1f);
+            HitReport r = t.TakeHit(e, dmg, crit, armorScale);
+            Vector2 c = t.Center;
+            CombatFx.Hit(e, new Vector2(c.x - dir * t.Size.x * 0.3f, c.y), dir, crit);
+            if (knockback > 0f) t.Knockback(knockback, dir);
+            return r.Shattered;
+        }
+
+        void RegisterSynergy(ElementType e, int hitCount)
+        {
+            SynergyReaction reaction = Synergy.RegisterHit(e, Time.time);
+            if (reaction != SynergyReaction.None) ApplyReaction(reaction, hitCount);
+        }
+
+        void OnProjectileHit(Projectile p, CombatTarget t)
+        {
+            int dir = p.transform.position.x <= t.Center.x ? 1 : -1;
+            bool shattered = HitTarget(t, p.Element, p.Damage / tuning.basicDamage, p.ArmorScale, 0f, 0f, dir);
+            if (!shattered) HitstopService.Light();
+            Vitals.GainBloom(tuning.bloomPerHit + (shattered ? tuning.bloomPerShatter : 0f));
+            if (p.FromSkill) OnSkillProjectileHit(p, t);
+            else Vitals.GainSpirit(tuning.spiritPerHit);
+            _hits[0] = t;
+            RegisterSynergy(p.Element, 1);
         }
 
         void ApplyReaction(SynergyReaction reaction, int hitCount)
@@ -227,36 +329,61 @@ namespace SON.Combat
                         if (((Vector3)all[i].Center - at).sqrMagnitude <= r2)
                             all[i].ApplyBurn(tuning.wildfireDps, tuning.wildfireDuration);
                     }
+                    CombatFx.Reaction(reaction, _hits[0].transform.position);
                     break;
                 }
                 case SynergyReaction.MagmaForge:
                     Vitals.AddShield(Vitals.MaxHp * tuning.magmaShieldPercent, tuning.magmaShieldDuration);
                     for (int i = 0; i < hitCount; i++) _hits[i].ApplySlow(tuning.magmaSlow, tuning.magmaSlowDuration);
                     Feed(FeedKind.Shield, Vitals.MaxHp * tuning.magmaShieldPercent);
+                    ShowShield(tuning.magmaShieldDuration);
                     break;
                 case SynergyReaction.TemperedEdge:
                     TemperedEdgeReady = true;
+                    CombatFx.Reaction(reaction, (Vector2)transform.position + Vector2.up * 0.6f);
                     break;
                 case SynergyReaction.Condense:
                     Vitals.GainSpirit(Vitals.MaxSpirit * tuning.condenseSpiritPercent);
                     SpawnDew(at + Vector3.up * 2.2f);
                     Feed(FeedKind.Spirit, Vitals.MaxSpirit * tuning.condenseSpiritPercent);
+                    CombatFx.Reaction(reaction, (Vector2)at + Vector2.up * 1.6f);
                     break;
                 case SynergyReaction.BloomMend:
                     Vitals.Heal(Vitals.MaxHp * tuning.bloomHealPercent);
                     for (int i = 0; i < hitCount; i++) _hits[i].ApplyRoot(tuning.bloomRoot);
                     Feed(FeedKind.Heal, Vitals.MaxHp * tuning.bloomHealPercent);
+                    CombatFx.Reaction(reaction, transform.position);
                     break;
             }
 
+            Vitals.GainBloom(tuning.bloomPerReaction);
             CombatFeed.Push(new FeedEntry { Position = at + Vector3.up * 2.5f, Kind = FeedKind.Reaction, Reaction = reaction, Time = Time.time });
             ReactionTriggered?.Invoke(reaction, at);
         }
 
-        void Feed(FeedKind kind, float value) =>
-            CombatFeed.Push(new FeedEntry { Position = transform.position + Vector3.up * 3.6f, Kind = kind, Value = value, Time = Time.time });
+        void Feed(FeedKind kind, float value, string label = null) =>
+            CombatFeed.Push(new FeedEntry { Position = transform.position + Vector3.up * 3.6f, Kind = kind, Value = value, Label = label, Time = Time.time });
 
-        // ---------- Hình giữ chỗ ----------
+        // ---------- Vùng đánh, hiệu ứng ----------
+
+        Vector2 BodySize => _controller != null && _controller.Tuning != null ? _controller.Tuning.colliderSize : new Vector2(1f, 3f);
+        int WorldMask => _controller != null ? _controller.CollisionMask.value : 0;
+
+        /// <summary>Hình chữ nhật trước mặt, bắt đầu hơi lấn vào thân, canh giữa theo chiều cao thân.</summary>
+        Rect FrontArea(Vector2 reach, int dir)
+        {
+            Vector2 body = BodySize;
+            Vector2 feet = transform.position;
+            float x0 = dir > 0 ? feet.x + body.x * 0.5f - 0.3f : feet.x - body.x * 0.5f + 0.3f - reach.x;
+            return new Rect(x0, feet.y + body.y * 0.5f - reach.y * 0.5f, reach.x, reach.y);
+        }
+
+        /// <summary>Phát hiệu ứng với gốc ở chân SON, lệch <paramref name="offset"/> (x theo hướng mặt).</summary>
+        VfxHandle PlayVfx(VfxClipSO clip, Vector2 offset, int dir, float loopDuration = 0f, bool follow = false)
+        {
+            Vector2 at = (Vector2)transform.position + new Vector2(offset.x * dir, offset.y);
+            return VfxPool.Play(clip, at, dir < 0, loopDuration, follow ? transform : null);
+        }
 
         void ShowSlash(Rect area, ElementType e)
         {

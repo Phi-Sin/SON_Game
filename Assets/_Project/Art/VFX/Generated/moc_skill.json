@@ -1,0 +1,1122 @@
+{
+ "frames": [
+  {
+   "filename": "moc_skill 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 1",
+   "frame": {
+    "x": 232,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 2",
+   "frame": {
+    "x": 464,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 3",
+   "frame": {
+    "x": 696,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 4",
+   "frame": {
+    "x": 928,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 5",
+   "frame": {
+    "x": 0,
+    "y": 92,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 6",
+   "frame": {
+    "x": 232,
+    "y": 92,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 7",
+   "frame": {
+    "x": 464,
+    "y": 92,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 8",
+   "frame": {
+    "x": 696,
+    "y": 92,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 9",
+   "frame": {
+    "x": 928,
+    "y": 92,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 10",
+   "frame": {
+    "x": 0,
+    "y": 184,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 11",
+   "frame": {
+    "x": 232,
+    "y": 184,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 12",
+   "frame": {
+    "x": 464,
+    "y": 184,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 13",
+   "frame": {
+    "x": 696,
+    "y": 184,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 14",
+   "frame": {
+    "x": 928,
+    "y": 184,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 15",
+   "frame": {
+    "x": 0,
+    "y": 276,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 16",
+   "frame": {
+    "x": 232,
+    "y": 276,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 17",
+   "frame": {
+    "x": 464,
+    "y": 276,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 18",
+   "frame": {
+    "x": 696,
+    "y": 276,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 19",
+   "frame": {
+    "x": 928,
+    "y": 276,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 20",
+   "frame": {
+    "x": 0,
+    "y": 368,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 21",
+   "frame": {
+    "x": 232,
+    "y": 368,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 22",
+   "frame": {
+    "x": 464,
+    "y": 368,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 23",
+   "frame": {
+    "x": 696,
+    "y": 368,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 24",
+   "frame": {
+    "x": 928,
+    "y": 368,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 25",
+   "frame": {
+    "x": 0,
+    "y": 460,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 26",
+   "frame": {
+    "x": 232,
+    "y": 460,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 27",
+   "frame": {
+    "x": 464,
+    "y": 460,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 28",
+   "frame": {
+    "x": 696,
+    "y": 460,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 29",
+   "frame": {
+    "x": 928,
+    "y": 460,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 30",
+   "frame": {
+    "x": 0,
+    "y": 552,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 31",
+   "frame": {
+    "x": 232,
+    "y": 552,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 32",
+   "frame": {
+    "x": 464,
+    "y": 552,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 33",
+   "frame": {
+    "x": 696,
+    "y": 552,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 34",
+   "frame": {
+    "x": 928,
+    "y": 552,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 35",
+   "frame": {
+    "x": 0,
+    "y": 644,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 36",
+   "frame": {
+    "x": 232,
+    "y": 644,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 37",
+   "frame": {
+    "x": 464,
+    "y": 644,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 38",
+   "frame": {
+    "x": 696,
+    "y": 644,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 39",
+   "frame": {
+    "x": 928,
+    "y": 644,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 40",
+   "frame": {
+    "x": 0,
+    "y": 736,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 41",
+   "frame": {
+    "x": 232,
+    "y": 736,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 42",
+   "frame": {
+    "x": 464,
+    "y": 736,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 43",
+   "frame": {
+    "x": 696,
+    "y": 736,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 44",
+   "frame": {
+    "x": 928,
+    "y": 736,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 45",
+   "frame": {
+    "x": 0,
+    "y": 828,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 46",
+   "frame": {
+    "x": 232,
+    "y": 828,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 47",
+   "frame": {
+    "x": 464,
+    "y": 828,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  },
+  {
+   "filename": "moc_skill 48",
+   "frame": {
+    "x": 696,
+    "y": 828,
+    "w": 232,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 232,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 232,
+    "h": 92
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "moc_skill.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1160,
+   "h": 920
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "moc_skill",
+    "from": 0,
+    "to": 48,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "nature/thorns",
+   "name": "Thorns",
+   "fps": 20,
+   "loop": false,
+   "frames": 49,
+   "frameSize": [
+    232,
+    92
+   ],
+   "pivot": [
+    48,
+    78
+   ],
+   "columns": 5,
+   "son": {
+    "name": "moc_skill",
+    "source": "nature/thorns",
+    "palette": null
+   }
+  }
+ }
+}

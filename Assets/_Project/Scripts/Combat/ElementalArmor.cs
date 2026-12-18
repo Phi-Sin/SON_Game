@@ -60,7 +60,12 @@ namespace SON.Combat
         /// <summary>Đổi hệ (quái Đột Biến). Giáp giữ nguyên tỉ lệ.</summary>
         public void SetElement(ElementType element) => Element = element;
 
-        public HitReport ApplyHit(ElementType attacker, float damage)
+        public HitReport ApplyHit(ElementType attacker, float damage) => ApplyHit(attacker, damage, 1f);
+
+        /// <summary>
+        /// <paramref name="armorScale"/> nhân riêng phần trừ giáp (Kỹ năng Nguyên Tố phá giáp nhanh nhất, spec §5.4).
+        /// </summary>
+        public HitReport ApplyHit(ElementType attacker, float damage, float armorScale)
         {
             var r = new HitReport { AttackerElement = attacker };
             if (IsDead) return r;
@@ -72,6 +77,7 @@ namespace SON.Combat
             else
             {
                 r.Outcome = DamageResolver.Resolve(attacker, Element, damage, IsBroken, _t);
+                r.Outcome.ArmorDamage *= armorScale;
                 if (r.Outcome.ArmorHeal > 0f) Armor = Mathf.Min(MaxArmor, Armor + r.Outcome.ArmorHeal);
                 if (r.Outcome.ArmorDamage > 0f && Armor > 0f)
                 {
@@ -91,6 +97,20 @@ namespace SON.Combat
             if (IsDead || amount <= 0f) return false;
             Hp = Mathf.Max(0f, Hp - amount);
             return IsDead;
+        }
+
+        /// <summary>Phá giáp tức thì (Hải Lưu Tịnh Hóa đánh vào giáp Hỏa). Trả về true nếu vừa vỡ.</summary>
+        public bool ForceShatter()
+        {
+            if (IsDead || !HasArmor || IsBroken) return false;
+            Armor = 0f;
+            return Shatter();
+        }
+
+        /// <summary>Choáng ngắn (hất tung, đẩy lùi) mà không vỡ giáp.</summary>
+        public void ApplyStun(float duration)
+        {
+            if (!IsDead) StunRemaining = Mathf.Max(StunRemaining, duration);
         }
 
         bool Shatter()

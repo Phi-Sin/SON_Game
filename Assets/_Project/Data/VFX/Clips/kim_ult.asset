@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: kim_ult
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1394269791, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: 51994497, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: 299476802, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -41236359, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -474137504, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: 337809999, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -705850851, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -2044901263, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -1881676173, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: 108506147, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: 85496661, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -1755580053, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -679326711, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: 235128190, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -872147042, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -693413883, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -1863643905, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: 207289447, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -432479213, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: 539781766, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -897522083, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: 605500301, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -1712662540, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: 1656638979, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  - {fileID: -1397654208, guid: af39cb99193b3fc45bdd406a5a95de7e, type: 3}
+  fps: 30
+  loop: 0
+  source: melee/spin-slash

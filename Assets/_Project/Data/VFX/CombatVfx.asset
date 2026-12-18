@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e92b3dfd0dde6c4b8b5da15bc8c6443, type: 3}
+  m_Name: CombatVfx
+  m_EditorClassIdentifier: SON.Gameplay::SON.Combat.CombatVfxSO
+  spriteMaterial: {fileID: 2100000, guid: 8cba362285af72540b04d5061d5a50bf, type: 2}
+  digits: {fileID: 11400000, guid: 3e40b488cf000e54a86c2fb14f751975, type: 2}
+  hit:
+  - {fileID: 11400000, guid: 66fe8483f04abd94694e9f1bbbc44c46, type: 2}
+  - {fileID: 11400000, guid: 7461027057e647b41b9fbba7aef7eb34, type: 2}
+  - {fileID: 11400000, guid: 445ac9650e8be4d468ee12b8831cf3d0, type: 2}
+  - {fileID: 11400000, guid: 29faeb0eb2140784f929cfff44040036, type: 2}
+  - {fileID: 11400000, guid: 4ac9e2dada9304b4a994f0f869b5835a, type: 2}
+  shatter:
+  - {fileID: 11400000, guid: 24346afc30653734c9cc9fa5c7b19656, type: 2}
+  - {fileID: 11400000, guid: 3d1848172fa9549488e2e92992145f70, type: 2}
+  - {fileID: 11400000, guid: a3efb18199bba184a9a09ff8526bbde1, type: 2}
+  - {fileID: 11400000, guid: 5051485070b6f57478b86bc39e1cfab5, type: 2}
+  - {fileID: 11400000, guid: d1c3744f0810a9d4da8ebf43cf5010b9, type: 2}
+  crit: {fileID: 11400000, guid: eff75397af165eb46b7380be9544ba3f, type: 2}
+  burning: {fileID: 11400000, guid: c80493db8f9ea5e4da54c0ef98ade85b, type: 2}
+  stunned: {fileID: 11400000, guid: 848b71d0fa05a5c429fe9f03a3ea9011, type: 2}
+  rooted: {fileID: 11400000, guid: dc64357884726914883660de6ff40453, type: 2}
+  wildfire: {fileID: 11400000, guid: 48ffee67590eb2243b50a899e8629d96, type: 2}
+  magmaShield: {fileID: 11400000, guid: cd034be1c46453a42a63f57c2b7eae89, type: 2}
+  tempered: {fileID: 11400000, guid: 6f7cbeee6e48a47419935c54c7ea4482, type: 2}
+  condense: {fileID: 11400000, guid: 7f5eae4aa7ad3864494bb71a55e11c27, type: 2}
+  bloom: {fileID: 11400000, guid: 15f743b7404e85f4b9eda742788f4671, type: 2}
