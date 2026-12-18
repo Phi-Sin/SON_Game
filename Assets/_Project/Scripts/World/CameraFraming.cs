@@ -25,6 +25,16 @@ namespace SON.World
             return Rect.MinMaxRect(xMin, yMin, xMax, yMax);
         }
 
+        /// <summary>
+        /// Số pixel màn hình mà một texel chiếm, với vật cách camera <paramref name="depth"/> (u) và mỗi texel rộng
+        /// <paramref name="worldPerTexel"/> (u). Ở mặt chơi Z = 0, 1080p: 1080 / 33.75 / 16 = 2 px/texel.
+        /// </summary>
+        public static float ScreenPixelsPerTexel(float worldPerTexel, float depth, float verticalFov, float screenHeightPx)
+        {
+            float viewHeight = 2f * depth * Mathf.Tan(verticalFov * 0.5f * Mathf.Deg2Rad);
+            return viewHeight > 0f ? screenHeightPx / viewHeight * worldPerTexel : 0f;
+        }
+
         public static Rect Lerp(Rect a, Rect b, float t) => Rect.MinMaxRect(
             Mathf.Lerp(a.xMin, b.xMin, t), Mathf.Lerp(a.yMin, b.yMin, t),
             Mathf.Lerp(a.xMax, b.xMax, t), Mathf.Lerp(a.yMax, b.yMax, t));

@@ -39,6 +39,8 @@ namespace SON.Player
         public int WallContact;
         /// <summary>Độ dời ngang do ledge corner correction (0 nếu không có).</summary>
         public float LedgeCorrectionApplied;
+        /// <summary>Đi bộ bước lên một bậc thấp trong bước này.</summary>
+        public bool SteppedUp;
     }
 
     /// <summary>

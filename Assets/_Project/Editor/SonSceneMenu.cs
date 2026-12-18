@@ -3,18 +3,28 @@ using UnityEditor.SceneManagement;
 
 namespace SON.EditorTools
 {
-    /// <summary>Lối tắt mở các scene nền móng.</summary>
+    /// <summary>Lối tắt mở các scene nền móng (luôn kèm PersistentCore có SON, camera, hệ thống).</summary>
     public static class SonSceneMenu
     {
         const string PersistentCore = "Assets/_Project/Scenes/PersistentCore.unity";
         const string SandboxGreybox = "Assets/_Project/Scenes/Sandbox_Greybox.unity";
+        const string GreyboxRooms = "Assets/_Project/Scenes/Greybox_Rooms.unity";
+        const string ArtBenchmark = "Assets/_Project/Scenes/ArtBenchmark.unity";
 
-        [MenuItem("SON/Scenes/Open Sandbox (Core + Greybox)")]
-        static void OpenSandbox()
+        [MenuItem("SON/Scenes/Open Greybox Rooms (Core + 4 phòng)", priority = 0)]
+        static void OpenRooms() => Open(GreyboxRooms);
+
+        [MenuItem("SON/Scenes/Open Sandbox (Core + Greybox)", priority = 1)]
+        static void OpenSandbox() => Open(SandboxGreybox);
+
+        [MenuItem("SON/Scenes/Open Art Benchmark (Core + Benchmark)", priority = 2)]
+        static void OpenBenchmark() => Open(ArtBenchmark);
+
+        static void Open(string content)
         {
             if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
             EditorSceneManager.OpenScene(PersistentCore, OpenSceneMode.Single);
-            EditorSceneManager.OpenScene(SandboxGreybox, OpenSceneMode.Additive);
+            EditorSceneManager.OpenScene(content, OpenSceneMode.Additive);
         }
     }
 }

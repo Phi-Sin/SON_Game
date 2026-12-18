@@ -94,6 +94,8 @@ namespace SON.Player
         public Vector2 colliderSize = new Vector2(1.5f, 3.2f);
         [Tooltip("Ledge corner correction tối đa (spec: 4–6 px = 0.25–0.375 u).")]
         [Range(0f, 0.5f)] public float ledgeCorrection = 0.375f;
+        [Tooltip("Bậc thấp hơn mức này thì đi bộ tự bước lên/xuống, không coi là tường (4 px = 0.25 u). Hợp với mép địa hình pixel lởm chởm.")]
+        [Range(0f, 0.5f)] public float stepHeight = 0.25f;
 
         /// <summary>Trọng lực gốc (dương, hướng xuống).</summary>
         public float Gravity => JumpMath.Gravity(maxJumpHeight, timeToApex);

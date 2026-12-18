@@ -12,39 +12,40 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 672f92af14b58a845a4706ca2df21f41, type: 3}
   m_Name: ParallaxDepthTable_Default
   m_EditorClassIdentifier: SON.Gameplay::SON.World.ParallaxDepthTableSO
+  referenceCameraDistance: 63
   entries:
   - group: 0
     z: 120
-    cameraFollow: 1
-    verticalFollow: 1
-    driftSpeed: 0
+    parallax: 0
+    verticalParallax: 0
+    fixedInWorld: 0
   - group: 1
     z: 95
-    cameraFollow: 0.015
-    verticalFollow: 0.6
-    driftSpeed: 0.6
+    parallax: 0.015
+    verticalParallax: 0.015
+    fixedInWorld: 0
   - group: 2
     z: 65
-    cameraFollow: 0.03
-    verticalFollow: 0.4
-    driftSpeed: 0
+    parallax: 0.03
+    verticalParallax: 0.03
+    fixedInWorld: 0
   - group: 3
     z: 35
-    cameraFollow: 0.06
-    verticalFollow: 0.3
-    driftSpeed: 0
+    parallax: 0.06
+    verticalParallax: 0.06
+    fixedInWorld: 0
   - group: 4
     z: 15
-    cameraFollow: 0.09
-    verticalFollow: 0.2
-    driftSpeed: 0
+    parallax: 0.09
+    verticalParallax: 0.09
+    fixedInWorld: 0
   - group: 5
-    z: 0
-    cameraFollow: 0
-    verticalFollow: 0
-    driftSpeed: 0
+    z: 6
+    parallax: 0
+    verticalParallax: 0
+    fixedInWorld: 1
   - group: 6
     z: -8
-    cameraFollow: -0.28
-    verticalFollow: 1
-    driftSpeed: 0
+    parallax: 1.28
+    verticalParallax: 1.28
+    fixedInWorld: 0

@@ -10,7 +10,7 @@
 | Repo `Phi-Sin/SON_Game` | Project Unity 6.7 LTS (6000.7.1f1) – URP 3D ở gốc repo; xong Giai đoạn 0 (17/12/2026). |
 | Đặc tả (GDD + Tech Spec) | Hoàn chỉnh, 641 dòng, ở `E:\Code\SON\Specification\son_game_spec.md` |
 | Tài sản | `E:\Code\SON\images\icon` (icon game), `sound\`, `Src tham khao\` (ảnh tham chiếu Ori, Dave the Diver) |
-| Bộ tài sản web (`manifest.json` v2, 7 lớp parallax 960×540, 16 PPU) | Có trên dothephi.com/projects, chưa đưa vào repo |
+| Bộ tài sản web (`manifest.json` v2, 7 lớp parallax 960×540, 16 PPU) | Đã đưa vào `Assets/_Project/Art/World/Vista_NguHanh` (18/12/2026) |
 | Code gameplay | Chưa có |
 
 **Kết luận:** dự án đang ở điểm xuất phát. Mọi thứ trong spec (di chuyển, chiến đấu Ngũ Hành, chế tạo, 6 vùng...) đều cần làm từ đầu. Lộ trình dưới đây đi theo 5 giai đoạn của spec, thêm **Giai đoạn 0** để dựng nền móng kỹ thuật.
@@ -65,9 +65,9 @@ Spec: §4 (Game Feel), §8.2 (trục Z), §9.1, §9.4.
 - [x] P1-13 `Parallax3DAdapter` đặt các lớp backwall/midwall/nearwall theo bảng Z ở spec §8.2 — nền tạm sinh bằng code, thay khi có art + manifest.json (P1-14)
 
 **Tuần 4 – Công cụ & greybox**
-- [ ] P1-14 `WorldManifestImporter.cs` (Editor): đọc `manifest.json` v2 → prefab nền, `SpriteAnimator`, đèn, particle
-- [ ] P1-15 Bộ khối greybox 3D bậc thang (5–8 khối) + scene test 3–4 phòng nối nhau
-- [ ] P1-16 Art Benchmark Scene: nhân vật 40×56 cạnh từng loại tài sản để kiểm tra 16 PPU (chống "mixels")
+- [x] P1-14 `WorldManifestImporter.cs` (Editor): đọc `manifest.json` v2 → prefab nền, `SpriteAnimator`, đèn, particle — menu `SON/World/Import World Manifest`, tranh "Toàn cảnh Ngũ Hành" ở `Art/World/Vista_NguHanh` → `Prefabs/World/Vista_NguHanh.prefab`
+- [x] P1-15 Bộ khối greybox 3D bậc thang (5–8 khối) + scene test 3–4 phòng nối nhau — `GreyboxKit` (9 khối, 16 texel/u) + `Greybox_Rooms.unity`: phòng 1 là khung tranh, SON đứng trên mỏm đá
+- [x] P1-16 Art Benchmark Scene: nhân vật 40×56 cạnh từng loại tài sản để kiểm tra 16 PPU (chống "mixels") — `ArtBenchmark.unity` + `ArtBenchmarkProbe` đo PPU và px/texel trên màn hình
 
 **Xong khi:** chạy, nhảy, bám tường, dash, bash mượt trong phòng greybox 3D, camera theo phòng, nền parallax từ `manifest.json`.
 
@@ -149,9 +149,9 @@ Spec: §3.2 (Vùng 0, Vùng 1), §2.4, §6.3, §7, §8.
 | Hệ thống (spec) | Lớp / thư mục dự kiến | Giai đoạn | Trạng thái |
 | :--- | :--- | :---: | :---: |
 | Di chuyển kiểu Ori (§4.1) | `Scripts/Player/OriMovementController`, `PlayerMotor` | 1 | Đã có (P1-01..06) |
-| Traversal 5 hệ (§4.2) | `Scripts/Player/Abilities/*` | 1, 4, 5 | Chưa có |
-| Camera 2.5D + Vista (§8.1, §9.1) | `Scripts/World/VistaTrigger`, Cinemachine | 1 | Chưa có |
-| Import `manifest.json` (§9.4) | `Editor/WorldManifestImporter` | 1 | Chưa có |
+| Traversal 5 hệ (§4.2) | `Scripts/Player/Abilities/*` | 1, 4, 5 | Bản cơ bản: bám/leo tường, dash, nhảy 3 lần, Tidal Bash prototype (P1-07..09) |
+| Camera 2.5D + Vista (§8.1, §9.1) | `Scripts/World/CameraDirector`, `CameraRoom`, `VistaZoneTrigger`, Cinemachine | 1 | Đã có (P1-10..13) |
+| Import `manifest.json` (§9.4) | `Editor/World/WorldManifestImporter` | 1 | Đã có (P1-14) |
 | Ma trận Ngũ Hành (§5.1, §9.3) | `Scripts/Combat/ElementalMatrixSO` | 2 | Chưa có |
 | Giáp & Kích Hệ (§5.2) | `Scripts/Combat/DamageResolver`, `ElementalArmor` | 2 | Chưa có |
 | Chuỗi Tương Sinh (§5.3) | `Scripts/Combat/SynergyTracker` | 2 | Chưa có |

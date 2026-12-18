@@ -55,7 +55,7 @@ namespace SON.Tests
             Assert.That(Z(ParallaxGroup.Far), Is.EqualTo(65f));
             Assert.That(Z(ParallaxGroup.Mid), Is.EqualTo(35f));
             Assert.That(Z(ParallaxGroup.Valley), Is.EqualTo(15f));
-            Assert.That(Z(ParallaxGroup.Midwall), Is.EqualTo(0f));
+            Assert.That(Z(ParallaxGroup.Midwall), Is.InRange(-2f, 6f), "midwall trong dải chơi Z −2 → +6");
             Assert.That(Z(ParallaxGroup.Nearwall), Is.InRange(-10f, -6f));
             Object.DestroyImmediate(t);
         }

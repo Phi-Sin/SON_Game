@@ -19,14 +19,16 @@ namespace SON.Player
         readonly Transform _transform;
         readonly LayerMask _mask;
         readonly float _ledgeCorrection;
+        readonly float _stepHeight;
         Vector2 _size;
 
-        public KinematicBody(Transform transform, Vector2 size, LayerMask mask, float ledgeCorrection)
+        public KinematicBody(Transform transform, Vector2 size, LayerMask mask, float ledgeCorrection, float stepHeight = 0f)
         {
             _transform = transform;
             _size = size;
             _mask = mask;
             _ledgeCorrection = ledgeCorrection;
+            _stepHeight = Mathf.Clamp(stepHeight, 0f, size.y * 0.25f);
         }
 
         public Vector2 Size => _size;
@@ -46,11 +48,23 @@ namespace SON.Player
         /// <summary>Kiểm tra có nền ngay dưới chân không, không di chuyển.</summary>
         public bool ProbeGround() => Cast(Position, Vector2.down, GroundProbeDistance + Skin, out _);
 
-        /// <summary>Tường sát bên tại vị trí chân <paramref name="feet"/>: −1 trái, 1 phải, 0 không có.</summary>
+        /// <summary>Hộp va chạm bỏ phần dưới cao <paramref name="raise"/> (để bậc thấp không tính là tường).</summary>
+        bool CastRaised(Vector2 feet, Vector2 dir, float distance, float raise)
+        {
+            if (raise <= 0f) return Cast(feet, dir, distance, out _);
+            Vector3 half = HalfExtents;
+            half.y -= raise * 0.5f;
+            Vector3 center = Center(feet);
+            center.y += raise * 0.5f;
+            return Physics.BoxCast(center, half, dir, out _, Quaternion.identity, distance, _mask,
+                QueryTriggerInteraction.Ignore);
+        }
+
+        /// <summary>Tường sát bên tại vị trí chân <paramref name="feet"/>: −1 trái, 1 phải, 0 không có. Bậc thấp hơn bước chân không tính.</summary>
         public int ProbeWall(Vector2 feet)
         {
-            if (Cast(feet, Vector2.right, WallProbeDistance + Skin, out _)) return 1;
-            if (Cast(feet, Vector2.left, WallProbeDistance + Skin, out _)) return -1;
+            if (CastRaised(feet, Vector2.right, WallProbeDistance + Skin, _stepHeight)) return 1;
+            if (CastRaised(feet, Vector2.left, WallProbeDistance + Skin, _stepHeight)) return -1;
             return 0;
         }
 
@@ -58,6 +72,7 @@ namespace SON.Player
         {
             var result = new MoveResult();
             Vector2 pos = Position;
+            bool canStep = _stepHeight > 0f && delta.y <= 0f && ProbeGround();
 
             // --- Trục X ---
             if (!Mathf.Approximately(delta.x, 0f))
@@ -66,9 +81,18 @@ namespace SON.Player
                 float dist = Mathf.Abs(delta.x);
                 if (Cast(pos, new Vector2(dir, 0f), dist + Skin, out RaycastHit hit))
                 {
-                    dist = Mathf.Max(0f, hit.distance - Skin);
-                    if (dir > 0f) result.HitWallRight = true;
-                    else result.HitWallLeft = true;
+                    float blocked = Mathf.Max(0f, hit.distance - Skin);
+                    if (canStep && TryStepUp(ref pos, dir, dist, blocked))
+                    {
+                        result.SteppedUp = true;
+                        dist = 0f;
+                    }
+                    else
+                    {
+                        dist = blocked;
+                        if (dir > 0f) result.HitWallRight = true;
+                        else result.HitWallLeft = true;
+                    }
                 }
                 pos.x += dir * dist;
             }
@@ -99,7 +123,9 @@ namespace SON.Player
             }
 
             // --- Dò nền và bám đất ---
-            if (delta.y <= 0f && Cast(pos, Vector2.down, GroundProbeDistance + Skin, out RaycastHit ground))
+            // Đang đứng đất thì bám xuống cả bậc thấp (đi xuống cầu thang không bị rơi lắt nhắt)
+            float snap = canStep ? Mathf.Max(GroundProbeDistance, _stepHeight) : GroundProbeDistance;
+            if (delta.y <= 0f && Cast(pos, Vector2.down, snap + Skin, out RaycastHit ground))
             {
                 pos.y -= Mathf.Max(0f, ground.distance - Skin);
                 result.Grounded = true;
@@ -109,6 +135,24 @@ namespace SON.Player
             _transform.position = new Vector3(pos.x, pos.y, _transform.position.z);
             result.Position = pos;
             return result;
+        }
+
+        /// <summary>
+        /// Vướng bậc thấp khi đang đứng đất: nhấc lên tối đa <c>_stepHeight</c>, đi tiếp phần còn lại rồi hạ xuống mặt bậc.
+        /// Chỉ nhận khi đi được xa hơn so với lúc bị chặn và đặt chân được lên nền.
+        /// </summary>
+        bool TryStepUp(ref Vector2 pos, float dir, float dist, float blocked)
+        {
+            var lifted = new Vector2(pos.x, pos.y + _stepHeight);
+            if (Cast(pos, Vector2.up, _stepHeight + Skin, out _) || Overlaps(lifted)) return false;
+            float go = dist;
+            if (Cast(lifted, new Vector2(dir, 0f), dist + Skin, out RaycastHit hit)) go = Mathf.Max(0f, hit.distance - Skin);
+            if (go <= blocked + 1e-4f) return false;
+            lifted.x += dir * go;
+            if (!Cast(lifted, Vector2.down, _stepHeight + Skin, out RaycastHit floor)) return false;
+            lifted.y -= Mathf.Max(0f, floor.distance - Skin);
+            pos = lifted;
+            return true;
         }
 
         /// <summary>

@@ -1,0 +1,318 @@
+{
+  "name": "SON — Toàn cảnh Ngũ Hành",
+  "version": 2,
+  "size": [
+    960,
+    540
+  ],
+  "pixelsPerUnit": 16,
+  "note": "Toạ độ theo pixel gốc, gốc (0,0) ở góc trên-trái. depth = hệ số parallax (0 = đứng yên). after = vẽ ngay sau lớp đó. drift = số giây trôi hết một vòng ngang (ảnh lặp liền).",
+  "sun": {
+    "x": 432,
+    "y": 246
+  },
+  "hero": {
+    "x": 708,
+    "y": 300
+  },
+  "focus": {
+    "x": 640,
+    "y": 300
+  },
+  "layers": [
+    {
+      "name": "sky",
+      "src": "sky.png",
+      "group": "backwall",
+      "depth": 0.0
+    },
+    {
+      "name": "clouds",
+      "src": "clouds.png",
+      "group": "backwall",
+      "depth": 0.015,
+      "drift": 240
+    },
+    {
+      "name": "far",
+      "src": "far.png",
+      "group": "backwall",
+      "depth": 0.03
+    },
+    {
+      "name": "mid",
+      "src": "mid.png",
+      "group": "backwall",
+      "depth": 0.06
+    },
+    {
+      "name": "valley",
+      "src": "valley.png",
+      "group": "backwall",
+      "depth": 0.09
+    },
+    {
+      "name": "midwall",
+      "src": "midwall.png",
+      "group": "midwall",
+      "depth": 0.16
+    },
+    {
+      "name": "nearwall",
+      "src": "nearwall.png",
+      "group": "nearwall",
+      "depth": 0.28
+    }
+  ],
+  "animations": [
+    {
+      "name": "smoke",
+      "src": "smoke.png",
+      "x": 600,
+      "y": 0,
+      "w": 300,
+      "h": 140,
+      "frames": 8,
+      "fps": 5,
+      "after": "far"
+    },
+    {
+      "name": "crater",
+      "src": "crater.png",
+      "x": 814,
+      "y": 122,
+      "w": 64,
+      "h": 22,
+      "frames": 6,
+      "fps": 6,
+      "after": "far"
+    },
+    {
+      "name": "falls",
+      "src": "falls.png",
+      "x": 354,
+      "y": 236,
+      "w": 24,
+      "h": 126,
+      "frames": 6,
+      "fps": 10,
+      "after": "mid"
+    },
+    {
+      "name": "falls-moc",
+      "src": "falls-moc.png",
+      "x": 94,
+      "y": 118,
+      "w": 15,
+      "h": 208,
+      "frames": 6,
+      "fps": 9,
+      "after": "mid"
+    },
+    {
+      "name": "falls-moc-2",
+      "src": "falls-moc-2.png",
+      "x": 304,
+      "y": 230,
+      "w": 15,
+      "h": 110,
+      "frames": 6,
+      "fps": 9,
+      "after": "mid"
+    },
+    {
+      "name": "glitter",
+      "src": "glitter.png",
+      "x": 402,
+      "y": 356,
+      "w": 60,
+      "h": 26,
+      "frames": 6,
+      "fps": 4,
+      "after": "valley"
+    },
+    {
+      "name": "hero",
+      "src": "hero.png",
+      "x": 688,
+      "y": 246,
+      "w": 40,
+      "h": 56,
+      "frames": 8,
+      "fps": 6,
+      "after": "midwall"
+    },
+    {
+      "name": "branch",
+      "src": "branch.png",
+      "x": 0,
+      "y": 0,
+      "w": 380,
+      "h": 150,
+      "frames": 8,
+      "fps": 3,
+      "after": "nearwall"
+    }
+  ],
+  "lights": [
+    {
+      "name": "sun",
+      "x": 432,
+      "y": 246,
+      "size": 0.9,
+      "color": "#ffe2b0",
+      "alpha": 0.5,
+      "anim": "pulse",
+      "after": "valley"
+    },
+    {
+      "name": "lava",
+      "x": 846,
+      "y": 140,
+      "size": 0.2,
+      "color": "#ff6a2a",
+      "alpha": 0.6,
+      "anim": "flicker",
+      "after": "far"
+    },
+    {
+      "name": "crystal",
+      "x": 800,
+      "y": 284,
+      "size": 0.14,
+      "color": "#ffc451",
+      "alpha": 0.5,
+      "anim": "pulse",
+      "after": "mid"
+    },
+    {
+      "name": "falls",
+      "x": 366,
+      "y": 352,
+      "size": 0.12,
+      "color": "#8fe6ff",
+      "alpha": 0.35,
+      "anim": "pulse",
+      "after": "mid"
+    },
+    {
+      "name": "base",
+      "x": 542,
+      "y": 340,
+      "size": 0.12,
+      "color": "#ffb347",
+      "alpha": 0.45,
+      "anim": "pulse",
+      "after": "valley"
+    },
+    {
+      "name": "hero",
+      "x": 704,
+      "y": 270,
+      "size": 0.07,
+      "color": "#ffe08a",
+      "alpha": 0.5,
+      "anim": "pulse",
+      "after": "midwall"
+    }
+  ],
+  "rays": {
+    "x": 432,
+    "y": 246,
+    "after": "valley"
+  },
+  "emitters": [
+    {
+      "kind": "embers",
+      "x": 820,
+      "y": 126,
+      "w": 52,
+      "h": 8,
+      "count": 28,
+      "after": "mid"
+    },
+    {
+      "kind": "sparkle",
+      "x": 470,
+      "y": 88,
+      "w": 180,
+      "h": 210,
+      "count": 12,
+      "after": "mid"
+    },
+    {
+      "kind": "sparkle",
+      "x": 690,
+      "y": 262,
+      "w": 230,
+      "h": 70,
+      "count": 10,
+      "after": "mid"
+    },
+    {
+      "kind": "spray",
+      "x": 356,
+      "y": 350,
+      "w": 20,
+      "h": 6,
+      "count": 16,
+      "after": "mid"
+    },
+    {
+      "kind": "birds",
+      "x": 0,
+      "y": 110,
+      "w": 960,
+      "h": 110,
+      "count": 2,
+      "after": "mid"
+    },
+    {
+      "kind": "motes",
+      "x": 0,
+      "y": 280,
+      "w": 960,
+      "h": 260,
+      "count": 26,
+      "after": "nearwall"
+    },
+    {
+      "kind": "petals",
+      "x": 0,
+      "y": 0,
+      "w": 380,
+      "h": 140,
+      "count": 34,
+      "after": "nearwall"
+    },
+    {
+      "kind": "petals",
+      "x": 880,
+      "y": 340,
+      "w": 80,
+      "h": 70,
+      "count": 10,
+      "after": "nearwall"
+    }
+  ],
+  "flower": {
+    "src": "flower.png",
+    "w": 112,
+    "h": 112,
+    "frames": 8,
+    "fps": 8
+  },
+  "biomes": {
+    "moc": "biome-moc.png",
+    "thuy": "biome-thuy.png",
+    "kim": "biome-kim.png",
+    "hoa": "biome-hoa.png",
+    "tho": "biome-tho.png"
+  },
+  "scenes": {
+    "explore": "scene-explore.png",
+    "base": "scene-base.png",
+    "gather": "scene-gather.png",
+    "quest": "scene-quest.png"
+  }
+}

@@ -60,7 +60,7 @@ namespace SON.Player
 
         void Initialize()
         {
-            _body = new KinematicBody(transform, tuning.colliderSize, collisionMask, tuning.ledgeCorrection);
+            _body = new KinematicBody(transform, tuning.colliderSize, collisionMask, tuning.ledgeCorrection, tuning.stepHeight);
             _motor = new PlayerMotor(tuning);
             _bash = new TidalBash(tuning, BashTarget.Query) { Enabled = TidalBashAllowed };
             _motor.Reset(transform.position, _body.ProbeGround());

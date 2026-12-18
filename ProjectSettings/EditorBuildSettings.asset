@@ -11,5 +11,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/Sandbox_Greybox.unity
     guid: bbb8755b34212e142a7c5aeb0fdcb98c
+  - enabled: 1
+    path: Assets/_Project/Scenes/ArtBenchmark.unity
+    guid: 4f00fb2a15d5b0645b85f999bd06a6b4
+  - enabled: 1
+    path: Assets/_Project/Scenes/Greybox_Rooms.unity
+    guid: e6cfba730c5fb9c409e45dc034cc67dd
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
