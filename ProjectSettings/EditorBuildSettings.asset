@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/Greybox_Rooms.unity
     guid: e6cfba730c5fb9c409e45dc034cc67dd
+  - enabled: 1
+    path: Assets/_Project/Scenes/Combat_Arena.unity
+    guid: 47594aa04b1fba64e8abfc59a0dbca00
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

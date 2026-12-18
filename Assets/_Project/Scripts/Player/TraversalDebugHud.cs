@@ -22,7 +22,9 @@ namespace SON.Player
             "Dash: Left Shift · B\n" +
             "Bám tường: giữ Ctrl · RT, W/S để leo lên/xuống, Space để bật ra\n" +
             "Tidal Bash: tới gần giọt sương xanh, giữ L hoặc chuột phải · LT,\n" +
-            "    chọn hướng bằng WASD/cần, thả ra để phóng";
+            "    chọn hướng bằng WASD/cần, thả ra để phóng\n" +
+            "Tấn công: J · chuột trái · X     Đổi hệ: 1–5 · Q/E · LB/RB\n" +
+            "Bánh xe Ngũ Hành: giữ Tab · LT (xa giọt sương), chọn hướng, thả";
 
         void Awake()
         {
@@ -52,7 +54,7 @@ namespace SON.Player
 
             string status = $"Trạng thái: {player.StateMachine.Current}   Nhảy trên không còn: {m.AirJumpsLeft}   " +
                             $"Dash: {(m.CanDash ? "sẵn sàng" : $"hồi {Mathf.Max(0f, m.DashCooldownTimer):0.0}s")}";
-            GUI.Box(new Rect(16, 16, 900, 280), Controls + "\n\n" + status, _box);
+            GUI.Box(new Rect(16, 16, 900, 340), Controls + "\n\n" + status, _box);
 
             TidalBash bash = player.Bash;
             if (bash != null && (bash.IsAiming || bash.Candidate != null))

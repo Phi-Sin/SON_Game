@@ -87,12 +87,14 @@ Spec: §4 (Game Feel), §8.2 (trục Z), §9.1, §9.4.
 Spec: §5, §9.3, §10 (đọc thuộc tính không cần chữ). Toàn bộ bằng hình giữ chỗ.
 
 **Tuần 1 – Lõi Ngũ Hành**
-- [ ] P2-01 `ElementType`, `ElementRelation`, `ElementalMatrixSO` (đúng code mẫu spec §9.3) + unit test đủ 25 cặp hệ
-- [ ] P2-02 `DamageResolver`: hệ số giáp/máu theo bảng §5.2 (×2.5/×1.25, ×0.25/×0.40, hấp thụ, ×0/×0.15)
-- [ ] P2-03 `ElementalArmor` (thanh giáp + máu lõi), Kích Hệ Phá Giáp (choáng 2.5 s, AoE 15% MaxHP, lõi trần ×1.75)
-- [ ] P2-04 `SynergyTracker`: cửa sổ 4 s, 5 phản ứng Tương Sinh (§5.3)
-- [ ] P2-05 `ElementalStance`: đổi hệ phím 1–5, Q/E xoay vòng Tương Sinh, LB/RB, bánh xe LT (làm chậm 70%)
-- [ ] P2-06 Đòn đánh cơ bản theo hệ đang chọn + phòng thử chiến đấu với hình nộm 5 hệ (thanh giáp/máu, chỉ báo khắc hệ)
+- [x] P2-01 `ElementType`, `ElementRelation`, `ElementalMatrixSO` (đúng code mẫu spec §9.3) + unit test đủ 25 cặp hệ
+- [x] P2-02 `DamageResolver`: hệ số giáp/máu theo bảng §5.2 (×2.5/×1.25, ×0.25/×0.40, hấp thụ, ×0/×0.15)
+- [x] P2-03 `ElementalArmor` (thanh giáp + máu lõi), Kích Hệ Phá Giáp (choáng 2.5 s, AoE 15% MaxHP, lõi trần ×1.75)
+- [x] P2-04 `SynergyTracker`: cửa sổ 4 s, 5 phản ứng Tương Sinh (§5.3)
+- [x] P2-05 `ElementalStance`: đổi hệ phím 1–5, Q/E xoay vòng Tương Sinh, LB/RB, bánh xe LT (làm chậm 70%)
+- [x] P2-06 Đòn đánh cơ bản theo hệ đang chọn + phòng thử chiến đấu với hình nộm 5 hệ (thanh giáp/máu, chỉ báo khắc hệ)
+
+> Xong tuần 1 (18/12/2026): mở `SON/Scenes/Open Combat Arena`. Phím 1–5 theo vòng Tương Sinh (1 Mộc, 2 Hỏa, 3 Thổ, 4 Kim, 5 Thủy); Tương tác chuyển sang F để Q/E đổi hệ; LT dùng chung với Tidal Bash (có giọt sương trong tầm thì là Bash, không thì mở bánh xe; bàn phím: Tab). Giáp mọc lại 4 s sau khi hết choáng, 25%/s (spec chưa ghi, chỉnh trong `CombatTuning_Default`). Đổi hệ không độ trễ; SON đứng yên khi bánh xe mở.
 
 **Tuần 2 – Đòn & kỹ năng**
 - [ ] P2-07 Combo thường 3 nhịp cho 5 hệ (hitbox, tích Spirit), gắn Hitstop
@@ -222,9 +224,9 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 | Traversal 5 hệ (§4.2) | `Scripts/Player/Abilities/*` | 1, 3 | Bản cơ bản: bám/leo tường, dash, nhảy 3 lần, Tidal Bash prototype (P1-07..09) |
 | Camera 2.5D + Vista (§8.1, §9.1) | `Scripts/World/CameraDirector`, `CameraRoom`, `VistaZoneTrigger`, Cinemachine | 1 | Đã có (P1-10..13) |
 | Import `manifest.json` (§9.4) | `Editor/World/WorldManifestImporter` | 1 (công cụ), 7 (dùng) | Công cụ đã có (P1-14) |
-| Ma trận Ngũ Hành (§5.1, §9.3) | `Scripts/Combat/ElementalMatrixSO` | 2 | Chưa có |
-| Giáp & Kích Hệ (§5.2) | `Scripts/Combat/DamageResolver`, `ElementalArmor` | 2 | Chưa có |
-| Chuỗi Tương Sinh (§5.3) | `Scripts/Combat/SynergyTracker` | 2 | Chưa có |
+| Ma trận Ngũ Hành (§5.1, §9.3) | `Scripts/Core/Elements`, `Scripts/Combat/ElementalMatrixSO` | 2 | Đã có (P2-01) |
+| Giáp & Kích Hệ (§5.2) | `Scripts/Combat/DamageResolver`, `ElementalArmor`, `CombatTarget` | 2 | Đã có (P2-02..03) |
+| Chuỗi Tương Sinh (§5.3) | `Scripts/Combat/SynergyTracker`, `PlayerCombat` | 2 | Đã có (P2-04); đổi hệ + đòn thử (P2-05..06) |
 | Quái & Boss (§5.5) | `Scripts/Enemies/*` | 2 (cơ chế), 5–6 (hình), 7–8 (nội dung) | Chưa có |
 | Save JSON (§9.3) | `Scripts/Core/SaveSystem` | 4 | Chưa có |
 | Chế tạo tuyến tính (§6) | `Scripts/Progression/LinearCraftingService` | 4 | Chưa có |

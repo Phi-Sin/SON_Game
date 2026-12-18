@@ -1,0 +1,249 @@
+using SON.Core;
+using UnityEngine;
+
+namespace SON.Combat
+{
+    /// <summary>
+    /// Hiển thị giữ chỗ cho chiến đấu Ngũ Hành (chỉ Editor / bản debug), vẽ bằng IMGUI cho tới khi có HUD Đóa Hoa (P4-06)
+    /// và số sát thương dùng pool (P2-09):
+    /// - góc phải: hệ đang cầm, 5 ô phím 1–5, gợi ý E → hệ Tương Sinh kế tiếp, cửa sổ 4 s, máu / lá chắn / Spirit;
+    /// - trên đầu mỗi mục tiêu: thanh giáp màu hệ + thanh máu lõi, CHOÁNG / LÕI TRẦN, dấu ◆ vàng nhấp nháy khi đang cầm hệ khắc;
+    /// - chữ bay: số sát thương, HẤP THỤ, DỘI BẬT, KÍCH HỆ PHÁ GIÁP!, tên phản ứng;
+    /// - bánh xe Ngũ Hành khi giữ Tab / LT.
+    /// </summary>
+    public class CombatDebugView : MonoBehaviour
+    {
+        [SerializeField] PlayerCombat player;
+        [SerializeField] bool visible = true;
+
+        const float FeedLife = 1.1f;
+        const float CalloutLife = 1.8f; // chữ lớn: KÍCH HỆ PHÁ GIÁP!, tên phản ứng
+        GUIStyle _label, _small, _big, _center;
+        Camera _cam;
+
+        void Awake()
+        {
+            if (player == null) player = GetComponent<PlayerCombat>();
+            if (!Application.isEditor && !Debug.isDebugBuild) enabled = false;
+        }
+
+        void Update()
+        {
+            var kb = UnityEngine.InputSystem.Keyboard.current;
+            if (kb != null && kb.f2Key.wasPressedThisFrame) visible = !visible;
+        }
+
+        void OnGUI()
+        {
+            if (!visible || player == null || player.Stance == null) return;
+            if (_cam == null) _cam = Camera.main;
+            EnsureStyles();
+            float s = Screen.height / 1080f;
+            GUI.matrix = Matrix4x4.Scale(new Vector3(s, s, 1f));
+            float vw = Screen.width / s;
+
+            DrawTargets(s);
+            DrawFeed(s);
+            DrawPanel(vw);
+            if (player.WheelOpen) DrawWheel(vw);
+            GUI.color = Color.white;
+        }
+
+        void EnsureStyles()
+        {
+            if (_label != null) return;
+            _label = new GUIStyle(GUI.skin.label) { fontSize = 22, fontStyle = FontStyle.Bold, richText = true };
+            _small = new GUIStyle(_label) { fontSize = 18, fontStyle = FontStyle.Normal };
+            _big = new GUIStyle(_label) { fontSize = 34, alignment = TextAnchor.MiddleCenter, wordWrap = false };
+            _center = new GUIStyle(_label) { alignment = TextAnchor.MiddleCenter };
+        }
+
+        bool ToGui(Vector3 world, float s, out Vector2 p)
+        {
+            p = default;
+            if (_cam == null) return false;
+            Vector3 sp = _cam.WorldToScreenPoint(world);
+            if (sp.z <= 0f) return false;
+            p = new Vector2(sp.x / s, (Screen.height - sp.y) / s);
+            return true;
+        }
+
+        static void Bar(Rect r, float fraction, Color fill)
+        {
+            GUI.color = new Color(0f, 0f, 0f, 0.65f);
+            GUI.DrawTexture(r, Texture2D.whiteTexture);
+            GUI.color = fill;
+            GUI.DrawTexture(new Rect(r.x + 2, r.y + 2, (r.width - 4) * Mathf.Clamp01(fraction), r.height - 4), Texture2D.whiteTexture);
+            GUI.color = Color.white;
+        }
+
+        static string Hex(Color c) => ColorUtility.ToHtmlStringRGB(c);
+
+        void DrawTargets(float s)
+        {
+            ElementType mine = player.Stance.Current;
+            var all = CombatTarget.Active;
+            for (int i = 0; i < all.Count; i++)
+            {
+                CombatTarget t = all[i];
+                ElementalArmor a = t.Armor;
+                if (a == null || !t.IsAlive) continue;
+                if (!ToGui(t.transform.position + Vector3.up * (t.Size.y + 0.6f), s, out Vector2 p)) continue;
+
+                const float w = 96f;
+                var armorRect = new Rect(p.x - w * 0.5f, p.y - 34f, w, 16f);
+                if (a.HasArmor) Bar(armorRect, a.ArmorFraction, Elements.Color(t.Element));
+                Bar(new Rect(p.x - w * 0.5f, p.y - 16f, w, 12f), a.HpFraction, new Color(0.9f, 0.25f, 0.3f));
+
+                Color ec = Elements.Color(t.Element);
+                string name = $"<color=#{Hex(ec)}>{Elements.DisplayName(t.Element)}</color>";
+                // spec §10: đang cầm đúng hệ khắc → ◆ vàng nhấp nháy
+                bool vulnerable = Elements.Evaluate(mine, t.Element) == ElementRelation.Counter;
+                if (vulnerable && Mathf.Repeat(Time.unscaledTime * 3f, 1f) < 0.7f) name = "<color=#ffd36a>◆</color> " + name;
+                GUI.Label(new Rect(p.x - w * 0.5f, p.y - 64f, 200f, 30f), name, _label);
+
+                string status = "";
+                if (a.IsStunned) status += $"<color=#ffd36a>CHOÁNG {a.StunRemaining:0.0}s</color> ";
+                if (a.IsBroken) status += "<color=#f48cbf>LÕI TRẦN ×1.75</color> ";
+                if (t.BurnRemaining > 0f) status += "<color=#f48a22>cháy</color> ";
+                if (t.SlowRemaining > 0f) status += "<color=#d6a35c>chậm</color> ";
+                if (t.RootRemaining > 0f) status += "<color=#5db536>trói</color> ";
+                if (status.Length > 0) GUI.Label(new Rect(p.x - w * 0.5f, p.y - 2f, 320f, 28f), status, _small);
+            }
+        }
+
+        void DrawFeed(float s)
+        {
+            float now = Time.time;
+            int callouts = 0;
+            for (int i = 0; i < CombatFeed.Count; i++)
+            {
+                ref readonly FeedEntry e = ref CombatFeed.Get(i);
+                bool callout = e.Kind == FeedKind.Shatter || e.Kind == FeedKind.Reaction;
+                float life = callout ? CalloutLife : FeedLife;
+                float age = now - e.Time;
+                if (age < 0f || age > life) continue;
+                // chữ lớn: chỉ 2 dòng mới nhất, xếp chồng (mới nhất ở dưới) để không đè nhau
+                if (callout && callouts++ >= 2) continue;
+                float rise = callout ? 0.6f * age + (callouts - 1) * 1.1f : 1.6f * age;
+                // số nhỏ lệch ngang theo thứ tự để không đè nhau
+                float dx = callout ? 0f : ((i % 5) - 2) * 0.35f;
+                Vector3 pos = e.Position + new Vector3(dx, 1.2f + rise, 0f);
+                if (!ToGui(pos, s, out Vector2 p)) continue;
+
+                string text;
+                GUIStyle style = _center;
+                Color c;
+                switch (e.Kind)
+                {
+                    case FeedKind.Shatter:
+                        text = "KÍCH HỆ PHÁ GIÁP!"; c = new Color(1f, 0.83f, 0.42f); style = _big; break;
+                    case FeedKind.Reaction:
+                        text = SynergyTracker.DisplayName(e.Reaction) + "!"; c = new Color(0.96f, 0.55f, 0.75f); style = _big; break;
+                    case FeedKind.Absorb:
+                        text = $"HẤP THỤ +{e.Value:0}"; c = Elements.Color(e.Element); break;
+                    case FeedKind.Recoil:
+                        text = $"DỘI BẬT {e.Value:0}"; c = new Color(0.6f, 0.6f, 0.65f); break;
+                    case FeedKind.Burn:
+                        text = $"{e.Value:0}"; c = Elements.Color(ElementType.Hoa); break;
+                    case FeedKind.Heal:
+                        text = $"+{e.Value:0} máu"; c = new Color(0.55f, 0.9f, 0.45f); break;
+                    case FeedKind.Shield:
+                        text = $"+{e.Value:0} khiên"; c = Elements.Color(ElementType.Tho); break;
+                    case FeedKind.Spirit:
+                        text = $"+{e.Value:0} Spirit"; c = Elements.Color(ElementType.Thuy); break;
+                    default:
+                        text = e.Value.ToString("0") + (e.Critical ? "!" : "");
+                        c = e.BareCore ? new Color(0.96f, 0.55f, 0.75f)
+                            : e.Relation == ElementRelation.Counter ? new Color(1f, 0.83f, 0.42f)
+                            : new Color(0.85f, 0.85f, 0.9f);
+                        break;
+                }
+                c.a = 1f - Mathf.Clamp01((age - life * 0.6f) / (life * 0.4f));
+                GUI.color = new Color(0f, 0f, 0f, c.a * 0.8f);
+                GUI.Label(new Rect(p.x - 299f, p.y - 19f, 600f, 44f), text, style);
+                GUI.color = c;
+                GUI.Label(new Rect(p.x - 300f, p.y - 20f, 600f, 44f), text, style);
+            }
+            GUI.color = Color.white;
+        }
+
+        void DrawPanel(float vw)
+        {
+            ElementalStance st = player.Stance;
+            SynergyTracker sy = player.Synergy;
+            PlayerVitals v = player.Vitals;
+            const float w = 560f;
+            float x = vw - w - 16f, y = 16f;
+            GUI.color = new Color(0f, 0f, 0f, 0.6f);
+            GUI.DrawTexture(new Rect(x, y, w, 300f), Texture2D.whiteTexture);
+            GUI.color = Color.white;
+            x += 12f; y += 8f;
+
+            ElementType cur = st.Current;
+            GUI.Label(new Rect(x, y, w, 30f), $"HỆ: <color=#{Hex(Elements.Color(cur))}>{Elements.DisplayName(cur).ToUpper()}</color>   (F2 ẩn/hiện)", _label);
+            y += 34f;
+
+            // 5 ô phím theo vòng Tương Sinh
+            for (int i = 0; i < Elements.Count; i++)
+            {
+                ElementType e = Elements.FromSynergyIndex(i);
+                var r = new Rect(x + i * 106f, y, 100f, 34f);
+                Color ec = Elements.Color(e);
+                GUI.color = e == cur ? ec : new Color(ec.r, ec.g, ec.b, 0.25f);
+                GUI.DrawTexture(r, Texture2D.whiteTexture);
+                GUI.color = e == cur ? Color.black : Color.white;
+                GUI.Label(r, $"{i + 1} {Elements.DisplayName(e)}", _center);
+            }
+            GUI.color = Color.white;
+            y += 42f;
+
+            float now = Time.time;
+            ElementType next = Elements.SynergyNext(cur);
+            string nextName = SynergyTracker.DisplayName(SynergyTracker.ReactionFor(cur, next));
+            GUI.Label(new Rect(x, y, w, 28f), $"E → <color=#{Hex(Elements.Color(next))}>{Elements.DisplayName(next)}</color>: {nextName}", _small);
+            y += 28f;
+
+            float win = sy.WindowRemaining(now);
+            GUI.Label(new Rect(x, y, 200f, 26f), $"Tương Sinh {win:0.0}s", _small);
+            Bar(new Rect(x + 170f, y + 5f, w - 200f, 16f), win / player.Tuning.synergyWindow, Elements.Color(sy.LastElement));
+            y += 28f;
+            string chain = sy.ChainLength > 0 ? $"Chuỗi ×{sy.ChainLength}" : "Chuỗi —";
+            string last = now - sy.LastReactionTime < 3f ? "  ·  " + SynergyTracker.DisplayName(sy.LastReaction) : "";
+            string edge = player.TemperedEdgeReady ? "  ·  <color=#dde3ea>Kim kế tiếp: +40% chí mạng, chém xuyên</color>" : "";
+            GUI.Label(new Rect(x, y, w, 26f), chain + last + edge, _small);
+            y += 32f;
+
+            GUI.Label(new Rect(x, y, 90f, 24f), "Máu", _small);
+            Bar(new Rect(x + 90f, y + 4f, w - 120f, 16f), v.Hp / v.MaxHp, new Color(0.9f, 0.25f, 0.3f));
+            y += 24f;
+            GUI.Label(new Rect(x, y, 90f, 24f), "Khiên", _small);
+            Bar(new Rect(x + 90f, y + 4f, w - 120f, 16f), v.Shield / v.MaxHp, Elements.Color(ElementType.Tho));
+            y += 24f;
+            GUI.Label(new Rect(x, y, 90f, 24f), "Spirit", _small);
+            Bar(new Rect(x + 90f, y + 4f, w - 120f, 16f), v.Spirit / v.MaxSpirit, Elements.Color(ElementType.Thuy));
+        }
+
+        void DrawWheel(float vw)
+        {
+            Vector2 c = new Vector2(vw * 0.5f, 540f);
+            GUI.color = new Color(0f, 0f, 0f, 0.45f);
+            GUI.DrawTexture(new Rect(c.x - 220f, c.y - 220f, 440f, 440f), Texture2D.whiteTexture);
+            for (int i = 0; i < Elements.Count; i++)
+            {
+                ElementType e = Elements.FromSynergyIndex(i);
+                Vector2 d = ElementWheel.SlotDirection(i);
+                var r = new Rect(c.x + d.x * 150f - 70f, c.y - d.y * 150f - 26f, 140f, 52f);
+                bool picked = e == player.WheelPick;
+                bool current = e == player.Stance.Current;
+                Color ec = Elements.Color(e);
+                GUI.color = picked ? ec : new Color(ec.r, ec.g, ec.b, current ? 0.6f : 0.3f);
+                GUI.DrawTexture(r, Texture2D.whiteTexture);
+                GUI.color = picked ? Color.black : Color.white;
+                GUI.Label(r, Elements.DisplayName(e), _center);
+            }
+            GUI.color = Color.white;
+            GUI.Label(new Rect(c.x - 200f, c.y - 20f, 400f, 40f), "Chọn hướng · thả để đổi hệ", _center);
+        }
+    }
+}

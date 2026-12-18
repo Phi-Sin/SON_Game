@@ -25,6 +25,12 @@ namespace SON.Player
         bool _dashPressedLatched;
         bool _bashPressedLatched;
 
+        /// <summary>Hướng cần trái / WASD hiện tại (đọc thẳng, không gom).</summary>
+        public Vector2 MoveValue => move != null && move.action != null ? move.action.ReadValue<Vector2>() : Vector2.zero;
+
+        /// <summary>Khóa di chuyển (bánh xe Ngũ Hành đang mở: cần trái dùng để chọn hệ). Vẫn giữ bám tường.</summary>
+        public bool MovementLocked { get; set; }
+
         void OnEnable()
         {
             Enable(move);
@@ -50,7 +56,12 @@ namespace SON.Player
 
         public MotorInput ConsumeFixedInput()
         {
-            Vector2 m = move != null && move.action != null ? move.action.ReadValue<Vector2>() : Vector2.zero;
+            if (MovementLocked)
+            {
+                _jumpPressedLatched = _dashPressedLatched = _bashPressedLatched = false;
+                return new MotorInput { GrabHeld = Held(grab) };
+            }
+            Vector2 m = MoveValue;
             var input = new MotorInput
             {
                 MoveX = m.x,

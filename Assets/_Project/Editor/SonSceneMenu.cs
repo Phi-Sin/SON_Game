@@ -10,6 +10,10 @@ namespace SON.EditorTools
         const string SandboxGreybox = "Assets/_Project/Scenes/Sandbox_Greybox.unity";
         const string GreyboxRooms = "Assets/_Project/Scenes/Greybox_Rooms.unity";
         const string ArtBenchmark = "Assets/_Project/Scenes/ArtBenchmark.unity";
+        const string CombatArena = "Assets/_Project/Scenes/Combat_Arena.unity";
+
+        [MenuItem("SON/Scenes/Open Combat Arena (Core + phòng hình nộm)", priority = -1)]
+        static void OpenArena() => Open(CombatArena);
 
         [MenuItem("SON/Scenes/Open Greybox Rooms (Core + 4 phòng)", priority = 0)]
         static void OpenRooms() => Open(GreyboxRooms);

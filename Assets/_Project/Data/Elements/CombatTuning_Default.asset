@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99a87f055f7a12d4c8ae767a7745166f, type: 3}
+  m_Name: CombatTuning_Default
+  m_EditorClassIdentifier: SON.Gameplay::SON.Combat.CombatTuningSO
+  counterArmor: 2.5
+  counterHp: 1.25
+  neutralArmor: 0.25
+  neutralHp: 0.4
+  sameArmorHeal: 0.1
+  sameHp: 0
+  resistedArmor: 0
+  resistedHp: 0.15
+  shatterStun: 2.5
+  shatterAoePercent: 0.15
+  shatterRadius: 4
+  bareCoreMultiplier: 1.75
+  armorRecoverDelay: 4
+  armorRecoverPerSecond: 0.25
+  synergyWindow: 4
+  wildfireDps: 4
+  wildfireDuration: 4
+  wildfireRadius: 4
+  magmaShieldPercent: 0.25
+  magmaShieldDuration: 5
+  magmaSlow: 0.4
+  magmaSlowDuration: 3
+  temperedCritBonus: 0.4
+  temperedReachMultiplier: 2
+  condenseSpiritPercent: 0.2
+  condenseDewLifetime: 5
+  bloomHealPercent: 0.1
+  bloomRoot: 1.5
+  basicDamage: 10
+  basicCooldown: 0.28
+  basicReach: {x: 2.6, y: 2.6}
+  baseCritChance: 0.05
+  critMultiplier: 1.5
+  spiritPerHit: 4
+  playerMaxHp: 100
+  playerMaxSpirit: 100
+  wheelTimeScale: 0.3
+  wheelDeadZone: 0.5

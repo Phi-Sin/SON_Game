@@ -55,6 +55,15 @@ namespace SON.Player
         void OnEnable() => s_active.Add(this);
         void OnDisable() => s_active.Remove(this);
 
+        /// <summary>Đặt giọt sương tới chỗ mới (giọt sinh ra từ phản ứng Ngưng Sương Hồi Năng).</summary>
+        public void Place(Vector3 position)
+        {
+            _home = position;
+            _recoil = Vector3.zero;
+            _cooldown = 0f;
+            transform.position = position;
+        }
+
         public void SetHighlighted(bool on)
         {
             if (_highlighted == on) return;

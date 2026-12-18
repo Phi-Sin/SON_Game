@@ -3,7 +3,8 @@
     "rootNamespace": "SON.EditorTools",
     "references": [
         "SON.Core",
-        "SON.Gameplay"
+        "SON.Gameplay",
+        "Unity.InputSystem"
     ],
     "includePlatforms": [
         "Editor"
