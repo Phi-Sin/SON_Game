@@ -4,7 +4,7 @@ namespace SON.Player
 {
     /// <summary>
     /// Rơi xuống vực (dưới <see cref="killY"/>) thì đưa SON về chỗ đứng vững gần nhất.
-    /// Bản tạm cho map thử nghiệm; GĐ2 sẽ thay bằng sát thương môi trường + Đài Hoa Nhụy.
+    /// P2-12: nếu SON có <see cref="SON.Combat.PlayerHealth"/> thì rơi vực còn mất một phần máu.
     /// </summary>
     [RequireComponent(typeof(OriMovementController))]
     public class PlayerFallRespawn : MonoBehaviour
@@ -15,6 +15,7 @@ namespace SON.Player
         [SerializeField] float safeGroundTime = 0.25f;
 
         OriMovementController _controller;
+        SON.Combat.PlayerHealth _health;
         Vector2 _safePosition;
         float _groundedTime;
 
@@ -23,6 +24,7 @@ namespace SON.Player
         void Awake()
         {
             _controller = GetComponent<OriMovementController>();
+            _health = GetComponent<SON.Combat.PlayerHealth>();
             _safePosition = transform.position;
         }
 
@@ -41,7 +43,10 @@ namespace SON.Player
                 _groundedTime = 0f;
             }
 
-            if (transform.position.y < killY) _controller.Teleport(_safePosition);
+            if (transform.position.y >= killY) return;
+            // P2-12: có máu thì rơi vực mất máu (PlayerHealth lo), không thì chỉ đưa về chỗ đứng vững
+            if (_health != null) _health.FallOut(_safePosition);
+            else _controller.Teleport(_safePosition);
         }
     }
 }

@@ -17,6 +17,10 @@ namespace SON.Combat
         Spirit,
         /// <summary>Tên kỹ năng / tuyệt kỹ vừa dùng (chữ lớn).</summary>
         Ability,
+        /// <summary>Thông báo lớn màu vàng (Đài Hoa Nhụy đã lưu, SON ngã xuống...).</summary>
+        Notice,
+        /// <summary>Nhặt tài nguyên: Label = tên, Value = số vừa nhận.</summary>
+        Pickup,
         /// <summary>Không đủ Spirit / Nộ Hoa, hoặc đang hồi chiêu.</summary>
         Denied,
     }

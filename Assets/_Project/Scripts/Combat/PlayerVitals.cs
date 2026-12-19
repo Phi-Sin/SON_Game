@@ -4,7 +4,7 @@ namespace SON.Combat
 {
     /// <summary>
     /// Máu, lá chắn, Năng Lượng Nguyên Tố (Spirit, cho Kỹ năng) và Nộ Hoa (cho Tuyệt kỹ Lõi) của SON.
-    /// Nhận sát thương, bất tử ngắn, chết/hồi sinh làm ở P2-12.
+    /// Trúng đòn, bất tử ngắn, ngã xuống / hồi sinh: <see cref="PlayerHealth"/> (P2-12).
     /// </summary>
     public class PlayerVitals
     {
@@ -67,6 +67,17 @@ namespace SON.Combat
             Hp = Mathf.Max(0f, Hp - toHp);
             return toHp;
         }
+
+        /// <summary>Đài Hoa Nhụy / hồi sinh (spec §7.3): đầy máu và Spirit, bỏ lá chắn. Nộ Hoa giữ nguyên.</summary>
+        public void RestoreAll()
+        {
+            Hp = MaxHp;
+            Spirit = MaxSpirit;
+            Shield = 0f;
+            _shieldTimer = 0f;
+        }
+
+        public bool IsDead => Hp <= 0f;
 
         /// <summary>Dùng để test / sửa máu trong phòng thử.</summary>
         public void SetHp(float hp) => Hp = Mathf.Clamp(hp, 0f, MaxHp);

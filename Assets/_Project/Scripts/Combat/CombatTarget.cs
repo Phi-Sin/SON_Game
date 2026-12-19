@@ -29,6 +29,10 @@ namespace SON.Combat
         [Tooltip("Hình nộm phòng thử: tự hồi đầy sau khi bị hạ.")]
         [SerializeField] bool trainingDummy = true;
         [SerializeField, Min(0f)] float respawnDelay = 2f;
+        [Tooltip("Tự trượt khi bị đẩy lùi. Quái có EnemyController tắt mục này: bộ điều khiển quái tự lo va chạm.")]
+        [SerializeField] bool driveKnockback = true;
+
+        const float LockHintTime = 1.6f;
 
         const float BurnTick = 0.5f;
         const float KnockDecay = 10f;
@@ -50,6 +54,16 @@ namespace SON.Combat
         public float RootRemaining { get; private set; }
         public float HitFlash { get; private set; }
         public bool IsStunned => Armor != null && Armor.IsStunned;
+        /// <summary>Vận tốc đẩy lùi hiện tại (u/s), giảm dần.</summary>
+        public float KnockVelocity => _knockVelocity;
+        public bool DriveKnockback { get => driveKnockback; set => driveKnockback = value; }
+        public bool TrainingDummy { get => trainingDummy; set => trainingDummy = value; }
+        /// <summary>
+        /// Luật chống ức chế (spec §5.2): hệ khắc chế mà SON chưa mở khóa; nhấp nháy ổ khóa màu hệ đó trên thanh giáp
+        /// trong <see cref="LockHintRemaining"/> giây sau mỗi đòn đánh thử.
+        /// </summary>
+        public ElementType LockHint { get; private set; }
+        public float LockHintRemaining { get; private set; }
 
         /// <summary>Mỗi đòn trúng (kể cả hấp thụ / dội bật).</summary>
         public event Action<CombatTarget, HitReport> Hit;
@@ -174,6 +188,22 @@ namespace SON.Combat
             SlowRemaining = Mathf.Max(SlowRemaining, duration);
         }
 
+        /// <summary>Báo người chơi cần hệ <paramref name="counter"/> (chưa mở khóa) mới phá được giáp này.</summary>
+        public void ShowLockHint(ElementType counter)
+        {
+            LockHint = counter;
+            LockHintRemaining = LockHintTime;
+        }
+
+        public void SetSize(Vector2 bodySize) => size = bodySize;
+
+        /// <summary>Đặt lại chỗ đứng gốc (quái trở về sau khi SON hồi sinh).</summary>
+        public void SetHome(Vector3 position)
+        {
+            transform.position = position;
+            _homeX = position.x;
+        }
+
         public void ApplyRoot(float duration)
         {
             if (!IsAlive || !rootable) return;
@@ -188,6 +218,7 @@ namespace SON.Combat
             if (Armor == null) return;
             float dt = Time.deltaTime;
             HitFlash = Mathf.Max(0f, HitFlash - dt);
+            if (LockHintRemaining > 0f && (LockHintRemaining -= dt) <= 0f) LockHint = ElementType.None;
 
             if (!IsAlive)
             {
@@ -220,6 +251,13 @@ namespace SON.Combat
         void UpdateKnockback(float dt)
         {
             Vector3 p = transform.position;
+            if (!driveKnockback)
+            {
+                // quái tự di chuyển (EnemyController đọc KnockVelocity); ở đây chỉ giảm dần
+                _knockVelocity -= _knockVelocity * Mathf.Min(1f, KnockDecay * dt);
+                if (Mathf.Abs(_knockVelocity) < 0.05f) _knockVelocity = 0f;
+                return;
+            }
             if (_knockVelocity != 0f)
             {
                 p.x += _knockVelocity * dt;
@@ -240,6 +278,10 @@ namespace SON.Combat
         {
             _deadTimer = 0f;
             BurnRemaining = SlowRemaining = RootRemaining = 0f;
+            LockHintRemaining = 0f;
+            LockHint = ElementType.None;
+            SlowAmount = 0f;
+            HitFlash = 0f;
             _burnDps = _burnAccum = 0f;
             Armor.ResetFull();
             _knockVelocity = 0f;

@@ -261,6 +261,8 @@ GameObject:
   - component: {fileID: 9118860711959888343}
   - component: {fileID: 2281664452355380569}
   - component: {fileID: 6376392446495674908}
+  - component: {fileID: 7131602452646223473}
+  - component: {fileID: 2808237596677116698}
   m_Layer: 6
   m_Name: SON_Player
   m_TagString: Untagged
@@ -386,6 +388,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.Combat.CombatDebugView
   player: {fileID: 0}
   visible: 1
+--- !u!114 &7131602452646223473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061436114045160872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19ea615a86abab249926fb03ecb89f96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SON.Gameplay::SON.Combat.PlayerHealth
+--- !u!114 &2808237596677116698
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061436114045160872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 178d25cdd7960034da5b83d194a874bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SON.Gameplay::SON.Progression.PlayerInventory
 --- !u!1 &5652972310017023319
 GameObject:
   m_ObjectHideFlags: 0

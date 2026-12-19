@@ -56,6 +56,24 @@
    "#fff09a",
    "#fffbe6",
    "#ffffff"
+  ],
+  "alert": [
+   "#2a0a12",
+   "#5c1420",
+   "#a8232c",
+   "#e0413a",
+   "#ff8a3a",
+   "#ffd36a",
+   "#fff3c4"
+  ],
+  "bloom": [
+   "#2a0c22",
+   "#5a1a46",
+   "#a8406e",
+   "#f48cbf",
+   "#ffb8d8",
+   "#ffe6f2",
+   "#ffffff"
   ]
  },
  "effects": [
@@ -387,6 +405,51 @@
    "name": "react_condense",
    "id": "pickups/collect-burst",
    "pal": "thuy"
+  },
+  {
+   "name": "enemy_alert",
+   "id": "ui/exclamation",
+   "pal": "alert",
+   "fps": 20,
+   "speed": 2.4
+  },
+  {
+   "name": "enemy_poof",
+   "id": "spawn/poof",
+   "pal": "kim",
+   "fps": 20
+  },
+  {
+   "name": "ore_kim",
+   "id": "pickups/crystal-shard",
+   "pal": "kim",
+   "fps": 16
+  },
+  {
+   "name": "collect",
+   "id": "pickups/collect-burst",
+   "pal": "core",
+   "fps": 20
+  },
+  {
+   "name": "shrine_bloom",
+   "id": "nature/healing-bloom",
+   "pal": "bloom",
+   "fps": 20,
+   "opts": {
+    "petal": [
+     "#4a1a3a",
+     "#a8406e",
+     "#f48cbf",
+     "#ffd8e8"
+    ]
+   }
+  },
+  {
+   "name": "son_respawn",
+   "id": "holy/heal",
+   "pal": "bloom",
+   "fps": 20
   }
  ],
  "sparks": {
@@ -425,6 +488,18 @@
    "#ffd36a",
    "#d8a428",
    "#9a6c18"
+  ],
+  "alert": [
+   "#fff3c4",
+   "#ffd36a",
+   "#ff8a3a",
+   "#e0413a"
+  ],
+  "bloom": [
+   "#ffffff",
+   "#ffe6f2",
+   "#f48cbf",
+   "#a8406e"
   ]
  }
 }

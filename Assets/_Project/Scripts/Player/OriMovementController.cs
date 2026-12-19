@@ -35,6 +35,8 @@ namespace SON.Player
         public PlayerStateMachine StateMachine { get; } = new PlayerStateMachine();
         public MovementTuningSO Tuning => tuning;
         public LayerMask CollisionMask => collisionMask;
+        /// <summary>Phần hình ảnh (để nhấp nháy khi bất tử, ẩn khi ngã xuống).</summary>
+        public Transform Visual => visual;
 
         // Prototype chỉ chạy trong Editor và bản build debug
         bool TidalBashAllowed => tidalBashPrototype && (Application.isEditor || Debug.isDebugBuild);

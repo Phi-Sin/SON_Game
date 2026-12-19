@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: collect
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 72051443, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: 1757823074, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: 1971541111, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: 2119137385, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -162684491, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -998711219, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -622865900, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: 80563828, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -1314375061, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -103028419, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: 964425794, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -1643351005, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -512410619, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -895808271, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: 41077815, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -1162308525, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -1430613521, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: 1262732475, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -907745578, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -1588047359, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -914373064, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -1952180505, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: 59370112, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: 361936490, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: 619153213, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -1938773452, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -1006790380, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  - {fileID: -2135764613, guid: 4133af7f0b5d1b94e8d4bb0d082b56dc, type: 3}
+  fps: 20
+  loop: 0
+  source: pickups/collect-burst

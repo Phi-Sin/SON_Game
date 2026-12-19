@@ -1,0 +1,92 @@
+using System;
+using SON.Core;
+using SON.Progression;
+using SON.VFX;
+using UnityEngine;
+
+namespace SON.Enemies
+{
+    public enum EnemyAttackKind
+    {
+        /// <summary>Đứng tại chỗ chém vùng trước mặt.</summary>
+        Swipe,
+        /// <summary>Lao tới <see cref="EnemyAttackSpec.lungeDistance"/> u, vùng đánh đi theo thân.</summary>
+        Lunge,
+    }
+
+    /// <summary>Một đòn của quái (spec §5.5: quái thường 2–3 đòn, báo trước rõ 0.4–0.6 s).</summary>
+    [Serializable]
+    public struct EnemyAttackSpec
+    {
+        public string displayName;
+        public EnemyAttackKind kind;
+        [Tooltip("SON trong khoảng ngang này (u, tính từ mép thân) thì có thể dùng đòn.")]
+        public float triggerRange;
+        [Tooltip("Báo trước (giây): dấu ! + thân sáng đỏ. Spec §5.5: 0.4–0.6 s.")]
+        [Range(0.2f, 1.2f)] public float telegraph;
+        [Tooltip("Thời gian vùng đánh có hiệu lực (giây).")]
+        public float active;
+        [Tooltip("Hồi sau đòn: đứng yên, dễ bị phản công (giây).")]
+        public float recovery;
+        public float damage;
+        [Tooltip("Hệ số hất lùi SON (1 = mặc định trong CombatTuning).")]
+        public float knockback;
+        [Tooltip("Vùng đánh trước mặt: rộng × cao (u), canh giữa theo chiều cao thân.")]
+        public Vector2 reach;
+        [Tooltip("Lao (Lunge): quãng đường (u).")]
+        public float lungeDistance;
+        [Tooltip("Hiệu ứng lúc ra đòn (pixelfx), gốc ở chân quái.")]
+        public VfxClipSO vfx;
+        public Vector2 vfxOffset;
+    }
+
+    /// <summary>Tài nguyên rơi cố định khi quái bị hạ (spec §6.1: không RNG).</summary>
+    [Serializable]
+    public struct EnemyDrop
+    {
+        public ResourceSO resource;
+        [Min(0)] public int count;
+    }
+
+    /// <summary>
+    /// Dữ liệu một loài Bacterian (P2-10): hệ, giáp, máu, tốc độ, tầm phát hiện và bộ đòn. Không hardcode trong code.
+    /// Asset: <c>Data/Enemies/Enemy_*.asset</c>.
+    /// </summary>
+    [CreateAssetMenu(menuName = "SON/Enemies/Enemy Definition")]
+    public class EnemyDefinitionSO : ScriptableObject
+    {
+        public string displayName = "Bacterian";
+        public ElementType element = ElementType.Kim;
+        [Min(0f)] public float maxArmor = 60f;
+        [Min(1f)] public float maxHp = 120f;
+        [Tooltip("Thân (rộng × cao, u), gốc ở chân.")]
+        public Vector2 size = new Vector2(1.6f, 2.6f);
+
+        [Header("Di chuyển")]
+        public float moveSpeed = 2.6f;
+        [Tooltip("Đi tuần quanh chỗ đứng gốc trong bán kính này (u). 0 = đứng gác.")]
+        public float patrolRadius = 3f;
+        public float patrolSpeed = 1.2f;
+        [Tooltip("Thấy SON trong khoảng ngang / dọc này thì đuổi.")]
+        public float aggroRange = 9f;
+        public float aggroHeight = 4f;
+        [Tooltip("SON đi xa quá khoảng này (u, tính từ chỗ gốc) thì bỏ đuổi, quay về.")]
+        public float leashRange = 16f;
+
+        [Header("Đánh")]
+        public EnemyAttackSpec[] attacks = Array.Empty<EnemyAttackSpec>();
+        [Tooltip("Nghỉ giữa hai đòn (giây).")]
+        public float attackCooldown = 0.9f;
+        [Tooltip("Chạm thân quái khi nó không choáng: mất máu nhẹ.")]
+        public float contactDamage = 5f;
+        [Tooltip("Khựng khi trúng đòn lúc đang đi / đuổi (giây). Lúc báo trước / ra đòn thì không khựng (chỉ Choáng mới cắt đòn).")]
+        public float flinchTime = 0.22f;
+
+        [Header("Rơi đồ & hiệu ứng")]
+        public EnemyDrop[] drops = Array.Empty<EnemyDrop>();
+        [Tooltip("Dấu ! báo trước đòn (pixelfx), gốc ở đỉnh đầu.")]
+        public VfxClipSO alert;
+        [Tooltip("Hiệu ứng khi bị hạ.")]
+        public VfxClipSO death;
+    }
+}

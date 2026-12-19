@@ -72,6 +72,8 @@ for (const e of cfg.effects) {
       save(join(review, `${e.name}.png`), contactSheet(fx, r, { max: 12 }));
     } else {
       const s = spriteSheet(fx, r, e.name);
+      // speed: phát nhanh hơn lúc vẽ (vd. dấu ! báo đòn rút còn ~0.6 s cho khớp telegraph)
+      if (e.speed) s.json.meta.pixelfx.fps = r.fps * e.speed;
       s.json.meta.pixelfx.son = { name: e.name, source: e.id, palette: e.pal ?? null };
       save(join(out, `${e.name}.png`), s.png);
       save(join(out, `${e.name}.json`), JSON.stringify(s.json, null, 1));

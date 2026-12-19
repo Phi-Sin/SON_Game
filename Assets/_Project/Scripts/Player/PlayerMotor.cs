@@ -364,6 +364,24 @@ namespace SON.Player
             BashLaunchedThisStep = true;
         }
 
+        /// <summary>
+        /// Trúng đòn (P2-12): hất SON theo <paramref name="velocity"/>, cắt dash / bám tường / ngắm Bash,
+        /// khóa điều khiển ngang <paramref name="controlLock"/> giây để quán tính đẩy lùi không bị phím chạy xóa.
+        /// </summary>
+        public void ApplyKnockback(Vector2 velocity, float controlLock)
+        {
+            IsDashing = false;
+            _dashTimer = 0f;
+            IsBashAiming = false;
+            IsWallClinging = false;
+            _clungPrevStep = false;
+            IsJumping = false;
+            _velocity = velocity;
+            if (velocity.y > 0f) Grounded = false;
+            FallTime = 0f;
+            _controlLockTimer = Mathf.Max(_controlLockTimer, controlLock);
+        }
+
         /// <summary>Hủy ngắm mà không phóng.</summary>
         public void CancelBashAim() => IsBashAiming = false;
 

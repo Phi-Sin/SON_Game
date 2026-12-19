@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: 7093430de65f22c4bbb6a1808225c277
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 807313809469996949
+    second: shrine_bloom_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shrine_bloom_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a1130be2afb845438951aa9014c9f06
+      internalID: -1441029410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_001
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 676e042177b36f2488a6d24f8146ca0b
+      internalID: 1124767041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_002
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fa1455bc718efc4c83c17b57110392a
+      internalID: -344368432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_003
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f33a843bd98e0b04cb8428dc1bcc3f74
+      internalID: 1376985427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_004
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e535c6207465e40b597e0c60fd6b0a
+      internalID: -185317614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_005
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91237b19732fab648811e80a515c7174
+      internalID: -954586673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_006
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3da99f20933692942928b730f33dc119
+      internalID: 1579641835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_007
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc1fdc30fd12e3d4d9a700c33fa0e420
+      internalID: -354011506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_008
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 755f7539ce3380b499a6aa36e1ee2889
+      internalID: -896564156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb97db1a21d89874eb559cc471314323
+      internalID: 1735915343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_010
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3575bb1f71be4cc4281effbf968b334e
+      internalID: -569903021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_011
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c72c6307bafca64f96d53abb66a3cbd
+      internalID: -1305476822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_012
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84b0530a685d7824cb2512cecdad688a
+      internalID: 1475273790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_013
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4c6a73615028a6479225698915d3c29
+      internalID: -2105027772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_014
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 818a6740d440b7246a774a2ef5bc0803
+      internalID: -118903500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_015
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5cdf9b116861946be6f31597fcac3a
+      internalID: 429905836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_016
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe4acdc09fe0e344e83bd91df613525e
+      internalID: 615979523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_017
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62a4bee1c70afd8439b227240cda2b65
+      internalID: -751907099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7046d3099bf893b48ba204284e70c219
+      internalID: -1283970114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_019
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d14665befce54a4d9c524dc3223b9cd
+      internalID: -312263183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_020
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a42ddfff1e4a814d877215c9808477b
+      internalID: -1561646134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_021
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3122fc513ffeb84bbb5968b3885840d
+      internalID: 267761642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_022
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfb4d2cfcdbf3a54d822a85c9115cbe8
+      internalID: -1587604155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_023
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fbacfd85b5c8d241b28fdadd599142d
+      internalID: 87824088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_024
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e4e89c1a7326a043b7109df635df357
+      internalID: 240745552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_025
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b28af26ce0789b469605ec8ec8f6339
+      internalID: -1959593348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_026
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55e2c68798bd6c447ad664dd41ca00c2
+      internalID: 98365639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b532d5145b2f604c9191e79e75a2fc0
+      internalID: -715473000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_028
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c379ca952a96c6c40b48476ce8ec1aa0
+      internalID: 127060640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_029
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1dea593160e0a44ca83277a32cad70c
+      internalID: -1044180216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_030
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9be536859f4a29446bde74adf8af9811
+      internalID: -1391732067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_031
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8678b5263b4d3743a96dc1006d1fe16
+      internalID: -1831857733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_032
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e315b939bb2e1d544b12c73c4af3929a
+      internalID: 1292011341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_033
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4214819d63760a04790fa57caba6d272
+      internalID: 1473931827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_034
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67bd94cad7dee474fb3739f7fbe1daaf
+      internalID: 1211360519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_035
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63487f5d0636353459aaecf03d475f5b
+      internalID: -1851776540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14dadeeeef83ce74cbdfd5b29ea32ddc
+      internalID: 851687622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_037
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f823dbe297f2a2d4885199fded097f24
+      internalID: 74427500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_038
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 900ef0a6038166641a5e0a64d4dc383b
+      internalID: -217611795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_039
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4364b807fcca0954499e0a5e70e4a29e
+      internalID: 1224393400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_040
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c91175c01be66e4abd66e554f9814ff
+      internalID: -1374548744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_041
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d405f4474d91d4c4c93d2bb3f50e07b6
+      internalID: 1660651038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_042
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e72480621db370459cbce8772db70db
+      internalID: 1082634296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_043
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c052ca955adde843a4d16299c98a5a5
+      internalID: -1670711227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_044
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc3eea4ac2a8c64ba774a332de5e328
+      internalID: 1851954353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44cc97c5ab864224c9065d3d1c29ff5b
+      internalID: 1551343651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_046
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97a24c4527949ef4baf665bc2e1e3f9b
+      internalID: 1231564322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_047
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0efa7a7df62a18d4d8360595e8ff3283
+      internalID: 1075208440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_048
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd07c004b83349e45a3299632f8557f9
+      internalID: 668599115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_049
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8644e656ac62bc044a170b606c399e33
+      internalID: 408858336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_050
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30108ec9ff9f8c64d80d5160e6a318c0
+      internalID: 1610695071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_051
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e87e4601c2927e44bbb54e227e2e684f
+      internalID: 137304242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_052
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0493b5ecbcc9344a84c52adc6cc4abb
+      internalID: -2054893490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_053
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1a1ed3cf19fbf141bd38dba85315fb1
+      internalID: -1849829045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f60ef39a5ca5494aad4859fbdd119b7
+      internalID: 469860715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_055
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20a700cd56e8ece4081b179e63469375
+      internalID: -702539679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_056
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f22b4f1275780499c999ace38ef2b5
+      internalID: -576995767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_057
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 555c4e01f0092474c98af7eb2984d836
+      internalID: -2141487488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_058
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8be507b5446d44b449102fad8e1d2a8d
+      internalID: 1880713328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_059
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f44d5dcfe7c71a2499c51231f76f9387
+      internalID: -1862583873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_060
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51189d40cdd084646918fad7afa99a34
+      internalID: 1161802633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_061
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a03a70a5b2b6c2e4f80838a13a476a0b
+      internalID: -805046927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_062
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 699c0fb41b44bc6409bc3c5b80cc0960
+      internalID: 392088671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b1e97eab54479749b52b321677bd7c9
+      internalID: -735256158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_064
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f50c502147101314c87032ddfbb4bc84
+      internalID: -261445708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_065
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfdc03bc64207524a84fa24ece69cb4a
+      internalID: 999167748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shrine_bloom_066
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae82eda478b37214fad232eb5612508a
+      internalID: -2140421933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ed49c087fce578c478045842e093bee7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shrine_bloom_000: -1441029410
+      shrine_bloom_001: 1124767041
+      shrine_bloom_002: -344368432
+      shrine_bloom_003: 1376985427
+      shrine_bloom_004: -185317614
+      shrine_bloom_005: -954586673
+      shrine_bloom_006: 1579641835
+      shrine_bloom_007: -354011506
+      shrine_bloom_008: -896564156
+      shrine_bloom_009: 1735915343
+      shrine_bloom_010: -569903021
+      shrine_bloom_011: -1305476822
+      shrine_bloom_012: 1475273790
+      shrine_bloom_013: -2105027772
+      shrine_bloom_014: -118903500
+      shrine_bloom_015: 429905836
+      shrine_bloom_016: 615979523
+      shrine_bloom_017: -751907099
+      shrine_bloom_018: -1283970114
+      shrine_bloom_019: -312263183
+      shrine_bloom_020: -1561646134
+      shrine_bloom_021: 267761642
+      shrine_bloom_022: -1587604155
+      shrine_bloom_023: 87824088
+      shrine_bloom_024: 240745552
+      shrine_bloom_025: -1959593348
+      shrine_bloom_026: 98365639
+      shrine_bloom_027: -715473000
+      shrine_bloom_028: 127060640
+      shrine_bloom_029: -1044180216
+      shrine_bloom_030: -1391732067
+      shrine_bloom_031: -1831857733
+      shrine_bloom_032: 1292011341
+      shrine_bloom_033: 1473931827
+      shrine_bloom_034: 1211360519
+      shrine_bloom_035: -1851776540
+      shrine_bloom_036: 851687622
+      shrine_bloom_037: 74427500
+      shrine_bloom_038: -217611795
+      shrine_bloom_039: 1224393400
+      shrine_bloom_040: -1374548744
+      shrine_bloom_041: 1660651038
+      shrine_bloom_042: 1082634296
+      shrine_bloom_043: -1670711227
+      shrine_bloom_044: 1851954353
+      shrine_bloom_045: 1551343651
+      shrine_bloom_046: 1231564322
+      shrine_bloom_047: 1075208440
+      shrine_bloom_048: 668599115
+      shrine_bloom_049: 408858336
+      shrine_bloom_050: 1610695071
+      shrine_bloom_051: 137304242
+      shrine_bloom_052: -2054893490
+      shrine_bloom_053: -1849829045
+      shrine_bloom_054: 469860715
+      shrine_bloom_055: -702539679
+      shrine_bloom_056: -576995767
+      shrine_bloom_057: -2141487488
+      shrine_bloom_058: 1880713328
+      shrine_bloom_059: -1862583873
+      shrine_bloom_060: 1161802633
+      shrine_bloom_061: -805046927
+      shrine_bloom_062: 392088671
+      shrine_bloom_063: -735256158
+      shrine_bloom_064: -261445708
+      shrine_bloom_065: 999167748
+      shrine_bloom_066: -2140421933
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

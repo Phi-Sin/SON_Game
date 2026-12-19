@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: ore_kim
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -833681127, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 228695004, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1448495240, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1849879712, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1261853466, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 2039234878, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -152889548, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 871917635, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1182384177, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -272584710, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -848934033, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -637568644, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1272013303, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1981563647, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1757601011, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1894411811, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1721146354, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -2128780186, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -939629672, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 2020011360, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1188293772, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1697905500, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -2146691543, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1528035739, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 301776102, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -67084788, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1600312068, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1523815883, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1982548256, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 113203914, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1154128402, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 370643676, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -836157460, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -930618044, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1400513797, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -874400931, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 296832695, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1279677716, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -132363095, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1843628498, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1913168242, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -339249488, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1055601434, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 788508709, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 947765988, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -671966064, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1830642339, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1963651470, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 843133471, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: 1272571401, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  - {fileID: -1458817668, guid: f5f3dd39491e4dd4c8ec9b81f9efd5a8, type: 3}
+  fps: 16
+  loop: 1
+  source: pickups/crystal-shard

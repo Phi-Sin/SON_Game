@@ -116,6 +116,9 @@ namespace SON.EditorTools.Combat
                 var combat = root.GetComponent<PlayerCombat>();
                 if (combat == null) combat = root.AddComponent<PlayerCombat>();
                 if (root.GetComponent<CombatDebugView>() == null) root.AddComponent<CombatDebugView>();
+                // P2-12: máu (trúng đòn, ngã, hồi sinh) + túi tài nguyên
+                if (root.GetComponent<PlayerHealth>() == null) root.AddComponent<PlayerHealth>();
+                if (root.GetComponent<SON.Progression.PlayerInventory>() == null) root.AddComponent<SON.Progression.PlayerInventory>();
 
                 Transform slashT = root.transform.Find("Slash_Placeholder");
                 if (slashT == null)

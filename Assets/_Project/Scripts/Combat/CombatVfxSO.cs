@@ -32,6 +32,12 @@ namespace SON.Combat
         public VfxClipSO condense;
         public VfxClipSO bloom;
 
+        [Header("SON (P2-12)")]
+        [Tooltip("SON ngã xuống.")]
+        public VfxClipSO playerDeath;
+        [Tooltip("SON hồi sinh ở Đài Hoa Nhụy.")]
+        public VfxClipSO respawn;
+
         public VfxClipSO Hit(ElementType e) => e == ElementType.None ? null : hit[(int)e - 1];
         public VfxClipSO Shatter(ElementType e) => e == ElementType.None ? crit : shatter[(int)e - 1];
     }

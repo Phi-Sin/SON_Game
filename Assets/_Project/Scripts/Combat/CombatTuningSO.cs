@@ -80,6 +80,21 @@ namespace SON.Combat
         public float bloomPerShatter = 15f;
         public float bloomPerReaction = 8f;
 
+        [Header("SON trúng đòn & hồi sinh (P2-12). Spec chưa ghi số — giá trị đề xuất")]
+        [Tooltip("Bất tử sau khi trúng đòn (giây), SON nhấp nháy.")]
+        public float hurtInvulnerability = 1f;
+        [Tooltip("Hất lùi khi trúng đòn: ngang × đẩy của đòn, dọc cố định (u/s).")]
+        public float hurtKnockbackX = 9f;
+        public float hurtKnockbackY = 7f;
+        [Tooltip("Khóa điều khiển ngang sau khi bị hất (giây).")]
+        public float hurtControlLock = 0.22f;
+        [Tooltip("Ngã xuống bao lâu thì hồi sinh ở Đài Hoa Nhụy gần nhất (giây).")]
+        public float deathDelay = 1.4f;
+        [Tooltip("Bất tử sau khi hồi sinh (giây).")]
+        public float respawnInvulnerability = 1.5f;
+        [Tooltip("Rơi xuống vực: mất phần này của máu tối đa rồi về chỗ đứng vững gần nhất.")]
+        public float fallDamagePercent = 0.15f;
+
         [Header("Đổi hệ §5.4")]
         [Tooltip("Bánh xe Ngũ Hành làm chậm thời gian 70% → tỉ lệ 0.3.")]
         public float wheelTimeScale = 0.3f;

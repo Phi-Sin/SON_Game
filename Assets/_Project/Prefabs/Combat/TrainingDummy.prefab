@@ -145,6 +145,7 @@ MonoBehaviour:
   rootable: 1
   trainingDummy: 1
   respawnDelay: 2
+  driveKnockback: 1
 --- !u!114 &1483882031842614247
 MonoBehaviour:
   m_ObjectHideFlags: 0

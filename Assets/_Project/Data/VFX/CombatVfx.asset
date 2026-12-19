@@ -35,3 +35,5 @@ MonoBehaviour:
   tempered: {fileID: 11400000, guid: 6f7cbeee6e48a47419935c54c7ea4482, type: 2}
   condense: {fileID: 11400000, guid: 7f5eae4aa7ad3864494bb71a55e11c27, type: 2}
   bloom: {fileID: 11400000, guid: 15f743b7404e85f4b9eda742788f4671, type: 2}
+  playerDeath: {fileID: 11400000, guid: 39931ec70cfde584ca0fe46edbd3438d, type: 2}
+  respawn: {fileID: 11400000, guid: 4395917388127cc4ba04c37b49e652b9, type: 2}

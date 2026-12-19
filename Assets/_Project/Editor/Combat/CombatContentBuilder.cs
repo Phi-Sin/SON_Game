@@ -228,6 +228,8 @@ namespace SON.EditorTools.Combat
             lib.tempered = C("react_tempered");
             lib.condense = C("react_condense");
             lib.bloom = C("react_bloom");
+            lib.playerDeath = C("enemy_poof");
+            lib.respawn = C("son_respawn");
             EditorUtility.SetDirty(lib);
             return lib;
         }

@@ -14,11 +14,14 @@ namespace SON.Combat
 
         static readonly int BaseColorId = Shader.PropertyToID("_BaseColor");
         CombatTarget _target;
+        SON.Enemies.EnemyController _enemy;
+        static readonly Color Alert = new Color(1f, 0.25f, 0.2f);
         MaterialPropertyBlock _block;
 
         void Awake()
         {
             _target = GetComponent<CombatTarget>();
+            _enemy = GetComponent<SON.Enemies.EnemyController>();
             if (body == null) body = GetComponentInChildren<Renderer>();
             _block = new MaterialPropertyBlock();
         }
@@ -36,6 +39,16 @@ namespace SON.Combat
             if (a.IsStunned && Mathf.Repeat(Time.time * 8f, 1f) < 0.5f) c *= 0.55f;
             if (_target.RootRemaining > 0f) c = Color.Lerp(c, Elements.Color(ElementType.Moc), 0.5f);
             if (_target.BurnRemaining > 0f) c = Color.Lerp(c, Elements.Color(ElementType.Hoa), 0.35f + 0.25f * Mathf.Sin(Time.time * 20f));
+            if (_enemy != null)
+            {
+                // P2-10: báo trước đòn = thân nháy đỏ ngày càng nhanh; lúc ra đòn sáng hẳn lên
+                if (_enemy.State == SON.Enemies.EnemyState.Telegraph)
+                {
+                    float k = _enemy.StateTime / Mathf.Max(0.05f, _enemy.CurrentAttack.telegraph);
+                    c = Color.Lerp(c, Alert, 0.45f + 0.4f * Mathf.Sin(Time.time * Mathf.Lerp(18f, 40f, k)));
+                }
+                else if (_enemy.State == SON.Enemies.EnemyState.Attack) c = Color.Lerp(c, Color.white, 0.5f);
+            }
             if (_target.HitFlash > 0f) c = Color.white;
             c.a = 1f;
 

@@ -34,6 +34,20 @@ namespace SON.Combat
             if (kb == null) return;
             if (kb.f2Key.wasPressedThisFrame) visible = !visible;
             if (kb.f3Key.wasPressedThisFrame && player != null) player.DebugFillMeters();
+            if (kb.f4Key.wasPressedThisFrame && player != null && player.Stance != null) ToggleFireLock();
+        }
+
+        /// <summary>F4: khóa / mở hệ Hỏa để thử luật chống ức chế trên quái Kim (spec §5.2).</summary>
+        void ToggleFireLock()
+        {
+            ElementalStance st = player.Stance;
+            bool locked = st.IsUnlocked(ElementType.Hoa);
+            st.SetUnlocked(locked ? st.UnlockedMask & ~Elements.Bit(ElementType.Hoa) : st.UnlockedMask | Elements.Bit(ElementType.Hoa));
+            CombatFeed.Push(new FeedEntry
+            {
+                Position = player.transform.position + Vector3.up * 4f, Kind = FeedKind.Notice,
+                Label = locked ? "Khóa hệ Hỏa (F4 mở lại)" : "Mở lại hệ Hỏa", Time = Time.time,
+            });
         }
 
         void OnGUI()
@@ -82,6 +96,22 @@ namespace SON.Combat
 
         static string Hex(Color c) => ColorUtility.ToHtmlStringRGB(c);
 
+        /// <summary>Ổ khóa 20×24: quai + thân màu hệ + lỗ khóa.</summary>
+        static void DrawLock(Vector2 at, ElementType e)
+        {
+            Color c = Elements.Color(e);
+            GUI.color = new Color(0f, 0f, 0f, 0.8f);
+            GUI.DrawTexture(new Rect(at.x - 2f, at.y - 2f, 24f, 28f), Texture2D.whiteTexture);
+            GUI.color = c;
+            GUI.DrawTexture(new Rect(at.x + 4f, at.y, 12f, 3f), Texture2D.whiteTexture);
+            GUI.DrawTexture(new Rect(at.x + 4f, at.y, 3f, 10f), Texture2D.whiteTexture);
+            GUI.DrawTexture(new Rect(at.x + 13f, at.y, 3f, 10f), Texture2D.whiteTexture);
+            GUI.DrawTexture(new Rect(at.x, at.y + 9f, 20f, 15f), Texture2D.whiteTexture);
+            GUI.color = new Color(0.08f, 0.07f, 0.2f);
+            GUI.DrawTexture(new Rect(at.x + 8f, at.y + 13f, 4f, 7f), Texture2D.whiteTexture);
+            GUI.color = Color.white;
+        }
+
         void DrawTargets(float s)
         {
             ElementType mine = player.Stance.Current;
@@ -96,14 +126,20 @@ namespace SON.Combat
                 const float w = 96f;
                 var armorRect = new Rect(p.x - w * 0.5f, p.y - 34f, w, 16f);
                 if (a.HasArmor) Bar(armorRect, a.ArmorFraction, Elements.Color(t.Element));
+                // spec §5.2 luật chống ức chế: ổ khóa màu hệ khắc chế nhấp nháy ở góc thanh giáp
+                if (t.LockHint != ElementType.None && Mathf.Repeat(Time.unscaledTime * 4f, 1f) < 0.65f)
+                    DrawLock(new Vector2(armorRect.x - 24f, armorRect.y - 6f), t.LockHint);
                 Bar(new Rect(p.x - w * 0.5f, p.y - 16f, w, 12f), a.HpFraction, new Color(0.9f, 0.25f, 0.3f));
 
                 Color ec = Elements.Color(t.Element);
-                string name = $"<color=#{Hex(ec)}>{Elements.DisplayName(t.Element)}</color>";
+                var enemy = t.GetComponent<SON.Enemies.EnemyController>();
+                string name = enemy != null && enemy.Definition != null
+                    ? $"<color=#{Hex(ec)}>{enemy.Definition.displayName}</color>"
+                    : $"<color=#{Hex(ec)}>{Elements.DisplayName(t.Element)}</color>";
                 // spec §10: đang cầm đúng hệ khắc → ◆ vàng nhấp nháy
                 bool vulnerable = Elements.Evaluate(mine, t.Element) == ElementRelation.Counter;
                 if (vulnerable && Mathf.Repeat(Time.unscaledTime * 3f, 1f) < 0.7f) name = "<color=#ffd36a>◆</color> " + name;
-                GUI.Label(new Rect(p.x - w * 0.5f, p.y - 64f, 200f, 30f), name, _label);
+                GUI.Label(new Rect(p.x - w * 0.5f, p.y - 64f, 360f, 30f), name, _label);
 
                 string status = "";
                 if (a.IsStunned) status += $"<color=#ffd36a>CHOÁNG {a.StunRemaining:0.0}s</color> ";
@@ -111,6 +147,7 @@ namespace SON.Combat
                 if (t.BurnRemaining > 0f) status += "<color=#f48a22>cháy</color> ";
                 if (t.SlowRemaining > 0f) status += "<color=#d6a35c>chậm</color> ";
                 if (t.RootRemaining > 0f) status += "<color=#5db536>trói</color> ";
+                if (t.LockHint != ElementType.None) status += $"<color=#{Hex(Elements.Color(t.LockHint))}>cần hệ {Elements.DisplayName(t.LockHint)}</color> ";
                 if (status.Length > 0) GUI.Label(new Rect(p.x - w * 0.5f, p.y - 2f, 320f, 28f), status, _small);
             }
         }
@@ -125,7 +162,7 @@ namespace SON.Combat
                 ref readonly FeedEntry e = ref CombatFeed.Get(i);
                 // số đã có chữ pixel bay lên
                 if ((e.Kind == FeedKind.Damage || e.Kind == FeedKind.Burn) && pixelNumbers) continue;
-                bool callout = e.Kind == FeedKind.Shatter || e.Kind == FeedKind.Reaction || e.Kind == FeedKind.Ability;
+                bool callout = e.Kind == FeedKind.Shatter || e.Kind == FeedKind.Reaction || e.Kind == FeedKind.Ability || e.Kind == FeedKind.Notice;
                 float life = callout ? CalloutLife : FeedLife;
                 float age = now - e.Time;
                 if (age < 0f || age > life) continue;
@@ -148,6 +185,10 @@ namespace SON.Combat
                         text = SynergyTracker.DisplayName(e.Reaction) + "!"; c = new Color(0.96f, 0.55f, 0.75f); style = _big; break;
                     case FeedKind.Ability:
                         text = e.Label; c = Elements.Color(player.Stance.Current); style = _big; break;
+                    case FeedKind.Notice:
+                        text = e.Label; c = new Color(1f, 0.83f, 0.42f); style = _big; break;
+                    case FeedKind.Pickup:
+                        text = $"+{e.Value:0} {e.Label}"; c = new Color(0.87f, 0.89f, 0.92f); break;
                     case FeedKind.Denied:
                         text = e.Label; c = new Color(1f, 0.45f, 0.45f); break;
                     case FeedKind.Absorb:
@@ -186,7 +227,7 @@ namespace SON.Combat
             const float w = 560f;
             float x = vw - w - 16f, y = 16f;
             GUI.color = new Color(0f, 0f, 0f, 0.6f);
-            GUI.DrawTexture(new Rect(x, y, w, 372f), Texture2D.whiteTexture);
+            GUI.DrawTexture(new Rect(x, y, w, 420f), Texture2D.whiteTexture);
             GUI.color = Color.white;
             x += 12f; y += 8f;
 
@@ -245,7 +286,24 @@ namespace SON.Combat
             GUI.Label(new Rect(x, y, w, 24f), $"K {skillName}{cd}   ·   U {ultName}{full}", _small);
             y += 22f;
             string storm = player.BladeStormRemaining > 0f ? $"   ·   Bão kiếm {player.BladeStormRemaining:0.0}s" : "";
-            GUI.Label(new Rect(x, y, w, 24f), $"Combo nhịp {player.ComboIndex + 1}/3   ·   F3 nạp đầy{storm}", _small);
+            GUI.Label(new Rect(x, y, w, 24f), $"Combo nhịp {player.ComboIndex + 1}/3   ·   F3 nạp đầy   ·   F4 khóa Hỏa{storm}", _small);
+            y += 22f;
+            DrawInventory(x, y, w);
+        }
+
+        void DrawInventory(float x, float y, float w)
+        {
+            var inv = SON.Progression.PlayerInventory.Current;
+            var health = PlayerHealth.Current;
+            string text = health != null && health.Invulnerable && !health.IsDead ? $"<color=#f48cbf>Bất tử {health.InvulnerableRemaining:0.0}s</color>   " : "";
+            if (inv == null || inv.KindCount == 0) text += "Túi: trống";
+            else
+            {
+                text += "Túi:";
+                for (int i = 0; i < inv.KindCount; i++)
+                    text += $"  <color=#{Hex(inv.KindAt(i).color)}>{inv.KindAt(i).displayName} ×{inv.CountAt(i)}</color>";
+            }
+            GUI.Label(new Rect(x, y, w, 24f), text, _small);
         }
 
         void DrawWheel(float vw)

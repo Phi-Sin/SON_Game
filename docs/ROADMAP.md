@@ -104,9 +104,11 @@ Spec: §5, §9.3, §10 (đọc thuộc tính không cần chữ). Toàn bộ b�
 > Xong tuần 2 (18/12/2026): hiệu ứng chiêu lấy từ thư viện **pixelfx** (MIT, Patch & Hugo Duprez) theo yêu cầu của Phi: 44 hiệu ứng tô lại bằng bảng màu Ngũ Hành §8.3, xuất sprite sheet bằng `Tools/pixelfx/export.mjs` (danh sách trong `Tools/pixelfx/vfx.json`), nạp bằng `SON/VFX/Import Pixelfx Sheets` (16 PPU, Point, không nén). Số sát thương là chữ pixel 5×7 từ font của pixelfx. Phím: K / Y kỹ năng (tốn Spirit), U / RT tuyệt kỹ (đầy Nộ Hoa); Tương tác trên tay cầm chuyển từ Y sang D-pad lên; RT dùng chung với bám tường (sát tường thì RT là bám). Nộ Hoa tích theo đòn trúng / vỡ giáp / phản ứng Tương Sinh (spec chưa ghi, chỉnh trong `CombatTuning_Default`). Số liệu 5 bộ chiêu ở `Data/Elements/Movesets` (giá trị đề xuất). Phòng thử: F3 nạp đầy Spirit + Nộ Hoa. Liên Trảm Bạc dùng cú dash có sẵn của SON để lướt xuyên mục tiêu.
 
 **Tuần 3 – Kẻ địch**
-- [ ] P2-10 Khung AI quái: state machine, telegraph 0.4–0.6 s, nhận đòn / choáng / đẩy lùi
-- [ ] P2-11 Bacterian Kim thử nghiệm + quy tắc chống ức chế (icon khóa hệ nhấp nháy)
-- [ ] P2-12 Máu của SON: trúng đòn, bất tử ngắn, chết và hồi sinh ở điểm lưu gần nhất, rơi tài nguyên
+- [x] P2-10 Khung AI quái: state machine, telegraph 0.4–0.6 s, nhận đòn / choáng / đẩy lùi
+- [x] P2-11 Bacterian Kim thử nghiệm + quy tắc chống ức chế (icon khóa hệ nhấp nháy)
+- [x] P2-12 Máu của SON: trúng đòn, bất tử ngắn, chết và hồi sinh ở điểm lưu gần nhất, rơi tài nguyên
+
+> Xong tuần 3 (19/12/2026): phòng thử `SON/Scenes/Open Enemy Arena` (dựng lại: `SON/Enemies/Build Enemy Arena`). Quái **Bacterian Vảy Bạc** (Kim, `Data/Enemies/Enemy_BacterianVayBac`): đi tuần → thấy SON thì đuổi → báo trước (dấu ! pixelfx + thân nháy đỏ) → ra đòn → hồi; 2 đòn: Chém Vảy Bạc (báo 0.5 s) và Lao Thiết Lân (báo 0.6 s, lao 4.5 u). Đang báo trước / ra đòn thì đòn thường không cắt được, chỉ Choáng (Phá Giáp, Địa Chấn) mới cắt; lúc đi / đuổi thì khựng 0.22 s. Không tự bước khỏi mép bục; chạm thân mất 5 máu. Luật chống ức chế: đánh quái mà chưa mở hệ khắc thì ổ khóa màu hệ đó nhấp nháy ở góc thanh giáp (F4 khóa / mở hệ Hỏa để thử). Máu SON: trúng đòn bị hất lùi, cắt chiêu đang vận, bất tử 1 s (nhấp nháy); rơi vực mất 15% máu; ngã xuống 1.4 s rồi hồi sinh ở **Đài Hoa Nhụy** đã chạm gần nhất (đầy máu + Spirit, quái về chỗ cũ, bất tử 1.5 s). Cách hiểu "rơi tài nguyên": quái bị hạ rơi số lượng cố định (2 Quặng Bạc Rèn, không RNG theo §6.1), tự bay về SON và vào túi; SON ngã xuống không mất gì (spec không có hình phạt). Đài Hoa Nhụy bản cơ chế: bước vào là kích hoạt (spec ghi "tương tác"); lưu game, Bình Nhựa Hoa, dịch chuyển nhanh làm ở GĐ4. Mọi số trên là giá trị đề xuất, chỉnh trong `CombatTuning_Default` và asset quái.
 
 **Tuần 4 – Tinh anh & khung Boss**
 - [ ] P2-13 Quái Tinh Anh (giáp dày + cơ chế bảo vệ) và quái Đột Biến 2 hệ (đổi hệ theo chu kỳ, báo trước 1.0 s)
@@ -231,7 +233,8 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 | Chuỗi Tương Sinh (§5.3) | `Scripts/Combat/SynergyTracker`, `PlayerCombat` | 2 | Đã có (P2-04); đổi hệ + đòn thử (P2-05..06) |
 | Combo, Kỹ năng, Tuyệt kỹ 5 hệ (§5.4) | `Scripts/Combat/PlayerCombat*`, `ElementMovesetSO`, `Data/Elements/Movesets` | 2 | Bản cơ chế (P2-07..08) |
 | Hiệu ứng chiêu, số sát thương, pool (§8.2) | `Scripts/VFX/*`, `Art/VFX/Generated` (pixelfx), `Editor/VFX/PixelfxImporter` | 2 | Đã có (P2-09) |
-| Quái & Boss (§5.5) | `Scripts/Enemies/*` | 2 (cơ chế), 5–6 (hình), 7–8 (nội dung) | Chưa có |
+| Quái & Boss (§5.5) | `Scripts/Enemies/*`, `Data/Enemies` | 2 (cơ chế), 5–6 (hình), 7–8 (nội dung) | Khung AI + quái Kim (P2-10..11); Tinh anh, Đột Biến, Boss ở tuần 4 |
+| Máu SON, Đài Hoa Nhụy (§7.3), đồ rơi | `Scripts/Combat/PlayerHealth`, `Scripts/World/BloomShrine`, `Scripts/Progression/ResourcePickup`, `PlayerInventory` | 2 (cơ chế), 4 (lưu game) | Bản cơ chế (P2-12) |
 | Save JSON (§9.3) | `Scripts/Core/SaveSystem` | 4 | Chưa có |
 | Chế tạo tuyến tính (§6) | `Scripts/Progression/LinearCraftingService` | 4 | Chưa có |
 | HUD Đóa Hoa (§10) | `UI/` (UI Toolkit) | 4 (chức năng), 5 (hình) | Chưa có |

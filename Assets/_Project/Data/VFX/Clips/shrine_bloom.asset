@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: shrine_bloom
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1441029410, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1124767041, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -344368432, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1376985427, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -185317614, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -954586673, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1579641835, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -354011506, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -896564156, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1735915343, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -569903021, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1305476822, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1475273790, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -2105027772, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -118903500, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 429905836, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 615979523, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -751907099, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1283970114, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -312263183, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1561646134, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 267761642, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1587604155, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 87824088, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 240745552, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1959593348, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 98365639, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -715473000, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 127060640, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1044180216, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1391732067, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1831857733, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1292011341, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1473931827, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1211360519, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1851776540, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 851687622, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 74427500, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -217611795, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1224393400, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1374548744, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1660651038, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1082634296, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1670711227, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1851954353, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1551343651, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1231564322, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1075208440, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 668599115, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 408858336, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1610695071, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 137304242, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -2054893490, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1849829045, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 469860715, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -702539679, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -576995767, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -2141487488, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1880713328, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -1862583873, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 1161802633, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -805046927, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 392088671, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -735256158, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -261445708, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: 999167748, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  - {fileID: -2140421933, guid: 7093430de65f22c4bbb6a1808225c277, type: 3}
+  fps: 20
+  loop: 0
+  source: nature/healing-bloom

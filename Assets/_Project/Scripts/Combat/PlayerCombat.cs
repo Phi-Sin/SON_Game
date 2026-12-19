@@ -123,10 +123,14 @@ namespace SON.Combat
             if (elementSlots != null) foreach (var s in elementSlots) Enable(s);
         }
 
-        void OnDisable()
+        void OnDisable() => Interrupt();
+
+        /// <summary>Trúng đòn / ngã xuống: đóng bánh xe, cắt kỹ năng đang vận (Thác Cuốn Xoáy), xóa phím đánh gom sẵn.</summary>
+        public void Interrupt()
         {
             if (WheelOpen) CloseWheel(false);
             EndChannels();
+            _attackBuffer = 0f;
         }
 
         static void Enable(InputActionReference r) => r?.action?.Enable();
@@ -291,6 +295,9 @@ namespace SON.Combat
             bool crit = UnityEngine.Random.value < tuning.baseCritChance + critBonus;
             float dmg = tuning.basicDamage * damageScale * (crit ? tuning.critMultiplier : 1f);
             HitReport r = t.TakeHit(e, dmg, crit, armorScale);
+            // spec §5.2 luật chống ức chế: giáp mà SON chưa có hệ khắc → nhấp nháy ổ khóa màu hệ cần dùng
+            ElementType counter = Elements.CounteredBy(t.Element);
+            if (t.Armor.HasArmor && counter != ElementType.None && !Stance.IsUnlocked(counter)) t.ShowLockHint(counter);
             Vector2 c = t.Center;
             CombatFx.Hit(e, new Vector2(c.x - dir * t.Size.x * 0.3f, c.y), dir, crit);
             if (knockback > 0f) t.Knockback(knockback, dir);

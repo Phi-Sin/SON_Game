@@ -26,7 +26,8 @@ namespace SON.Player
             "Combo 3 nhịp: J · chuột trái · X     Đổi hệ: 1–5 · Q/E · LB/RB\n" +
             "Kỹ năng Nguyên Tố: K · Y (tốn Spirit)   Tuyệt kỹ Lõi: U · RT (đầy Nộ Hoa)\n" +
             "Bánh xe Ngũ Hành: giữ Tab · LT (xa giọt sương), chọn hướng, thả\n" +
-            "F3: nạp đầy Spirit + Nộ Hoa (phòng thử)";
+            "F3: nạp đầy Spirit + Nộ Hoa · F4: khóa/mở hệ Hỏa (thử ổ khóa trên quái Kim)\n" +
+            "Quái: dấu ! đỏ = sắp ra đòn (né / lùi); Đài Hoa Nhụy hồng = điểm hồi sinh, hồi đầy";
 
         void Awake()
         {
@@ -56,7 +57,7 @@ namespace SON.Player
 
             string status = $"Trạng thái: {player.StateMachine.Current}   Nhảy trên không còn: {m.AirJumpsLeft}   " +
                             $"Dash: {(m.CanDash ? "sẵn sàng" : $"hồi {Mathf.Max(0f, m.DashCooldownTimer):0.0}s")}";
-            GUI.Box(new Rect(16, 16, 900, 400), Controls + "\n\n" + status, _box);
+            GUI.Box(new Rect(16, 16, 900, 440), Controls + "\n\n" + status, _box);
 
             TidalBash bash = player.Bash;
             if (bash != null && (bash.IsAiming || bash.Candidate != null))
