@@ -12,6 +12,8 @@ namespace SON.Enemies
         Swipe,
         /// <summary>Lao tới <see cref="EnemyAttackSpec.lungeDistance"/> u, vùng đánh đi theo thân.</summary>
         Lunge,
+        /// <summary>Nhảy tới chỗ SON rồi đập xuống: vùng đánh hai bên thân lúc chạm đất (Boss).</summary>
+        Slam,
     }
 
     /// <summary>Một đòn của quái (spec §5.5: quái thường 2–3 đòn, báo trước rõ 0.4–0.6 s).</summary>
@@ -38,6 +40,10 @@ namespace SON.Enemies
         [Tooltip("Hiệu ứng lúc ra đòn (pixelfx), gốc ở chân quái.")]
         public VfxClipSO vfx;
         public Vector2 vfxOffset;
+        [Tooltip("Boss: đòn chỉ dùng từ phase này trở đi (1–3). Quái thường để 1.")]
+        [Range(1, 3)] public int minPhase;
+        [Tooltip("Đập (Slam): độ cao cú nhảy (u).")]
+        public float leapHeight;
     }
 
     /// <summary>Tài nguyên rơi cố định khi quái bị hạ (spec §6.1: không RNG).</summary>
@@ -88,5 +94,24 @@ namespace SON.Enemies
         public VfxClipSO alert;
         [Tooltip("Hiệu ứng khi bị hạ.")]
         public VfxClipSO death;
+
+        [Header("Tinh Anh: vỏ chắn phía trước (P2-13, spec §5.5)")]
+        [Tooltip("Có vỏ: lúc đi / đuổi / về thì đòn đánh từ phía trước bị chặn. Đánh sau lưng, đánh lúc nó ra đòn, hoặc làm Choáng (Địa Chấn) để vỡ vỏ.")]
+        public bool frontShell;
+        [Tooltip("Vỏ vỡ bao lâu (giây) sau khi bị Choáng.")]
+        public float shellBreakTime = 5f;
+        public VfxClipSO blockVfx;
+        public VfxClipSO shellBreakVfx;
+
+        [Header("Đột Biến 2 hệ (P2-13, spec §5.5)")]
+        [Tooltip("Hệ thứ hai. None = quái một hệ.")]
+        public ElementType secondElement = ElementType.None;
+        [Tooltip("Giữ một hệ bao lâu rồi đổi (giây).")]
+        public float shiftInterval = 8f;
+        [Tooltip("Đổi hệ: đứng yên, thân chuyển màu (spec: 1.0 s rõ rệt).")]
+        [Range(0.5f, 2f)] public float shiftTime = 1f;
+        public VfxClipSO shiftVfx;
+
+        public bool IsMutant => secondElement != ElementType.None && secondElement != element;
     }
 }

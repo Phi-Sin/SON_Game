@@ -12,6 +12,10 @@ namespace SON.EditorTools
         const string ArtBenchmark = "Assets/_Project/Scenes/ArtBenchmark.unity";
         const string CombatArena = "Assets/_Project/Scenes/Combat_Arena.unity";
         const string EnemyArena = "Assets/_Project/Scenes/Enemy_Arena.unity";
+        const string BossArena = "Assets/_Project/Scenes/Boss_Arena.unity";
+
+        [MenuItem("SON/Scenes/Open Boss Arena (Core + phòng Boss thử)", priority = -3)]
+        static void OpenBossArena() => Open(BossArena);
 
         [MenuItem("SON/Scenes/Open Enemy Arena (Core + phòng thử quái)", priority = -2)]
         static void OpenEnemyArena() => Open(EnemyArena);

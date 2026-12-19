@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: guard_block
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -996627335, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 1081436562, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 336002467, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 891461094, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 524727953, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 1248761948, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 1142225761, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 1874892253, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: -368581561, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 1079122420, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: -1426560944, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: -763773708, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 120754682, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 1240765820, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: -802576084, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: -749428227, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: -1604872480, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: -84698038, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: -453541327, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: -145199361, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 1653980552, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: 1559290455, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  - {fileID: -850412716, guid: f505b6b63039ec94e8fce0009df3821f, type: 3}
+  fps: 28
+  loop: 0
+  source: impacts/shield-block

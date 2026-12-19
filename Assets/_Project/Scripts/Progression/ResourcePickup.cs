@@ -96,7 +96,7 @@ namespace SON.Progression
             gameObject.SetActive(true);
             s_live.Add(this);
             // sprite gốc ở giữa, nhích lên để viên quặng nằm trên đất
-            _idle = resource.idle != null ? VfxPool.Play(resource.idle, transform.position + Vector3.up * 0.4f, false, 0f, transform) : default;
+            _idle = resource.idle != null ? VfxPool.Play(resource.idle, transform.position + Vector3.up * 0.4f, false, 0f, transform, resource.idleTint, 0) : default;
         }
 
         void Update()

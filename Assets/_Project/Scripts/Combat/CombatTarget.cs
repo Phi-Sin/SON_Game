@@ -13,6 +13,13 @@ namespace SON.Combat
     /// (thiêu đốt, làm chậm, trói chân) và của kỹ năng (choáng, đẩy lùi). Hình nộm tự hồi sinh sau khi bị hạ
     /// và tự trôi về chỗ cũ sau khi bị đẩy.
     /// </summary>
+    /// <summary>Khiên của quái Tinh Anh: chặn đòn đến từ phía <c>attackerSide</c> (−1 trái, +1 phải) nếu đang giơ khiên.</summary>
+    public interface IHitGuard
+    {
+        /// <summary>Trả về true nếu chặn (tự phát hiệu ứng chặn).</summary>
+        bool TryBlock(int attackerSide);
+    }
+
     [NoAutoStaticsCleanup] // danh sách tự dọn qua OnEnable/OnDisable
     public class CombatTarget : MonoBehaviour
     {
@@ -54,6 +61,10 @@ namespace SON.Combat
         public float RootRemaining { get; private set; }
         public float HitFlash { get; private set; }
         public bool IsStunned => Armor != null && Armor.IsStunned;
+        /// <summary>Không nhận sát thương, trạng thái (Boss đang chuyển phase).</summary>
+        public bool Invulnerable { get; set; }
+        public bool RootableFlag { get => rootable; set => rootable = value; }
+        IHitGuard _guard;
         /// <summary>Vận tốc đẩy lùi hiện tại (u/s), giảm dần.</summary>
         public float KnockVelocity => _knockVelocity;
         public bool DriveKnockback { get => driveKnockback; set => driveKnockback = value; }
@@ -90,6 +101,7 @@ namespace SON.Combat
         void Awake()
         {
             if (Armor == null && tuning != null) Armor = new ElementalArmor(element, maxArmor, maxHp, tuning);
+            _guard = GetComponent<IHitGuard>();
             _homeX = transform.position.x;
         }
 
@@ -98,10 +110,17 @@ namespace SON.Combat
 
         public HitReport TakeHit(ElementType attacker, float damage, bool critical) => TakeHit(attacker, damage, critical, 1f);
 
-        /// <summary><paramref name="armorScale"/>: nhân riêng phần trừ giáp (Kỹ năng Nguyên Tố).</summary>
-        public HitReport TakeHit(ElementType attacker, float damage, bool critical, float armorScale)
+        public HitReport TakeHit(ElementType attacker, float damage, bool critical, float armorScale) => TakeHit(attacker, damage, critical, armorScale, 0);
+
+        /// <summary>
+        /// <paramref name="armorScale"/>: nhân riêng phần trừ giáp (Kỹ năng Nguyên Tố). <paramref name="attackerSide"/>: kẻ đánh đứng
+        /// bên trái (−1) / phải (+1) mục tiêu, để khiên Tinh Anh chặn đòn phía trước; 0 = không xét (sóng nổ, đòn từ trên).
+        /// </summary>
+        public HitReport TakeHit(ElementType attacker, float damage, bool critical, float armorScale, int attackerSide)
         {
             if (!IsAlive) return default;
+            if (Invulnerable) return Deflect(attacker, "MIỄN NHIỄM");
+            if (attackerSide != 0 && _guard != null && _guard.TryBlock(attackerSide)) return Deflect(attacker, "CHẶN!");
             HitReport r = Armor.ApplyHit(attacker, damage, armorScale);
             r.Critical = critical;
             HitFlash = 0.1f;
@@ -111,10 +130,28 @@ namespace SON.Combat
             return r;
         }
 
+        HitReport Deflect(ElementType attacker, string label)
+        {
+            var r = new HitReport { AttackerElement = attacker, Blocked = true };
+            CombatFeed.Push(new FeedEntry { Position = Center, Kind = FeedKind.Blocked, Label = label, Element = attacker, Time = Time.time });
+            Hit?.Invoke(this, r);
+            return r;
+        }
+
+        /// <summary>Gắn khiên chặn đòn (vỏ Tinh Anh tự đăng ký lúc Awake).</summary>
+        public void SetGuard(IHitGuard guard) => _guard = guard;
+
+        /// <summary>Đổi hệ (quái Đột Biến): giáp giữ nguyên tỉ lệ.</summary>
+        public void SetElement(ElementType e)
+        {
+            element = e;
+            Armor?.SetElement(e);
+        }
+
         /// <summary>Phá giáp tức thì, kèm sóng nổ (Hải Lưu Tịnh Hóa với giáp Hỏa).</summary>
         public bool ForceShatter(ElementType attacker)
         {
-            if (!IsAlive || !Armor.ForceShatter()) return false;
+            if (!IsAlive || Invulnerable || !Armor.ForceShatter()) return false;
             HitFlash = 0.1f;
             CombatFeed.Push(new FeedEntry { Position = Center + Vector2.up, Kind = FeedKind.Shatter, Element = attacker, Time = Time.time });
             OnShattered();
@@ -130,13 +167,13 @@ namespace SON.Combat
         /// <summary>Choáng ngắn (hất tung của Địa Chấn Hổ Phách).</summary>
         public void ApplyStun(float duration)
         {
-            if (IsAlive) Armor.ApplyStun(duration);
+            if (IsAlive && !Invulnerable) Armor.ApplyStun(duration);
         }
 
         /// <summary>Đẩy lùi <paramref name="distance"/> u theo hướng <paramref name="direction"/> (±1). Bị trói chân thì đứng yên.</summary>
         public void Knockback(float distance, int direction)
         {
-            if (!IsAlive || distance <= 0f || RootRemaining > 0f) return;
+            if (!IsAlive || Invulnerable || distance <= 0f || RootRemaining > 0f) return;
             // quãng trượt = v0 / decay
             _knockVelocity = direction * distance * KnockDecay;
             _homeTimer = HomeDelay;
@@ -152,7 +189,7 @@ namespace SON.Combat
         /// <summary>Sát thương thẳng vào máu (sóng nổ, thiêu đốt).</summary>
         public void TakeTrueDamage(float amount, FeedKind kind)
         {
-            if (!IsAlive || amount <= 0f) return;
+            if (!IsAlive || Invulnerable || amount <= 0f) return;
             Armor.ApplyTrueDamage(amount);
             CombatFeed.Push(new FeedEntry
             {
@@ -176,7 +213,7 @@ namespace SON.Combat
 
         public void ApplyBurn(float dps, float duration)
         {
-            if (!IsAlive) return;
+            if (!IsAlive || Invulnerable) return;
             _burnDps = Mathf.Max(_burnDps, dps);
             BurnRemaining = Mathf.Max(BurnRemaining, duration);
         }
@@ -206,7 +243,7 @@ namespace SON.Combat
 
         public void ApplyRoot(float duration)
         {
-            if (!IsAlive || !rootable) return;
+            if (!IsAlive || !rootable || Invulnerable) return;
             bool fresh = RootRemaining <= 0f;
             RootRemaining = Mathf.Max(RootRemaining, duration);
             _knockVelocity = 0f;
@@ -281,6 +318,7 @@ namespace SON.Combat
             LockHintRemaining = 0f;
             LockHint = ElementType.None;
             SlowAmount = 0f;
+            Invulnerable = false;
             HitFlash = 0f;
             _burnDps = _burnAccum = 0f;
             Armor.ResetFull();

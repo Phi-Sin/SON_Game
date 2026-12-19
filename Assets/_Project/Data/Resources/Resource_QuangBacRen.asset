@@ -16,4 +16,5 @@ MonoBehaviour:
   displayName: "Qu\u1EB7ng B\u1EA1c R\xE8n"
   color: {r: 0.8666667, g: 0.8901961, b: 0.91764706, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
+  idleTint: {r: 1, g: 1, b: 1, a: 1}
   collect: {fileID: 11400000, guid: cbcead18ccb3fc543b2d7efeb471ed9e, type: 2}

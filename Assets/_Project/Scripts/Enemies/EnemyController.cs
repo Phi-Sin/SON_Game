@@ -1,5 +1,7 @@
+using System;
 using System.Collections.Generic;
 using SON.Combat;
+using SON.Core;
 using SON.Progression;
 using SON.VFX;
 using Unity.Scripting.LifecycleManagement;
@@ -22,6 +24,10 @@ namespace SON.Enemies
         Stunned,
         /// <summary>Mất dấu SON: về chỗ đứng gốc.</summary>
         Return,
+        /// <summary>Quái Đột Biến đổi hệ (spec §5.5: 1.0 s, thân chuyển màu): đứng yên.</summary>
+        Shift,
+        /// <summary>Đứng yên theo lệnh (Boss chuyển phase).</summary>
+        Hold,
         Dead,
     }
 
@@ -58,6 +64,27 @@ namespace SON.Enemies
         int _nextAttack;
         bool _attackLanded;
         VfxHandle _alert;
+        float _shiftTimer;
+        float _holdTime;
+        float _slamFromX, _slamToX;
+        Vector3 _visualBase;
+
+        /// <summary>Boss: phase hiện tại (đòn có minPhase lớn hơn thì chưa dùng).</summary>
+        public int Phase { get; set; } = 1;
+        /// <summary>Boss cuồng nộ: nhân tốc độ đi, thời gian báo trước, nghỉ giữa đòn.</summary>
+        public float SpeedScale { get; set; } = 1f;
+        public float TelegraphScale { get; set; } = 1f;
+        public float CooldownScale { get; set; } = 1f;
+        /// <summary>Hệ sẽ đổi sang (quái Đột Biến), và tiến độ đổi 0..1 khi đang <see cref="EnemyState.Shift"/>.</summary>
+        public ElementType NextElement { get; private set; }
+        public float ShiftProgress => State == EnemyState.Shift && definition != null ? Mathf.Clamp01(StateTime / definition.shiftTime) : 0f;
+        public float ShiftTimer => _shiftTimer;
+        public float TelegraphTime => CurrentAttack.telegraph * TelegraphScale;
+
+        /// <summary>Đòn Đập vừa chạm đất (Boss mở cửa sổ phản công).</summary>
+        public event Action<EnemyController> SlamLanded;
+        /// <summary>Về chỗ cũ (SON hồi sinh).</summary>
+        public event Action<EnemyController> WasReset;
 
         public static IReadOnlyList<EnemyController> All => s_all;
 
@@ -103,7 +130,24 @@ namespace SON.Enemies
             _home = transform.position;
             Facing = startFacing >= 0 ? 1 : -1;
             _patrolDir = Facing;
+            if (visual != null) _visualBase = visual.localPosition;
+            ResetShift();
             Enter(EnemyState.Patrol);
+        }
+
+        void ResetShift()
+        {
+            if (definition == null) return;
+            _shiftTimer = definition.shiftInterval;
+            NextElement = definition.IsMutant ? definition.secondElement : definition.element;
+        }
+
+        /// <summary>Đứng yên <paramref name="seconds"/> giây (Boss chuyển phase), hủy đòn đang báo / đang ra.</summary>
+        public void Hold(float seconds)
+        {
+            _holdTime = seconds;
+            AttackIndex = -1;
+            Enter(EnemyState.Hold);
         }
 
         void OnEnable() => s_all.Add(this);
@@ -120,8 +164,13 @@ namespace SON.Enemies
             _nextAttack = 0;
             Facing = startFacing >= 0 ? 1 : -1;
             _patrolDir = Facing;
+            Phase = 1;
+            SpeedScale = TelegraphScale = CooldownScale = 1f;
+            if (definition != null) _target.SetElement(definition.element);
+            ResetShift();
             Enter(EnemyState.Patrol);
             ApplyFacing();
+            WasReset?.Invoke(this);
         }
 
         void Update()
@@ -150,11 +199,19 @@ namespace SON.Enemies
             }
             else if (State == EnemyState.Stunned) Enter(EnemyState.Chase);
 
+            // quái Đột Biến: hết giờ thì đổi hệ, nhưng không cắt ngang đòn đang ra
+            if (definition.IsMutant && State != EnemyState.Stunned && State != EnemyState.Shift)
+            {
+                _shiftTimer -= aiDt;
+                if (_shiftTimer <= 0f && (State == EnemyState.Patrol || State == EnemyState.Chase || State == EnemyState.Return))
+                    Enter(EnemyState.Shift);
+            }
+
             float moveX = Think(player, hasPlayer);
             if (_target.RootRemaining > 0f) moveX = 0f;
 
-            if (hasPlayer && State != EnemyState.Stunned && definition.contactDamage > 0f && _target.Bounds.Overlaps(player.Hurtbox))
-                player.TakeHit(definition.contactDamage, definition.element, _target.Center, ContactKnockback);
+            if (hasPlayer && State != EnemyState.Stunned && State != EnemyState.Hold && definition.contactDamage > 0f && _target.Bounds.Overlaps(player.Hurtbox))
+                player.TakeHit(definition.contactDamage, _target.Element, _target.Center, ContactKnockback);
 
             Move(moveX * pace, _target.KnockVelocity, dt);
             ApplyFacing();
@@ -179,7 +236,7 @@ namespace SON.Enemies
                     float toHome = _home.x - transform.position.x;
                     if (Mathf.Abs(toHome) < 0.2f) { Enter(EnemyState.Patrol); return 0f; }
                     Facing = toHome > 0f ? 1 : -1;
-                    return Facing * d.moveSpeed;
+                    return Facing * d.moveSpeed * SpeedScale;
 
                 case EnemyState.Chase:
                 {
@@ -194,20 +251,21 @@ namespace SON.Enemies
                         Enter(EnemyState.Telegraph);
                         return 0f;
                     }
-                    return gap > 0.25f ? Facing * d.moveSpeed : 0f;
+                    return gap > 0.25f ? Facing * d.moveSpeed * SpeedScale : 0f;
                 }
 
                 case EnemyState.Telegraph:
-                    if (StateTime >= CurrentAttack.telegraph) Enter(EnemyState.Attack);
+                    if (StateTime >= TelegraphTime) Enter(EnemyState.Attack, player);
                     return 0f;
 
                 case EnemyState.Attack:
                 {
                     EnemyAttackSpec a = CurrentAttack;
+                    if (a.kind == EnemyAttackKind.Slam) return SlamStep(a, player, hasPlayer);
                     Rect box = AttackBox(a);
                     LastAttackBox = box;
                     if (!_attackLanded && hasPlayer && box.Overlaps(player.Hurtbox))
-                        _attackLanded = player.TakeHit(a.damage, d.element, _target.Center, a.knockback);
+                        _attackLanded = player.TakeHit(a.damage, _target.Element, _target.Center, a.knockback);
                     if (StateTime >= a.active) { Enter(EnemyState.Recover); return 0f; }
                     return a.kind == EnemyAttackKind.Lunge && a.active > 0f ? Facing * a.lungeDistance / a.active : 0f;
                 }
@@ -215,7 +273,7 @@ namespace SON.Enemies
                 case EnemyState.Recover:
                     if (StateTime >= CurrentAttack.recovery)
                     {
-                        _cooldown = d.attackCooldown;
+                        _cooldown = d.attackCooldown * CooldownScale;
                         AttackIndex = -1;
                         Enter(EnemyState.Chase);
                     }
@@ -225,9 +283,63 @@ namespace SON.Enemies
                     if (StateTime >= d.flinchTime) Enter(EnemyState.Chase);
                     return 0f;
 
+                case EnemyState.Shift:
+                    if (StateTime >= d.shiftTime) FinishShift();
+                    return 0f;
+
+                case EnemyState.Hold:
+                    if (StateTime >= _holdTime) Enter(EnemyState.Chase);
+                    return 0f;
+
                 default:
                     return 0f;
             }
+        }
+
+        /// <summary>Đập: bay vòng cung tới chỗ SON đứng lúc ra đòn, chạm đất thì đánh hai bên thân.</summary>
+        float SlamStep(in EnemyAttackSpec a, PlayerHealth player, bool hasPlayer)
+        {
+            float k = a.active > 0f ? Mathf.Clamp01(StateTime / a.active) : 1f;
+            if (visual != null) visual.localPosition = _visualBase + Vector3.up * (Mathf.Sin(k * Mathf.PI) * a.leapHeight);
+            if (k < 1f) return a.active > 0f ? (_slamToX - _slamFromX) / a.active : 0f;
+
+            if (visual != null) visual.localPosition = _visualBase;
+            Vector2 feet = transform.position;
+            Rect box = new Rect(feet.x - a.reach.x * 0.5f, feet.y - 0.2f, a.reach.x, a.reach.y);
+            LastAttackBox = box;
+            if (hasPlayer && box.Overlaps(player.Hurtbox)) player.TakeHit(a.damage, _target.Element, _target.Center, a.knockback);
+            if (a.vfx != null) VfxPool.Play(a.vfx, transform.position + new Vector3(0f, a.vfxOffset.y, 0f), Facing < 0);
+            HitstopService.Light();
+            Enter(EnemyState.Recover);
+            SlamLanded?.Invoke(this);
+            return 0f;
+        }
+
+        void FinishShift()
+        {
+            ElementType next = NextElement;
+            NextElement = _target.Element;
+            _target.SetElement(next);
+            _shiftTimer = definition.shiftInterval;
+            CombatFeed.Push(new FeedEntry { Position = _target.Center + Vector2.up * 0.6f, Kind = FeedKind.Notice, Label = ShiftLabel(next), Element = next, Time = Time.time });
+            Enter(EnemyState.Chase);
+        }
+
+        static string[] s_shiftLabels;
+
+        /// <summary>Chữ "Đổi hệ: X" dựng sẵn một lần (không cấp phát trong lúc chơi).</summary>
+        static string ShiftLabel(ElementType e)
+        {
+            if (s_shiftLabels == null)
+            {
+                var values = (ElementType[])Enum.GetValues(typeof(ElementType));
+                int max = 0;
+                for (int i = 0; i < values.Length; i++) max = Mathf.Max(max, (int)values[i]);
+                s_shiftLabels = new string[max + 1];
+                for (int i = 0; i < values.Length; i++) s_shiftLabels[(int)values[i]] = "Đổi hệ: " + Elements.DisplayName(values[i]);
+            }
+            int k = (int)e;
+            return k >= 0 && k < s_shiftLabels.Length ? s_shiftLabels[k] : "Đổi hệ";
         }
 
         /// <summary>Xoay vòng các đòn, lấy đòn đầu tiên với tới SON.</summary>
@@ -239,7 +351,7 @@ namespace SON.Enemies
             for (int k = 0; k < list.Length; k++)
             {
                 int i = (_nextAttack + k) % list.Length;
-                if (gap > list[i].triggerRange) continue;
+                if (gap > list[i].triggerRange || list[i].minPhase > Phase) continue;
                 index = i;
                 _nextAttack = (i + 1) % list.Length;
                 return true;
@@ -263,9 +375,11 @@ namespace SON.Enemies
             return new Rect(x0, feet.y + _target.Size.y * 0.5f - a.reach.y * 0.5f, a.reach.x, a.reach.y);
         }
 
-        void Enter(EnemyState s)
+        void Enter(EnemyState s, PlayerHealth player = null)
         {
             if (State == EnemyState.Telegraph && s != EnemyState.Attack) _alert.Stop(true);
+            if (State == EnemyState.Attack && s != EnemyState.Recover && visual != null) visual.localPosition = _visualBase;
+            if (State == EnemyState.Shift && s != EnemyState.Chase) _shiftTimer = Mathf.Min(_shiftTimer, 2f); // bị cắt (choáng) thì thử lại sớm
             State = s;
             StateTime = 0f;
             switch (s)
@@ -278,15 +392,29 @@ namespace SON.Enemies
                 {
                     _attackLanded = false;
                     EnemyAttackSpec a = CurrentAttack;
+                    if (a.kind == EnemyAttackKind.Slam)
+                    {
+                        _slamFromX = transform.position.x;
+                        float aim = player != null ? player.Center.x : _slamFromX + Facing * a.lungeDistance;
+                        _slamToX = _slamFromX + Mathf.Clamp(aim - _slamFromX, -a.lungeDistance, a.lungeDistance);
+                        break; // hiệu ứng phát lúc chạm đất
+                    }
                     if (a.vfx != null)
                         VfxPool.Play(a.vfx, transform.position + new Vector3(a.vfxOffset.x * Facing, a.vfxOffset.y, 0f), Facing < 0, 0f,
                             a.kind == EnemyAttackKind.Lunge ? transform : null);
                     break;
                 }
+                case EnemyState.Shift:
+                    if (definition != null && definition.shiftVfx != null)
+                        VfxPool.Play(definition.shiftVfx, transform.position + Vector3.up * (_target.Size.y * 0.5f), false, 0f, transform,
+                            Elements.Color(NextElement), 0);
+                    AttackIndex = -1;
+                    break;
                 case EnemyState.Stunned:
                 case EnemyState.Flinch:
                 case EnemyState.Patrol:
                 case EnemyState.Return:
+                case EnemyState.Hold:
                     AttackIndex = -1;
                     break;
             }
@@ -294,7 +422,7 @@ namespace SON.Enemies
 
         void OnHit(CombatTarget t, HitReport r)
         {
-            if (State == EnemyState.Dead) return;
+            if (State == EnemyState.Dead || r.Blocked) return;
             PlayerHealth p = PlayerHealth.Current;
             if (p != null) Facing = p.Center.x >= _target.Center.x ? 1 : -1;
             // đang báo trước / ra đòn thì không khựng (chỉ Choáng cắt đòn); còn lại khựng ngắn rồi đuổi

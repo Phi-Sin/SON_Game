@@ -14,8 +14,8 @@ using UnityEngine.SceneManagement;
 namespace SON.EditorTools.Enemies
 {
     /// <summary>
-    /// GĐ2 tuần 3: dựng phòng thử quái <c>Enemy_Arena</c>: 2 Đài Hoa Nhụy, Bacterian Vảy Bạc (Kim) đứng lẻ, trên bục và
-    /// theo cặp, một hố có bậc giữa để thử rơi vực mất máu. Tạo prefab quái và prefab Đài Hoa Nhụy (hình giữ chỗ),
+    /// GĐ2 tuần 3–4: dựng phòng thử quái <c>Enemy_Arena</c>: 2 Đài Hoa Nhụy, Bacterian Vảy Bạc (Kim) đứng lẻ, trên bục và
+    /// theo cặp, Tinh Anh Khiên Thiết, Đột Biến Kim–Mộc, một hố có bậc giữa để thử rơi vực mất máu. Tạo prefab quái và prefab Đài Hoa Nhụy (hình giữ chỗ),
     /// gắn máu + túi đồ vào prefab SON. Chạy lại là dựng lại từ đầu.
     /// </summary>
     public static class EnemyArenaBuilder
@@ -27,6 +27,9 @@ namespace SON.EditorTools.Enemies
         const string StoneMatPath = "Assets/_Project/Art/Materials/M_ShrineStone_Placeholder.mat";
         const string GlowMatPath = "Assets/_Project/Art/Materials/M_ShrineGlow_Placeholder.mat";
         const string EyeMatPath = "Assets/_Project/Art/Materials/M_EnemyEye_Placeholder.mat";
+        const string ShellMatPath = "Assets/_Project/Art/Materials/M_EnemyShell_Placeholder.mat";
+        public const string ElitePrefabPath = "Assets/_Project/Prefabs/Enemies/Enemy_TinhAnhKhienThiet.prefab";
+        public const string MutantPrefabPath = "Assets/_Project/Prefabs/Enemies/Enemy_DotBienKimMoc.prefab";
 
         [MenuItem("SON/Enemies/Build Enemy Arena (phòng thử quái)")]
         public static void BuildMenu()
@@ -35,7 +38,7 @@ namespace SON.EditorTools.Enemies
             Build();
         }
 
-        static Material Lit(string path, Color color, bool emissive = false)
+        public static Material Lit(string path, Color color, bool emissive = false)
         {
             var m = AssetDatabase.LoadAssetAtPath<Material>(path);
             if (m == null)
@@ -49,7 +52,7 @@ namespace SON.EditorTools.Enemies
             return m;
         }
 
-        static GameObject Primitive(PrimitiveType type, string name, Transform parent, Vector3 pos, Vector3 scale, Material mat)
+        public static GameObject Primitive(PrimitiveType type, string name, Transform parent, Vector3 pos, Vector3 scale, Material mat)
         {
             var go = GameObject.CreatePrimitive(type);
             Object.DestroyImmediate(go.GetComponent<Collider>());
@@ -63,32 +66,43 @@ namespace SON.EditorTools.Enemies
             return go;
         }
 
-        public static GameObject EnsureEnemyPrefab(CombatTuningSO tuning, EnemyDefinitionSO def)
+        public static GameObject EnsureEnemyPrefab(CombatTuningSO tuning, EnemyDefinitionSO def) => EnsureEnemyPrefab(tuning, def, EnemyPrefabPath);
+
+        /// <summary>Prefab quái hình giữ chỗ, kích thước theo <see cref="EnemyDefinitionSO.size"/>; quái có vỏ thì thêm tấm vỏ trước mặt.</summary>
+        public static GameObject EnsureEnemyPrefab(CombatTuningSO tuning, EnemyDefinitionSO def, string path, int startFacing = -1)
         {
-            WorldManifestImporter.EnsureFolder(Path.GetDirectoryName(EnemyPrefabPath).Replace('\\', '/'));
-            var root = new GameObject("Enemy_BacterianVayBac");
+            WorldManifestImporter.EnsureFolder(Path.GetDirectoryName(path).Replace('\\', '/'));
+            var root = new GameObject(Path.GetFileNameWithoutExtension(path));
             try
             {
+                Vector2 sz = def.size;
                 var visual = new GameObject("Visual").transform;
                 visual.SetParent(root.transform, false);
                 // thân + "mắt" lệch về phía trước để thấy hướng mặt (hình giữ chỗ tới GĐ6)
-                Primitive(PrimitiveType.Capsule, "Body_Placeholder", visual, new Vector3(0f, 1.3f, 0f), new Vector3(1.5f, 1.3f, 1.2f),
+                Primitive(PrimitiveType.Capsule, "Body_Placeholder", visual, new Vector3(0f, sz.y * 0.5f, 0f), new Vector3(sz.x * 0.94f, sz.y * 0.5f, sz.x * 0.75f),
                     AssetDatabase.LoadAssetAtPath<Material>(BodyMatPath));
-                Primitive(PrimitiveType.Cube, "Eye_Placeholder", visual, new Vector3(0.55f, 1.85f, -0.55f), new Vector3(0.35f, 0.25f, 0.1f),
+                Primitive(PrimitiveType.Cube, "Eye_Placeholder", visual, new Vector3(sz.x * 0.34f, sz.y * 0.71f, -sz.x * 0.34f), new Vector3(sz.x * 0.22f, sz.y * 0.1f, 0.1f),
                     Lit(EyeMatPath, new Color(0.08f, 0.07f, 0.2f)));
 
-                var target = root.AddComponent<CombatTarget>();
+                root.AddComponent<CombatTarget>();
                 var enemy = root.AddComponent<EnemyController>();
                 enemy.Configure(def, tuning, 1 << GreyboxKit.WorldLayer);
                 root.AddComponent<CombatTargetView>();
                 root.AddComponent<CombatTargetFx>();
                 var so = new SerializedObject(enemy);
                 so.FindProperty("visual").objectReferenceValue = visual;
+                so.FindProperty("startFacing").intValue = startFacing;
                 so.ApplyModifiedPropertiesWithoutUndo();
                 var tv = new SerializedObject(root.GetComponent<CombatTargetView>());
                 tv.FindProperty("body").objectReferenceValue = visual.Find("Body_Placeholder").GetComponent<Renderer>();
                 tv.ApplyModifiedPropertiesWithoutUndo();
-                return PrefabUtility.SaveAsPrefabAsset(root, EnemyPrefabPath);
+                if (def.frontShell)
+                {
+                    var plate = Primitive(PrimitiveType.Cube, "Shell_Placeholder", visual, new Vector3(sz.x * 0.5f + 0.2f, sz.y * 0.5f, -0.3f),
+                        new Vector3(0.55f, sz.y * 0.95f, sz.x * 0.95f), Lit(ShellMatPath, new Color(0.3f, 0.4f, 0.58f)));
+                    root.AddComponent<EnemyShell>().Configure(plate.transform);
+                }
+                return PrefabUtility.SaveAsPrefabAsset(root, path);
             }
             finally { Object.DestroyImmediate(root); }
         }
@@ -122,6 +136,8 @@ namespace SON.EditorTools.Enemies
             var def = EnemyContentBuilder.EnsureKimEnemy(false);
             CombatArenaBuilder.EnsureDummyPrefab(tuning);
             var enemyPrefab = EnsureEnemyPrefab(tuning, def);
+            var elitePrefab = EnsureEnemyPrefab(tuning, EnemyContentBuilder.EnsureElite(false), ElitePrefabPath);
+            var mutantPrefab = EnsureEnemyPrefab(tuning, EnemyContentBuilder.EnsureMutant(false), MutantPrefabPath);
             var shrinePrefab = EnsureShrinePrefab();
             CombatArenaBuilder.EnsurePlayerCombat(tuning, vfx, movesets);
             AssetDatabase.SaveAssets();
@@ -163,7 +179,8 @@ namespace SON.EditorTools.Enemies
             Put(shrinePrefab, "BloomShrine_B", 22f, 0f);
             Put(enemyPrefab, "VayBac_PairA", 40f, 0f);
             Put(enemyPrefab, "VayBac_PairB", 44f, 0f);
-            Put(enemyPrefab, "VayBac_Far", 84f, 0f);
+            Put(elitePrefab, "TinhAnh_KhienThiet", 70f, 0f);
+            Put(mutantPrefab, "DotBien_KimMoc", 96f, 0f);
 
             EditorSceneManager.MarkSceneDirty(scene);
             EditorSceneManager.SaveScene(scene, ScenePath);

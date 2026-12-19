@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
@@ -41,6 +42,8 @@ namespace SON.Player
         public static readonly IBashTargetQuery Query = new Registry();
 
         public Vector2 Position => transform.position;
+        /// <summary>Vừa bị Bash (Boss: lõi lộ ra ở cửa sổ phản công).</summary>
+        public event Action<BashTarget, Vector2> Bashed;
         public bool CanBeBashed => _cooldown <= 0f && isActiveAndEnabled;
 
         void Awake()
@@ -78,6 +81,7 @@ namespace SON.Player
         {
             _cooldown = rebashDelay;
             _recoil = -(Vector3)(launchDirection.normalized * recoilDistance);
+            Bashed?.Invoke(this, launchDirection);
         }
 
         void Update()

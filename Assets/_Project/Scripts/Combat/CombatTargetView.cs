@@ -44,10 +44,21 @@ namespace SON.Combat
                 // P2-10: báo trước đòn = thân nháy đỏ ngày càng nhanh; lúc ra đòn sáng hẳn lên
                 if (_enemy.State == SON.Enemies.EnemyState.Telegraph)
                 {
-                    float k = _enemy.StateTime / Mathf.Max(0.05f, _enemy.CurrentAttack.telegraph);
+                    float k = _enemy.StateTime / Mathf.Max(0.05f, _enemy.TelegraphTime);
                     c = Color.Lerp(c, Alert, 0.45f + 0.4f * Mathf.Sin(Time.time * Mathf.Lerp(18f, 40f, k)));
                 }
                 else if (_enemy.State == SON.Enemies.EnemyState.Attack) c = Color.Lerp(c, Color.white, 0.5f);
+                // P2-13 Đột Biến: 1.0 s chuyển màu hệ cũ → hệ mới, nhấp nháy hai màu rồi chốt
+                else if (_enemy.State == SON.Enemies.EnemyState.Shift)
+                {
+                    float k = _enemy.ShiftProgress;
+                    Color next = Elements.Color(_enemy.NextElement);
+                    float flick = Mathf.Repeat(Time.time * Mathf.Lerp(6f, 16f, k), 1f) < 0.5f ? 0f : 1f;
+                    c = Color.Lerp(c, next, Mathf.Clamp01(k * 0.7f + flick * 0.3f + (k > 0.85f ? 1f : 0f)));
+                }
+                // P2-14 Boss chuyển phase: sáng trắng chớp
+                else if (_enemy.State == SON.Enemies.EnemyState.Hold)
+                    c = Color.Lerp(c, Color.white, 0.35f + 0.35f * Mathf.Sin(Time.time * 30f));
             }
             if (_target.HitFlash > 0f) c = Color.white;
             c.a = 1f;

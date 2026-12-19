@@ -330,7 +330,9 @@ namespace SON.Combat
                     ref AbilitySpec s = ref set.skill;
                     var area = GroundArea(p.Position, s.range * 2f, s.height);
                     LastAttackArea = area;
+                    _groundWave = true;
                     int n = Strike(area, ElementType.Tho, s.damage, s.armorScale, 0f, 0f, 0, out _);
+                    _groundWave = false;
                     for (int i = 0; i < n; i++) _hits[i].ApplyStun(s.status);
                     float shield = Vitals.MaxHp * s.percent;
                     Vitals.AddShield(shield, s.duration);
@@ -354,7 +356,9 @@ namespace SON.Combat
                     ref AbilitySpec u = ref set.ultimate;
                     var area = GroundArea(p.Position, u.radius * 2f, u.height);
                     LastAttackArea = area;
+                    _groundWave = true;
                     int n = Strike(area, ElementType.Tho, u.damage, u.armorScale, 0f, 0f, 0, out _);
+                    _groundWave = false;
                     for (int i = 0; i < n; i++) _hits[i].ApplyStun(u.status);
                     if (n > 0)
                     {

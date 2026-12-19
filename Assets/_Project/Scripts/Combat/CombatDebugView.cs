@@ -60,6 +60,7 @@ namespace SON.Combat
             float vw = Screen.width / s;
 
             DrawTargets(s);
+            DrawBoss(vw, Screen.height / s);
             DrawFeed(s);
             DrawPanel(vw);
             if (player.WheelOpen) DrawWheel(vw);
@@ -121,6 +122,7 @@ namespace SON.Combat
                 CombatTarget t = all[i];
                 ElementalArmor a = t.Armor;
                 if (a == null || !t.IsAlive) continue;
+                if (SON.Enemies.BossPhaseController.Current != null && SON.Enemies.BossPhaseController.Current.Target == t) continue; // Boss có thanh riêng
                 if (!ToGui(t.transform.position + Vector3.up * (t.Size.y + 0.6f), s, out Vector2 p)) continue;
 
                 const float w = 96f;
@@ -148,8 +150,47 @@ namespace SON.Combat
                 if (t.SlowRemaining > 0f) status += "<color=#d6a35c>chậm</color> ";
                 if (t.RootRemaining > 0f) status += "<color=#5db536>trói</color> ";
                 if (t.LockHint != ElementType.None) status += $"<color=#{Hex(Elements.Color(t.LockHint))}>cần hệ {Elements.DisplayName(t.LockHint)}</color> ";
+                if (enemy != null)
+                {
+                    var shell = enemy.GetComponent<SON.Enemies.EnemyShell>();
+                    if (shell != null && shell.Enabled)
+                        status += shell.Intact ? (shell.Guarding ? "<color=#c8d0e0>VỎ CHẮN trước</color> " : "<color=#8a93a6>vỏ hạ</color> ")
+                                               : $"<color=#ffd36a>VỠ VỎ {shell.BrokenRemaining:0.0}s</color> ";
+                    if (enemy.Definition != null && enemy.Definition.IsMutant)
+                    {
+                        ElementType nx = enemy.NextElement;
+                        status += enemy.State == SON.Enemies.EnemyState.Shift
+                            ? $"<color=#{Hex(Elements.Color(nx))}>ĐỔI HỆ → {Elements.DisplayName(nx)}</color> "
+                            : $"<color=#9aa3b5>đổi hệ sau {Mathf.Max(0f, enemy.ShiftTimer):0}s</color> ";
+                    }
+                }
                 if (status.Length > 0) GUI.Label(new Rect(p.x - w * 0.5f, p.y - 2f, 320f, 28f), status, _small);
             }
+        }
+
+        /// <summary>P2-14 thanh máu Boss ở đỉnh màn hình: vạch ngưỡng phase 65% / 30%, giáp, phase hiện tại.</summary>
+        void DrawBoss(float vw, float vh)
+        {
+            var boss = SON.Enemies.BossPhaseController.Current;
+            if (boss == null || boss.Phases == null || boss.Target == null || boss.Target.Armor == null) return;
+            if (!boss.Engaged && !boss.Defeated) return;
+            ElementalArmor a = boss.Target.Armor;
+            const float w = 760f;
+            float x = vw * 0.5f - w * 0.5f, y = vh - 118f; // đáy màn hình, không đè bảng phím
+            Color ec = Elements.Color(boss.Target.Element);
+            string tag = boss.Defeated ? "ĐÃ HẠ" : boss.InTransition ? "MIỄN NHIỄM" : boss.CounterOpen ? $"SƠ HỞ {boss.CounterRemaining:0.0}s — Bash vào lõi!" : "";
+            GUI.Label(new Rect(x, y, w, 30f), $"<color=#{Hex(ec)}>{boss.Phases.displayName}</color>   Phase {boss.Phase}/3   <color=#ffd36a>{tag}</color>", _label);
+            y += 32f;
+            Bar(new Rect(x, y, w, 22f), a.HpFraction, new Color(0.9f, 0.25f, 0.3f));
+            GUI.color = new Color(1f, 1f, 1f, 0.9f);
+            GUI.DrawTexture(new Rect(x + w * boss.Phases.phase2At - 1f, y - 4f, 3f, 30f), Texture2D.whiteTexture);
+            GUI.DrawTexture(new Rect(x + w * boss.Phases.phase3At - 1f, y - 4f, 3f, 30f), Texture2D.whiteTexture);
+            GUI.color = Color.white;
+            y += 26f;
+            if (a.HasArmor) Bar(new Rect(x, y, w, 10f), a.ArmorFraction, ec);
+            else if (a.IsStunned) GUI.Label(new Rect(x, y - 6f, w, 26f), $"<color=#ffd36a>CHOÁNG {a.StunRemaining:0.0}s</color>", _small);
+            if (boss.Target.LockHint != ElementType.None && Mathf.Repeat(Time.unscaledTime * 4f, 1f) < 0.65f)
+                DrawLock(new Vector2(x - 26f, y - 8f), boss.Target.LockHint);
         }
 
         void DrawFeed(float s)
@@ -187,6 +228,8 @@ namespace SON.Combat
                         text = e.Label; c = Elements.Color(player.Stance.Current); style = _big; break;
                     case FeedKind.Notice:
                         text = e.Label; c = new Color(1f, 0.83f, 0.42f); style = _big; break;
+                    case FeedKind.Blocked:
+                        text = e.Label; c = new Color(0.75f, 0.78f, 0.85f); break;
                     case FeedKind.Pickup:
                         text = $"+{e.Value:0} {e.Label}"; c = new Color(0.87f, 0.89f, 0.92f); break;
                     case FeedKind.Denied:

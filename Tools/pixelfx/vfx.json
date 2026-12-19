@@ -74,6 +74,15 @@
    "#ffb8d8",
    "#ffe6f2",
    "#ffffff"
+  ],
+  "mono": [
+   "#101018",
+   "#3a3a48",
+   "#6a6a7a",
+   "#a0a0b0",
+   "#d0d0dc",
+   "#f0f0f8",
+   "#ffffff"
   ]
  },
  "effects": [
@@ -450,6 +459,33 @@
    "id": "holy/heal",
    "pal": "bloom",
    "fps": 20
+  },
+  {
+   "name": "guard_block",
+   "id": "impacts/shield-block",
+   "pal": "kim",
+   "fps": 20,
+   "speed": 1.4
+  },
+  {
+   "name": "mutant_shift",
+   "id": "arcane/mana-burst",
+   "pal": "mono",
+   "fps": 20,
+   "speed": 1.8
+  },
+  {
+   "name": "boss_slam",
+   "id": "impacts/ground-slam",
+   "pal": "kim",
+   "fps": 20,
+   "speed": 1.6
+  },
+  {
+   "name": "hazard_spikes",
+   "id": "ice/ice-spikes",
+   "pal": "kim",
+   "fps": 20
   }
  ],
  "sparks": {
@@ -500,6 +536,12 @@
    "#ffe6f2",
    "#f48cbf",
    "#a8406e"
+  ],
+  "mono": [
+   "#ffffff",
+   "#f0f0f8",
+   "#d0d0dc",
+   "#a0a0b0"
   ]
  }
 }

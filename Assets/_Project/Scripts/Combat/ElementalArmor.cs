@@ -11,6 +11,8 @@ namespace SON.Combat
         public bool Shattered;
         public bool Killed;
         public bool Critical;
+        /// <summary>Bị khiên chặn (quái Tinh Anh đánh từ phía trước) hoặc mục tiêu đang miễn nhiễm (Boss chuyển phase): không trừ gì.</summary>
+        public bool Blocked;
         public ElementType AttackerElement;
     }
 
@@ -31,6 +33,8 @@ namespace SON.Combat
         public float MaxHp { get; private set; }
         public float Hp { get; private set; }
         public float StunRemaining { get; private set; }
+        /// <summary>Máu không xuống dưới mức này (Boss: ngưỡng phase kế tiếp, để một đòn không nhảy qua phase).</summary>
+        public float HpFloor { get; set; }
 
         public bool HasArmor => MaxArmor > 0f;
         public bool IsBroken => HasArmor && Armor <= 0f;
@@ -86,7 +90,7 @@ namespace SON.Combat
                 }
             }
 
-            Hp = Mathf.Max(0f, Hp - r.Outcome.HpDamage);
+            Hp = Mathf.Max(HpFloor, Hp - r.Outcome.HpDamage);
             r.Killed = IsDead;
             return r;
         }
@@ -95,7 +99,7 @@ namespace SON.Combat
         public bool ApplyTrueDamage(float amount)
         {
             if (IsDead || amount <= 0f) return false;
-            Hp = Mathf.Max(0f, Hp - amount);
+            Hp = Mathf.Max(HpFloor, Hp - amount);
             return IsDead;
         }
 
@@ -105,6 +109,15 @@ namespace SON.Combat
             if (IsDead || !HasArmor || IsBroken) return false;
             Armor = 0f;
             return Shatter();
+        }
+
+        /// <summary>Giáp mọc đầy ngay, hết choáng (Boss sang phase mới).</summary>
+        public void RefillArmor()
+        {
+            Armor = MaxArmor;
+            StunRemaining = 0f;
+            _recovering = false;
+            _recoverTimer = 0f;
         }
 
         /// <summary>Choáng ngắn (hất tung, đẩy lùi) mà không vỡ giáp.</summary>

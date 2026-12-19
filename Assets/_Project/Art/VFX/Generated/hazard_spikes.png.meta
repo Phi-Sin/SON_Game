@@ -1,0 +1,1526 @@
+fileFormatVersion: 2
+guid: bdf592d9de786de4d9a81ea0f3e503b4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3921851186658209443
+    second: hazard_spikes_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hazard_spikes_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0205beb949291184895fe2f6732bba1f
+      internalID: -1279814341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_001
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1120
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb2720b2c1e92c4f85d7891f684d4e3
+      internalID: 929164575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_002
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1120
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64430070017577140aee8b35d6c5b869
+      internalID: -1138705661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_003
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1120
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 958a5a2cc05a75b48b4a21674962340d
+      internalID: 1954670077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_004
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1120
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbd749ff3ba87a8448c545db9bdb8e93
+      internalID: -496941427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_005
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 1120
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7dcfab3a9a84c445a274782c6db935f
+      internalID: 1050436248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1008
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51533e0b52e8b0244a690633ff9a411c
+      internalID: -1505641601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_007
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1008
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a35ee63c1e623ae4e9c5399e81d1f77c
+      internalID: -201300147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_008
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1008
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80d6254049295314d9236d71b4232357
+      internalID: -1416132906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_009
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1008
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a567522b94aa2ca41b0ed282800ef51e
+      internalID: -628188834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_010
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1008
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5a02edb79dc269458ab6346a93d8722
+      internalID: 854660243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_011
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 1008
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c9c3b48cf2deb4a9a6a080dd585bd2
+      internalID: -907919257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c872974dd3ca04f4a853216a22dbda33
+      internalID: 2076136921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_013
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 896
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e43215f6b246be143b085a6e68239354
+      internalID: -653020668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_014
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 896
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed87f5c6d639a2742b0974bee02151f2
+      internalID: -1716345865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_015
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 896
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b11320246f80d34d9cabd63c8372d3e
+      internalID: -1214496816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_016
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 896
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b59ace9d6ecab4a499536a039c9c0fb4
+      internalID: -1375238843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_017
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 896
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde33eaa384e6404bb11a3011ba7c2c3
+      internalID: -130806908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 784
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f21aa21a25d7a428d645eb3e327e67
+      internalID: -1659998206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_019
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 784
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f5acd174ce1cef40a7ce404603d0108
+      internalID: 1261245039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_020
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 784
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c72c213eb42ce48b1ff720ce565ca5
+      internalID: -1130980870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_021
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 784
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c930ba9233adad478afcd9e91690775
+      internalID: -795464395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_022
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 784
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 512a49194e95e974c80dcc688ea5fba4
+      internalID: -1245708623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_023
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 784
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a68b28f561e2884baf8909eada00142
+      internalID: -1549865340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6011709598d595147b6b6a5e9de727d2
+      internalID: -1747158043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_025
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 672
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98704e5f101e3664ba684eed2e4f5336
+      internalID: -1446794911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_026
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 672
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 060e1ceecd8da7e449c36b1ec1bd92e2
+      internalID: -1487857756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_027
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 672
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dce503a78eb2b494db997fe391ea9a84
+      internalID: -1399507863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_028
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 672
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c6ab9081a3c4b468f0fc59d151ca0f
+      internalID: 229248966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_029
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 672
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37d0be61f0d523a45bb96a49388c6021
+      internalID: -1700204950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df10948e042c9bb4da948a37dfbb08de
+      internalID: 890839733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_031
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 560
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88585fe3d569ccd419882ec364a96f78
+      internalID: 1347409126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_032
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 560
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3701bb7f2962be4fba62653bdff45ad
+      internalID: -1034029204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_033
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 560
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 407709ceae136a14694df8e4503ca1d1
+      internalID: 72433045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_034
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 560
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7051aa5609d920244ac879656f4aec5d
+      internalID: 512673433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_035
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 560
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6439f34d63a3b2b42891204d7a62a1f1
+      internalID: 1526200245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11b6d4cfb7610c749938d3c5d5b0c155
+      internalID: 1877616086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_037
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 448
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e457e9a670535643b64430abcbdb37b
+      internalID: 1487075198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_038
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 448
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c634c7b117c3fa42b8db3d4512c69b5
+      internalID: 988657339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_039
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 448
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4c39e530bc0a44b94219dbfd28c70f
+      internalID: -1137882773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_040
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 448
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d216a4a4f706924fa77d0a50c3ebefe
+      internalID: -381020653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_041
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 448
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbffd230ada3ef64894a601841bb4417
+      internalID: -1540034790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd000c0d769802468a359d95843dbdf
+      internalID: -1712518722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_043
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 336
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7b824f6b6726ce4cbb2230c69fbf397
+      internalID: -545127801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_044
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 336
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd5fce5f754529a40a491e3b8f1a470d
+      internalID: -1857435706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_045
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 336
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 931b35a361c34144e969a918e13f96f7
+      internalID: -1498486869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_046
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 336
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84fb1da90b7a7b143b01a327af756f91
+      internalID: -1147469195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_047
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 336
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb56eedde1c940b4da889a50ff015511
+      internalID: -2145546482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f95a62646d38df9428b19c7c106feab5
+      internalID: -2044126938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_049
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 224
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 191d34a94a8d3de4dbeba3794e73183c
+      internalID: 1430415580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_050
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 224
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2e78e703288d0a4abdf32ef830cbbd7
+      internalID: -877693610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_051
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 224
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 449d98cd72c1e8b4d8229d953111eb24
+      internalID: -2050674463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_052
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 224
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a211680e03cf61c4a8ae905bba5c9cd4
+      internalID: 1138672203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_053
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 224
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a161eb1af1cad3742b88dc3cb9fc3cd2
+      internalID: -1847476476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086799b4b2a21d54ba01666fe060021a
+      internalID: 1131481530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_055
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 112
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a8b08e5abef43e4eaefbe4842094cdc
+      internalID: 447884889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_056
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 112
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5f90bae855e5cc4fb85d08016453f31
+      internalID: 1352721553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_057
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 112
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af731278b819560439e7deb734944d8d
+      internalID: -187463875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_058
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 112
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f2b8c5a53a280c4fbe0c4bdb33f741c
+      internalID: 1293154315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_059
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 112
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1151ac3992ad16543bfd1f9f260e1f0e
+      internalID: 649431433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazard_spikes_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 264
+        height: 112
+      alignment: 9
+      pivot: {x: 0.09090909, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b03fba8707fe4c246a7c4d960f06791a
+      internalID: -1669227743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 365749b8df3a5984284061000a0c1302
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hazard_spikes_000: -1279814341
+      hazard_spikes_001: 929164575
+      hazard_spikes_002: -1138705661
+      hazard_spikes_003: 1954670077
+      hazard_spikes_004: -496941427
+      hazard_spikes_005: 1050436248
+      hazard_spikes_006: -1505641601
+      hazard_spikes_007: -201300147
+      hazard_spikes_008: -1416132906
+      hazard_spikes_009: -628188834
+      hazard_spikes_010: 854660243
+      hazard_spikes_011: -907919257
+      hazard_spikes_012: 2076136921
+      hazard_spikes_013: -653020668
+      hazard_spikes_014: -1716345865
+      hazard_spikes_015: -1214496816
+      hazard_spikes_016: -1375238843
+      hazard_spikes_017: -130806908
+      hazard_spikes_018: -1659998206
+      hazard_spikes_019: 1261245039
+      hazard_spikes_020: -1130980870
+      hazard_spikes_021: -795464395
+      hazard_spikes_022: -1245708623
+      hazard_spikes_023: -1549865340
+      hazard_spikes_024: -1747158043
+      hazard_spikes_025: -1446794911
+      hazard_spikes_026: -1487857756
+      hazard_spikes_027: -1399507863
+      hazard_spikes_028: 229248966
+      hazard_spikes_029: -1700204950
+      hazard_spikes_030: 890839733
+      hazard_spikes_031: 1347409126
+      hazard_spikes_032: -1034029204
+      hazard_spikes_033: 72433045
+      hazard_spikes_034: 512673433
+      hazard_spikes_035: 1526200245
+      hazard_spikes_036: 1877616086
+      hazard_spikes_037: 1487075198
+      hazard_spikes_038: 988657339
+      hazard_spikes_039: -1137882773
+      hazard_spikes_040: -381020653
+      hazard_spikes_041: -1540034790
+      hazard_spikes_042: -1712518722
+      hazard_spikes_043: -545127801
+      hazard_spikes_044: -1857435706
+      hazard_spikes_045: -1498486869
+      hazard_spikes_046: -1147469195
+      hazard_spikes_047: -2145546482
+      hazard_spikes_048: -2044126938
+      hazard_spikes_049: 1430415580
+      hazard_spikes_050: -877693610
+      hazard_spikes_051: -2050674463
+      hazard_spikes_052: 1138672203
+      hazard_spikes_053: -1847476476
+      hazard_spikes_054: 1131481530
+      hazard_spikes_055: 447884889
+      hazard_spikes_056: 1352721553
+      hazard_spikes_057: -187463875
+      hazard_spikes_058: 1293154315
+      hazard_spikes_059: 649431433
+      hazard_spikes_060: -1669227743
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

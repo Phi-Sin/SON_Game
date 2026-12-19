@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: f505b6b63039ec94e8fce0009df3821f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4577334904681633548
+    second: guard_block_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: guard_block_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1537ea97dd23bf4cabc3bb3104e81c1
+      internalID: -996627335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_001
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d91008b7225a2408b9c3fe21fd9ea0
+      internalID: 1081436562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_002
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d7ca4a89fabafa45a672f47a6f80b50
+      internalID: 336002467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_003
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5837dec2e0b43e47a1448dfb75b83eb
+      internalID: 891461094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_004
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2907504129c03454089018f79ae5238c
+      internalID: 524727953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6df434391f1d050459fbae1e2a2dc10c
+      internalID: 1248761948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_006
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6db5fed2d534140439a6513c54265211
+      internalID: 1142225761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_007
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04699c36e3f308b4daf856ae21df60c8
+      internalID: 1874892253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_008
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efe210f7eaefaa94da572f5e688ba232
+      internalID: -368581561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_009
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d4490b0485f06446ae37d7b5361ab59
+      internalID: 1079122420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16859e6da9c49e6499b35deaa3432e7d
+      internalID: -1426560944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_011
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70595577906a2504da3587c6f2f8db60
+      internalID: -763773708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_012
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a9421047424f68488a808e976b989f5
+      internalID: 120754682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_013
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbd8999bfe38d8348a93f7d846b01c60
+      internalID: 1240765820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_014
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0384d24514f8e5e48ae1ca25dfcdf2f9
+      internalID: -802576084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e359153ba093c7c489674aef9a172e6c
+      internalID: -749428227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_016
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819d6fa5479b7c242b8bed83678798c9
+      internalID: -1604872480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_017
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10db6f1180fef13428b06e57d2ecdd00
+      internalID: -84698038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_018
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac6292b81f840f0448af0be364579747
+      internalID: -453541327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_019
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22c5da12d817ebb4dbb5d9b818c3b060
+      internalID: -145199361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f11a6a3b1260c64886f2a85c48be6e9
+      internalID: 1653980552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_021
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd00e080a09ba6e41bcd37f977b6cfbe
+      internalID: 1559290455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_block_022
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.27027026, y: 0.15384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db5d7fdb17dd55248a4423b84346fc06
+      internalID: -850412716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b1b43c821776f584bad709479358478c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      guard_block_000: -996627335
+      guard_block_001: 1081436562
+      guard_block_002: 336002467
+      guard_block_003: 891461094
+      guard_block_004: 524727953
+      guard_block_005: 1248761948
+      guard_block_006: 1142225761
+      guard_block_007: 1874892253
+      guard_block_008: -368581561
+      guard_block_009: 1079122420
+      guard_block_010: -1426560944
+      guard_block_011: -763773708
+      guard_block_012: 120754682
+      guard_block_013: 1240765820
+      guard_block_014: -802576084
+      guard_block_015: -749428227
+      guard_block_016: -1604872480
+      guard_block_017: -84698038
+      guard_block_018: -453541327
+      guard_block_019: -145199361
+      guard_block_020: 1653980552
+      guard_block_021: 1559290455
+      guard_block_022: -850412716
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

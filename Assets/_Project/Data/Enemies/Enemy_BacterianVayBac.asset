@@ -36,6 +36,8 @@ MonoBehaviour:
     lungeDistance: 0
     vfx: {fileID: 11400000, guid: 72af1638675928e4687eafb99cf5f46a, type: 2}
     vfxOffset: {x: 0.4, y: 0.5}
+    minPhase: 0
+    leapHeight: 0
   - displayName: "Lao Thi\u1EBFt L\xE2n"
     kind: 1
     triggerRange: 5
@@ -48,6 +50,8 @@ MonoBehaviour:
     lungeDistance: 4.5
     vfx: {fileID: 11400000, guid: 63d1b7703ac27fc4d844d47f81456a17, type: 2}
     vfxOffset: {x: 0, y: 0.5}
+    minPhase: 0
+    leapHeight: 0
   attackCooldown: 0.9
   contactDamage: 5
   flinchTime: 0.22
@@ -56,3 +60,11 @@ MonoBehaviour:
     count: 2
   alert: {fileID: 11400000, guid: e121c799842a0d3469543bbe96701442, type: 2}
   death: {fileID: 11400000, guid: 39931ec70cfde584ca0fe46edbd3438d, type: 2}
+  frontShell: 0
+  shellBreakTime: 5
+  blockVfx: {fileID: 0}
+  shellBreakVfx: {fileID: 0}
+  secondElement: 0
+  shiftInterval: 8
+  shiftTime: 1
+  shiftVfx: {fileID: 0}

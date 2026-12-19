@@ -289,12 +289,23 @@ namespace SON.Combat
             return n;
         }
 
+        /// <summary>Đang đánh bằng sóng đất (Địa Chấn, Trụ Hổ Phách): đi dưới vỏ Tinh Anh nên không bị chặn.</summary>
+        bool _groundWave;
+
         /// <summary>Đánh một mục tiêu. Trả về true nếu vừa vỡ giáp.</summary>
         bool HitTarget(CombatTarget t, ElementType e, float damageScale, float armorScale, float critBonus, float knockback, int dir)
         {
             bool crit = UnityEngine.Random.value < tuning.baseCritChance + critBonus;
             float dmg = tuning.basicDamage * damageScale * (crit ? tuning.critMultiplier : 1f);
-            HitReport r = t.TakeHit(e, dmg, crit, armorScale);
+            // SON đứng bên nào của mục tiêu (khiên Tinh Anh chỉ chặn đòn từ phía trước nó)
+            int side = _groundWave ? 0 : transform.position.x < t.Center.x ? -1 : 1;
+            HitReport r = t.TakeHit(e, dmg, crit, armorScale, side);
+            if (r.Blocked)
+            {
+                // khiên dội lại: SON bị đẩy lùi nhẹ, không mất máu
+                if (!t.Invulnerable && _controller.Motor != null) _controller.Motor.ApplyKnockback(new Vector2(side * 6f, 2f), 0.12f);
+                return false;
+            }
             // spec §5.2 luật chống ức chế: giáp mà SON chưa có hệ khắc → nhấp nháy ổ khóa màu hệ cần dùng
             ElementType counter = Elements.CounteredBy(t.Element);
             if (t.Armor.HasArmor && counter != ElementType.None && !Stance.IsUnlocked(counter)) t.ShowLockHint(counter);

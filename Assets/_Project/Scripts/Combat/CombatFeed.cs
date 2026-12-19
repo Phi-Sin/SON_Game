@@ -21,6 +21,8 @@ namespace SON.Combat
         Notice,
         /// <summary>Nhặt tài nguyên: Label = tên, Value = số vừa nhận.</summary>
         Pickup,
+        /// <summary>Đòn bị khiên chặn / mục tiêu miễn nhiễm (Label).</summary>
+        Blocked,
         /// <summary>Không đủ Spirit / Nộ Hoa, hoặc đang hồi chiêu.</summary>
         Denied,
     }

@@ -16,6 +16,8 @@ namespace SON.Progression
         public Color color = Color.white;
         [Tooltip("Hình lặp khi nằm trên đất (pixelfx).")]
         public VfxClipSO idle;
+        [Tooltip("Nhuộm màu hiệu ứng idle (dùng chung một clip cho nhiều loại tài nguyên).")]
+        public Color idleTint = Color.white;
         [Tooltip("Hiệu ứng lúc nhặt.")]
         public VfxClipSO collect;
     }
