@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 117f85ad8c79e0541886ecdb1c115efd, type: 3}
+  m_Name: TraversalAbilities_Default
+  m_EditorClassIdentifier: SON.Gameplay::SON.Traversal.TraversalAbilitySO
+  slamWidth: 5
+  slamHeight: 2.2
+  slamDamage: 1.2
+  slamArmorScale: 1.5
+  slamStun: 0.8
+  slamVfx: {fileID: 11400000, guid: 364ad43658dff7d4f9dbfad7a73d1f99, type: 2}
+  breakVfx: {fileID: 11400000, guid: a3efb18199bba184a9a09ff8526bbde1, type: 2}
+  pillarHeight: 5
+  pillarWidth: 2
+  pillarRiseTime: 0.4
+  pillarLifetime: 6
+  pillarSinkTime: 0.35
+  pillarCooldown: 1.2
+  pillarLaunchExtra: 0.7
+  pillarMaterial: {fileID: 2100000, guid: 72fe4e39a0fc26f4186dde65f7a13b9e, type: 2}
+  pillarVfx: {fileID: 11400000, guid: d434d2b17860184488d85b101caf4f72, type: 2}
+  bloomJumpVfx: {fileID: 11400000, guid: 59740cc3ae0662a4eb0745a6f81b7881, type: 2}
+  latchVfx: {fileID: 11400000, guid: 7461027057e647b41b9fbba7aef7eb34, type: 2}
+  ropeMaterial: {fileID: 2100000, guid: 13ccf1f9358248a4093bd491cb80e20e, type: 2}
+  ropeWidth: 0.14
+  pickupVfx: {fileID: 11400000, guid: cbcead18ccb3fc543b2d7efeb471ed9e, type: 2}
+  deniedVfx: {fileID: 11400000, guid: 21f2e17a76a332e40a272f652c7d3870, type: 2}

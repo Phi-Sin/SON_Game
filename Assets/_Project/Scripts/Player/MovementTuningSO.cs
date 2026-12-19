@@ -89,6 +89,38 @@ namespace SON.Player
         [Tooltip("Sau khi phóng, giữ quán tính bằng cách bỏ qua phím ngang trong khoảng này.")]
         [Min(0f)] public float bashControlLock = 0.25f;
 
+        [Header("Vine Grapple — Móc Dây Leo (P3-02, Mộc)")]
+        [Tooltip("Tầm tìm nụ hoa neo quanh tâm SON, cũng là độ dài dây tối đa.")]
+        [Min(1f)] public float grappleRadius = 10f;
+        [Tooltip("Dây ngắn nhất khi thu dây (giữ lên).")]
+        [Min(0.5f)] public float grappleMinRope = 2.5f;
+        [Tooltip("Lúc móc, dây ngắn lại còn tỉ lệ này của khoảng cách để giật SON vào quỹ đạo con lắc.")]
+        [Range(0.5f, 1f)] public float grappleSnap = 0.9f;
+        [Tooltip("Tốc độ dây thu về độ dài đó.")]
+        [Min(0.5f)] public float grappleSnapSpeed = 10f;
+        [Tooltip("Gia tốc ngang khi giữ trái / phải lúc đu (đẩy con lắc).")]
+        [Min(0f)] public float grappleSwingAcceleration = 16f;
+        [Tooltip("Nhân trọng lực lúc đu.")]
+        [Min(0.1f)] public float grappleGravityScale = 1f;
+        [Tooltip("Hao đà mỗi giây lúc đu (0 = không hao).")]
+        [Range(0f, 2f)] public float grappleDamping = 0.05f;
+        [Tooltip("Tốc độ thu / thả dây khi giữ lên / xuống.")]
+        [Min(0f)] public float grappleReelSpeed = 6f;
+        [Tooltip("Tốc độ đu tối đa.")]
+        [Min(1f)] public float grappleMaxSpeed = 26f;
+        [Tooltip("Buông dây (thả nút) thì đà nhân thêm hệ số này.")]
+        [Min(1f)] public float grappleReleaseBoost = 1.12f;
+        [Tooltip("Sau khi buông, bỏ qua phím ngang trong khoảng này để giữ đà văng.")]
+        [Min(0f)] public float grappleReleaseLock = 0.18f;
+        [Tooltip("Nhảy khi đang đu: độ cao bật lên tối thiểu.")]
+        [Min(0.1f)] public float grappleJumpHeight = 2.4f;
+
+        [Header("Seismic Slam — Đập Đất Địa Chấn (P3-03, Thổ)")]
+        [Tooltip("Khựng lại giữa không trung trước khi lao xuống.")]
+        [Min(0f)] public float slamWindup = 0.09f;
+        [Tooltip("Tốc độ lao xuống.")]
+        [Min(5f)] public float slamSpeed = 34f;
+
         [Header("Va chạm")]
         [Tooltip("Hộp va chạm của SON (sprite 40×56 px = 2.5×3.5 u, hitbox hẹp hơn một chút).")]
         public Vector2 colliderSize = new Vector2(1.5f, 3.2f);
@@ -119,6 +151,13 @@ namespace SON.Player
 
         public float MantleVelocity =>
             JumpMath.LaunchVelocity(Mathf.Max(0.05f, mantleHeight), Gravity, apexVelocityThreshold, apexGravityReduction);
+
+        public float GrappleJumpVelocity =>
+            JumpMath.LaunchVelocity(grappleJumpHeight, Gravity, apexVelocityThreshold, apexGravityReduction);
+
+        /// <summary>Vận tốc bật thẳng lên để lên cao <paramref name="height"/> (Cột Hổ Phách).</summary>
+        public float LaunchVelocityFor(float height) =>
+            JumpMath.LaunchVelocity(Mathf.Max(0.05f, height), Gravity, apexVelocityThreshold, apexGravityReduction);
 
         public float Acceleration => maxRunSpeed / accelerationTime;
         public float Deceleration => maxRunSpeed / decelerationTime;

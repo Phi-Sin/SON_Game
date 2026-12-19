@@ -124,15 +124,22 @@ Spec: §5, §9.3, §10 (đọc thuộc tính không cần chữ). Toàn bộ b�
 
 Spec: §4.2, §3.3.
 
-- [ ] P3-01 Hệ mở khóa năng lực (`AbilitySet`) + cổng nguyên tố theo ma trận khóa–chìa §3.3
-- [ ] P3-02 Mộc: Vine Grapple (đu con lắc) + Bloom Double Jump
-- [ ] P3-03 Thổ: Seismic Slam (phá sàn nứt, phá vỏ quái Thủy) + Amber Pillar
+- [x] P3-01 Hệ mở khóa năng lực (`AbilitySet`) + cổng nguyên tố theo ma trận khóa–chìa §3.3
+- [x] P3-02 Mộc: Vine Grapple (đu con lắc) + Bloom Double Jump
+- [x] P3-03 Thổ: Seismic Slam (phá sàn nứt, phá vỏ quái Thủy) + Amber Pillar
 - [ ] P3-04 Thủy: lặn sâu / Hydro Dash + Tidal Bash chính thức (gỡ khóa prototype P1-08)
 - [ ] P3-05 Hỏa: Thermal Glide + luồng khí nóng, Solar Awakening
 - [ ] P3-06 Kim: Magnetic Wall-Cling bản chính (bề mặt kim loại/đá, trượt chậm)
 - [ ] P3-07 Mỗi kỹ năng một phòng thử greybox + test PlayMode
 
 **Xong khi:** mỗi kỹ năng mở đúng loại cổng của nó trong phòng greybox, khóa lại được khi chưa có kỹ năng.
+
+> **Xong GĐ3 tuần 1 (19/12/2026):** P3-01..03 + phòng thử `Traversal_Gallery` (một phần P3-07).
+> - Code: `Scripts/Traversal/` (`Ability`/`AbilitySet`, `PlayerAbilities`, `ElementGate`, `AbilityPickup`, `AmberPillar`, `TraversalAbilities`, `SceneAbilityLoadout`), `Scripts/Player/VineGrapple.cs` + `GrappleAnchor.cs`; dữ liệu `Data/Player/AbilityLoadout_Start` (Lướt + hệ Hỏa) và `TraversalAbilities_Default`.
+> - Phòng thử: menu `SON/Scenes/Open Traversal Gallery` (dựng lại `SON/Traversal/Build Traversal Gallery`). Đường đi: chốt thép (đánh Hỏa) → nhận Kim (Bám Tường) → leo vách → rào dây leo (đánh Kim) → nhận Mộc (Móc Dây Leo + Nhảy Kép) → đu 3 nụ hoa qua vực 48 u → tảng đá (đánh Mộc) → nhận Thổ (Đập Đất + Cột Hổ Phách) → Đập Đất phá sàn nứt → hang dưới có Tinh Anh (Đập Đất phá vỏ) và gờ cao để thử Cột Hổ Phách. F5 khóa lại + đóng cổng, F6 mở hết.
+> - Phím: Móc Dây Leo dùng chung nút Bash (L / chuột phải / LT, Bash được ưu tiên khi có giọt sương); Đập Đất = trên không giữ Xuống + Dash; Cột Hổ Phách = trên đất giữ Xuống + Dash.
+> - Quyết định: trước khi có Mộc, SON không có nhảy trên không (Nhảy Kép Nở Hoa mở `maxAirJumps` = 2); Bám tường / bật tường / leo mép thuộc kỹ năng Kim; scene cũ không có `SceneAbilityLoadout` nên vẫn mở hết như trước. Cổng mở bởi mọi đòn đúng hệ (đánh thường, kỹ năng, đạn). Sóng Đập Đất làm choáng → vỡ vỏ Tinh Anh. Cột Hổ Phách không gắn cổng cứng (§3.3 không giao).
+> - Test: EditMode 106/106, PlayMode 46/46, console 0 lỗi.
 
 ---
 

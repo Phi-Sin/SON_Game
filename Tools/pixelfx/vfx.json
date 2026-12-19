@@ -486,6 +486,28 @@
    "id": "ice/ice-spikes",
    "pal": "kim",
    "fps": 20
+  },
+  {
+   "name": "bloom_jump",
+   "id": "pickups/collect-burst",
+   "pal": "bloom",
+   "fps": 20,
+   "speed": 1.3
+  },
+  {
+   "name": "slam_impact",
+   "id": "impacts/ground-slam",
+   "pal": "tho",
+   "fps": 20,
+   "speed": 1.6
+  },
+  {
+   "name": "pillar_rise",
+   "id": "nature/earth-spike",
+   "pal": "tho",
+   "fps": 20,
+   "speed": 2.2,
+   "from": 0.25
   }
  ],
  "sparks": {

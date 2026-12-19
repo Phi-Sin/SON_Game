@@ -13,6 +13,10 @@ namespace SON.EditorTools
         const string CombatArena = "Assets/_Project/Scenes/Combat_Arena.unity";
         const string EnemyArena = "Assets/_Project/Scenes/Enemy_Arena.unity";
         const string BossArena = "Assets/_Project/Scenes/Boss_Arena.unity";
+        const string TraversalGallery = "Assets/_Project/Scenes/Traversal_Gallery.unity";
+
+        [MenuItem("SON/Scenes/Open Traversal Gallery (Core + phòng khóa–chìa)", priority = -4)]
+        static void OpenTraversalGallery() => Open(TraversalGallery);
 
         [MenuItem("SON/Scenes/Open Boss Arena (Core + phòng Boss thử)", priority = -3)]
         static void OpenBossArena() => Open(BossArena);

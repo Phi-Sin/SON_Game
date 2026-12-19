@@ -1,0 +1,1595 @@
+fileFormatVersion: 2
+guid: 81ab137f3df94a44cae2e49ec028d57b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2497291361224715494
+    second: pillar_rise_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pillar_rise_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1500
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efd3fae523f90414fa75479d3d6e8b7c
+      internalID: 167871804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_001
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1500
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0adf26bbb2aaf1b4282d2b77ca32dafe
+      internalID: -2019797243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_002
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1500
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aca6c10df3e9df4dbf8235bf2cf9b18
+      internalID: -1826721933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_003
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1500
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ebc596016a9fb24496fca03494f6967
+      internalID: -1998546791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_004
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1500
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 632c73875a3eb6c49b45180d5fe6cb64
+      internalID: -130415653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_005
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1500
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4243ee8df8a8a194f903aaa0e70b3cba
+      internalID: 1556785406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1350
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbb1b982f6a3e244ab0d46ec0da96608
+      internalID: 918921124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_007
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1350
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: defed383847c69949a0189b0622e5f8d
+      internalID: 2009546674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_008
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1350
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b375411fbf7554384968ef3db8917c
+      internalID: 782653722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_009
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1350
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e279d94e3657c4b4ab96555f5d98eb05
+      internalID: -455622054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_010
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1350
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e6a942b45f1afe4689496213830be54
+      internalID: 1788838916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_011
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1350
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dfe62dfbc74aba4398688b711230d62
+      internalID: -964660351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e35a3f0e06b50114ab96fa940cd16928
+      internalID: 190817892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_013
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1200
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50eb0f12f57790c418cbbe2251c951cb
+      internalID: -593605554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_014
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1200
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77c783d7443cdb14cb8fb7d9b415fed2
+      internalID: 233680248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_015
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1200
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 140eb9cfd166e954bbddc11eae2eb164
+      internalID: 2085489989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_016
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1200
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1b514738163d844b916252ef240427d
+      internalID: 1472988202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_017
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1200
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ac39a6f11c74d40b0c7e17fb4c4051
+      internalID: 1626437647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1050
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 237152ded6af88f4094257e35def473a
+      internalID: 790930426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_019
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1050
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0dea2ea41391f84499309cbc8ab603f
+      internalID: 628451237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_020
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1050
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3947da362eec21a478367faed340e5b5
+      internalID: 1025188899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_021
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1050
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdbd891f96eee284ebbc7fb0cfcabdf7
+      internalID: -2075570372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_022
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1050
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acd8d98386d452343b2fc6a225bc7430
+      internalID: 878835087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_023
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1050
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6849081994c63014ab427df364c82026
+      internalID: 884994219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c88b9253999bf047b4675eb64141c66
+      internalID: -374324609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_025
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 900
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd6c1cee5a9d5f47beeaa423faf1f2d
+      internalID: -370589731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_026
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 900
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 249cc2482caed404cb10e45b975e4037
+      internalID: 68419149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_027
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 900
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a42e3e6731e0f494db97b047978de172
+      internalID: -64402599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_028
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 900
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5975179d2df49ee46afad1a98ae6bfb9
+      internalID: -371786267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_029
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 900
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7adf6d79ff1300429b06f71f9145de2
+      internalID: 2072346355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 750
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7e075a708ef42849944d0975ca508ad
+      internalID: 1294716558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_031
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 750
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d9e134a06c0c0941a6a1f5259733be3
+      internalID: -1146153671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_032
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 750
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f60d262ad2c35b4ea54cd9e5568da35
+      internalID: -1859812392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_033
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 750
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8cef1f48f1e9a742959f5bf74a391cc
+      internalID: -320123161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_034
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 750
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 959c732ce3134ac459af4cc9a9922311
+      internalID: -1743982472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_035
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 750
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 762c58213dc5b63468624ab56660b47b
+      internalID: -1161358064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d7383104adf264448701f2040a2c3ec
+      internalID: -176665072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_037
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 600
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a70616f02f19fb44844294f202b8a21
+      internalID: 516122594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_038
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 600
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50a5519de00a7cf419a15910efc5976f
+      internalID: 1230254740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_039
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 600
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 542866fed7e74954582a16354f933da0
+      internalID: 1161480513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_040
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 600
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b55be7661261c94d97d489e232a7413
+      internalID: -1307201393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_041
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 600
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3186bb057ef67884cbebcc8bb7d1a892
+      internalID: 1694260615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6bf8cade55b26247add71b3cb4cfafe
+      internalID: 1407429472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_043
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 450
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa86a63591397634d9fe4ed20fba15f7
+      internalID: 2115534483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_044
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 450
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83e8b3b583f66e8488e1fca3184c4314
+      internalID: -1253673143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_045
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 450
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32524f8da32054949ba2b1f18b10522d
+      internalID: -1672467112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_046
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 450
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 405a74c18bd5b5848819556cbf3bfe17
+      internalID: -2067905409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_047
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 450
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21e61768a418da84280713647bbf5de0
+      internalID: -639121267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf9f11a6fab05c34191369b609c6cdd9
+      internalID: -854956402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_049
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 300
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f2532219c8c71948a4fcef3a9eb3bb8
+      internalID: 1592106841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_050
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 300
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ec3c998393edd047bcee03524e04b68
+      internalID: -553272921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_051
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 300
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f79ea4d87bfc3b542aef516d12d40da7
+      internalID: 1706196479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_052
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 300
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c2675d35e80f840ab230185796c603
+      internalID: 164098103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_053
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 300
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e13e62a8b5bbd548ad9128768f1e0e9
+      internalID: 1162004152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95ace7bea4b75c44e8f578010600dc7f
+      internalID: -311400887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_055
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 150
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bc10636e5e31be479e233d6fc490ff1
+      internalID: -1319501010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_056
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 150
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 282a64283fe05004ea7044f0df93ee48
+      internalID: 1960452930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_057
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 150
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae8b094227836ee428c49cc17546d27f
+      internalID: 605395709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_058
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 150
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d856d6dfb1276fc418ad11b48259d46b
+      internalID: -843867225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_059
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 150
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd9bcdfdc4516fe419af036ef8287c0b
+      internalID: -567844383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1345892954951d4696178ded099d9da
+      internalID: 490963528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_061
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76956328a29e71b41a474a4cfe1187c9
+      internalID: 16402595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_062
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82b897b1c747bf7419e8f5044e00b73c
+      internalID: 486069141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillar_rise_063
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4cd0c66b113854e9ed255427a83968
+      internalID: -1460890526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d7dc0402bbe965f4a88e3aa0ccf5d821
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pillar_rise_000: 167871804
+      pillar_rise_001: -2019797243
+      pillar_rise_002: -1826721933
+      pillar_rise_003: -1998546791
+      pillar_rise_004: -130415653
+      pillar_rise_005: 1556785406
+      pillar_rise_006: 918921124
+      pillar_rise_007: 2009546674
+      pillar_rise_008: 782653722
+      pillar_rise_009: -455622054
+      pillar_rise_010: 1788838916
+      pillar_rise_011: -964660351
+      pillar_rise_012: 190817892
+      pillar_rise_013: -593605554
+      pillar_rise_014: 233680248
+      pillar_rise_015: 2085489989
+      pillar_rise_016: 1472988202
+      pillar_rise_017: 1626437647
+      pillar_rise_018: 790930426
+      pillar_rise_019: 628451237
+      pillar_rise_020: 1025188899
+      pillar_rise_021: -2075570372
+      pillar_rise_022: 878835087
+      pillar_rise_023: 884994219
+      pillar_rise_024: -374324609
+      pillar_rise_025: -370589731
+      pillar_rise_026: 68419149
+      pillar_rise_027: -64402599
+      pillar_rise_028: -371786267
+      pillar_rise_029: 2072346355
+      pillar_rise_030: 1294716558
+      pillar_rise_031: -1146153671
+      pillar_rise_032: -1859812392
+      pillar_rise_033: -320123161
+      pillar_rise_034: -1743982472
+      pillar_rise_035: -1161358064
+      pillar_rise_036: -176665072
+      pillar_rise_037: 516122594
+      pillar_rise_038: 1230254740
+      pillar_rise_039: 1161480513
+      pillar_rise_040: -1307201393
+      pillar_rise_041: 1694260615
+      pillar_rise_042: 1407429472
+      pillar_rise_043: 2115534483
+      pillar_rise_044: -1253673143
+      pillar_rise_045: -1672467112
+      pillar_rise_046: -2067905409
+      pillar_rise_047: -639121267
+      pillar_rise_048: -854956402
+      pillar_rise_049: 1592106841
+      pillar_rise_050: -553272921
+      pillar_rise_051: 1706196479
+      pillar_rise_052: 164098103
+      pillar_rise_053: 1162004152
+      pillar_rise_054: -311400887
+      pillar_rise_055: -1319501010
+      pillar_rise_056: 1960452930
+      pillar_rise_057: 605395709
+      pillar_rise_058: -843867225
+      pillar_rise_059: -567844383
+      pillar_rise_060: 490963528
+      pillar_rise_061: 16402595
+      pillar_rise_062: 486069141
+      pillar_rise_063: -1460890526
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

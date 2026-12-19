@@ -193,6 +193,9 @@ namespace SON.Combat
                 // LT dùng chung với Tidal Bash: có giọt sương trong tầm thì nhường cho Bash
                 TidalBash bash = _controller.Bash;
                 bool bashBusy = bash != null && bash.Enabled && (bash.IsAiming || bash.Candidate != null);
+                // P3-02: nút này cũng là Móc Dây Leo khi có nụ hoa trong tầm
+                VineGrapple grapple = _controller.Grapple;
+                if (grapple != null && grapple.Enabled && (grapple.IsAttached || grapple.Candidate != null)) bashBusy = true;
                 if (!bashBusy && !Channeling) OpenWheel();
             }
             if (!WheelOpen) return;
@@ -277,6 +280,8 @@ namespace SON.Combat
         int Strike(Rect area, ElementType e, float damageScale, float armorScale, float critBonus, float knockback, int dir, out int shatters)
         {
             shatters = 0;
+            // P3-01: cổng nguyên tố trong vùng đánh (đúng hệ thì mở, sai hệ hiện "Cần hệ ...")
+            SON.Traversal.ElementGate.Strike(area, e);
             int n = CombatTarget.Overlap(area, _hits);
             for (int i = 0; i < n; i++)
             {
@@ -291,6 +296,20 @@ namespace SON.Combat
 
         /// <summary>Đang đánh bằng sóng đất (Địa Chấn, Trụ Hổ Phách): đi dưới vỏ Tinh Anh nên không bị chặn.</summary>
         bool _groundWave;
+
+        /// <summary>
+        /// Sóng chấn của Đập Đất Địa Chấn (P3-03): đánh hệ Thổ dưới vỏ chắn mọi mục tiêu trong <paramref name="area"/>
+        /// và làm choáng <paramref name="stun"/> giây (choáng làm vỡ vỏ chắn mặt đất). Trả về số mục tiêu trúng.
+        /// </summary>
+        public int GroundShock(Rect area, float damageScale, float armorScale, float stun)
+        {
+            if (tuning == null) return 0;
+            _groundWave = true;
+            int n = Strike(area, ElementType.Tho, damageScale, armorScale, 0f, 0f, 0, out _);
+            _groundWave = false;
+            for (int i = 0; i < n; i++) _hits[i].ApplyStun(stun);
+            return n;
+        }
 
         /// <summary>Đánh một mục tiêu. Trả về true nếu vừa vỡ giáp.</summary>
         bool HitTarget(CombatTarget t, ElementType e, float damageScale, float armorScale, float critBonus, float knockback, int dir)

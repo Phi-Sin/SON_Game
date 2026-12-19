@@ -54,6 +54,7 @@ namespace SON.Combat
 
             if (_worldMask != 0 && Physics.Raycast(pos, _dir, out RaycastHit wall, step + _spec.radius, _worldMask, QueryTriggerInteraction.Ignore))
             {
+                SON.Traversal.ElementGate.StrikeCollider(wall.collider, Element); // P3-01: đạn đúng hệ cũng mở cổng
                 Explode(wall.point - (Vector3)(_dir * _spec.radius), null);
                 return;
             }

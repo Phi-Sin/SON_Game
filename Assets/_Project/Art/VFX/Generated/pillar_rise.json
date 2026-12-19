@@ -1,0 +1,1452 @@
+{
+ "frames": [
+  {
+   "filename": "pillar_rise 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 1",
+   "frame": {
+    "x": 272,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 2",
+   "frame": {
+    "x": 544,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 3",
+   "frame": {
+    "x": 816,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 4",
+   "frame": {
+    "x": 1088,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 5",
+   "frame": {
+    "x": 1360,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 6",
+   "frame": {
+    "x": 0,
+    "y": 150,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 7",
+   "frame": {
+    "x": 272,
+    "y": 150,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 8",
+   "frame": {
+    "x": 544,
+    "y": 150,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 9",
+   "frame": {
+    "x": 816,
+    "y": 150,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 10",
+   "frame": {
+    "x": 1088,
+    "y": 150,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 11",
+   "frame": {
+    "x": 1360,
+    "y": 150,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 12",
+   "frame": {
+    "x": 0,
+    "y": 300,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 13",
+   "frame": {
+    "x": 272,
+    "y": 300,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 14",
+   "frame": {
+    "x": 544,
+    "y": 300,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 15",
+   "frame": {
+    "x": 816,
+    "y": 300,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 16",
+   "frame": {
+    "x": 1088,
+    "y": 300,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 17",
+   "frame": {
+    "x": 1360,
+    "y": 300,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 18",
+   "frame": {
+    "x": 0,
+    "y": 450,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 19",
+   "frame": {
+    "x": 272,
+    "y": 450,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 20",
+   "frame": {
+    "x": 544,
+    "y": 450,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 21",
+   "frame": {
+    "x": 816,
+    "y": 450,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 22",
+   "frame": {
+    "x": 1088,
+    "y": 450,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 23",
+   "frame": {
+    "x": 1360,
+    "y": 450,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 24",
+   "frame": {
+    "x": 0,
+    "y": 600,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 25",
+   "frame": {
+    "x": 272,
+    "y": 600,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 26",
+   "frame": {
+    "x": 544,
+    "y": 600,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 27",
+   "frame": {
+    "x": 816,
+    "y": 600,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 28",
+   "frame": {
+    "x": 1088,
+    "y": 600,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 29",
+   "frame": {
+    "x": 1360,
+    "y": 600,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 30",
+   "frame": {
+    "x": 0,
+    "y": 750,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 31",
+   "frame": {
+    "x": 272,
+    "y": 750,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 32",
+   "frame": {
+    "x": 544,
+    "y": 750,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 33",
+   "frame": {
+    "x": 816,
+    "y": 750,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 34",
+   "frame": {
+    "x": 1088,
+    "y": 750,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 35",
+   "frame": {
+    "x": 1360,
+    "y": 750,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 36",
+   "frame": {
+    "x": 0,
+    "y": 900,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 37",
+   "frame": {
+    "x": 272,
+    "y": 900,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 38",
+   "frame": {
+    "x": 544,
+    "y": 900,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 39",
+   "frame": {
+    "x": 816,
+    "y": 900,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 40",
+   "frame": {
+    "x": 1088,
+    "y": 900,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 41",
+   "frame": {
+    "x": 1360,
+    "y": 900,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 42",
+   "frame": {
+    "x": 0,
+    "y": 1050,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 43",
+   "frame": {
+    "x": 272,
+    "y": 1050,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 44",
+   "frame": {
+    "x": 544,
+    "y": 1050,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 45",
+   "frame": {
+    "x": 816,
+    "y": 1050,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 46",
+   "frame": {
+    "x": 1088,
+    "y": 1050,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 47",
+   "frame": {
+    "x": 1360,
+    "y": 1050,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 48",
+   "frame": {
+    "x": 0,
+    "y": 1200,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 49",
+   "frame": {
+    "x": 272,
+    "y": 1200,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 50",
+   "frame": {
+    "x": 544,
+    "y": 1200,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 51",
+   "frame": {
+    "x": 816,
+    "y": 1200,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 52",
+   "frame": {
+    "x": 1088,
+    "y": 1200,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 53",
+   "frame": {
+    "x": 1360,
+    "y": 1200,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 54",
+   "frame": {
+    "x": 0,
+    "y": 1350,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 55",
+   "frame": {
+    "x": 272,
+    "y": 1350,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 56",
+   "frame": {
+    "x": 544,
+    "y": 1350,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 57",
+   "frame": {
+    "x": 816,
+    "y": 1350,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 58",
+   "frame": {
+    "x": 1088,
+    "y": 1350,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 59",
+   "frame": {
+    "x": 1360,
+    "y": 1350,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 60",
+   "frame": {
+    "x": 0,
+    "y": 1500,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 61",
+   "frame": {
+    "x": 272,
+    "y": 1500,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 62",
+   "frame": {
+    "x": 544,
+    "y": 1500,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  },
+  {
+   "filename": "pillar_rise 63",
+   "frame": {
+    "x": 816,
+    "y": 1500,
+    "w": 272,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 272,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 272,
+    "h": 150
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "pillar_rise.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1632,
+   "h": 1650
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "pillar_rise",
+    "from": 0,
+    "to": 63,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "nature/earth-spike",
+   "name": "Earth spike",
+   "fps": 44,
+   "loop": false,
+   "frames": 64,
+   "frameSize": [
+    272,
+    150
+   ],
+   "pivot": [
+    136,
+    132
+   ],
+   "columns": 6,
+   "son": {
+    "name": "pillar_rise",
+    "source": "nature/earth-spike",
+    "palette": "tho"
+   }
+  }
+ }
+}

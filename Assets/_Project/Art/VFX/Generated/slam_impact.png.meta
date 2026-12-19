@@ -1,0 +1,1618 @@
+fileFormatVersion: 2
+guid: 81552dd19c1cbcf4988e1faf2da0b192
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5447401160792968242
+    second: slam_impact_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: slam_impact_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad524dcc21050247b082aa17a4baac5
+      internalID: -1798685557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_001
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec8fd5d66df0194c80f67ef33e34de6
+      internalID: 419057511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_002
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ff4979441362d54da6bd0d53693b2a0
+      internalID: 1903314547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_003
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2667ddc73291e14e96e36af0c19ba90
+      internalID: -116108777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dde43b3a0f431242a05abd16ca377e1
+      internalID: -1482804551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_005
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c26f8d148dd4734f9927900307bcf5f
+      internalID: 1662408737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_006
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10be4639f1a419f4ebaff47726bf10cf
+      internalID: -2115934810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa3bd07287c218345a669f446e1bc31d
+      internalID: 1770634285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_008
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d26a135190e065a40b375f5b0751fb7f
+      internalID: 970244032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_009
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e06913666468dd479dd2c2b8aa6e207
+      internalID: -2135216856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_010
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b45b68e254f5ed4080bb81edc804c5e
+      internalID: -1389178709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_011
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e6825e1f86a9a4cbd9959834ba474b
+      internalID: 87113282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_012
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dbee5439ad445c4e99ab1c8e5352295
+      internalID: 1819174773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_013
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317cf003511326540a0709219cc67abd
+      internalID: 1838791515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e45fd9ad01e30ed41a3c1cc19191a852
+      internalID: -296015270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_015
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba591bc98886f2344ac2cc81e22920ba
+      internalID: -812883587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_016
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb643aa46f3dfb94a86eb064999ca653
+      internalID: 966884502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_017
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10b6c4eea88d61946a37250813f40260
+      internalID: -852074008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_018
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93b40b19b541566429f95df131d577fc
+      internalID: 89784887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_019
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 269fa3a5661c7314bb9e7ac446259b29
+      internalID: -816472177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_020
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 063d1637e6fcbb743bf804efa71e7791
+      internalID: -1559330757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e5e33cfbe4ab824b949c7cc5a26b417
+      internalID: -793907731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_022
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f16d3a456c821a748b19db548d3e6411
+      internalID: -956260979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_023
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c553aefdea8a90f498aa1034dfacc720
+      internalID: 526179594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_024
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4340be8cf782f2458efc8bc1fd93b85
+      internalID: -1993021130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_025
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41d054d6788b6f749992efdbb4eb1419
+      internalID: -1043960083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_026
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f048864206b11a4fae27a2df9f97f3f
+      internalID: 391337997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_027
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29a596c1a84ebdf4282fac0769641e0b
+      internalID: -106813972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c67ce92096b6134b9cf8f9d23c56acf
+      internalID: -1710065679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_029
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0026ce70b2787f946991487c90b1477f
+      internalID: -598120084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_030
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e55bc792f69b2604dac8faa9d1d909c1
+      internalID: 742281029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_031
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52bec94072c29cf4c9f247cf11e13fab
+      internalID: 330187003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_032
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 046fb93fbd9a88449baccc730d2b8a93
+      internalID: -164610946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_033
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a8f7542cc3b78e4da76672c8d638cc6
+      internalID: -1088668810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_034
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2851748faf15ce44b8e5bffd60f99cb6
+      internalID: 533946857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63855eedd676f8e46add38b5c4bcfc77
+      internalID: -231608943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_036
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbb61f4e5cd575d4eb5c575b9078d6a3
+      internalID: 1613423203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_037
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d322a2c13750c9469aff8a5a4e70509
+      internalID: -499091480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_038
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00629decf0089684b8eb6fc56d86610d
+      internalID: -644692482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_039
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48eab1c50ecdada47a914048348a14ba
+      internalID: -1246186172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_040
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf37254d8698f824dbc01ac37bcf3387
+      internalID: -1877783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_041
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b1e61416279cfa47804267b7d24c4f5
+      internalID: -1968853065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dab71a792e5f087409afdd98832ac636
+      internalID: -676865269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_043
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ef8d81c77318c64e8cddba9ffe7d197
+      internalID: -1115684651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_044
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dcf08398e2848242b817ad30090f04e
+      internalID: 1567121864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_045
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89ce7fb56ca082242ac8a3abbb5ee6d0
+      internalID: -48559537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_046
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 441ea3d92e10fd345851f4f58016a0f3
+      internalID: -2099161385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_047
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da81aab07ee1d1549bad540756af0376
+      internalID: 1309890374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_048
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f2c13f5e5df84a4b89860f442fb91e4
+      internalID: 1227579192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef7243293a28dd844b6ebf6da71dfa90
+      internalID: -455263541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_050
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf3bc31523dad8e449732f53826c1d8c
+      internalID: -477801167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_051
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6eb47adb6d1d8147870e7559f06dfbb
+      internalID: -1416267538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_052
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b331f05dcaf4308418d3af1808acad59
+      internalID: 1565309374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_053
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d73bedc851329ce49b4285ab8e66d155
+      internalID: 1432244425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_054
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4b823ed13f04fb44be9bb584d975333
+      internalID: 2017016456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_055
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0db7539d588ee9d4ab09ad2748d1760f
+      internalID: 1604746795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ebd83eb7fdb9a649a9628367a1d16e4
+      internalID: 1863758380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_057
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c27aa8156bb5cc44955056de9588270
+      internalID: 1293253359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_058
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6c80dae4749d9d4dbb4c912d3da76a8
+      internalID: 893746028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_059
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e10a24d705102742b0721f3c5fbfc34
+      internalID: -824350943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_060
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e0d8c9a08237f147980ea7b05cfac39
+      internalID: -670826740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_061
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4951a693fbbb47f43a01a42b19dcb936
+      internalID: -223259459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_062
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 971939b7ef99e3f49aba08b5f3779848
+      internalID: 1309335553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60996f26cbb34f84bb6933738b2dfb96
+      internalID: -1538717435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slam_impact_064
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d680e69458f7d3549a5d6262e22d1af3
+      internalID: -403875681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a6683b1addda099498877bedc1255f1e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      slam_impact_000: -1798685557
+      slam_impact_001: 419057511
+      slam_impact_002: 1903314547
+      slam_impact_003: -116108777
+      slam_impact_004: -1482804551
+      slam_impact_005: 1662408737
+      slam_impact_006: -2115934810
+      slam_impact_007: 1770634285
+      slam_impact_008: 970244032
+      slam_impact_009: -2135216856
+      slam_impact_010: -1389178709
+      slam_impact_011: 87113282
+      slam_impact_012: 1819174773
+      slam_impact_013: 1838791515
+      slam_impact_014: -296015270
+      slam_impact_015: -812883587
+      slam_impact_016: 966884502
+      slam_impact_017: -852074008
+      slam_impact_018: 89784887
+      slam_impact_019: -816472177
+      slam_impact_020: -1559330757
+      slam_impact_021: -793907731
+      slam_impact_022: -956260979
+      slam_impact_023: 526179594
+      slam_impact_024: -1993021130
+      slam_impact_025: -1043960083
+      slam_impact_026: 391337997
+      slam_impact_027: -106813972
+      slam_impact_028: -1710065679
+      slam_impact_029: -598120084
+      slam_impact_030: 742281029
+      slam_impact_031: 330187003
+      slam_impact_032: -164610946
+      slam_impact_033: -1088668810
+      slam_impact_034: 533946857
+      slam_impact_035: -231608943
+      slam_impact_036: 1613423203
+      slam_impact_037: -499091480
+      slam_impact_038: -644692482
+      slam_impact_039: -1246186172
+      slam_impact_040: -1877783
+      slam_impact_041: -1968853065
+      slam_impact_042: -676865269
+      slam_impact_043: -1115684651
+      slam_impact_044: 1567121864
+      slam_impact_045: -48559537
+      slam_impact_046: -2099161385
+      slam_impact_047: 1309890374
+      slam_impact_048: 1227579192
+      slam_impact_049: -455263541
+      slam_impact_050: -477801167
+      slam_impact_051: -1416267538
+      slam_impact_052: 1565309374
+      slam_impact_053: 1432244425
+      slam_impact_054: 2017016456
+      slam_impact_055: 1604746795
+      slam_impact_056: 1863758380
+      slam_impact_057: 1293253359
+      slam_impact_058: 893746028
+      slam_impact_059: -824350943
+      slam_impact_060: -670826740
+      slam_impact_061: -223259459
+      slam_impact_062: 1309335553
+      slam_impact_063: -1538717435
+      slam_impact_064: -403875681
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

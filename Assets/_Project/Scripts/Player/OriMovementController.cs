@@ -23,6 +23,8 @@ namespace SON.Player
 
         PlayerMotor _motor;
         TidalBash _bash;
+        VineGrapple _grapple;
+        bool _bashUnlocked = true;
         KinematicBody _body;
         IMotorInputSource _input;
         Vector3 _previousPosition;
@@ -31,6 +33,7 @@ namespace SON.Player
 
         public PlayerMotor Motor => _motor;
         public TidalBash Bash => _bash;
+        public VineGrapple Grapple => _grapple;
         public KinematicBody Body => _body;
         public PlayerStateMachine StateMachine { get; } = new PlayerStateMachine();
         public MovementTuningSO Tuning => tuning;
@@ -41,7 +44,20 @@ namespace SON.Player
         // Prototype chỉ chạy trong Editor và bản build debug
         bool TidalBashAllowed => tidalBashPrototype && (Application.isEditor || Debug.isDebugBuild);
 
-        void OnDisable() => _bash?.Cancel(_motor);
+        void OnDisable()
+        {
+            _bash?.Cancel(_motor);
+            _grapple?.Cancel(_motor);
+        }
+
+        /// <summary>P3-01: Tidal Bash đã mở khóa chưa (PlayerAbilities). Bản prototype vẫn chỉ chạy trong Editor / bản debug.</summary>
+        public void SetBashUnlocked(bool unlocked)
+        {
+            _bashUnlocked = unlocked;
+            if (_bash == null) return;
+            _bash.Enabled = TidalBashAllowed && unlocked;
+            if (!_bash.Enabled) _bash.Cancel(_motor);
+        }
 
         /// <summary>Thay nguồn input (test, cutscene, replay).</summary>
         public void SetInputSource(IMotorInputSource source) => _input = source;
@@ -65,7 +81,8 @@ namespace SON.Player
         {
             _body = new KinematicBody(transform, tuning.colliderSize, collisionMask, tuning.ledgeCorrection, tuning.stepHeight);
             _motor = new PlayerMotor(tuning);
-            _bash = new TidalBash(tuning, BashTarget.Query) { Enabled = TidalBashAllowed };
+            _bash = new TidalBash(tuning, BashTarget.Query) { Enabled = TidalBashAllowed && _bashUnlocked };
+            _grapple = new VineGrapple(tuning, GrappleAnchor.Query, collisionMask);
             _motor.Reset(transform.position, _body.ProbeGround());
             _previousPosition = _currentPosition = transform.position;
             if (visual != null) _visualOffset = visual.position - transform.position;
@@ -78,6 +95,7 @@ namespace SON.Player
             transform.position = new Vector3(feetPosition.x, feetPosition.y, old.z);
             Physics.SyncTransforms();
             _bash?.Cancel(_motor);
+            _grapple?.Cancel(_motor);
             _motor?.Reset(feetPosition, _body != null && _body.ProbeGround());
             _previousPosition = _currentPosition = transform.position;
             if (visual != null) visual.position = transform.position + _visualOffset;
@@ -96,6 +114,8 @@ namespace SON.Player
             float realDt = Time.timeScale > 0f ? dt / Time.timeScale : dt;
             Vector2 center = (Vector2)transform.position + Vector2.up * (tuning.colliderSize.y * 0.5f);
             _bash.Tick(input, _motor, center, realDt);
+            bool bashFirst = _bash.Enabled && (_bash.IsAiming || _bash.LaunchedThisStep || _bash.Candidate != null);
+            _grapple.Tick(input, _motor, center, dt, bashFirst);
 
             Vector2 delta = _motor.Step(input, dt);
             MoveResult result = _body.Move(delta);
