@@ -1,0 +1,153 @@
+{
+  "name": "Biome_Moc",
+  "version": 2,
+  "size": [
+    960,
+    540
+  ],
+  "pixelsPerUnit": 16,
+  "sun": {
+    "x": 420,
+    "y": 40
+  },
+  "hero": {
+    "x": 470,
+    "y": 450
+  },
+  "focus": {
+    "x": 600,
+    "y": 216
+  },
+  "layers": [
+    {
+      "name": "sky",
+      "src": "sky.png",
+      "group": "sky",
+      "depth": 0.05,
+      "drift": 0
+    },
+    {
+      "name": "clouds",
+      "src": "clouds.png",
+      "group": "clouds",
+      "depth": 0.25,
+      "drift": 0
+    },
+    {
+      "name": "far",
+      "src": "far.png",
+      "group": "far",
+      "depth": 0.375,
+      "drift": 0
+    },
+    {
+      "name": "mid",
+      "src": "mid.png",
+      "group": "mid",
+      "depth": 0.5,
+      "drift": 0
+    },
+    {
+      "name": "valley",
+      "src": "valley.png",
+      "group": "valley",
+      "depth": 0.625,
+      "drift": 0
+    },
+    {
+      "name": "midwall",
+      "src": "midwall.png",
+      "group": "midwall",
+      "depth": 0.75,
+      "drift": 0
+    },
+    {
+      "name": "nearwall",
+      "src": "nearwall.png",
+      "group": "nearwall",
+      "depth": 1.1,
+      "drift": 0
+    }
+  ],
+  "animations": [
+    {
+      "name": "core",
+      "src": "anim_core.png",
+      "x": 493,
+      "y": 0,
+      "w": 195,
+      "h": 233,
+      "frames": 8,
+      "fps": 6,
+      "after": "far"
+    },
+    {
+      "name": "grass",
+      "src": "anim_grass.png",
+      "x": 127,
+      "y": 401,
+      "w": 491,
+      "h": 7,
+      "frames": 8,
+      "fps": 8,
+      "after": "valley"
+    },
+    {
+      "name": "lianas",
+      "src": "anim_lianas.png",
+      "x": 37,
+      "y": 0,
+      "w": 826,
+      "h": 364,
+      "frames": 8,
+      "fps": 6,
+      "after": "midwall"
+    }
+  ],
+  "lights": [
+    {
+      "name": "core",
+      "x": 590,
+      "y": 216,
+      "size": 0.3,
+      "color": "#c6ff5a",
+      "alpha": 0.55,
+      "anim": "pulse",
+      "after": "far"
+    }
+  ],
+  "emitters": [
+    {
+      "kind": "fireflies",
+      "x": 0,
+      "y": 260,
+      "w": 960,
+      "h": 260,
+      "count": 50,
+      "after": "valley"
+    },
+    {
+      "kind": "motes",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 540,
+      "count": 60,
+      "after": "midwall"
+    },
+    {
+      "kind": "leaves",
+      "x": 0,
+      "y": -20,
+      "w": 960,
+      "h": 300,
+      "count": 14,
+      "after": "midwall"
+    }
+  ],
+  "rays": {
+    "x": 420,
+    "y": 20,
+    "after": "mid"
+  }
+}

@@ -296,7 +296,7 @@ namespace SON.EditorTools.World
             bool dirty = imp.textureType != TextureImporterType.Default || imp.filterMode != filter || imp.mipmapEnabled
                 || imp.textureCompression != TextureImporterCompression.Uncompressed || !imp.alphaIsTransparency
                 || imp.npotScale != TextureImporterNPOTScale.None || imp.wrapModeU != u || imp.wrapModeV != v
-                || imp.maxTextureSize < 4096;
+                || imp.maxTextureSize < 8192;
             if (dirty)
             {
                 imp.textureType = TextureImporterType.Default;
@@ -307,7 +307,7 @@ namespace SON.EditorTools.World
                 imp.npotScale = TextureImporterNPOTScale.None;
                 imp.wrapModeU = u;
                 imp.wrapModeV = v;
-                imp.maxTextureSize = 4096;
+                imp.maxTextureSize = 8192;
                 imp.SaveAndReimport();
             }
             return AssetDatabase.LoadAssetAtPath<Texture2D>(path);

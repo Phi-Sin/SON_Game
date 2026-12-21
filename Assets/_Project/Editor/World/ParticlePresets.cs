@@ -95,6 +95,68 @@ namespace SON.EditorTools.World
                     RandomColors(main, "#fff3fa", "#ffb6d8", "#f48cbf", "#de62a0");
                     main.startSize = new ParticleSystem.MinMaxCurve(px, px * 2f);
                     break;
+                case "rain":
+                    // vệt mưa xiên rơi nhanh: billboard kéo dài theo vận tốc, 1 px ngang
+                    life = Lifetime(main, 40, 62);
+                    Velocity(ps, px, -1.6f, -1.1f, -11f, -8.5f);
+                    r.renderMode = ParticleSystemRenderMode.Stretch;
+                    r.velocityScale = 0.018f;
+                    r.lengthScale = 1f;
+                    RandomColors(main, "#a8c8d0", "#c8e4ea", "#86a8b4");
+                    break;
+                case "ash":
+                    life = Lifetime(main, 300, 620);
+                    Velocity(ps, px, -0.25f, 0.1f, -0.55f, -0.25f);
+                    Noise(ps, px * 5f, 0.3f);
+                    RandomColors(main, "#6e5650", "#947466", "#4e3c3c", "#b89a88");
+                    main.startSize = new ParticleSystem.MinMaxCurve(px, px * 2f);
+                    break;
+                case "bubbles":
+                    life = Lifetime(main, 160, 360);
+                    Velocity(ps, px, -0.05f, 0.05f, 0.35f, 0.8f);
+                    Noise(ps, px * 3f, 0.6f);
+                    RandomColors(main, "#c4f6ef", "#86e4e0", "#e8fffb");
+                    main.startSize = new ParticleSystem.MinMaxCurve(px, px * 3f);
+                    FadeInOut(ps, 0.9f);
+                    break;
+                case "sand":
+                    // bão cát: hạt bay ngang rất nhanh, hơi chúi xuống
+                    life = Lifetime(main, 30, 60);
+                    Velocity(ps, px, 14f, 24f, -1.2f, 0.4f);
+                    Noise(ps, px * 4f, 0.5f);
+                    RandomColors(main, "#d8b070", "#e8c88a", "#b88c50", "#f0dca8");
+                    r.renderMode = ParticleSystemRenderMode.Stretch;
+                    r.velocityScale = 0.01f;
+                    r.lengthScale = 1f;
+                    break;
+                case "fireflies":
+                    life = Lifetime(main, 180, 420);
+                    Velocity(ps, px, -0.12f, 0.12f, -0.06f, 0.1f);
+                    Noise(ps, px * 6f, 0.25f);
+                    RandomColors(main, "#d8ff70", "#f4ffb0", "#b8f050");
+                    main.startSize = new ParticleSystem.MinMaxCurve(px, px * 2f);
+                    Blink(ps);
+                    break;
+                case "leaves":
+                    life = Lifetime(main, 400, 800);
+                    Velocity(ps, px, 0.1f, 0.5f, -0.6f, -0.3f);
+                    Noise(ps, px * 10f, 0.2f);
+                    RandomColors(main, "#4a8434", "#76a840", "#a8c858", "#8a6a30");
+                    main.startSize = new ParticleSystem.MinMaxCurve(px * 2f, px * 3f);
+                    break;
+                case "sparks":
+                    life = Lifetime(main, 20, 46);
+                    Velocity(ps, px, -1.4f, 1.4f, 0.6f, 2.4f);
+                    main.gravityModifier = 0.08f * px * WebFps * WebFps / Mathf.Abs(Physics.gravity.y);
+                    ColorOverLife(ps, "#fffbe0", "#ffd070", "#ff8a2a", "#a83a14");
+                    break;
+                case "dust":
+                    life = Lifetime(main, 300, 700);
+                    Velocity(ps, px, -0.06f, 0.06f, -0.04f, 0.04f);
+                    Noise(ps, px * 2f, 0.1f);
+                    RandomColors(main, "#c8b090", "#a89070", "#e0cca8");
+                    FadeInOut(ps, 0.6f);
+                    break;
                 default:
                     Debug.LogWarning($"[SON] emitter '{e.kind}' chưa có mẫu, dùng hạt sáng mặc định.");
                     life = Lifetime(main, 60, 120);
@@ -154,6 +216,18 @@ namespace SON.EditorTools.World
             var g = new Gradient { mode = GradientMode.Fixed };
             g.SetKeys(keys, new[] { new GradientAlphaKey(1f, 0f), new GradientAlphaKey(1f, 1f) });
             main.startColor = new ParticleSystem.MinMaxGradient(g) { mode = ParticleSystemGradientMode.RandomColor };
+        }
+
+        /// <summary>Đom đóm: sáng – tắt vài lần trong đời hạt.</summary>
+        static void Blink(ParticleSystem ps)
+        {
+            var col = ps.colorOverLifetime;
+            col.enabled = true;
+            var g = new Gradient();
+            g.SetKeys(new[] { new GradientColorKey(Color.white, 0f), new GradientColorKey(Color.white, 1f) },
+                new[] { new GradientAlphaKey(0f, 0f), new GradientAlphaKey(1f, 0.15f), new GradientAlphaKey(0.1f, 0.35f),
+                    new GradientAlphaKey(1f, 0.55f), new GradientAlphaKey(0.05f, 0.75f), new GradientAlphaKey(0.9f, 0.88f), new GradientAlphaKey(0f, 1f) });
+            col.color = g;
         }
 
         static void FadeInOut(ParticleSystem ps, float peak)

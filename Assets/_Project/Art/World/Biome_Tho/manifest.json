@@ -1,0 +1,159 @@
+{
+  "name": "Biome_Tho",
+  "version": 2,
+  "size": [
+    960,
+    540
+  ],
+  "pixelsPerUnit": 16,
+  "sun": {
+    "x": 250,
+    "y": 150
+  },
+  "hero": {
+    "x": 470,
+    "y": 450
+  },
+  "focus": {
+    "x": 600,
+    "y": 300
+  },
+  "layers": [
+    {
+      "name": "sky",
+      "src": "sky.png",
+      "group": "sky",
+      "depth": 0.05,
+      "drift": 0
+    },
+    {
+      "name": "clouds",
+      "src": "clouds.png",
+      "group": "clouds",
+      "depth": 0.25,
+      "drift": 160
+    },
+    {
+      "name": "far",
+      "src": "far.png",
+      "group": "far",
+      "depth": 0.375,
+      "drift": 0
+    },
+    {
+      "name": "mid",
+      "src": "mid.png",
+      "group": "mid",
+      "depth": 0.5,
+      "drift": 0
+    },
+    {
+      "name": "valley",
+      "src": "valley.png",
+      "group": "valley",
+      "depth": 0.625,
+      "drift": 0
+    },
+    {
+      "name": "midwall",
+      "src": "midwall.png",
+      "group": "midwall",
+      "depth": 0.75,
+      "drift": 0
+    },
+    {
+      "name": "nearwall",
+      "src": "nearwall.png",
+      "group": "nearwall",
+      "depth": 1.1,
+      "drift": 0
+    }
+  ],
+  "animations": [
+    {
+      "name": "cave",
+      "src": "anim_cave.png",
+      "x": 596,
+      "y": 393,
+      "w": 37,
+      "h": 12,
+      "frames": 8,
+      "fps": 4,
+      "after": "far"
+    },
+    {
+      "name": "lantern",
+      "src": "anim_lantern.png",
+      "x": 395,
+      "y": 318,
+      "w": 14,
+      "h": 17,
+      "frames": 8,
+      "fps": 6,
+      "after": "valley"
+    },
+    {
+      "name": "ore",
+      "src": "anim_ore.png",
+      "x": 24,
+      "y": 85,
+      "w": 913,
+      "h": 334,
+      "frames": 8,
+      "fps": 6,
+      "after": "midwall"
+    }
+  ],
+  "lights": [
+    {
+      "name": "sun",
+      "x": 250,
+      "y": 150,
+      "size": 0.35,
+      "color": "#ffe0a0",
+      "alpha": 0.4,
+      "anim": "pulse",
+      "after": "sky"
+    },
+    {
+      "name": "cave",
+      "x": 612,
+      "y": 382,
+      "size": 0.22,
+      "color": "#ffb040",
+      "alpha": 0.5,
+      "anim": "pulse",
+      "after": "far"
+    },
+    {
+      "name": "lantern",
+      "x": 404,
+      "y": 344,
+      "size": 0.08,
+      "color": "#ffc060",
+      "alpha": 0.5,
+      "anim": "flicker",
+      "after": "valley"
+    }
+  ],
+  "emitters": [
+    {
+      "kind": "sand",
+      "x": -100,
+      "y": 120,
+      "w": 1100,
+      "h": 420,
+      "count": 160,
+      "after": "midwall"
+    },
+    {
+      "kind": "dust",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 540,
+      "count": 50,
+      "after": "valley"
+    }
+  ]
+}

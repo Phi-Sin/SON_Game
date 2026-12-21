@@ -1,0 +1,109 @@
+{
+  "name": "Hub_Stage1",
+  "version": 2,
+  "size": [
+    960,
+    540
+  ],
+  "pixelsPerUnit": 16,
+  "sun": {
+    "x": 640,
+    "y": 220
+  },
+  "hero": {
+    "x": 470,
+    "y": 450
+  },
+  "focus": {
+    "x": 480,
+    "y": 360
+  },
+  "layers": [
+    {
+      "name": "sky",
+      "src": "sky.png",
+      "group": "sky",
+      "depth": 0.05,
+      "drift": 0
+    },
+    {
+      "name": "clouds",
+      "src": "clouds.png",
+      "group": "clouds",
+      "depth": 0.25,
+      "drift": 360
+    },
+    {
+      "name": "far",
+      "src": "far.png",
+      "group": "far",
+      "depth": 0.375,
+      "drift": 0
+    },
+    {
+      "name": "mid",
+      "src": "mid.png",
+      "group": "mid",
+      "depth": 0.5,
+      "drift": 0
+    },
+    {
+      "name": "valley",
+      "src": "valley.png",
+      "group": "valley",
+      "depth": 0.625,
+      "drift": 0
+    },
+    {
+      "name": "midwall",
+      "src": "midwall.png",
+      "group": "midwall",
+      "depth": 0.75,
+      "drift": 0
+    },
+    {
+      "name": "nearwall",
+      "src": "nearwall.png",
+      "group": "nearwall",
+      "depth": 1.1,
+      "drift": 0
+    }
+  ],
+  "animations": [
+    {
+      "name": "village",
+      "src": "anim_village.png",
+      "x": 510,
+      "y": 300,
+      "w": 39,
+      "h": 50,
+      "frames": 8,
+      "fps": 8,
+      "after": "valley"
+    },
+    {
+      "name": "hearth",
+      "src": "anim_hearth.png",
+      "x": 155,
+      "y": 139,
+      "w": 60,
+      "h": 10,
+      "frames": 8,
+      "fps": 4,
+      "after": "midwall"
+    }
+  ],
+  "lights": [
+    {
+      "name": "hearth",
+      "x": 180,
+      "y": 140,
+      "size": 0.14,
+      "color": "#ff8a2a",
+      "alpha": 0.3,
+      "anim": "flicker",
+      "after": "midwall"
+    }
+  ],
+  "emitters": []
+}

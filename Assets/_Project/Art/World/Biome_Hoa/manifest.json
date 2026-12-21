@@ -1,0 +1,180 @@
+{
+  "name": "Biome_Hoa",
+  "version": 2,
+  "size": [
+    960,
+    540
+  ],
+  "pixelsPerUnit": 16,
+  "sun": {
+    "x": 590,
+    "y": 84
+  },
+  "hero": {
+    "x": 470,
+    "y": 450
+  },
+  "focus": {
+    "x": 480,
+    "y": 300
+  },
+  "layers": [
+    {
+      "name": "sky",
+      "src": "sky.png",
+      "group": "sky",
+      "depth": 0.05,
+      "drift": 0
+    },
+    {
+      "name": "clouds",
+      "src": "clouds.png",
+      "group": "clouds",
+      "depth": 0.25,
+      "drift": 420
+    },
+    {
+      "name": "far",
+      "src": "far.png",
+      "group": "far",
+      "depth": 0.375,
+      "drift": 0
+    },
+    {
+      "name": "mid",
+      "src": "mid.png",
+      "group": "mid",
+      "depth": 0.5,
+      "drift": 0
+    },
+    {
+      "name": "valley",
+      "src": "valley.png",
+      "group": "valley",
+      "depth": 0.625,
+      "drift": 0
+    },
+    {
+      "name": "midwall",
+      "src": "midwall.png",
+      "group": "midwall",
+      "depth": 0.75,
+      "drift": 0
+    },
+    {
+      "name": "nearwall",
+      "src": "nearwall.png",
+      "group": "nearwall",
+      "depth": 1.1,
+      "drift": 0
+    }
+  ],
+  "animations": [
+    {
+      "name": "lava",
+      "src": "anim_lava.png",
+      "x": 203,
+      "y": 60,
+      "w": 725,
+      "h": 480,
+      "frames": 8,
+      "fps": 6,
+      "after": "far"
+    },
+    {
+      "name": "eruption",
+      "src": "anim_eruption.png",
+      "x": 511,
+      "y": 0,
+      "w": 178,
+      "h": 140,
+      "frames": 8,
+      "fps": 5,
+      "after": "far"
+    },
+    {
+      "name": "fissures",
+      "src": "anim_fissures.png",
+      "x": 48,
+      "y": 218,
+      "w": 888,
+      "h": 223,
+      "frames": 8,
+      "fps": 6,
+      "after": "mid"
+    },
+    {
+      "name": "fires",
+      "src": "anim_fires.png",
+      "x": 48,
+      "y": 200,
+      "w": 887,
+      "h": 241,
+      "frames": 8,
+      "fps": 10,
+      "after": "valley"
+    },
+    {
+      "name": "embers",
+      "src": "anim_embers.png",
+      "x": 50,
+      "y": 113,
+      "w": 894,
+      "h": 354,
+      "frames": 8,
+      "fps": 8,
+      "after": "midwall"
+    }
+  ],
+  "lights": [
+    {
+      "name": "crater",
+      "x": 590,
+      "y": 94,
+      "size": 0.42,
+      "color": "#ff6a2a",
+      "alpha": 0.55,
+      "anim": "pulse",
+      "after": "far"
+    },
+    {
+      "name": "fires",
+      "x": 480,
+      "y": 400,
+      "size": 0.9,
+      "color": "#ff8a2a",
+      "alpha": 0.25,
+      "anim": "flicker",
+      "after": "valley"
+    }
+  ],
+  "emitters": [
+    {
+      "kind": "embers",
+      "x": 0,
+      "y": 260,
+      "w": 960,
+      "h": 280,
+      "count": 70,
+      "after": "midwall"
+    },
+    {
+      "kind": "ash",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 540,
+      "count": 90,
+      "after": "valley"
+    },
+    {
+      "kind": "embers",
+      "x": 380,
+      "y": 60,
+      "w": 520,
+      "h": 200,
+      "count": 30,
+      "after": "far"
+    }
+  ]
+}

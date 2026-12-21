@@ -59,13 +59,13 @@ Ngay tại khoảnh khắc hấp hối ấy — **như một phản ứng kháng
 
 ### 2.3. Chủng phản diện — Bacterian & Ngũ Thái Cổ Ký Sinh
 
-Bacterian không phải đội quân có trí tuệ chính trị, mà là **hệ sinh thái ký sinh tham lam đã biến dị theo từng nguyên tố chúng nuốt chửng**. Mỗi vùng đất có một **Thái Cổ Bacterian (Elemental Overlord)** bám chặt vào Huyết Mạch Nguyên Tố của cánh hoa đó:
+Bacterian không phải đội quân có trí tuệ chính trị, mà là **hệ sinh thái ký sinh tham lam đã biến dị theo từng nguyên tố chúng nuốt chửng**. Mỗi vùng đất giữ một **Lõi Nguyên Tố** (trái tim của cánh hoa đó), được canh giữ từ thuở sơ khai bởi một **Thủ Hộ Thú** khổng lồ. Mỗi Thái Cổ Bacterian đã chui vào cơ thể Thủ Hộ Thú, chiếm xác và bám vào Lõi để hút nguyên tố. Hạ boss là giải phóng Thủ Hộ Thú khỏi ký sinh và lấy lại Lõi *(cập nhật theo Phi, 21/12/2026)*:
 
-1. **Vùng Kim — Ký Sinh Thiết Lân (Ferrum-Bacterian):** Khối hợp kim sống nuốt chửng quặng bạc vàng, hình thù như con rết cơ khí sắc lẹm cuộn quanh Tháp Cổ.
-2. **Vùng Mộc — Bào Tử Cổ Thụ (Myco-Bacterian):** Đám rễ nấm và dây leo ký sinh bóp nghẹt rừng đá vôi, hút sạch nhựa sống để đẻ bào tử độc.
-3. **Vùng Thổ — Cự Thạch Hổ Phách (Litho-Bacterian):** Ký sinh trùng hóa thạch kết tinh trong khối đá nâu, tạo chấn động địa tầng và khóa chặt tinh thể.
-4. **Vùng Thủy — Xoáy Đáy Biển Sâu (Abyss-Bacterian):** Sinh vật thân mềm khổng lồ phát quang sinh học dưới đáy vực thác, làm đục ngầu và đóng băng dòng tuần hoàn nước.
-5. **Vùng Hỏa — Hỏa Tâm Hấp Thụ (Pyro-Bacterian):** Thực thể dung nham cư ngụ trên miệng núi lửa — đỉnh của đóa hoa, đốt cháy oxy và biến bầu trời thành mây tro.
+1. **Vùng Kim — Goblin Thép Khổng Lồ (ký sinh: Ferrum-Bacterian):** Gã goblin kim loại cao như tòa tháp, thân ghép từ giáp, bánh răng và vũ khí của thành phố giả kim, canh giữ **Lõi Kim** trong tàn tích giả kim lớn nhất.
+2. **Vùng Mộc — Cự Viên Cổ Thụ (ký sinh: Myco-Bacterian):** Con vượn khổng lồ kiểu King Kong, lông phủ rêu, dây leo và nấm ký sinh, ngự trong lòng cây cổ thụ siêu lớn, giữ **Lõi Mộc**.
+3. **Vùng Thổ — Cự Rết Lòng Núi (ký sinh: Litho-Bacterian):** Con rết khổng lồ vỏ đá và quặng, cuộn quanh lòng ngọn núi lớn nhất, giữ **Lõi Thổ**. *(Boss thử "Ký Sinh Thiết Lân" hình rết ở `Boss_Arena` dùng lại làm khung cho boss này.)*
+4. **Vùng Thủy — Megalodon Thành Chìm (ký sinh: Abyss-Bacterian):** Cá mập cổ đại khổng lồ tuần tra thành phố chìm kiểu Atlantis dưới đáy biển, giữ **Lõi Thủy**.
+5. **Vùng Hỏa — Hỏa Phượng (ký sinh: Pyro-Bacterian):** Phượng hoàng lửa làm tổ trong miệng núi lửa, nắm giữ **Tinh Linh Hỏa** (Lõi Hỏa); mỗi lần sải cánh là một cơn mưa tàn lửa.
 6. **Trùm Cuối (Tâm Địa Cầu) — Hỗn Mang Lõi (Ather-Bacterian):** Khối ký sinh nguyên thủy đầu tiên bám thẳng vào Trái Tim Trái Đất, có khả năng luân phiên cả 5 lớp giáp Ngũ Hành.
 
 ### 2.4. Dàn NPC tại Căn Cứ Thung Lũng Lõi (Sanctuary NPCs)
@@ -84,10 +84,10 @@ Các NPC không phải "con người hiện đại" (vì bối cảnh là trư�
 ### 2.5. Cấu trúc Cốt truyện 6 Chương (6-Act Narrative Arc)
 
 - **Chương 0 — Khối Than & Hạt Mầm (Trung Tâm):** SON tỉnh giấc giữa Thung Lũng Lõi phủ tro tàn, đánh thức **Tàn Hỏa Sơ Khai** trong tim. Quan sát bức toàn cảnh 5 vùng đất đang héo úa từ đỉnh núi.
-- **Chương 1 — Tiếng Vang Kim Loại (Vùng Kim):** Dùng Tàn Hỏa nung chảy lớp giáp bạc đầu tiên, giải cứu Kiem, thanh tẩy Tháp Bạc Vàng. Cánh hoa Kim phát sáng; ánh kim chiếu rọi xuống thung lũng.
-- **Chương 2 — Hơi Thở Rừng Đá Vôi (Vùng Mộc):** Dùng Kim chặt phá rễ ký sinh tại Núi Đá Vôi Rừng Hoa, cứu Mien, thanh tẩy cổ thụ. Sắc xanh và những cánh hoa hồng đầu tiên bay về căn cứ. *(Kích hoạt Sự kiện Đột Kích Căn Cứ #1).*
-- **Chương 3 — Mạch Đá Hổ Phách (Vùng Thổ):** Dùng Mộc đâm rễ phá vỡ kết cấu đá cứng của Cao Nguyên Tinh Thể, đánh thức mạch khoáng, mở đường xuống tầng nước ngầm.
-- **Chương 4 — Dòng Chảy Tái Sinh (Vùng Thủy):** Dùng Thổ trấn áp xoáy nước tại Vực Thác & Hải Đáy, khôi phục chu trình mưa và sông suối cho hành tinh. *(Kích hoạt Sự kiện Đột Kích Căn Cứ #2 — Bacterian phản công tổng lực).*
+- **Chương 1 — Tiếng Vang Kim Loại (Vùng Kim):** Dùng Tàn Hỏa nung chảy lớp giáp bạc đầu tiên, giải cứu Kiem, thanh tẩy Phế Đô Giả Kim. Cánh hoa Kim phát sáng; ánh kim chiếu rọi xuống thung lũng.
+- **Chương 2 — Hơi Thở Rừng Đá Vôi (Vùng Mộc):** Dùng Kim chặt phá rễ ký sinh tại Rừng Nguyên Sinh Cổ Thụ, cứu Mien, giải phóng Cự Viên và cây cổ thụ. Sắc xanh và những cánh hoa hồng đầu tiên bay về căn cứ. *(Kích hoạt Sự kiện Đột Kích Căn Cứ #1).*
+- **Chương 3 — Mạch Đá Hổ Phách (Vùng Thổ):** Dùng Mộc đâm rễ phá vỡ kết cấu đá cứng của Dãy Núi Vạn Động, đánh thức mạch khoáng, mở đường xuống tầng nước ngầm.
+- **Chương 4 — Dòng Chảy Tái Sinh (Vùng Thủy):** Dùng Thổ trấn áp Megalodon tại Thành Phố Chìm, khôi phục chu trình mưa và sông suối cho hành tinh. *(Kích hoạt Sự kiện Đột Kích Căn Cứ #2 — Bacterian phản công tổng lực).*
 - **Chương 5 — Đỉnh Của Đóa Hoa (Vùng Hỏa):** Dùng Thủy vượt biển dung nham, dập tắt ngọn lửa hủy diệt trên đỉnh núi lửa, chuyển hóa nó thành **Chân Hỏa** nuôi dưỡng sự sống. Bầu trời tro tàn tách mây, lộ ánh mặt trời vàng ấm.
 - **Chương 6 — Nhịp Tim Địa Cầu (Tầng Đáy Trung Tâm):** Cả 5 cánh hoa đồng loạt nở rộ, truyền dòng năng lượng hội tụ mở phong ấn xuống **Tâm Địa Cầu**. SON đối đầu **Hỗn Mang Lõi**, hợp nhất Ngũ Hành để khai sinh Trái Đất muôn màu.
 
@@ -104,10 +104,10 @@ Thế giới của SON được tổ chức theo cấu trúc **1 Trung Tâm + 5 
 ```mermaid
 flowchart TD
     HUB["Vùng 0: Thung Lũng Lõi (Trung Tâm - Tàn Hỏa Sơ Khai)"]
-    KIM["Vùng 1: Phế Tích Tháp Bạc Vàng (Hệ Kim)"]
-    MOC["Vùng 2: Núi Đá Vôi Rừng Hoa (Hệ Mộc)"]
-    THO["Vùng 3: Cao Nguyên Tinh Thể Hổ Phách (Hệ Thổ)"]
-    THUY["Vùng 4: Lưu Vực Thác Ngầm & Hải Đáy (Hệ Thủy)"]
+    KIM["Vùng 1: Phế Đô Giả Kim (Hệ Kim)"]
+    MOC["Vùng 2: Rừng Nguyên Sinh Cổ Thụ (Hệ Mộc)"]
+    THO["Vùng 3: Dãy Núi Vạn Động (Hệ Thổ)"]
+    THUY["Vùng 4: Lưu Vực Mưa & Thành Phố Chìm (Hệ Thủy)"]
     HOA["Vùng 5: Đỉnh Hỏa Diệm - Đỉnh Đóa Hoa (Hệ Hỏa)"]
     CORE["Tầng Đáy Trung Tâm: Tâm Địa Cầu (Boss Hỗn Mang Ngũ Hành)"]
 
@@ -133,53 +133,82 @@ flowchart TD
 
 ### 3.2. Hồ sơ chi tiết 6 vùng chính
 
+> **Cập nhật theo Phi (21/12/2026).** Bối cảnh lấy **thiên nhiên làm chính**. Mỗi vùng nguyên tố đi theo một chuỗi tiểu vùng từ ngoài vào trong, càng vào sâu càng hùng vĩ và nguy hiểm, và kết thúc ở **Lõi Nguyên Tố** do một **Thủ Hộ Thú** khổng lồ (đã bị Bacterian ký sinh) canh giữ. Mọi thứ trong vùng được dựng với **quy mô khổng lồ** để SON trông thật nhỏ bé như Ori (xem §8.5).
+
+| Vùng | Chuỗi tiểu vùng (ngoài → trong) | Nơi đặt Lõi | Thủ Hộ Thú (Boss) |
+| :--- | :--- | :--- | :--- |
+| **0 · Thung Lũng Lõi** | Thung lũng tro tàn → làng tái thiết dần | Đài Hoa Lõi | — (hub, an toàn) |
+| **1 · Kim — Phế Đô Giả Kim** | Ngoại ô đổ nát → xưởng giả kim → thư viện công thức → kho vũ khí → đại tàn tích | Lò phản ứng giả kim trong đại tàn tích lớn nhất | Goblin Thép Khổng Lồ |
+| **2 · Mộc — Rừng Nguyên Sinh Cổ Thụ** | Đồng cỏ lớn → bìa rừng → rừng nguyên sinh rậm → rễ cổ thụ → lòng cây cổ thụ | Trong thân cây cổ thụ siêu lớn | Cự Viên Cổ Thụ (King Kong) |
+| **3 · Thổ — Dãy Núi Vạn Động** | Chân núi & hẻm núi → sa mạc đá có bão cát → hang tối → mỏ quặng sâu → lòng núi lớn nhất | Lòng ngọn núi lớn nhất | Cự Rết Lòng Núi |
+| **4 · Thủy — Lưu Vực Mưa & Thành Phố Chìm** | Vùng mưa bất chợt → suối sâu vào trong → sông & thác nước mênh mông → biển cả (lặn, sinh tồn dưới nước) → thành phố chìm | Đền giữa thành phố chìm kiểu Atlantis | Megalodon Thành Chìm |
+| **5 · Hỏa — Đỉnh Hỏa Diệm** | Rừng cháy → đồng tro bụi & khói → sườn núi lửa → miệng núi lửa | Tổ phượng trong miệng núi lửa | Hỏa Phượng (giữ Tinh Linh Hỏa) |
+
 #### Vùng 0: Thung Lũng Lõi (Trung Tâm — Hub & Hầm Ngục Cuối)
 - **Tông màu chủ đạo:** `#141238` (đêm sâu) · `#8b86c6` (sương tím) · `#ffd36a` (ánh vàng lõi) · `#f48cbf` (cánh hoa hồng khi hồi sinh).
-- **Cảnh quan & Tầm nhìn:** Chính là khung cảnh trung tâm trong tranh toàn cảnh `manifest.json` — thung lũng mở rộng giữa vòng cung núi, đứng từ mỏm đá nhìn thấy cả 5 vùng đất ở chân trời (tháp kim loại, rừng đá vôi thác đổ, cao nguyên tinh thể, núi lửa phun khói).
+- **Cảnh quan & Tầm nhìn:** Một vùng **bình thường** nằm giữa vòng cung núi, đứng từ mỏm đá nhìn thấy cả 5 vùng đất ở chân trời (tháp giả kim, tán cây cổ thụ khổng lồ, dãy núi đá, mây mưa trên biển, cột khói núi lửa). Ban đầu **hoang tàn**: tro phủ, nhà đổ, cây chết, Đài Hoa Lõi chỉ còn một đốm lửa nhỏ.
+- **Phát triển dần (Hub Town):** Thung lũng có **6 giai đoạn hình ảnh** (0 → 5) theo số vùng đã chinh phục, và đẹp thêm từng chút khi người chơi khám phá nhiều (cứu NPC, mở công trình §6.3):
+
+  | Giai đoạn | Mốc mở | Thay đổi nhìn thấy |
+  | :---: | :--- | :--- |
+  | 0 | Chương 0 | Tro phủ, nhà sụp, cây khô, trời xám tím, gió hú. |
+  | 1 | Hạ boss Kim | Lò Rèn Bạc sáng lửa, mái kim loại sửa lại, đèn treo dọc đường. |
+  | 2 | Hạ boss Mộc | Cỏ xanh, cây non, dây leo có hoa hồng phủ tường, cánh hoa bay. |
+  | 3 | Hạ boss Thổ | Đường lát đá, nhà đá vững chãi, đèn tinh thể hổ phách. |
+  | 4 | Hạ boss Thủy | Suối chảy lại qua làng, hồ nước, mưa nhẹ tưới vườn, cối nước quay. |
+  | 5 | Hạ boss Hỏa | Trời tách mây, nắng vàng ấm, Lò Chân Hỏa, làng rực rỡ như ngày hội. |
+
+  Giữa các mốc, các chi tiết nhỏ (đèn, hoa, chim, NPC đi lại) tăng theo tỉ lệ khám phá (`_RestorationFactor` của Hub).
 - **Cấu trúc gồm 2 tầng:**
   - *Tầng Mặt Đất (Căn Cứ Khởi Nguyên):* An toàn, chứa Đài Hoa Lõi, nơi cư trú của 6 NPC, trạm chế tạo tuyến tính, và chiến trường khi xảy ra **Sự kiện Đột Kích Căn Cứ**.
   - *Tầng Sâu (Huyết Mạch Địa Cầu — mở ở Chương 6):* Hành lang thẳng đứng lao sâu xuống lòng khối than, hội tụ cả 5 thử thách di chuyển trước phòng Trùm Cuối.
 
-#### Vùng 1: Phế Tích Tháp Bạc Vàng (Cánh Kim)
-- **Tông màu chủ đạo:** `#dde3ea` (bạc sáng) · `#ffd36a` (hoa văn vàng) · `#3b4359` (thép xám).
-- **Cảnh quan & Tầm nhìn:** Những ngọn tháp kim loại chạm khắc hoa văn cổ vươn xuyên tầng mây thấp, cầu treo dây xích lung lay, ánh nắng phản chiếu lấp lánh trên các vách bạc (`sparkle` emitter).
-- **Nguy hiểm môi trường:** Xung từ trường hút/đẩy, bánh răng xoay, lưỡi cưa tinh thể.
+#### Vùng 1: Phế Đô Giả Kim (Cánh Kim)
+- **Tông màu chủ đạo:** `#dde3ea` (bạc sáng) · `#ffd36a` (đồng thau, hoa văn vàng) · `#3b4359` (thép xám) · `#6fe0c2` (ánh lục của dung dịch giả kim).
+- **Cảnh quan & Tầm nhìn:** **Tàn tích của một thành phố giả kim** cổ đại: tháp chưng cất, ống dẫn, bình cầu vỡ, vòng tròn giả kim khắc trên sàn, cầu treo dây xích. Vùng đất của **kim loại và sắt thép**: gỉ sét, đồng thau, bánh răng to như tòa nhà. Đây là nơi chứa nhiều **công thức chế tạo, vũ khí và bản vẽ** (nhặt được để mở công thức ở Lò Rèn / Vườn Giả Kim). Đi sâu vào trong là **đại tàn tích giả kim lớn nhất**, nơi đặt Lõi Kim.
+- **Quái đặc trưng:** Quái của **4 vùng kia bị nhiễm kim loại** mà dị dạng (thú rừng mọc giáp thép, cá có vây sắt, rết đá cài bánh răng, chim lửa thân đồng) và **quái máy kiểu robot** do thành phố giả kim bỏ lại.
+- **Nguy hiểm môi trường:** Xung từ trường hút/đẩy, bánh răng xoay, lưỡi cưa, hơi giả kim độc (vũng dung dịch phát sáng).
 - **Lối vào & Khắc chế:** Dùng **Tàn Hỏa Sơ Khai** nung đỏ chốt khóa thép và phá giáp Kim của Bacterian.
 - **Kỹ năng mở khóa:** **Bám & Bật Tường Từ Tính (Magnetic Wall-Jump)** + **Nguyên Tố Kim**.
-- **Tài nguyên tuyến tính:** Quặng Bạc Rèn (`Silver Ore`), Lõi Hợp Kim (`Alloy Core`), Mảnh Giáp Thiết Lân (Boss).
+- **Lõi & Boss:** **Lõi Kim** trong lò phản ứng của đại tàn tích, canh giữ bởi **Goblin Thép Khổng Lồ**.
+- **Tài nguyên tuyến tính:** Quặng Bạc Rèn (`Silver Ore`), Lõi Hợp Kim (`Alloy Core`), Bản Vẽ Giả Kim (`Alchemy Blueprint`), Tim Goblin Thép (Boss).
 
-#### Vùng 2: Núi Đá Vôi Rừng Hoa (Cánh Mộc)
-- **Tông màu chủ đạo:** `#5db536` (lá xanh rực) · `#f48cbf` (hoa nở) · `#1c3b2e` (bóng rừng sâu).
-- **Cảnh quan & Tầm nhìn:** Lấy cảm hứng từ núi đá vôi trùng điệp và rừng hoa nguyên sinh (như *Ori and the Blind Forest*), những cột đá dựng đứng phủ rêu, thác nước mảnh đổ từ tán cây xuống thung lũng (`falls-moc`), tia nắng xuyên tán lá dày.
-- **Nguy hiểm môi trường:** Gai dây leo ký sinh, hoa phun bào tử độc, cành cây gãy sập.
+#### Vùng 2: Rừng Nguyên Sinh Cổ Thụ (Cánh Mộc)
+- **Tông màu chủ đạo:** `#5db536` (lá xanh rực) · `#1c3b2e` (bóng rừng sâu) · `#c8e86a` (cỏ đồng nắng) · `#f48cbf` (hoa nở khi hồi sinh).
+- **Cảnh quan & Tầm nhìn:** Thuần **rừng nguyên sinh**. Người chơi đi qua **một cánh đồng cỏ lớn** (cỏ cao quá đầu SON, gió thổi thành sóng) để vào rừng. Trong rừng cây cỏ, bụi rậm, **dây leo tùm lum**, rễ to như cầu, ánh sáng chỉ lọt qua kẽ lá thành từng tia. Vẻ đẹp **bí ẩn và đáng sợ như rừng Amazon**: trong bóng tối luôn có **những đôi mắt sinh vật lạ nhìn về phía người chơi** (chớp, nhắm, dõi theo khi SON đi qua). Điểm đến cuối cùng là **một cây cổ thụ siêu lớn** (thân rộng như ngọn núi, tán che cả bầu trời); bên trong thân cây là Lõi Mộc.
+- **Quái đặc trưng:** **Cây đột biến** (cây ăn thịt, hoa bẫy), **côn trùng** khổng lồ, **bò sát** (thằn lằn, rắn).
+- **Nguy hiểm môi trường:** Gai dây leo ký sinh, hoa phun bào tử độc, cành cây gãy sập, đầm lầy.
 - **Lối vào & Khắc chế:** Dùng **Nguyên Tố Kim** cắt đứt rào dây leo bất hoại và chém vỡ lớp vỏ gỗ của Bacterian Mộc.
 - **Kỹ năng mở khóa:** **Móc Dây Leo (Vine Grapple)** + **Nhảy Kép Nở Hoa (Bloom Double Jump)** + **Nguyên Tố Mộc**.
-- **Tài nguyên tuyến tính:** Nhựa Cổ Thụ (`Ancient Sap`), Sợi Leo Bền (`Living Vine`), Hạt Bào Tử Vương (Boss).
+- **Lõi & Boss:** **Lõi Mộc** trong lòng cây cổ thụ, canh giữ bởi **Cự Viên Cổ Thụ** (King Kong).
+- **Tài nguyên tuyến tính:** Nhựa Cổ Thụ (`Ancient Sap`), Sợi Leo Bền (`Living Vine`), Lông Cự Viên (Boss).
 
-#### Vùng 3: Cao Nguyên Tinh Thể Hổ Phách (Cánh Thổ)
-- **Tông màu chủ đạo:** `#d6a35c` (đá nâu vàng) · `#ffc451` (tinh thể hổ phách phát sáng) · `#4a3222` (hang trầm tích).
-- **Cảnh quan & Tầm nhìn:** Cao nguyên phân tầng hùng vĩ như hẻm núi lớn với các trụ tinh thể hổ phách khổng lồ tỏa sáng ấm áp (`crystal` light), hệ thống hang ngầm 3D bậc thang sâu thẳm.
-- **Nguy hiểm môi trường:** Động đất làm rơi nhũ đá, cát lún tinh thể, trụ đá sụp theo nhịp.
+#### Vùng 3: Dãy Núi Vạn Động (Cánh Thổ)
+- **Tông màu chủ đạo:** `#d6a35c` (đá nâu vàng) · `#4a3222` (hang trầm tích) · `#ffc451` (hổ phách / ánh đèn) · `#7fd4ff`, `#c66bff` (quặng phát sáng ở tầng sâu).
+- **Cảnh quan & Tầm nhìn:** Tập hợp **các vùng núi non hùng vĩ** và **hang động**: có hang đi sâu xuống lòng đất, có hang khoét vào lòng núi. Ngoài trời là hẻm núi phân tầng và **những trận bão cát khó chịu** (che tầm nhìn, đẩy lùi). Trong hang **tối đen**, người chơi **bắt buộc phải có ánh đèn** để khám phá (vùng sáng quanh SON từ Tàn Hỏa / đèn mang theo, đèn treo thắp được). Càng vào sâu càng nhiều **quặng và khoáng sản** phát sáng. **Bên trong ngọn núi lớn nhất** là Lõi Thổ.
+- **Nguy hiểm môi trường:** Bão cát theo đợt, bóng tối (quái chỉ lộ trong vùng sáng), nhũ đá rơi khi động đất, cát lún, trụ đá sụp theo nhịp.
 - **Lối vào & Khắc chế:** Dùng **Nguyên Tố Mộc** phóng rễ len vào kẽ nứt làm vỡ tảng đá chắn và hút cạn giáp địa chất của Bacterian Thổ.
 - **Kỹ năng mở khóa:** **Đập Đất Địa Chấn (Seismic Slam)** + **Dựng Cột Hổ Phách (Amber Pillar)** + **Nguyên Tố Thổ**.
-- **Tài nguyên tuyến tính:** Tinh Thể Hổ Phách (`Amber Shard`), Đá Lõi Nặng (`Core Basalt`), Tim Cự Thạch (Boss).
+- **Lõi & Boss:** **Lõi Thổ** trong lòng núi lớn nhất, canh giữ bởi **Cự Rết Lòng Núi**.
+- **Tài nguyên tuyến tính:** Tinh Thể Hổ Phách (`Amber Shard`), Đá Lõi Nặng (`Core Basalt`), quặng tầng sâu (`Deep Ore`), Giáp Cự Rết (Boss).
 
-#### Vùng 4: Lưu Vực Thác Ngầm & Hải Đáy (Cánh Thủy)
-- **Tông màu chủ đạo:** `#38aee6` (nước xanh cuộn sóng) · `#8fe6ff` (bọt thác sáng) · `#0c243d` (đáy vực thẳm).
-- **Cảnh quan & Tầm nhìn:** Mang đậm chất **Dave the Diver** — mặt hồ phản chiếu bầu trời chuyển mượt xuống hang động ngập nước 3D nhiều bậc thang, đàn sinh vật phát quang, thác nước đổ ầm ầm (`falls`, `glitter`, `spray`).
-- **Nguy hiểm môi trường:** Dòng chảy xiết đẩy lùi, áp suất đáy sâu (cần nâng **Lá Chắn Nhụy Tier 3+**), bẫy bong bóng nổ.
+#### Vùng 4: Lưu Vực Mưa & Thành Phố Chìm (Cánh Thủy)
+- **Tông màu chủ đạo:** `#38aee6` (nước xanh) · `#8fe6ff` (bọt thác sáng) · `#6d8aa8` (trời mưa xám xanh) · `#0c243d` (đáy biển thẳm).
+- **Cảnh quan & Tầm nhìn:** Ở vòng ngoài có **những cơn mưa bất chợt** trên bản đồ (mưa đến rồi tạnh theo đợt, có sấm chớp). **Những dòng suối** dẫn người chơi đi sâu vào trong, đổ ra **những dòng sông và thác nước mênh mông**, cuối cùng là **biển cả**. **Từ giữa tới cuối chương**, người chơi **buộc phải lặn và sinh tồn dưới nước** (dưỡng khí, áp suất, bóng tối dưới sâu, sinh vật phát quang). Dưới đáy biển là **thành phố chìm kiểu Atlantis**: đền đài, cột đá, mái vòm phủ san hô; Lõi Thủy ở đền trung tâm.
+- **Nguy hiểm môi trường:** Mưa làm trơn và dâng nước, dòng chảy xiết đẩy lùi, **hết dưỡng khí khi lặn lâu** (bong bóng khí dưới nước để nạp lại), áp suất đáy sâu (cần **Lá Chắn Nhụy Tier 3+**), bẫy bong bóng nổ.
 - **Lối vào & Khắc chế:** Dùng **Nguyên Tố Thổ** kết tinh dòng nước, tạo vách chắn ngược dòng và phá vỡ khiên nước đàn hồi của Bacterian Thủy.
 - **Kỹ năng mở khóa:** **Lặn Sâu & Lướt Nước (Hydro Swim/Dash)** + **Bật Bóng Nước 360° (Tidal Bash — tinh thần Ori Bash)** + **Nguyên Tố Thủy**.
-- **Tài nguyên tuyến tính:** Ngọc Biển Sâu (`Abyss Pearl`), Thủy Tinh Lỏng (`Liquid Quartz`), Lõi Xoáy Đáy (Boss).
+- **Lõi & Boss:** **Lõi Thủy** trong đền thành phố chìm, canh giữ bởi **Megalodon Thành Chìm** (đánh hoàn toàn dưới nước).
+- **Tài nguyên tuyến tính:** Ngọc Biển Sâu (`Abyss Pearl`), Thủy Tinh Lỏng (`Liquid Quartz`), Răng Megalodon (Boss).
 
 #### Vùng 5: Đỉnh Hỏa Diệm — Đỉnh Của Đóa Hoa (Cánh Hỏa)
-- **Tông màu chủ đạo:** `#f48a22` (lửa bập bùng) · `#ff6a2a` (dung nham) · `#241118` (đá bazan đen).
-- **Cảnh quan & Tầm nhìn:** Điểm cao nhất trên bản đồ, đứng trên sườn núi lửa có thể phóng tầm mắt nhìn bao quát toàn bộ thế giới bên dưới giữa biển mây hồng cam, cột khói núi lửa (`smoke`) và tàn lửa bay lên không trung (`embers`).
-- **Nguy hiểm môi trường:** Sóng nhiệt thiêu đốt (cần **Lá Chắn Nhụy Tier 4+**), hồ dung nham dâng theo chu kỳ, dòng khí nóng thổi mạnh theo chiều dọc.
+- **Tông màu chủ đạo:** `#f48a22` (lửa bập bùng) · `#ff6a2a` (dung nham) · `#241118` (đá bazan đen) · `#5a4a4e` (khói tro).
+- **Cảnh quan & Tầm nhìn:** **U ám, mù mịt.** Bắt đầu ở **rừng cháy** (thân cây đen còn đỏ lửa), qua **đồng tro tàn và bụi, khói** dày, rồi lên **sườn núi lửa** và **miệng núi lửa**. Khắp nơi có **tia lửa cháy bay lung linh** trong không khí. Đây là điểm cao nhất bản đồ: lúc khói tan có thể nhìn bao quát cả thế giới bên dưới.
+- **Nguy hiểm môi trường:** Sóng nhiệt thiêu đốt (cần **Lá Chắn Nhụy Tier 4+**), khói che tầm nhìn, cây cháy đổ, hồ dung nham dâng theo chu kỳ, mưa tàn lửa, dòng khí nóng thổi mạnh theo chiều dọc.
 - **Lối vào & Khắc chế:** Dùng **Nguyên Tố Thủy** làm nguội dung nham thành đá tạm để nhảy qua và dập tắt giáp lửa cực đại của Bacterian Hỏa.
 - **Kỹ năng mở khóa:** **Cánh Hoa Lướt Khí Nóng (Thermal Glide — kiểu Kuro's Feather)** + **Chân Hỏa Hoàn Mỹ (Solar Awakening)**.
-- **Tài nguyên tuyến tính:** Than Lõi Đỏ (`Cinder Core`), Thủy Tinh Dung Nham (`Obsidian Glass`), Trái Tim Hỏa Diệm (Boss).
-
+- **Lõi & Boss:** **Tinh Linh Hỏa** (Lõi Hỏa) trong tổ phượng ở miệng núi lửa, canh giữ bởi **Hỏa Phượng**.
+- **Tài nguyên tuyến tính:** Than Lõi Đỏ (`Cinder Core`), Thủy Tinh Dung Nham (`Obsidian Glass`), Lông Hỏa Phượng (Boss).
 ### 3.3. Ma trận Khóa – Chìa Metroidvania (Ability-Gating Matrix)
 
 | Kỹ năng mở khóa | Nguồn mở khóa | Cổng tuyến chính mở được | Bí mật / Backtracking ở vùng cũ |
@@ -187,7 +216,7 @@ flowchart TD
 | **Tàn Hỏa Sơ Khai** | Chương 0 (Trung Tâm) | Nung chốt thép mở cửa vào **Vùng Kim** | Đốt rêu khô mở rương ẩn quanh Thung Lũng Lõi |
 | **Bám Tường + Nguyên Tố Kim** | Vùng 1 (Kim) | Leo vách đứng & cắt dây leo vào **Vùng Mộc** | Lên đỉnh tháp phụ ở Vùng Kim lấy Mảnh Hồi Ức |
 | **Móc Dây Leo + Nhảy Kép + Mộc** | Vùng 2 (Mộc) | Đu qua vực rộng & đâm rễ phá đá vào **Vùng Thổ** | Vượt hố rộng ở Vùng Kim mở Lối tắt Tương Sinh sang Thổ |
-| **Đập Đất Địa Chấn + Thổ** | Vùng 3 (Thổ) | Phá sàn đá nứt rơi xuống **Vùng Thủy** | Phá sàn hang ẩn tại Rừng Đá Vôi (Vùng Mộc) gặp Boss phụ |
+| **Đập Đất Địa Chấn + Thổ** | Vùng 3 (Thổ) | Phá sàn đá nứt rơi xuống **Vùng Thủy** | Phá sàn hang ẩn tại Rừng Nguyên Sinh (Vùng Mộc) gặp Boss phụ |
 | **Lặn Sâu + Tidal Bash + Thủy** | Vùng 4 (Thủy) | Dùng Tidal Bash phóng lên vách cao **Vùng Hỏa** & dập dung nham | Lặn xuống hồ ngầm ở Trung Tâm & Vùng Kim mở kho tài nguyên Tier 4 |
 | **Lướt Khí Nóng + Chân Hỏa** | Vùng 5 (Hỏa) | Bay vượt luồng gió nhiệt xuống **Tâm Địa Cầu** | Chạm tới đỉnh mây cao nhất mọi vùng để mở Thử Thách Đền Nguyên Tố |
 
@@ -321,9 +350,9 @@ Game **không** có hệ thống chế tạo tự do sáng tạo (không ghép b
 | Cấp độ | Tên trang bị | Nguyên liệu yêu cầu | Vùng kiếm tài nguyên | Hiệu quả |
 | :--- | :--- | :--- | :--- | :--- |
 | **Tier I** | Mầm Than Hồng | Mặc định (Chương 0) | Trung Tâm | ATK `10` · Phá Giáp cơ bản |
-| **Tier II** | Nhánh Hoa Bạc | `8× Quặng Bạc Rèn` + `1× Mảnh Thiết Lân` | Vùng Kim | ATK `18` · `+15%` tốc độ đánh |
+| **Tier II** | Nhánh Hoa Bạc | `8× Quặng Bạc Rèn` + `1× Tim Goblin Thép` | Vùng Kim | ATK `18` · `+15%` tốc độ đánh |
 | **Tier III** | Nhánh Cổ Thụ Bạc | `10× Nhựa Cổ Thụ` + `6× Sợi Leo Bền` + `1× Hạt Bào Tử Vương` | Vùng Mộc | ATK `28` · `+20%` sát thương Kích Hệ |
-| **Tier IV** | Lõi Hổ Phách Tịnh Thủy | `12× Tinh Thể Hổ Phách` + `10× Ngọc Biển Sâu` + `1× Lõi Xoáy Đáy` | Vùng Thổ & Thủy | ATK `42` · Tăng thời gian Choáng Kích Hệ lên `3.2s` |
+| **Tier IV** | Lõi Hổ Phách Tịnh Thủy | `12× Tinh Thể Hổ Phách` + `10× Ngọc Biển Sâu` + `1× Răng Megalodon` | Vùng Thổ & Thủy | ATK `42` · Tăng thời gian Choáng Kích Hệ lên `3.2s` |
 | **Tier V** | Đóa Hoa Ngũ Hành | `12× Than Lõi Đỏ` + `8× Thủy Tinh Dung Nham` + `1× Trái Tim Hỏa Diệm` | Vùng Hỏa | ATK `60` · Cộng Hưởng Tương Sinh mạnh hơn `+30%` |
 
 #### Nhánh 2: Lá Chắn Nhụy (Petal Armor — Sinh Lực & Kháng Môi Trường)
@@ -358,6 +387,8 @@ Thay vì xây dựng tự do, **Thung Lũng Lõi** có **6 ô công trình cố 
 5. **Tháp Hải Đồ** (Mở sau Vùng Thủy).
 6. **Lò Chân Hỏa** (Mở sau Vùng Hỏa).
 
+Mỗi công trình mở ra cũng làm **hình ảnh cả thung lũng** đổi giai đoạn (6 giai đoạn từ hoang tàn đến rực rỡ, bảng ở §3.2 Vùng 0).
+
 **Sự kiện Đột Kích Căn Cứ (Story Siege Events):** Diễn ra đúng **2 lần trong cốt truyện chính** (sau Chương 2 và Chương 4) như các màn chiến đấu cao trào bảo vệ Đài Hoa Lõi trước 3 đợt Bacterian kéo xuống thung lũng, với sự hỗ trợ bị động từ các NPC đã giải cứu (ví dụ: Mien thả phấn hồi máu, Kiem kích hoạt trụ từ làm chậm quái).
 
 ---
@@ -367,12 +398,12 @@ Thay vì xây dựng tự do, **Thung Lũng Lõi** có **6 ô công trình cố 
 ### 7.1. Chuỗi Nhiệm Vụ Chính (Main Questline — 8 Mốc)
 
 1. **`MQ-01` Đóa Hoa Trong Tro Tàn:** Tỉnh dậy tại Thung Lũng Lõi, học cơ chế di chuyển & Tàn Hỏa Sơ Khai, mở cánh cổng đầu tiên sang Vùng Kim.
-2. **`MQ-02` Bạc Lạnh Tầng Mây:** Khám phá Phế Tích Tháp Bạc Vàng, cứu Kiem, hạ Ký Sinh Thiết Lân để thanh tẩy Cánh Kim.
-3. **`MQ-03` Rừng Đá Vôi Thở Lại:** Xuyên qua Núi Đá Vôi Rừng Hoa, cứu Mien, hạ Bào Tử Cổ Thụ để thanh tẩy Cánh Mộc.
+2. **`MQ-02` Bạc Lạnh Tầng Mây:** Khám phá Phế Đô Giả Kim, cứu Kiem, hạ Goblin Thép Khổng Lồ, lấy lại Lõi Kim.
+3. **`MQ-03` Rừng Nguyên Sinh Thở Lại:** Xuyên qua Rừng Nguyên Sinh Cổ Thụ, cứu Mien, giải phóng Cự Viên Cổ Thụ, lấy lại Lõi Mộc.
 4. **`MQ-04` Tiếng Gọi Thung Lũng (Đột Kích #1):** Quay về bảo vệ Đài Hoa Lõi trước đợt phản công đầu tiên của Bacterian (hệ Kim + Mộc).
-5. **`MQ-05` Mạch Tinh Thể Ngủ Yên:** Chinh phục Cao Nguyên Hổ Phách, cứu Thach, hạ Cự Thạch Hổ Phách để thanh tẩy Cánh Thổ.
-6. **`MQ-06` Vực Thác Đáy Sâu:** Khám phá Lưu Vực Thác Ngầm, cứu Luu, hạ Xoáy Đáy Biển Sâu để thanh tẩy Cánh Thủy. *(Tiếp nối `MQ-06B`: Đột Kích #2 với đợt quái 4 hệ).*
-7. **`MQ-07` Đỉnh Của Đóa Hoa:** Leo lên Đỉnh Hỏa Diệm, cứu Nhat, hạ Hỏa Tâm Hấp Thụ để hoàn thiện Ngũ Hành.
+5. **`MQ-05` Mạch Tinh Thể Ngủ Yên:** Vượt bão cát và hang tối của Dãy Núi Vạn Động, cứu Thach, hạ Cự Rết Lòng Núi, lấy lại Lõi Thổ.
+6. **`MQ-06` Thành Phố Dưới Biển:** Theo suối, sông, thác ra biển, lặn xuống thành phố chìm, cứu Luu, hạ Megalodon Thành Chìm, lấy lại Lõi Thủy. *(Tiếp nối `MQ-06B`: Đột Kích #2 với đợt quái 4 hệ).*
+7. **`MQ-07` Đỉnh Của Đóa Hoa:** Leo lên Đỉnh Hỏa Diệm, cứu Nhat, giải phóng Hỏa Phượng, lấy lại Tinh Linh Hỏa để hoàn thiện Ngũ Hành.
 8. **`MQ-08` Khai Sinh Địa Cầu:** Bước xuống Tầng Đáy Trung Tâm, vượt Hành Lang Ngũ Hành và đánh bại Hỗn Mang Lõi.
 
 ### 7.2. Hệ Thống Nhiệm Vụ Phụ (Side Quests — 4 Nhóm Thiết Kế)
@@ -458,6 +489,18 @@ Sự kết hợp giữa **Ori** và **Dave the Diver** trong **SON** được c�
   - *Thủy:* Harp, synth đệm thủy tinh, tiếng bong bóng dưới nước (muffled low-pass filter khi lặn!).
   - *Hỏa:* Bộ gõ mạnh, dàn đồng (brass), tiếng lửa reo & gió núi cao.
 - **Audio Feedback chiến đấu:** Phân biệt cực rõ 3 âm thanh phản hồi tức thì: *Tiếng vỡ pha lê vang dội* (**Kích Hệ Phá Giáp**), *Tiếng kim loại dội đục* (**Trung tính / Bị khắc**), và *Tiếng hút rỗng* (**Bacterian Hấp Thụ**).
+
+### 8.5. Quy mô hùng vĩ & Bộ Nền Thế Giới (cập nhật 21/12/2026)
+
+Phi muốn **mọi thứ hùng vĩ, khổng lồ để SON trông thật nhỏ bé như Ori**, pixel thật đẹp, tham khảo tỉ lệ pixel và hiệu ứng kiểu [pixelfx.io](https://pixelfx.io/).
+
+- **Tỉ lệ:** SON cao 56 px trong khung 960×540 (≈ 1/10 chiều cao màn hình; 1/14 khi Vista zoom). Thứ "lớn" trong cảnh phải lớn gấp nhiều lần SON: núi lửa, cây cổ thụ, đại tàn tích, ngọn núi lớn nhất cao ≥ 400 px hoặc tràn khung (≥ 7× SON); thân cây, cột đá, tường thành ở tầng `midwall` rộng 2–6× SON và chạy ra khỏi mép trên; Thủ Hộ Thú (boss) cao ≥ 6× SON.
+- **Bộ nền mỗi vùng** = một `manifest.json` v2 khổ 960×540, 16 PPU, nạp bằng `SON/World/Import World Manifest`: `sky`, `clouds` (trôi), `far`, `mid`, `valley`, `midwall` (dính thế giới, ngay sau mặt chơi), `nearwall` (tiền cảnh tối tạo khung). Mỗi lớp là PNG trong suốt, cùng mật độ 1 px tranh = 1 px màn hình ở vị trí tham chiếu (chống mixels).
+- **Ánh sáng tính, không vẽ sẵn:** từng khối có hướng mặt (normal) và vật liệu; ánh sáng chính, ánh lửa/đèn, sương theo tầng được tính rồi chốt về bảng màu (palette snap). Tầng càng xa càng nhạt về màu sương của vùng, ít tông hơn; tiền cảnh dùng 2–3 tông tối nhất.
+- **Chuyển động:** dải hình (sprite sheet) cho dung nham chảy, thác nước, cột khói, mắt sinh vật trong rừng, lửa cháy; hạt bay (tàn lửa, mưa, tro, bụi cát, đom đóm, bong bóng, lá) do ParticleSystem lo theo `emitters[]`.
+- **Âm thanh nền (ambience)** lặp liền mạch cho từng vùng: gió & lửa reo (Hỏa), mưa & thác (Thủy mặt), nước sâu ù ù (Thủy đáy), côn trùng & chim lạ (Mộc), gió hang & giọt nước & bão cát (Thổ), kim loại kẽo kẹt & máy cũ (Kim), gió hoang (Hub giai đoạn 0) → chim hót & suối (Hub giai đoạn 5).
+- **Công cụ:** `Tools/son-world/` (dựng bằng engine pixelcore: hình khối + ánh sáng + bảng màu) xuất PNG từng lớp, sprite sheet và `manifest.json` vào `Assets/_Project/Art/World/<Vùng>/`. Chạy lại được, không có ảnh vẽ tay dán vào.
+- **Không đưa tranh tham khảo** (bộ tranh trên web, ảnh trong `E:\Code\SON\images`, ảnh AI cũ) vào game.
 
 ---
 
@@ -618,8 +661,8 @@ Viết một **Editor Importer Tool (`WorldManifestImporter.cs`)** đọc thẳn
 | :--- | :---: | :--- |
 | **Giai đoạn 1: Khung Xương & Prototype Di Chuyển** | Tháng 1 (4 tuần) | Hoàn thiện `OriMovementController` (chạy, nhảy, bám tường, dash, bash), Camera 3D phối cảnh + `WorldManifestImporter`, phòng test Greybox 3D khối bậc thang. |
 | **Giai đoạn 2: Lõi Chiến Đấu Ngũ Hành & Chế Tạo Tuyến Tính** | Tháng 2 (4 tuần) | Hoàn thiện `ElementalMatrixSO`, cơ chế Giáp Bacterian + Kích Hệ Phá Giáp + Chuỗi Tương Sinh, 2 hệ đầu tiên (**Tàn Hỏa** & **Kim**), hệ thống Save JSON + UI Đóa Hoa + Lò Rèn tuyến tính. |
-| **Giai đoạn 3: Vertical Slice (Thung Lũng Lõi + Vùng Kim Hoàn Chỉnh)** | Tháng 3–4 (8 tuần) | Toàn bộ đồ họa 32-bit 3D cho Vùng 0 & Vùng 1 (`12–15` phòng), 4 loại quái Kim, Boss **Ký Sinh Thiết Lân**, NPC Kiem, 2 nhiệm vụ phụ, hiệu ứng **Hồi Sinh Màu Sắc Vùng Kim** + nhạc nền động. |
-| **Giai đoạn 4: Demo Công Khai (Mở rộng sang Vùng Mộc + Đột Kích #1)** | Tháng 5–6 (8 tuần) | Hoàn thiện **Vùng Mộc (Núi Đá Vôi Rừng Hoa)** với kỹ năng Móc Dây Leo + Nhảy Kép, Boss **Bào Tử Cổ Thụ**, Vườn Giả Kim, Sự kiện Đột Kích #1, tối ưu 60 FPS & bản Demo 1.5–2 giờ lên Steam/Itch.io. |
+| **Giai đoạn 3: Vertical Slice (Thung Lũng Lõi + Vùng Kim Hoàn Chỉnh)** | Tháng 3–4 (8 tuần) | Toàn bộ đồ họa 32-bit 3D cho Vùng 0 & Vùng 1 (`12–15` phòng), 4 loại quái Kim, Boss **Goblin Thép Khổng Lồ**, NPC Kiem, 2 nhiệm vụ phụ, hiệu ứng **Hồi Sinh Màu Sắc Vùng Kim** + nhạc nền động. |
+| **Giai đoạn 4: Demo Công Khai (Mở rộng sang Vùng Mộc + Đột Kích #1)** | Tháng 5–6 (8 tuần) | Hoàn thiện **Vùng Mộc (Rừng Nguyên Sinh Cổ Thụ)** với kỹ năng Móc Dây Leo + Nhảy Kép, Boss **Cự Viên Cổ Thụ**, Vườn Giả Kim, Sự kiện Đột Kích #1, tối ưu 60 FPS & bản Demo 1.5–2 giờ lên Steam/Itch.io. |
 | **Giai đoạn 5: Sản Xuất Toàn Bộ & Phát Hành (Full Release)** | Tháng 7–16+ | Mở rộng dây chuyền tái sử dụng module sang **Vùng Thổ → Vùng Thủy → Vùng Hỏa → Tâm Địa Cầu**, hoàn thiện 5 Thử thách Đền Nguyên Tố, True Ending, cân bằng độ khó & phát hành chính thức. |
 
 ### 11.2. Ma trận Rủi ro & Cách Giảm Thiểu (Risk Mitigation)

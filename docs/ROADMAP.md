@@ -210,14 +210,17 @@ Spec: §8.1, §8.3, §10.
 
 Spec: §3.2, §2.4, §6.3, §7, §8.
 
-- [ ] P7-01 Chốt hướng đồ họa map với Phi (tham khảo bộ tranh web: giữ độ chi tiết của nền, làm lại lớp mid/near); Art Benchmark cho map
+> 21/12/2026: Phi yêu cầu bắt đầu đồ họa thế giới sớm (bỏ asset Gemini, làm lại theo §3.2 / §8.5). Đã có bản đầu của nền 5 vùng + Làng Tro 6 giai đoạn, âm nền, hạt thời tiết và scene xem thử `SON/World/Build World Showcase`. Bộ vẽ ở `Tools/son-world`.
+
+- [ ] P7-01 (**đang làm**) Chốt hướng đồ họa map với Phi: quy mô hùng vĩ, SON nhỏ như Ori (§8.5); bản đầu 5 vùng + Hub đã có, chờ Phi xem và góp ý; Art Benchmark cho map
+- [ ] P7-01b Vista phụ: Thủy dưới nước (Thành Phố Chìm, bóng Megalodon), Thổ trong lòng núi (hang tối, quặng phát sáng), Mộc trong lòng Cổ Thụ, Kim trong Đại Lò Luyện, Hỏa miệng núi lửa
 - [ ] P7-02 Modular 3D Terrain Kit (15–20 khối dùng chung) + atlas từng vùng, thay khối greybox
-- [ ] P7-03 Nền parallax từng vùng qua `WorldManifestImporter`
+- [ ] P7-03 (**đang làm**) Nền parallax từng vùng qua `WorldManifestImporter` (bản đầu 5 vùng + Hub 6 giai đoạn trong `Art/World`, prefab ở `Prefabs/World`; còn chỉnh theo góp ý)
 - [ ] P7-04 Shader Hồi Sinh Màu Sắc (RestorationLUT: color grading, mật độ cánh hoa, độ ấm nắng), ánh sáng, nước phản chiếu
-- [ ] P7-05 Thung Lũng Lõi + Vùng Kim 12–15 phòng, 3–4 Đài Hoa Nhụy; 4 loại quái Kim + Boss **Ký Sinh Thiết Lân**; NPC Oru + Kiem; MQ-01, MQ-02 + 2 nhiệm vụ phụ
-- [ ] P7-06 Nhạc nền động 3 lớp cho Hub + Kim; SFX Phá Giáp / Trung tính / Hấp thụ
+- [ ] P7-05 Thung Lũng Lõi + Vùng Kim 12–15 phòng, 3–4 Đài Hoa Nhụy; 4 loại quái Kim + Boss **Goblin Thép Khổng Lồ** (spec §2.3; bản thử Ký Sinh Thiết Lân chuyển sang làm khung cho Cự Rết Lòng Núi của Thổ); NPC Oru + Kiem; MQ-01, MQ-02 + 2 nhiệm vụ phụ
+- [ ] P7-06 Nhạc nền động 3 lớp cho Hub + Kim; SFX Phá Giáp / Trung tính / Hấp thụ (âm nền môi trường từng vùng đã có bản đầu: `Audio/Ambience`)
 - [ ] P7-07 Hiệu năng: 60 FPS GTX 1060, < 150 batches, VRAM < 512 MB
-- [ ] P7-08 Vùng Mộc (Núi Đá Vôi Rừng Hoa) + quái Mộc + Boss **Bào Tử Cổ Thụ**; NPC Mien + Vườn Giả Kim; Đột Kích #1 (MQ-04)
+- [ ] P7-08 Vùng Mộc (Rừng Nguyên Sinh Cổ Thụ) + quái Mộc (cây ăn thịt, côn trùng, bò sát) + Boss **Cự Viên Cổ Thụ**; NPC Mien + Vườn Giả Kim; Đột Kích #1 (MQ-04)
 - [ ] P7-09 Demo: build Windows, playtest 5–10 người, sửa lỗi, trang Steam / itch.io (trailer, ảnh chụp)
 
 **Xong khi:** demo 1.5–2 giờ được người ngoài chơi hết không cần hướng dẫn.
@@ -226,9 +229,9 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 
 ## Giai đoạn 8 — Sản xuất toàn bộ & phát hành
 
-- [ ] P8-01 Vùng Thổ (Boss Cự Thạch Hổ Phách, NPC Thach)
-- [ ] P8-02 Vùng Thủy (Boss Xoáy Đáy, NPC Luu) + Đột Kích #2
-- [ ] P8-03 Vùng Hỏa (Boss Hỏa Tâm Hấp Thụ, NPC Nhat)
+- [ ] P8-01 Vùng Thổ — Dãy Núi Vạn Động (Boss **Cự Rết Lòng Núi**, NPC Thach): hang tối cần đèn, bão cát, quặng sâu
+- [ ] P8-02 Vùng Thủy — Lưu Vực Mưa & Thành Phố Chìm (Boss **Megalodon Thành Chìm**, NPC Luu): mưa bất chợt, lặn + dưỡng khí từ giữa chương + Đột Kích #2
+- [ ] P8-03 Vùng Hỏa — Đỉnh Hỏa Diệm (Boss **Hỏa Phượng** giữ Tinh Linh Hỏa, NPC Nhat): khói che tầm nhìn, tro, tia lửa
 - [ ] P8-04 Tầng Đáy + Trùm cuối Hỗn Mang Lõi (luân phiên 5 lớp giáp)
 - [ ] P8-05 Lối tắt Tương Sinh (vòng ngoài), 5 Thử Thách Đền Nguyên Tố, 5 Bacterian Đột Biến, 15 Mảnh Hồi Ức, True Ending
 - [ ] P8-06 Nội dung Ấn Ngũ Hành Bậc 1–3, Vũ Khí Lõi Tier III–V, Lá Chắn Nhụy Tier III–V
