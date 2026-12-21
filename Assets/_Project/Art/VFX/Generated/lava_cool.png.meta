@@ -1,0 +1,1296 @@
+fileFormatVersion: 2
+guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8719659426840388952
+    second: lava_cool_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lava_cool_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96efc2fc901997a4bbc01d92629f672a
+      internalID: 1733554445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_001
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78d8ad961c347634182d2b3453c8458c
+      internalID: -1219952254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_002
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40fba3c6b38bbd14cb52b0f9d2d65f76
+      internalID: -1736673954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_003
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5690094011516440aa794ecf2ad3f9b
+      internalID: 787537204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_004
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 550f79afe5edaf546910e12293222bdd
+      internalID: -1827103512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_005
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45cd1422c4dbbae42bef50ae01093d13
+      internalID: 1530772226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a851df619ee088489166efed20df84b
+      internalID: 1951979532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_007
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2ad2b51358eb924f98a2a070b4b23e3
+      internalID: 724565386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_008
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5142d1f7d4b043543b3fabcf83700a46
+      internalID: 1697542827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_009
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b8c4a896d7606c4584c3217fa740cbc
+      internalID: 672888888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_010
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2cb9e66a5f968746b49abbd65c22bc0
+      internalID: 1026220443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_011
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf20905231a79c4478b65651346426ec
+      internalID: -687029241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67bb5e3f94f9aeb47ba446d71776686c
+      internalID: -665441219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_013
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21d67fcbc95b70243bdb659452b9246b
+      internalID: -673229236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_014
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cfbf10e485d0eb4e9e7408b5ca970f6
+      internalID: -1681717888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_015
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e78e3535876aca4aa951c148d6402c2
+      internalID: -944684888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_016
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37cbd5835ae2d7047bdbccb6cfa231d0
+      internalID: 210768037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_017
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ce57fe47d750c438d8e9eba71ee6db
+      internalID: 1792206204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131a020271c291a44a1e07894ce43973
+      internalID: 1797267786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_019
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15c5b11cc27dfaa43a5d3aac83cb9f1f
+      internalID: 114466174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_020
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac8a5196c6179314691f5d7d1dc8b74a
+      internalID: 849001233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_021
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 943c6ebef7feac84180f7306cf0df690
+      internalID: -159121381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_022
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ab7e932c3ed8b44c8f9f133a07b2e89
+      internalID: 2006735210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_023
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301070617924cde40b3c6ae72ec187ab
+      internalID: 1076666146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfd5cdd1fba02804caae8619aeae2035
+      internalID: 590917334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_025
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ad4444c15305c45b35573472d7c4c4
+      internalID: 2061593305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_026
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9663e9c0fb08f0f42a2a8821c90cddad
+      internalID: 1597921116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_027
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89a68600824e4784ab1d730a2e97bc35
+      internalID: -1806847488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_028
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18c64b98b9d90a347bcdedd55da5d60b
+      internalID: 753198656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_029
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af1ae19abe824da4da2ea560a59e472c
+      internalID: 2140818898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 936e158093c5b0641a6d1931f03fe484
+      internalID: -368877274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_031
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c10c6f6d951a644184a056ef0b2492c
+      internalID: 854286207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_032
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00bc27e86214a5244b7bbf45e1f07b90
+      internalID: 1653418380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_033
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6c26d62513266d48a84811aedcb2f02
+      internalID: 1247784221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_034
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f14056545f6cb4746ada1363984a50f1
+      internalID: 1761708001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_035
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fafbf0b6e85099347ac94bb0f29f492e
+      internalID: 1702009977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6717f47478c7db14189c4ebc406cd8ea
+      internalID: -1466907440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_037
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58967a77310133a48b440d32afc68be4
+      internalID: -688168816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_038
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 549d8d0ee6c9074488d7cf71e4d949cf
+      internalID: -2143008927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_039
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 732dd9e8135e43844807ec83af119aca
+      internalID: -2024923964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_040
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09d5cdedf5e0e5842a2695368fe9440f
+      internalID: -495134443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_041
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38f30c8b02a08574da3a730b7e67474d
+      internalID: -1470732007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a452eb1738276469ce7c60a6c823eb
+      internalID: -428160741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_043
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a12c27637f3702247bae7aed8a959598
+      internalID: 1350646518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_044
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6955822170ba800429dfabd8ab966836
+      internalID: -1977481519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_045
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04fecad7a7e4dec4f9aa3d38e977e0f3
+      internalID: 71348119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_046
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 836a9fb7dd8126d4d97a06e4588990fe
+      internalID: -487421399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_047
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1da09dbca2297546a691e5d75fc0939
+      internalID: 1290182620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daad5ea659ead0d4b95126adb4ee92ca
+      internalID: -1947744896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_049
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aee80dc5a3e91f4b90d7ea2dd3ddb8f
+      internalID: -1979744561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava_cool_050
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee8cdc08e0bfca543a67acdb1c10ac63
+      internalID: -1262238562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 30d0f7cb58e078e4d975892db6bfd3cb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lava_cool_000: 1733554445
+      lava_cool_001: -1219952254
+      lava_cool_002: -1736673954
+      lava_cool_003: 787537204
+      lava_cool_004: -1827103512
+      lava_cool_005: 1530772226
+      lava_cool_006: 1951979532
+      lava_cool_007: 724565386
+      lava_cool_008: 1697542827
+      lava_cool_009: 672888888
+      lava_cool_010: 1026220443
+      lava_cool_011: -687029241
+      lava_cool_012: -665441219
+      lava_cool_013: -673229236
+      lava_cool_014: -1681717888
+      lava_cool_015: -944684888
+      lava_cool_016: 210768037
+      lava_cool_017: 1792206204
+      lava_cool_018: 1797267786
+      lava_cool_019: 114466174
+      lava_cool_020: 849001233
+      lava_cool_021: -159121381
+      lava_cool_022: 2006735210
+      lava_cool_023: 1076666146
+      lava_cool_024: 590917334
+      lava_cool_025: 2061593305
+      lava_cool_026: 1597921116
+      lava_cool_027: -1806847488
+      lava_cool_028: 753198656
+      lava_cool_029: 2140818898
+      lava_cool_030: -368877274
+      lava_cool_031: 854286207
+      lava_cool_032: 1653418380
+      lava_cool_033: 1247784221
+      lava_cool_034: 1761708001
+      lava_cool_035: 1702009977
+      lava_cool_036: -1466907440
+      lava_cool_037: -688168816
+      lava_cool_038: -2143008927
+      lava_cool_039: -2024923964
+      lava_cool_040: -495134443
+      lava_cool_041: -1470732007
+      lava_cool_042: -428160741
+      lava_cool_043: 1350646518
+      lava_cool_044: -1977481519
+      lava_cool_045: 71348119
+      lava_cool_046: -487421399
+      lava_cool_047: 1290182620
+      lava_cool_048: -1947744896
+      lava_cool_049: -1979744561
+      lava_cool_050: -1262238562
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

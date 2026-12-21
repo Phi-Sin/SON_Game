@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: lava_cool
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1733554445, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1219952254, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1736673954, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 787537204, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1827103512, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1530772226, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1951979532, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 724565386, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1697542827, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 672888888, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1026220443, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -687029241, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -665441219, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -673229236, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1681717888, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -944684888, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 210768037, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1792206204, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1797267786, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 114466174, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 849001233, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -159121381, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 2006735210, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1076666146, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 590917334, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 2061593305, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1597921116, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1806847488, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 753198656, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 2140818898, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -368877274, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 854286207, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1653418380, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1247784221, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1761708001, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1702009977, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1466907440, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -688168816, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -2143008927, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -2024923964, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -495134443, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1470732007, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -428160741, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1350646518, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1977481519, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 71348119, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -487421399, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: 1290182620, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1947744896, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1979744561, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  - {fileID: -1262238562, guid: 94b4d2d29ea48d048a0a1bcdfd2ab3ed, type: 3}
+  fps: 32
+  loop: 0
+  source: nature/acid-splash

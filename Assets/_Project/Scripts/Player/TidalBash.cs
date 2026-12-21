@@ -21,7 +21,8 @@ namespace SON.Player
     }
 
     /// <summary>
-    /// Tidal Bash prototype (P1-08, kiểu Ori Bash): ở gần mục tiêu, nhấn và giữ nút Bash thì thời gian chậm 85%
+    /// Tidal Bash (P1-08, chính thức từ P3-04, kiểu Ori Bash): ở gần mục tiêu (giọt sương, quái đang choáng,
+    /// lõi Boss), nhấn và giữ nút Bash thì thời gian chậm 85%
     /// tối đa 1.2 s thực, chọn hướng 360° bằng cần/phím hướng, thả ra thì SON phóng đi và mục tiêu bị hất ngược.
     /// Không cấp phát bộ nhớ mỗi bước.
     /// </summary>

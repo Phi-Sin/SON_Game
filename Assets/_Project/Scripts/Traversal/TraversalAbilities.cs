@@ -29,6 +29,9 @@ namespace SON.Traversal
         public int SlamCount { get; private set; }
         public int LastSlamBroke { get; private set; }
         public int LastSlamHits { get; private set; }
+        public int SolarCount { get; private set; }
+        public int LastSolarOpened { get; private set; }
+        public int LastSolarHits { get; private set; }
 
         public void Configure(TraversalAbilitySO s)
         {
@@ -84,6 +87,28 @@ namespace SON.Traversal
             VineGrapple g = _c.Grapple;
             if (g != null && g.LatchedThisStep && settings.latchVfx != null)
                 VfxPool.Play(settings.latchVfx, m.GrappleAnchor, false, 0f, null, Elements.Color(ElementType.Moc), 0);
+
+            // Thủy: bọt nước khi xuống nước, vệt nước khi lướt
+            if (m.EnteredWaterThisStep && settings.splashVfx != null)
+                VfxPool.Play(settings.splashVfx, new Vector2(feet.x, m.Environment.WaterSurfaceY));
+            if (m.HydroDashedThisStep && settings.hydroDashVfx != null)
+                VfxPool.Play(settings.hydroDashVfx, feet + Vector2.up * (m.Tuning.colliderSize.y * 0.5f), m.HydroDashDirection.x < 0f, m.Tuning.hydroDashDuration + 0.1f, transform);
+            // Hỏa: xòe cánh hoa, Chân Hỏa bùng nắng
+            if (m.GlideStartedThisStep && settings.glideVfx != null)
+                VfxPool.Play(settings.glideVfx, feet + Vector2.up * (m.Tuning.colliderSize.y * 0.8f), false, 0f, transform);
+            if (m.SolarBurstThisStep) OnSolarBurst(m);
+        }
+
+        void OnSolarBurst(PlayerMotor m)
+        {
+            SolarCount++;
+            Vector2 c = (Vector2)transform.position + Vector2.up * (m.Tuning.colliderSize.y * 0.5f);
+            float r = settings.solarRadius;
+            var area = new Rect(c.x - r, c.y - r, r * 2f, r * 2f);
+            LastSolarOpened = ElementGate.Strike(area, ElementType.Hoa);
+            LastSolarHits = _combat != null ? _combat.ElementShock(area, ElementType.Hoa, settings.solarDamage, settings.solarArmorScale, 0f) : 0;
+            if (settings.solarVfx != null) VfxPool.Play(settings.solarVfx, c);
+            HitstopService.Light();
         }
 
         void LateUpdate()

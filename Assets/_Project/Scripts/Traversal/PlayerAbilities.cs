@@ -80,6 +80,10 @@ namespace SON.Traversal
                 m.DashEnabled = Set.Has(Ability.Dash);
                 m.SlamEnabled = Set.Has(Ability.SeismicSlam);
                 m.PillarEnabled = Set.Has(Ability.AmberPillar);
+                m.DiveEnabled = Set.Has(Ability.HydroDash);
+                m.HydroDashEnabled = Set.Has(Ability.HydroDash);
+                m.GlideEnabled = Set.Has(Ability.ThermalGlide);
+                m.SolarEnabled = Set.Has(Ability.SolarAwakening);
             }
             if (_controller != null)
             {

@@ -26,6 +26,9 @@ namespace SON.Player
             "    chọn hướng bằng WASD/cần, thả ra để phóng\n" +
             "Móc Dây Leo: gần nụ hoa hồng giữ L · LT, A/D đẩy đà, W/S thu/thả dây, thả để văng\n" +
             "Đập Đất: trên không giữ S + Shift · Cột Hổ Phách: trên đất giữ S + Shift\n" +
+            "Nước: A/D bơi, Space nhảy lên bờ · Lặn Sâu: W/S lặn · Lướt Nước: Shift theo hướng phím (360°)\n" +
+            "Lướt Khí Nóng: trên không giữ Ctrl · RT (vào luồng khí nóng để bay lên) · Chân Hỏa: trên không W + Shift\n" +
+            "Tidal Bash được cả vào quái đang choáng · Đánh hệ Thủy xuống dung nham để làm nguội thành đá\n" +
             "Combo 3 nhịp: J · chuột trái · X     Đổi hệ: 1–5 · Q/E · LB/RB\n" +
             "Kỹ năng Nguyên Tố: K · Y (tốn Spirit)   Tuyệt kỹ Lõi: U · RT (đầy Nộ Hoa)\n" +
             "Bánh xe Ngũ Hành: giữ Tab · LT (xa giọt sương), chọn hướng, thả\n" +
@@ -59,11 +62,18 @@ namespace SON.Player
             float scale = Screen.height / 1080f;
             GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1f));
 
-            string status = $"Trạng thái: {player.StateMachine.Current}   Nhảy trên không còn: {m.AirJumpsLeft}   " +
+            string status = $"Trạng thái: {player.StateMachine.Current}{(m.IsSwimming ? " (bơi)" : m.IsGliding ? " (lướt khí nóng)" : "")}   " +
+                            $"Nhảy trên không còn: {m.AirJumpsLeft}   " +
                             $"Dash: {(m.CanDash ? "sẵn sàng" : $"hồi {Mathf.Max(0f, m.DashCooldownTimer):0.0}s")}";
             var abilities = SON.Traversal.PlayerAbilities.Current;
             if (abilities != null && abilities.Set != null) status += "\nKỹ năng: " + AbilityList(abilities.Set);
-            GUI.Box(new Rect(16, 16, 1000, 560), Controls + "\n\n" + status, _box);
+            GUI.Box(new Rect(16, 16, 1080, 650), Controls + "\n\n" + status, _box);
+
+            if (m.IsSwimming && !m.DiveEnabled)
+            {
+                const float sw = 900f;
+                GUI.Box(new Rect((Screen.width / scale - sw) * 0.5f, 800f, sw, 64f), "Chưa có Lặn Sâu: chỉ nổi trên mặt nước", _hint);
+            }
 
             VineGrapple grapple = player.Grapple;
             if (grapple != null && grapple.Enabled && (grapple.IsAttached || grapple.Candidate != null) &&

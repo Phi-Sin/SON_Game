@@ -77,7 +77,7 @@ namespace SON.Player
         [Tooltip("Bật thì chạm đất cũng xóa thời gian hồi (như spec gốc).")]
         public bool landingResetsDashCooldown = false;
 
-        [Header("Tidal Bash (P1-08, prototype)")]
+        [Header("Tidal Bash (P1-08, chính thức từ P3-04)")]
         [Tooltip("Bán kính tìm mục tiêu Bash quanh tâm SON.")]
         [Min(0.1f)] public float bashRadius = 4.5f;
         [Tooltip("Tỉ lệ thời gian khi ngắm Bash (0.15 = chậm 85%).")]
@@ -121,6 +121,38 @@ namespace SON.Player
         [Tooltip("Tốc độ lao xuống.")]
         [Min(5f)] public float slamSpeed = 34f;
 
+        [Header("Nước — Lặn Sâu & Lướt Nước (P3-04, Thủy)")]
+        [Tooltip("Tốc độ bơi tối đa.")]
+        [Min(0.1f)] public float swimSpeed = 5f;
+        [Tooltip("Gia tốc bơi (u/s²).")]
+        [Min(0.1f)] public float swimAcceleration = 24f;
+        [Tooltip("Rơi xuống nước: giữ lại phần vận tốc này (nước hãm lại).")]
+        [Range(0f, 1f)] public float waterEntryDamping = 0.35f;
+        [Tooltip("Chưa biết Lặn Sâu: nổi với tâm thấp hơn mặt nước bấy nhiêu u.")]
+        [Min(0f)] public float floatDepth = 0.35f;
+        [Tooltip("Độ cứng của lực nổi kéo SON về mức nổi (1/s).")]
+        [Min(0.1f)] public float floatSpring = 8f;
+        [Tooltip("Nhảy khỏi mặt nước cao bấy nhiêu u.")]
+        [Min(0.1f)] public float waterJumpHeight = 4f;
+        [Tooltip("Khoảng lướt nước (Hydro Dash) theo mọi hướng.")]
+        [Min(0.1f)] public float hydroDashDistance = 6f;
+        [Min(0.02f)] public float hydroDashDuration = 0.26f;
+        [Min(0f)] public float hydroDashCooldown = 0.35f;
+        [Tooltip("Lướt nước vọt khỏi mặt nước: nhân vận tốc lúc ra khỏi nước.")]
+        [Min(1f)] public float hydroDashExitBoost = 1.15f;
+
+        [Header("Thermal Glide — Lướt Khí Nóng (P3-05, Hỏa)")]
+        [Tooltip("Tốc độ rơi tối đa khi lướt.")]
+        [Min(0.1f)] public float glideFallSpeed = 2.4f;
+        [Tooltip("Tốc độ ngang tối đa khi lướt.")]
+        [Min(0.1f)] public float glideSpeed = 8.5f;
+        [Tooltip("Hệ số trọng lực khi lướt.")]
+        [Range(0.05f, 1f)] public float glideGravityScale = 0.35f;
+        [Tooltip("Tốc độ bay lên tối đa trong luồng khí nóng.")]
+        [Min(0.1f)] public float glideRiseSpeed = 9f;
+        [Tooltip("Chân Hỏa Hoàn Mỹ: trên không giữ lên + Dash, bùng nắng bật lên cao bấy nhiêu u (mỗi lần lên không một lần).")]
+        [Min(0.1f)] public float solarBurstHeight = 8f;
+
         [Header("Va chạm")]
         [Tooltip("Hộp va chạm của SON (sprite 40×56 px = 2.5×3.5 u, hitbox hẹp hơn một chút).")]
         public Vector2 colliderSize = new Vector2(1.5f, 3.2f);
@@ -158,6 +190,10 @@ namespace SON.Player
         /// <summary>Vận tốc bật thẳng lên để lên cao <paramref name="height"/> (Cột Hổ Phách).</summary>
         public float LaunchVelocityFor(float height) =>
             JumpMath.LaunchVelocity(Mathf.Max(0.05f, height), Gravity, apexVelocityThreshold, apexGravityReduction);
+
+        public float WaterJumpVelocity => LaunchVelocityFor(waterJumpHeight);
+        public float HydroDashSpeed => hydroDashDistance / hydroDashDuration;
+        public float SolarBurstVelocity => LaunchVelocityFor(solarBurstHeight);
 
         public float Acceleration => maxRunSpeed / accelerationTime;
         public float Deceleration => maxRunSpeed / decelerationTime;

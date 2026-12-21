@@ -1,0 +1,484 @@
+{
+ "frames": [
+  {
+   "filename": "hydro_dash 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 1",
+   "frame": {
+    "x": 188,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 2",
+   "frame": {
+    "x": 376,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 3",
+   "frame": {
+    "x": 0,
+    "y": 80,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 4",
+   "frame": {
+    "x": 188,
+    "y": 80,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 5",
+   "frame": {
+    "x": 376,
+    "y": 80,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 6",
+   "frame": {
+    "x": 0,
+    "y": 160,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 7",
+   "frame": {
+    "x": 188,
+    "y": 160,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 8",
+   "frame": {
+    "x": 376,
+    "y": 160,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 9",
+   "frame": {
+    "x": 0,
+    "y": 240,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 10",
+   "frame": {
+    "x": 188,
+    "y": 240,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 11",
+   "frame": {
+    "x": 376,
+    "y": 240,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 12",
+   "frame": {
+    "x": 0,
+    "y": 320,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 13",
+   "frame": {
+    "x": 188,
+    "y": 320,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 14",
+   "frame": {
+    "x": 376,
+    "y": 320,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 15",
+   "frame": {
+    "x": 0,
+    "y": 400,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 16",
+   "frame": {
+    "x": 188,
+    "y": 400,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 17",
+   "frame": {
+    "x": 376,
+    "y": 400,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 18",
+   "frame": {
+    "x": 0,
+    "y": 480,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  },
+  {
+   "filename": "hydro_dash 19",
+   "frame": {
+    "x": 188,
+    "y": 480,
+    "w": 188,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 188,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 188,
+    "h": 80
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "hydro_dash.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 564,
+   "h": 560
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "hydro_dash",
+    "from": 0,
+    "to": 19,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "water/water-jet",
+   "name": "Water jet",
+   "fps": 32,
+   "loop": true,
+   "frames": 20,
+   "frameSize": [
+    188,
+    80
+   ],
+   "pivot": [
+    14,
+    32
+   ],
+   "columns": 3,
+   "son": {
+    "name": "hydro_dash",
+    "source": "water/water-jet",
+    "palette": "thuy"
+   }
+  }
+ }
+}

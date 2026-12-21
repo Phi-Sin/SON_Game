@@ -1,0 +1,905 @@
+fileFormatVersion: 2
+guid: 4bb00e401df4f2347b69a15136f30e89
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2624140988287807690
+    second: solar_burst_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: solar_burst_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3740b5613cc7fb47834e66762e360dc
+      internalID: -835854113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 553d6cf5bd60b82409181e8fa10a9032
+      internalID: -1374040592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e855fdf36435e2548bd1a7e01e5c8ed5
+      internalID: 776308617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db5ac9b461fe8de428d5f68dcbb69ddc
+      internalID: -1075362831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 210e5c5542565ac43a5296c3c86f7475
+      internalID: 389176541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81d8ae3bde1484a4f9a4055bb05ca23a
+      internalID: 416063357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_006
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7d80ad33bbd5e345885f60f37c32c91
+      internalID: 157374989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_007
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73bd8d01cb929d046b74cb66449cfd31
+      internalID: -1225535139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_008
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05045366bff247246a02d3191da798a7
+      internalID: -821533596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_009
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d54d338491d0de8419e13e8c025f9a7f
+      internalID: 510109405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55244fef32c759b419a654adf2a99065
+      internalID: 8442800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_011
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e3e8b103e1a25c498a017fc49be65be
+      internalID: -332704370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_012
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9010c88031f4fd04a8aa2ccbba8189dc
+      internalID: -1930210689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_013
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8558eaa303cb7ee42bcf7f1df5e347d6
+      internalID: 74361357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_014
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b62672f42122574f9fd25a7f0ed0486
+      internalID: 2124143516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a70efba2654464ba007a97e8969de1
+      internalID: -1668007060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_016
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc06eb26a9451f46b879323233aaa3f
+      internalID: -2105885431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_017
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2542443429449ac46902f6056bc3b9af
+      internalID: -454018112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_018
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30dbc110860138e47b3cd822880d1dd5
+      internalID: -1207894868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_019
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbbea237e3dd96f41ac43a50d1e3298d
+      internalID: -2063377439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72c9f709362c0184f94ecbb9823f86ac
+      internalID: -274072877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_021
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e18e65c0dfc85345bbbdce16562670f
+      internalID: 1300569924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_022
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05c6407f36641814ab0f9a44e98f8f9c
+      internalID: -668135657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_023
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c2fba50520d99546889215a45ecaa20
+      internalID: -596000081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_024
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c340dcbd97c978f47a8f7929a801f261
+      internalID: -1423693484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57f2f65c7155abe4581d3609049fa981
+      internalID: 568565359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_026
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a74d860addb4ad49bfe9fe6ea4c2dba
+      internalID: -1959807702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_027
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7b42c7b3b5108c47a6046bda435d96b
+      internalID: -467604533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_028
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfd6bf37855aa9749b9fa57ffb5524e0
+      internalID: -694576219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_029
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c3a3743aabf9c4390e0380f7b65e3f
+      internalID: -1407027704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9732953b59d360d4894e7740dddb345a
+      internalID: 1153405205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_031
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 935de811d20810c46acdcb10ea7fe194
+      internalID: 1527970328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_032
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11e378481a7b54b46a3f031a0fa5139d
+      internalID: 2093466770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: solar_burst_033
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e67325423687cc42a273eb94ce7d7cd
+      internalID: -1256885759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f5ec7567b7b9f3843b2e89aa7a42148e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      solar_burst_000: -835854113
+      solar_burst_001: -1374040592
+      solar_burst_002: 776308617
+      solar_burst_003: -1075362831
+      solar_burst_004: 389176541
+      solar_burst_005: 416063357
+      solar_burst_006: 157374989
+      solar_burst_007: -1225535139
+      solar_burst_008: -821533596
+      solar_burst_009: 510109405
+      solar_burst_010: 8442800
+      solar_burst_011: -332704370
+      solar_burst_012: -1930210689
+      solar_burst_013: 74361357
+      solar_burst_014: 2124143516
+      solar_burst_015: -1668007060
+      solar_burst_016: -2105885431
+      solar_burst_017: -454018112
+      solar_burst_018: -1207894868
+      solar_burst_019: -2063377439
+      solar_burst_020: -274072877
+      solar_burst_021: 1300569924
+      solar_burst_022: -668135657
+      solar_burst_023: -596000081
+      solar_burst_024: -1423693484
+      solar_burst_025: 568565359
+      solar_burst_026: -1959807702
+      solar_burst_027: -467604533
+      solar_burst_028: -694576219
+      solar_burst_029: -1407027704
+      solar_burst_030: 1153405205
+      solar_burst_031: 1527970328
+      solar_burst_032: 2093466770
+      solar_burst_033: -1256885759
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

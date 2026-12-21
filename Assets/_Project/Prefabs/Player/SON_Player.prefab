@@ -325,7 +325,6 @@ MonoBehaviour:
     m_Bits: 4294967231
   inputReader: {fileID: 1090944249697361858}
   visual: {fileID: 3971186138499871862}
-  tidalBashPrototype: 1
 --- !u!114 &9118860711959888343
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -363,17 +362,17 @@ MonoBehaviour:
   startElement: 5
   unlockAllElements: 1
   attack: {fileID: 1120369429361536294, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  skill: {fileID: -5837286697741188885, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  ultimate: {fileID: 5378217123894674972, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  skill: {fileID: -1662170747851985048, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  ultimate: {fileID: -5180259258612334455, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   elementPrevious: {fileID: 2411907206095950430, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   elementNext: {fileID: 7476244043514120974, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  elementWheel: {fileID: 5037242002583642822, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  elementWheel: {fileID: 62708537678994821, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   elementSlots:
-  - {fileID: 3970557504200144120, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  - {fileID: 6731513765932743607, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  - {fileID: -5606401876839638895, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  - {fileID: -2836251743653246725, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  - {fileID: 3184452964829343456, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -1329636022570232548, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -1391455956809057278, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -8985085670599011202, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -1056374010146924081, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: -7211868526826239005, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   slash: {fileID: 5464653358225104536}
   dewPrefab: {fileID: 6464669462640313663, guid: 326805eba08487848abe92be6958d699, type: 3}
 --- !u!114 &6376392446495674908

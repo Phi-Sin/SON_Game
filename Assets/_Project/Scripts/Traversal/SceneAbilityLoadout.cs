@@ -36,6 +36,7 @@ namespace SON.Traversal
         {
             ElementGate.ResetAll();
             AbilityPickup.ResetAll();
+            LavaPool.ResetAll();
             PlayerAbilities p = PlayerAbilities.Current;
             if (p == null) return;
             p.ResetTo(loadout);

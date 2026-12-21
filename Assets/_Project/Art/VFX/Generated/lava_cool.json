@@ -1,0 +1,1166 @@
+{
+ "frames": [
+  {
+   "filename": "lava_cool 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 1",
+   "frame": {
+    "x": 184,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 2",
+   "frame": {
+    "x": 368,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 3",
+   "frame": {
+    "x": 552,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 4",
+   "frame": {
+    "x": 736,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 5",
+   "frame": {
+    "x": 920,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 6",
+   "frame": {
+    "x": 0,
+    "y": 116,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 7",
+   "frame": {
+    "x": 184,
+    "y": 116,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 8",
+   "frame": {
+    "x": 368,
+    "y": 116,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 9",
+   "frame": {
+    "x": 552,
+    "y": 116,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 10",
+   "frame": {
+    "x": 736,
+    "y": 116,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 11",
+   "frame": {
+    "x": 920,
+    "y": 116,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 12",
+   "frame": {
+    "x": 0,
+    "y": 232,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 13",
+   "frame": {
+    "x": 184,
+    "y": 232,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 14",
+   "frame": {
+    "x": 368,
+    "y": 232,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 15",
+   "frame": {
+    "x": 552,
+    "y": 232,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 16",
+   "frame": {
+    "x": 736,
+    "y": 232,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 17",
+   "frame": {
+    "x": 920,
+    "y": 232,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 18",
+   "frame": {
+    "x": 0,
+    "y": 348,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 19",
+   "frame": {
+    "x": 184,
+    "y": 348,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 20",
+   "frame": {
+    "x": 368,
+    "y": 348,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 21",
+   "frame": {
+    "x": 552,
+    "y": 348,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 22",
+   "frame": {
+    "x": 736,
+    "y": 348,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 23",
+   "frame": {
+    "x": 920,
+    "y": 348,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 24",
+   "frame": {
+    "x": 0,
+    "y": 464,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 25",
+   "frame": {
+    "x": 184,
+    "y": 464,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 26",
+   "frame": {
+    "x": 368,
+    "y": 464,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 27",
+   "frame": {
+    "x": 552,
+    "y": 464,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 28",
+   "frame": {
+    "x": 736,
+    "y": 464,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 29",
+   "frame": {
+    "x": 920,
+    "y": 464,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 30",
+   "frame": {
+    "x": 0,
+    "y": 580,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 31",
+   "frame": {
+    "x": 184,
+    "y": 580,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 32",
+   "frame": {
+    "x": 368,
+    "y": 580,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 33",
+   "frame": {
+    "x": 552,
+    "y": 580,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 34",
+   "frame": {
+    "x": 736,
+    "y": 580,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 35",
+   "frame": {
+    "x": 920,
+    "y": 580,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 36",
+   "frame": {
+    "x": 0,
+    "y": 696,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 37",
+   "frame": {
+    "x": 184,
+    "y": 696,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 38",
+   "frame": {
+    "x": 368,
+    "y": 696,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 39",
+   "frame": {
+    "x": 552,
+    "y": 696,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 40",
+   "frame": {
+    "x": 736,
+    "y": 696,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 41",
+   "frame": {
+    "x": 920,
+    "y": 696,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 42",
+   "frame": {
+    "x": 0,
+    "y": 812,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 43",
+   "frame": {
+    "x": 184,
+    "y": 812,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 44",
+   "frame": {
+    "x": 368,
+    "y": 812,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 45",
+   "frame": {
+    "x": 552,
+    "y": 812,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 46",
+   "frame": {
+    "x": 736,
+    "y": 812,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 47",
+   "frame": {
+    "x": 920,
+    "y": 812,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 48",
+   "frame": {
+    "x": 0,
+    "y": 928,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 49",
+   "frame": {
+    "x": 184,
+    "y": 928,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  },
+  {
+   "filename": "lava_cool 50",
+   "frame": {
+    "x": 368,
+    "y": 928,
+    "w": 184,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 116
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "lava_cool.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1104,
+   "h": 1044
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "lava_cool",
+    "from": 0,
+    "to": 50,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "nature/acid-splash",
+   "name": "Acid splash",
+   "fps": 32,
+   "loop": false,
+   "frames": 51,
+   "frameSize": [
+    184,
+    116
+   ],
+   "pivot": [
+    92,
+    100
+   ],
+   "columns": 6,
+   "son": {
+    "name": "lava_cool",
+    "source": "nature/acid-splash",
+    "palette": "mono"
+   }
+  }
+ }
+}

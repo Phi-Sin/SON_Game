@@ -1,0 +1,1296 @@
+fileFormatVersion: 2
+guid: 4d5e3f8019fbc7a41aefa182820747d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6290210850092643991
+    second: water_splash_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: water_splash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3380c88c80a36ee48902a3932b4326df
+      internalID: -1434007491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_001
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54f62f8e28b45914ebf1e1048aad8fdc
+      internalID: -1903919379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_002
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17073ab73e369474da676cb49dc661e1
+      internalID: 1808743094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_003
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 454859491a278d7428cef60651429767
+      internalID: -658612270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_004
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6d1260729c02394489019ad2072cb4f
+      internalID: 239366557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_005
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17e5c88503f1c2546890475004bcb2c9
+      internalID: -559691485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fac171eb533f3b44291b02a8098d7725
+      internalID: -108613428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_007
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5be118a3e6745df429fac0737751e29f
+      internalID: 2105521338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_008
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9f08c41eb2b7304383f06aeef1ab881
+      internalID: -1996296607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_009
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4de13be379cbac4d99bc940cfc8cc3e
+      internalID: -888093771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_010
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a15d75101773ab4eb2e7108c6e686e4
+      internalID: 749624471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_011
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f834c3f29dd5c0428d0bc033f14f70f
+      internalID: 2007035752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 801a69e62196de24fbccfb2aba6772d8
+      internalID: -1506963198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_013
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e73a07cb55239164db737161d4fab0d7
+      internalID: 758511855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_014
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4c1d14312ad4334daf0fab3d71c421a
+      internalID: -320618893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_015
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f883765bdcfe0a45bcbde1ecaede9c5
+      internalID: -587273011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_016
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa291d5a273c63949a72c12688455a15
+      internalID: -280887828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_017
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94cc8920c1144f64585a4925490e706d
+      internalID: -1259004348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0b01c5c5aaf00d4c84166ff4588d74f
+      internalID: 1149460718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_019
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f3733fc8429934193b7f608e493294
+      internalID: 1589260676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_020
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db616b14424282d47a10984eecefc22e
+      internalID: 2080204520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_021
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16c441684f42fd4099af167a5d8a1a6
+      internalID: -86467852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_022
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 575f29732212f2c4d8732582e0765e5d
+      internalID: 1238840060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_023
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a4ad8ff1a51d4a4faddab8ecab088e7
+      internalID: 1458028894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a5dff1653556d046a608795dab8ba76
+      internalID: 2023744670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_025
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e3f91562919f07468d24b44aead53d8
+      internalID: 972871873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_026
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3399c7e00f9f18b43b8f5bca0d2f43d4
+      internalID: -1484714184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_027
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2253925fcff7e244a95fa9da14c69fc6
+      internalID: -1066007995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_028
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85d033e6f3252004c892a8a9e8abba8d
+      internalID: 472460453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_029
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de84a4dca3a4b484d92e45740244670a
+      internalID: 236294050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b56cf70ec8e57e40a1d190755dc4b02
+      internalID: 1801862811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_031
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cbc4846e567d2b4db669ea8fbd4c0ed
+      internalID: -68478120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_032
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43dc753395ef5d43837a0429bd80345
+      internalID: -868356594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_033
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b738999734e97c46b84e2bafef7ca49
+      internalID: 1090905731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_034
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8c7fd47e882d274d8c05d2c9c6aceba
+      internalID: 2088945079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_035
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6165d0aaadbc47c43a5f69cb0416b6b5
+      internalID: 677278891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65001bf56910fc041b7b569698a42b12
+      internalID: -1591120692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_037
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc7d878f800f8041935c926847065bb
+      internalID: -2031485486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_038
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af2fbe2a459fbda4399df7b3b93decf7
+      internalID: -1832933374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_039
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36d28b20e42f12d44b435a49fbbfef8a
+      internalID: -1230150862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_040
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10ff15d54fd0efd49a2b80c51359e3e0
+      internalID: 1586571693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_041
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 100640f66522d4048ac0fa696d4df4eb
+      internalID: 1520584605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ec0209f491714943b4c8ed98b93f1c4
+      internalID: 1555835084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_043
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dc2ea4b676aa504aa4b57f36f6efecb
+      internalID: 1072249421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_044
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3949cdb38279f4982aab853a518f1d
+      internalID: -1643869514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_045
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 046dfa25ce8d869499c515e05b05815c
+      internalID: 739107028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_046
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e597e3ed8fa4d1c418dc143ed970f071
+      internalID: 1299081318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_047
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6da957c9cc5580f4e8cae0d1266ad601
+      internalID: 1610815606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06cbda202945ac647869117e90a344e3
+      internalID: 1877846880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_049
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b5fab1fba4bb9e4daeb8e52adea791c
+      internalID: -977807018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_splash_050
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca644838f317d9a428ac030953b30ecb
+      internalID: 2056903380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c870cf5920374064cb1f18078e4ffec0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      water_splash_000: -1434007491
+      water_splash_001: -1903919379
+      water_splash_002: 1808743094
+      water_splash_003: -658612270
+      water_splash_004: 239366557
+      water_splash_005: -559691485
+      water_splash_006: -108613428
+      water_splash_007: 2105521338
+      water_splash_008: -1996296607
+      water_splash_009: -888093771
+      water_splash_010: 749624471
+      water_splash_011: 2007035752
+      water_splash_012: -1506963198
+      water_splash_013: 758511855
+      water_splash_014: -320618893
+      water_splash_015: -587273011
+      water_splash_016: -280887828
+      water_splash_017: -1259004348
+      water_splash_018: 1149460718
+      water_splash_019: 1589260676
+      water_splash_020: 2080204520
+      water_splash_021: -86467852
+      water_splash_022: 1238840060
+      water_splash_023: 1458028894
+      water_splash_024: 2023744670
+      water_splash_025: 972871873
+      water_splash_026: -1484714184
+      water_splash_027: -1066007995
+      water_splash_028: 472460453
+      water_splash_029: 236294050
+      water_splash_030: 1801862811
+      water_splash_031: -68478120
+      water_splash_032: -868356594
+      water_splash_033: 1090905731
+      water_splash_034: 2088945079
+      water_splash_035: 677278891
+      water_splash_036: -1591120692
+      water_splash_037: -2031485486
+      water_splash_038: -1832933374
+      water_splash_039: -1230150862
+      water_splash_040: 1586571693
+      water_splash_041: 1520584605
+      water_splash_042: 1555835084
+      water_splash_043: 1072249421
+      water_splash_044: -1643869514
+      water_splash_045: 739107028
+      water_splash_046: 1299081318
+      water_splash_047: 1610815606
+      water_splash_048: 1877846880
+      water_splash_049: -977807018
+      water_splash_050: 2056903380
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

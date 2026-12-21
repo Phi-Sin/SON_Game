@@ -49,6 +49,14 @@ namespace SON.Player
         public bool PillarEnabled { get; set; } = true;
         /// <summary>Cột Hổ Phách hết hồi (TraversalAbilities đặt mỗi bước).</summary>
         public bool PillarReady { get; set; } = true;
+        /// <summary>Lặn Sâu (Thủy): bơi xuống sâu. Chưa có thì chỉ nổi trên mặt nước.</summary>
+        public bool DiveEnabled { get; set; } = true;
+        /// <summary>Lướt Nước (Thủy): dưới nước bấm Dash để lướt theo mọi hướng.</summary>
+        public bool HydroDashEnabled { get; set; } = true;
+        /// <summary>Lướt Khí Nóng (Hỏa): trên không giữ Ctrl để lướt, bay lên trong luồng khí nóng.</summary>
+        public bool GlideEnabled { get; set; } = true;
+        /// <summary>Chân Hỏa Hoàn Mỹ (Hỏa): trên không giữ lên + Dash để bùng nắng bật lên.</summary>
+        public bool SolarEnabled { get; set; } = true;
 
         public MovementTuningSO Tuning => _tuning;
         public Vector2 Velocity => _velocity;
@@ -82,7 +90,7 @@ namespace SON.Player
         public bool DashedThisStep { get; private set; }
         public float DashCooldownTimer => _dashCooldownTimer;
         /// <summary>Dash được không: hết hồi, và nếu đang trên không thì còn lượt dash trên không.</summary>
-        public bool CanDash => !IsDashing && !IsBashAiming && !IsSlamming && !IsGrappling && _dashCooldownTimer <= 0f && (Grounded || _airDashAvailable);
+        public bool CanDash => !IsDashing && !IsBashAiming && !IsSlamming && !IsGrappling && !IsSwimming && _dashCooldownTimer <= 0f && (Grounded || _airDashAvailable);
 
         /// <summary>Đang ngắm Tidal Bash: SON khựng lại giữa không trung.</summary>
         public bool IsBashAiming { get; private set; }
@@ -100,9 +108,33 @@ namespace SON.Player
         public Vector2 GrappleAnchor { get; private set; }
         public float RopeLength { get; private set; }
 
+        /// <summary>Đang bơi (tâm SON dưới mặt nước).</summary>
+        public bool IsSwimming { get; private set; }
+        /// <summary>Vừa xuống nước ở bước gần nhất.</summary>
+        public bool EnteredWaterThisStep { get; private set; }
+        public bool IsHydroDashing { get; private set; }
+        public bool HydroDashedThisStep { get; private set; }
+        public Vector2 HydroDashDirection { get; private set; } = Vector2.right;
+        /// <summary>Đang lướt khí nóng.</summary>
+        public bool IsGliding { get; private set; }
+        public bool GlideStartedThisStep { get; private set; }
+        /// <summary>Vừa bùng nắng Chân Hỏa ở bước gần nhất.</summary>
+        public bool SolarBurstThisStep { get; private set; }
+        /// <summary>Còn lượt bùng nắng (hồi khi chạm đất, bám tường, móc dây, Bash, xuống nước).</summary>
+        public bool SolarAvailable => _solarAvailable;
+        /// <summary>Môi trường ở bước gần nhất (nước, dòng chảy, khí nóng).</summary>
+        public EnvironmentSample Environment => _env;
+
         Vector2 _position;
         float _slamWindupTimer;
         float _ropeTarget;
+        EnvironmentSample _env = EnvironmentSample.None;
+        float _hydroTimer;
+        float _hydroCooldown;
+        bool _solarAvailable = true;
+
+        /// <summary>Đặt môi trường cho bước kế tiếp (bộ điều khiển gọi trước <see cref="Step"/>).</summary>
+        public void SetEnvironment(in EnvironmentSample env) => _env = env;
 
         /// <summary>Đặt lại trạng thái (spawn, hồi sinh, dịch chuyển).</summary>
         public void Reset(Vector2 position, bool grounded)
@@ -137,6 +169,16 @@ namespace SON.Player
             PillarRequestedThisStep = false;
             IsGrappling = false;
             _slamWindupTimer = 0f;
+            IsSwimming = false;
+            EnteredWaterThisStep = false;
+            IsHydroDashing = false;
+            HydroDashedThisStep = false;
+            _hydroTimer = 0f;
+            _hydroCooldown = 0f;
+            IsGliding = false;
+            GlideStartedThisStep = false;
+            SolarBurstThisStep = false;
+            _solarAvailable = true;
             WallSide = 0;
             GravityScale = 1f;
             FallTime = 0f;
@@ -153,12 +195,17 @@ namespace SON.Player
             BashLaunchedThisStep = false;
             SlamLandedThisStep = false;
             PillarRequestedThisStep = false;
+            EnteredWaterThisStep = false;
+            HydroDashedThisStep = false;
+            GlideStartedThisStep = false;
+            SolarBurstThisStep = false;
 
             // Ngắm Bash: đứng yên, chờ TidalBash cho phóng
             if (IsBashAiming)
             {
                 _velocity = Vector2.zero;
                 GravityScale = 0f;
+                IsGliding = false;
                 return Vector2.zero;
             }
 
@@ -176,10 +223,30 @@ namespace SON.Player
             _dashCooldownTimer -= dt;
             _controlLockTimer -= dt;
             _wallCoyoteTimer -= dt;
+            _hydroCooldown -= dt;
 
             float move = Mathf.Clamp(input.MoveX, -1f, 1f);
             float moveY = Mathf.Clamp(input.MoveY, -1f, 1f);
             bool controlLocked = _controlLockTimer > 0f;
+
+            // --- Nước (P3-04): tâm SON dưới mặt nước thì bơi ---
+            if (_env.InWater)
+            {
+                if (!IsSwimming) EnterWater();
+                return SwimStep(move, moveY, dt);
+            }
+            if (IsSwimming)
+            {
+                // Ra khỏi nước: lướt nước vọt lên thì được đẩy thêm
+                IsSwimming = false;
+                if (IsHydroDashing)
+                {
+                    IsHydroDashing = false;
+                    _hydroTimer = 0f;
+                    _velocity *= _tuning.hydroDashExitBoost;
+                    IsJumping = false;
+                }
+            }
 
             // --- Đập Đất Địa Chấn: khựng một nhịp rồi lao thẳng xuống, không trọng lực, không điều khiển ngang ---
             if (IsSlamming)
@@ -231,6 +298,20 @@ namespace SON.Player
                 }
             }
 
+            // --- Hỏa (P3-05): trên không giữ lên + Dash: Chân Hỏa bùng nắng bật lên, mỗi lần lên không một lần ---
+            if (_dashBufferTimer > 0f && moveY > 0.5f && !Grounded && SolarEnabled && _solarAvailable && !IsDashing && !IsWallClinging)
+            {
+                _dashBufferTimer = 0f;
+                _solarAvailable = false;
+                _velocity.y = _tuning.SolarBurstVelocity;
+                _velocity.x *= 0.5f;
+                IsJumping = false;
+                IsGliding = false;
+                _coyoteTimer = 0f;
+                FallTime = 0f;
+                SolarBurstThisStep = true;
+            }
+
             // --- Dash: theo phím hướng, không có thì theo hướng mặt; tường chắn ngay trước thì không dash ---
             if (_dashBufferTimer > 0f && CanDash && DashEnabled)
             {
@@ -270,6 +351,7 @@ namespace SON.Player
                 _wallCoyoteTimer = _tuning.wallCoyoteTime;
                 _airDashAvailable = true;
                 _airJumpsLeft = AirJumpLimit;
+                _solarAvailable = true;
                 IsJumping = false;
                 Facing = WallSide;
                 _velocity.x = 0f;
@@ -342,8 +424,31 @@ namespace SON.Player
             {
                 GravityScale = 0f;
                 FallTime = 0f;
+                IsGliding = false;
                 return new Vector2(0f, _velocity.y * dt);
             }
+
+            // --- Lướt Khí Nóng (P3-05): giữ Ctrl trên không khi đang rơi (hoặc trong luồng khí nóng) ---
+            bool glide = GlideEnabled && input.GrabHeld && !Grounded && !JumpedThisStep && !SolarBurstThisStep &&
+                         (_velocity.y <= 0f || _env.Updraft > 0f);
+            if (glide)
+            {
+                if (!IsGliding) GlideStartedThisStep = true;
+                IsGliding = true;
+                IsJumping = false;
+                if (!controlLocked)
+                    _velocity.x = Mathf.MoveTowards(_velocity.x, move * _tuning.glideSpeed, _tuning.Acceleration * _tuning.airControl * dt);
+                _velocity.y += (_env.Updraft - _tuning.Gravity * _tuning.glideGravityScale) * dt;
+                // xòe cánh hoa: hãm rơi thật nhanh nhưng không dừng khựng
+                if (_velocity.y < -_tuning.glideFallSpeed)
+                    _velocity.y = Mathf.Max(_velocity.y + _tuning.Gravity * 1.5f * dt, -_tuning.glideFallSpeed);
+                if (_env.Updraft > 0f && _velocity.y > _tuning.glideRiseSpeed)
+                    _velocity.y = Mathf.Max(_tuning.glideRiseSpeed, _velocity.y - _tuning.Gravity * dt);
+                GravityScale = _tuning.glideGravityScale;
+                FallTime = 0f;
+                return _velocity * dt;
+            }
+            IsGliding = false;
 
             // --- Trọng lực: apex hang, fast fall tăng dần ---
             float scale = 1f;
@@ -376,6 +481,97 @@ namespace SON.Player
             if (IsJumping && _velocity.y <= 0f) IsJumping = false;
 
             return new Vector2(_velocity.x * dt, dy);
+        }
+
+        void EnterWater()
+        {
+            IsSwimming = true;
+            EnteredWaterThisStep = true;
+            _velocity *= _tuning.waterEntryDamping;
+            IsDashing = false;
+            _dashTimer = 0f;
+            IsSlamming = false;
+            _slamWindupTimer = 0f;
+            IsJumping = false;
+            IsWallClinging = false;
+            _clungPrevStep = false;
+            IsGrappling = false;
+            IsGliding = false;
+            _airDashAvailable = true;
+            _airJumpsLeft = AirJumpLimit;
+            _solarAvailable = true;
+            FallTime = 0f;
+        }
+
+        Vector2 SwimStep(float move, float moveY, float dt)
+        {
+            GravityScale = 0f;
+            FallTime = 0f;
+            float half = _tuning.colliderSize.y * 0.5f;
+            float centerY = _position.y + half;
+            float floatCenter = _env.WaterSurfaceY - _tuning.floatDepth;
+
+            // Vừa nhảy khỏi mặt nước: bay theo quán tính (có trọng lực) cho tới khi ra khỏi nước
+            if (IsJumping)
+            {
+                if (_velocity.y > 0f)
+                {
+                    float g = _tuning.Gravity;
+                    float dy = _velocity.y * dt - 0.5f * g * dt * dt;
+                    _velocity.y -= g * dt;
+                    GravityScale = 1f;
+                    return new Vector2(_velocity.x * dt, dy);
+                }
+                IsJumping = false;
+            }
+
+            if (!IsHydroDashing && Mathf.Abs(move) > 0.01f) Facing = move > 0f ? 1 : -1;
+
+            // Nhảy khỏi mặt nước (gần mặt nước)
+            if (_jumpBufferTimer > 0f && !IsHydroDashing && centerY > floatCenter - 1f)
+            {
+                _velocity.y = _tuning.WaterJumpVelocity;
+                BeginJump();
+                return new Vector2(_velocity.x * dt, _velocity.y * dt);
+            }
+
+            // Lướt nước: theo phím hướng 360°, không có thì theo hướng mặt
+            if (_dashBufferTimer > 0f && HydroDashEnabled && _hydroCooldown <= 0f && !IsHydroDashing)
+            {
+                Vector2 dir = new Vector2(move, moveY);
+                dir = dir.sqrMagnitude > AxisThreshold * AxisThreshold ? dir.normalized : new Vector2(Facing, 0f);
+                IsHydroDashing = true;
+                HydroDashedThisStep = true;
+                HydroDashDirection = dir;
+                _hydroTimer = _tuning.hydroDashDuration;
+                _hydroCooldown = _tuning.hydroDashCooldown;
+                _dashBufferTimer = 0f;
+                if (Mathf.Abs(dir.x) > 0.01f) Facing = dir.x > 0f ? 1 : -1;
+            }
+            if (IsHydroDashing)
+            {
+                float stepTime = Mathf.Min(dt, _hydroTimer);
+                _hydroTimer -= dt;
+                _velocity = HydroDashDirection * _tuning.HydroDashSpeed;
+                Vector2 delta = _velocity * stepTime;
+                if (_hydroTimer <= 1e-5f)
+                {
+                    IsHydroDashing = false;
+                    _velocity = Vector2.ClampMagnitude(_velocity, _tuning.swimSpeed * 1.4f);
+                }
+                return delta;
+            }
+
+            // Bơi: chưa có Lặn Sâu thì chỉ nổi trên mặt nước; có thì bơi tự do. Gần mặt nước luôn nổi lên vừa đủ.
+            float targetX = move * _tuning.swimSpeed;
+            float targetY = DiveEnabled ? moveY * _tuning.swimSpeed : (floatCenter - centerY) * _tuning.floatSpring;
+            if (centerY > floatCenter - 0.05f || !DiveEnabled)
+                targetY = Mathf.Min(targetY, (floatCenter - centerY) * _tuning.floatSpring);
+            targetY = Mathf.Clamp(targetY, -_tuning.swimSpeed, _tuning.swimSpeed);
+            float rate = _tuning.swimAcceleration * dt;
+            _velocity.x = Mathf.MoveTowards(_velocity.x, targetX, rate);
+            _velocity.y = Mathf.MoveTowards(_velocity.y, targetY, rate);
+            return (_velocity + _env.Current) * dt;
         }
 
         void BeginJump()
@@ -446,6 +642,8 @@ namespace SON.Player
             _airDashAvailable = true;
             _dashCooldownTimer = 0f;
             _airJumpsLeft = AirJumpLimit;
+            _solarAvailable = true;
+            IsGliding = false;
         }
 
         /// <summary>Buông dây, giữ đà con lắc (nhân <paramref name="boost"/>).</summary>
@@ -457,6 +655,7 @@ namespace SON.Player
             _controlLockTimer = Mathf.Max(_controlLockTimer, _tuning.grappleReleaseLock);
             _airDashAvailable = true;
             _airJumpsLeft = AirJumpLimit;
+            _solarAvailable = true;
             FallTime = 0f;
         }
 
@@ -549,6 +748,8 @@ namespace SON.Player
             _dashCooldownTimer = 0f;
             _airDashAvailable = true;
             _airJumpsLeft = AirJumpLimit;
+            _solarAvailable = true;
+            IsGliding = false;
             _coyoteTimer = 0f;
             Grounded = false;
             FallTime = 0f;
@@ -567,6 +768,9 @@ namespace SON.Player
             IsSlamming = false;
             IsGrappling = false;
             IsWallClinging = false;
+            IsGliding = false;
+            IsHydroDashing = false;
+            _hydroTimer = 0f;
             _clungPrevStep = false;
             IsJumping = false;
             _velocity = velocity;
@@ -608,6 +812,8 @@ namespace SON.Player
                 FallTime = 0f;
                 _airDashAvailable = true;
                 _airJumpsLeft = AirJumpLimit;
+                _solarAvailable = true;
+                IsGliding = false;
                 if (!wasGrounded && _tuning.landingResetsDashCooldown) _dashCooldownTimer = 0f;
             }
             if (WallSide == 0) IsWallClinging = false;

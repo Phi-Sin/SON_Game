@@ -380,7 +380,7 @@
   },
   {
    "name": "hoa_blast",
-   "id": "explosions/plasma-explosion",
+   "id": "arcane/mana-burst",
    "pal": "hoa",
    "fps": 20,
    "opts": {
@@ -508,6 +508,43 @@
    "fps": 20,
    "speed": 2.2,
    "from": 0.25
+  },
+  {
+   "name": "water_splash",
+   "id": "water/splash",
+   "pal": "thuy",
+   "fps": 20,
+   "speed": 1.8
+  },
+  {
+   "name": "hydro_dash",
+   "id": "water/water-jet",
+   "pal": "thuy",
+   "fps": 20,
+   "speed": 1.6
+  },
+  {
+   "name": "glide_open",
+   "id": "holy/feather-burst",
+   "pal": "bloom",
+   "fps": 20,
+   "speed": 1.8
+  },
+  {
+   "name": "solar_burst",
+   "id": "arcane/mana-burst",
+   "pal": "hoa",
+   "fps": 20,
+   "speed": 1.6,
+   "from": 0.15
+  },
+  {
+   "name": "lava_cool",
+   "id": "nature/acid-splash",
+   "pal": "mono",
+   "fps": 20,
+   "speed": 1.6,
+   "from": 0.3
   }
  ],
  "sparks": {

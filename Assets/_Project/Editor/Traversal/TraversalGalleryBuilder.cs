@@ -18,7 +18,9 @@ namespace SON.EditorTools.Traversal
     /// GĐ3 tuần 1 (P3-01..03, P3-07): dựng phòng thử khóa–chìa <c>Traversal_Gallery</c> theo ma trận §3.3 (hình giữ chỗ).
     /// SON vào phòng chỉ có Lướt + Tàn Hỏa, đi lần lượt: chốt thép (đánh Hỏa) → nhận Bám Tường + Kim → leo vách →
     /// rào dây leo (đánh Kim) → nhận Móc Dây Leo + Nhảy Kép + Mộc → đu qua vực 48 u → tảng đá (đánh Mộc) →
-    /// nhận Đập Đất + Cột Hổ Phách + Thổ → đập xuyên sàn nứt xuống hang dưới (Tinh Anh để thử vỡ vỏ, chỗ thử Cột Hổ Phách).
+    /// nhận Đập Đất + Cột Hổ Phách + Thổ → đập xuyên sàn nứt xuống hang dưới (Tinh Anh để thử vỡ vỏ, chỗ thử Cột Hổ Phách)
+    /// → (tuần 2) nhận Thủy → hồ nước lặn qua hầm có dòng chảy xiết → giếng giọt sương Tidal Bash lên Vùng Hỏa →
+    /// đánh Thủy làm nguội hồ dung nham → nhận Lướt Khí Nóng + Chân Hỏa → luồng khí nóng qua vực → bậc Chân Hỏa.
     /// Tạo luôn dữ liệu (bộ kỹ năng bắt đầu, thông số kỹ năng) và gắn PlayerAbilities + TraversalAbilities vào prefab SON.
     /// Chạy lại là dựng lại từ đầu.
     /// </summary>
@@ -65,6 +67,12 @@ namespace SON.EditorTools.Traversal
             s.latchVfx = PixelfxImporter.LoadClip("hit_moc");
             s.pickupVfx = PixelfxImporter.LoadClip("collect");
             s.deniedVfx = PixelfxImporter.LoadClip("guard_block");
+            s.splashVfx = PixelfxImporter.LoadClip("water_splash");
+            s.hydroDashVfx = PixelfxImporter.LoadClip("hydro_dash");
+            s.glideVfx = PixelfxImporter.LoadClip("glide_open");
+            s.solarVfx = PixelfxImporter.LoadClip("solar_burst");
+            s.lavaCoolVfx = PixelfxImporter.LoadClip("lava_cool");
+            s.lavaCrustMaterial = EnemyArenaBuilder.Lit(MatDir + "M_LavaCrust_Placeholder.mat", new Color(0.24f, 0.2f, 0.22f));
             s.pillarMaterial = EnemyArenaBuilder.Lit(MatDir + "M_AmberPillar_Placeholder.mat", new Color(1f, 0.72f, 0.3f));
             s.ropeMaterial = EnemyArenaBuilder.Lit(MatDir + "M_VineRope_Placeholder.mat", new Color(0.4f, 0.78f, 0.25f), true);
             EditorUtility.SetDirty(s);
@@ -127,10 +135,34 @@ namespace SON.EditorTools.Traversal
             b.Place("Pillar_2x8", 138f, 0f);                                                     // chắn vực, không lách xuống được
             for (float x = 138f; x < 226f; x += 16f) b.Place("Ground_16x4", x, -4f);
             b.Place("Ground_16x4", 212f, -4f);
-            for (float y = 0f; y < 24f; y += 6f) b.Place("Wall_1x6", 226f, y);
+            for (float y = 6f; y < 24f; y += 6f) b.Place("Wall_1x6", 226f, y);                   // cửa thấp sang Vùng Thủy
             b.Place("Slab_8x1", 208f, 14f);                                                      // bậc cao thử Cột Hổ Phách
 
-            b.Room("Room_TraversalGallery", -17f, 227f, -8f, 26f);
+            // --- GĐ3 tuần 2 · Vùng Thủy (x 226..356): hồ nước, vách ngăn chỉ lặn qua hầm dưới, dòng chảy xiết ---
+            b.Place("Ground_16x4", 226f, -4f);                                                   // bờ trái 226..242
+            for (float x = 242f; x < 306f; x += 16f) b.Place("Ground_16x4", x, -16f);            // đáy hồ y = -12
+            foreach (float y in new[] { -12f, -6f }) { b.Place("Wall_1x6", 241f, y); b.Place("Wall_1x6", 304f, y); }
+            foreach (float y in new[] { -6f, 2f, 10f, 18f }) b.Place("Pillar_2x8", 270f, y);     // vách ngăn 270..272, hầm y -12..-6
+            for (float x = 226f; x < 338f; x += 8f) b.Place("Slab_8x1", x, 24f);                 // trần
+            foreach (float x in new[] { 304f, 320f, 336f, 340f }) b.Place("Ground_16x4", x, -4f); // bờ phải 304..356
+            // giếng Tidal Bash (x 340..356): chỉ có giọt sương, không có vách để bám
+            b.Dew(343f, 7f);
+            b.Dew(346f, 14f);
+            b.Dew(349f, 21f);
+            b.Dew(352f, 28f);
+
+            // --- Vùng Hỏa (y = 30): hồ dung nham dưới trần thấp → nhận Hỏa → vực khí nóng → gờ xa → bậc Chân Hỏa ---
+            foreach (float x in new[] { 356f, 368f }) b.Place("Ground_16x4", x, 26f);            // gờ 356..384
+            foreach (float x in new[] { 384f, 400f, 408f }) b.Place("Ground_16x4", x, 22f);      // đáy hồ dung nham y = 26
+            for (float x = 384f; x < 424f; x += 8f) b.Place("Slab_8x1", x, 33.5f);               // trần thấp: không nhảy qua được
+            foreach (float x in new[] { 424f, 434f }) b.Place("Ground_16x4", x, 26f);            // 424..450
+            foreach (float x in new[] { 450f, 466f, 474f }) b.Place("Ground_16x4", x, -4f);      // đáy vực có dung nham
+            foreach (float x in new[] { 490f, 498f }) b.Place("Ground_16x4", x, 32f);            // gờ xa 490..514, mặt y = 36
+            foreach (float x in new[] { 515f, 523f }) b.Place("Slab_8x1", x, 52f);               // bậc Chân Hỏa 515..531, mặt y = 53
+            foreach (float x in new[] { 514f, 530f }) b.Place("Ground_16x4", x, -4f);            // đáy cuối phòng
+            foreach (float y in new[] { 0f, 8f, 16f, 24f, 32f, 40f, 48f, 56f }) b.Place("Pillar_2x8", 544f, y); // tường cuối
+
+            b.Room("Room_TraversalGallery", -17f, 547f, -20f, 66f);
             b.Spawn(new Vector2(-10f, 0.5f));
 
             var actors = new GameObject("Actors");
@@ -148,6 +180,8 @@ namespace SON.EditorTools.Traversal
             Put(shrinePrefab, "BloomShrine_FarLedge", 142f, 12f);
             Put(shrinePrefab, "BloomShrine_Cave", 146f, 0f);
             Put(elitePrefab, "TinhAnh_KhienThiet", 186f, 0f);
+            Put(shrinePrefab, "BloomShrine_Thuy", 312f, 0f);
+            Put(shrinePrefab, "BloomShrine_Hoa", 430f, 30f);
 
             var gates = new GameObject("Gates").transform;
             gates.SetParent(actors.transform, false);
@@ -186,6 +220,28 @@ namespace SON.EditorTools.Traversal
                 "Móc Dây Leo + Nhảy Kép Nở Hoa + Nguyên Tố Mộc", settings);
             Pickup(picks, "Pickup_Tho", new Vector2(159f, 13.8f), Ability.SeismicSlam | Ability.AmberPillar, ElementType.Tho,
                 "Đập Đất Địa Chấn + Dựng Cột Hổ Phách + Nguyên Tố Thổ", settings);
+            Pickup(picks, "Pickup_Thuy", new Vector2(234f, 1.8f), Ability.TidalBash | Ability.HydroDash, ElementType.Thuy,
+                "Lặn Sâu & Lướt Nước + Tidal Bash + Nguyên Tố Thủy", settings);
+            Pickup(picks, "Pickup_Hoa", new Vector2(442f, 31.8f), Ability.ThermalGlide | Ability.SolarAwakening, ElementType.Hoa,
+                "Lướt Khí Nóng + Chân Hỏa Hoàn Mỹ", settings);
+
+            // --- Nước, dung nham, luồng khí nóng ---
+            var env = new GameObject("Environment").transform;
+            env.SetParent(actors.transform, false);
+            var waterMat = EnemyArenaBuilder.Lit(MatDir + "M_Water_Placeholder.mat", new Color(0.13f, 0.45f, 0.75f));
+            var lavaMat = EnemyArenaBuilder.Lit(MatDir + "M_Lava_Placeholder.mat", new Color(1f, 0.42f, 0.16f), true);
+            var heatMat = EnemyArenaBuilder.Lit(MatDir + "M_Updraft_Placeholder.mat", new Color(1f, 0.66f, 0.3f), true);
+            Water(env, "Water_HoNgam", new Rect(242f, -12f, 62f, 11f), Vector2.zero, waterMat);
+            Water(env, "Water_DongChayXiet", new Rect(262f, -12f, 18f, 6f), new Vector2(-7f, 0f), null);
+            Lava(env, "Lava_HoDungNham", new Rect(384f, 26f, 40f, 3f), new Vector2(362f, 30.2f), lavaMat, settings);
+            Lava(env, "Lava_DayVuc", new Rect(450f, 0f, 40f, 1f), new Vector2(444f, 30.2f), lavaMat, settings);
+            var draft = new GameObject("ThermalUpdraft");
+            draft.transform.SetParent(env, false);
+            var column = new Rect(454f, 0f, 10f, 60f);
+            draft.AddComponent<ThermalUpdraft>().Configure(column, 40f);
+            for (int i = 0; i < 4; i++)
+                EnemyArenaBuilder.Primitive(PrimitiveType.Cube, "Heat_Placeholder_" + i, draft.transform,
+                    new Vector3(455.2f + i * 2.5f, 30f, 1.6f), new Vector3(0.12f, 60f, 0.12f), heatMat);
 
             // --- Nụ hoa neo trên vực (90..138) ---
             var bud = EnemyArenaBuilder.Lit(MatDir + "M_GrappleBud_Placeholder.mat", new Color(0.96f, 0.55f, 0.75f), true);
@@ -211,7 +267,14 @@ namespace SON.EditorTools.Traversal
             Sign(signs, new Vector2(144f, 20f), "Phá đá bằng hệ Mộc (phím 1)");
             Sign(signs, new Vector2(163f, 19.5f), "4 · THỔ: Đập Đất + Cột Hổ Phách\nTrên không: S + Shift đập xuyên sàn nứt");
             Sign(signs, new Vector2(172f, 6f), "Đập Đất cạnh Tinh Anh: choáng, vỡ vỏ chắn");
-            Sign(signs, new Vector2(212f, 7f), "Cột Hổ Phách: đứng trên đất, S + Shift\n(Thủy, Hỏa: tuần sau)");
+            Sign(signs, new Vector2(212f, 7f), "Cột Hổ Phách: đứng trên đất, S + Shift");
+            Sign(signs, new Vector2(236f, 8f), "5 · THỦY: Lặn Sâu + Lướt Nước + Tidal Bash\nChưa có Lặn Sâu thì chỉ nổi; lặn qua hầm dưới vách");
+            Sign(signs, new Vector2(284f, 4f), "Dòng chảy xiết trong hầm: Shift để Lướt Nước");
+            Sign(signs, new Vector2(326f, 8f), "Giếng giọt sương: Tidal Bash (giữ L) lên vách cao Vùng Hỏa");
+            Sign(signs, new Vector2(372f, 37f), "Đánh hệ Thủy (phím 5) xuống dung nham: nguội thành đá");
+            Sign(signs, new Vector2(440f, 37f), "6 · HỎA: Lướt Khí Nóng + Chân Hỏa\nGiữ Ctrl trên không để lướt, vào luồng khí nóng để bay lên");
+            Sign(signs, new Vector2(502f, 42f), "Chân Hỏa: nhảy hết lượt rồi W + Shift");
+            Sign(signs, new Vector2(524f, 58f), "HẾT · đường xuống Tâm Địa Cầu (GĐ sau)");
 
             var loadoutGo = new GameObject("SceneAbilityLoadout");
             SceneManager.MoveGameObjectToScene(loadoutGo, scene);
@@ -238,6 +301,30 @@ namespace SON.EditorTools.Traversal
             var gate = go.AddComponent<ElementGate>();
             gate.Configure(key, e, notice, PixelfxImporter.LoadClip(vfx), PixelfxImporter.LoadClip("guard_block"));
             return go;
+        }
+
+        static void Water(Transform parent, string name, Rect area, Vector2 current, Material mat)
+        {
+            var go = new GameObject(name);
+            go.transform.SetParent(parent, false);
+            go.AddComponent<WaterVolume>().Configure(area, current);
+            if (mat == null) return;
+            var body = EnemyArenaBuilder.Primitive(PrimitiveType.Cube, "Water_Placeholder", go.transform,
+                new Vector3(area.center.x, area.center.y, 1.6f), new Vector3(area.width, area.height, 0.4f), mat);
+            body.GetComponent<MeshRenderer>().shadowCastingMode = ShadowCastingMode.Off;
+            var surf = EnemyArenaBuilder.Primitive(PrimitiveType.Cube, "Surface_Placeholder", go.transform,
+                new Vector3(area.center.x, area.yMax - 0.06f, -1.2f), new Vector3(area.width, 0.12f, 0.12f), mat);
+            surf.GetComponent<MeshRenderer>().shadowCastingMode = ShadowCastingMode.Off;
+        }
+
+        static void Lava(Transform parent, string name, Rect area, Vector2 respawn, Material mat, TraversalAbilitySO s)
+        {
+            var go = new GameObject(name);
+            go.transform.SetParent(parent, false);
+            go.AddComponent<LavaPool>().Configure(area, respawn, GreyboxKit.WorldLayer, s.lavaCrustMaterial, s.lavaCoolVfx);
+            var body = EnemyArenaBuilder.Primitive(PrimitiveType.Cube, "Lava_Placeholder", go.transform,
+                new Vector3(area.center.x, area.center.y, 0f), new Vector3(area.width, area.height, 3.8f), mat);
+            body.GetComponent<MeshRenderer>().shadowCastingMode = ShadowCastingMode.Off;
         }
 
         static void Pickup(Transform parent, string name, Vector2 at, Ability a, ElementType e, string label, TraversalAbilitySO s)

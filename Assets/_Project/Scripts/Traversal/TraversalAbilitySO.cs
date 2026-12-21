@@ -51,6 +51,26 @@ namespace SON.Traversal
         public Material ropeMaterial;
         [Min(0.02f)] public float ropeWidth = 0.14f;
 
+        [Header("Thủy")]
+        [Tooltip("Bọt nước khi xuống nước.")]
+        public VfxClipSO splashVfx;
+        [Tooltip("Vệt nước khi Lướt Nước.")]
+        public VfxClipSO hydroDashVfx;
+
+        [Header("Hỏa")]
+        [Tooltip("Cánh hoa xòe khi bắt đầu Lướt Khí Nóng.")]
+        public VfxClipSO glideVfx;
+        [Tooltip("Chân Hỏa bùng nắng: bán kính sóng lửa quanh SON.")]
+        [Min(0.5f)] public float solarRadius = 3.2f;
+        [Tooltip("Sát thương (× đòn thường), hệ Hỏa.")]
+        [Min(0f)] public float solarDamage = 1f;
+        [Min(0f)] public float solarArmorScale = 1.2f;
+        public VfxClipSO solarVfx;
+        [Tooltip("Hơi nước khi dung nham nguội thành đá.")]
+        public VfxClipSO lavaCoolVfx;
+        [Tooltip("Vật liệu phiến đá nguội (hình giữ chỗ).")]
+        public Material lavaCrustMaterial;
+
         [Header("Nhặt kỹ năng / cổng")]
         public VfxClipSO pickupVfx;
         public VfxClipSO deniedVfx;

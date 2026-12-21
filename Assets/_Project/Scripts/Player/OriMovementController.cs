@@ -18,8 +18,6 @@ namespace SON.Player
         [SerializeField] PlayerInputReader inputReader;
         [Tooltip("Phần hình ảnh (sprite/mesh) được nội suy giữa các bước vật lý.")]
         [SerializeField] Transform visual;
-        [Tooltip("Bật Tidal Bash prototype (P1-08). Bản build phát hành luôn tắt cho tới khi mở khóa ở Vùng 4.")]
-        [SerializeField] bool tidalBashPrototype = true;
 
         PlayerMotor _motor;
         TidalBash _bash;
@@ -41,8 +39,6 @@ namespace SON.Player
         /// <summary>Phần hình ảnh (để nhấp nháy khi bất tử, ẩn khi ngã xuống).</summary>
         public Transform Visual => visual;
 
-        // Prototype chỉ chạy trong Editor và bản build debug
-        bool TidalBashAllowed => tidalBashPrototype && (Application.isEditor || Debug.isDebugBuild);
 
         void OnDisable()
         {
@@ -50,12 +46,12 @@ namespace SON.Player
             _grapple?.Cancel(_motor);
         }
 
-        /// <summary>P3-01: Tidal Bash đã mở khóa chưa (PlayerAbilities). Bản prototype vẫn chỉ chạy trong Editor / bản debug.</summary>
+        /// <summary>Tidal Bash đã mở khóa chưa (PlayerAbilities, P3-04: bản chính thức, chạy cả bản phát hành).</summary>
         public void SetBashUnlocked(bool unlocked)
         {
             _bashUnlocked = unlocked;
             if (_bash == null) return;
-            _bash.Enabled = TidalBashAllowed && unlocked;
+            _bash.Enabled = unlocked;
             if (!_bash.Enabled) _bash.Cancel(_motor);
         }
 
@@ -81,7 +77,7 @@ namespace SON.Player
         {
             _body = new KinematicBody(transform, tuning.colliderSize, collisionMask, tuning.ledgeCorrection, tuning.stepHeight);
             _motor = new PlayerMotor(tuning);
-            _bash = new TidalBash(tuning, BashTarget.Query) { Enabled = TidalBashAllowed && _bashUnlocked };
+            _bash = new TidalBash(tuning, BashTarget.Query) { Enabled = _bashUnlocked };
             _grapple = new VineGrapple(tuning, GrappleAnchor.Query, collisionMask);
             _motor.Reset(transform.position, _body.ProbeGround());
             _previousPosition = _currentPosition = transform.position;
@@ -113,6 +109,7 @@ namespace SON.Player
 
             float realDt = Time.timeScale > 0f ? dt / Time.timeScale : dt;
             Vector2 center = (Vector2)transform.position + Vector2.up * (tuning.colliderSize.y * 0.5f);
+            _motor.SetEnvironment(EnvironmentVolume.Sample(center));
             _bash.Tick(input, _motor, center, realDt);
             bool bashFirst = _bash.Enabled && (_bash.IsAiming || _bash.LaunchedThisStep || _bash.Candidate != null);
             _grapple.Tick(input, _motor, center, dt, bashFirst);

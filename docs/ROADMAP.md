@@ -127,8 +127,8 @@ Spec: §4.2, §3.3.
 - [x] P3-01 Hệ mở khóa năng lực (`AbilitySet`) + cổng nguyên tố theo ma trận khóa–chìa §3.3
 - [x] P3-02 Mộc: Vine Grapple (đu con lắc) + Bloom Double Jump
 - [x] P3-03 Thổ: Seismic Slam (phá sàn nứt, phá vỏ quái Thủy) + Amber Pillar
-- [ ] P3-04 Thủy: lặn sâu / Hydro Dash + Tidal Bash chính thức (gỡ khóa prototype P1-08)
-- [ ] P3-05 Hỏa: Thermal Glide + luồng khí nóng, Solar Awakening
+- [x] P3-04 Thủy: lặn sâu / Hydro Dash + Tidal Bash chính thức (gỡ khóa prototype P1-08)
+- [x] P3-05 Hỏa: Thermal Glide + luồng khí nóng, Solar Awakening
 - [ ] P3-06 Kim: Magnetic Wall-Cling bản chính (bề mặt kim loại/đá, trượt chậm)
 - [ ] P3-07 Mỗi kỹ năng một phòng thử greybox + test PlayMode
 
@@ -140,6 +140,13 @@ Spec: §4.2, §3.3.
 > - Phím: Móc Dây Leo dùng chung nút Bash (L / chuột phải / LT, Bash được ưu tiên khi có giọt sương); Đập Đất = trên không giữ Xuống + Dash; Cột Hổ Phách = trên đất giữ Xuống + Dash.
 > - Quyết định: trước khi có Mộc, SON không có nhảy trên không (Nhảy Kép Nở Hoa mở `maxAirJumps` = 2); Bám tường / bật tường / leo mép thuộc kỹ năng Kim; scene cũ không có `SceneAbilityLoadout` nên vẫn mở hết như trước. Cổng mở bởi mọi đòn đúng hệ (đánh thường, kỹ năng, đạn). Sóng Đập Đất làm choáng → vỡ vỏ Tinh Anh. Cột Hổ Phách không gắn cổng cứng (§3.3 không giao).
 > - Test: EditMode 106/106, PlayMode 46/46, console 0 lỗi.
+
+> **Xong GĐ3 tuần 2 (21/12/2026):** P3-04..05 + mở rộng `Traversal_Gallery` (thêm một phần P3-07).
+> - Code: `Scripts/Player/EnvironmentVolume.cs` (lấy mẫu nước/dòng chảy/khí nóng theo tâm SON), `Scripts/Traversal/WaterVolume.cs`, `ThermalUpdraft.cs`, `LavaPool.cs`; bơi/lặn/lướt nước, lướt khí nóng, Chân Hỏa nằm trong `PlayerMotor`; thông số trong `MovementTuning` (mục Nước, Thermal Glide) và `TraversalAbilities_Default` (hiệu ứng, bán kính Chân Hỏa). Hiệu ứng pixelfx mới: `water_splash`, `hydro_dash`, `glide_open`, `solar_burst`, `lava_cool`.
+> - Phòng thử nối tiếp sau hang Thổ: nhận Thủy → hồ nước có vách ngăn, lặn qua hầm dưới có dòng chảy xiết → giếng giọt sương leo bằng Tidal Bash → hồ dung nham dưới trần thấp (đánh Thủy làm nguội thành đá) → nhận Hỏa → vực có luồng khí nóng (lướt để bay lên) → gờ xa → bậc Chân Hỏa.
+> - Phím: trong nước A/D bơi, W/S lặn (cần Lặn Sâu), Shift = Lướt Nước theo hướng phím (360°), Space ở mặt nước nhảy lên bờ. Trên không giữ Ctrl/RT = Lướt Khí Nóng. Trên không W + Shift = Chân Hỏa (bùng nắng vọt lên 8 u, một lần mỗi lần bay, sóng lửa mở cổng Hỏa và đánh quái quanh SON).
+> - Quyết định: bơi ở mặt nước không cần kỹ năng, chưa có Lặn Sâu thì chỉ nổi; Lặn Sâu và Lướt Nước cùng mở bằng `HydroDash`; lướt nước vọt khỏi mặt nước được đẩy thêm. Dòng chảy đẩy SON lùi, chỉ Lướt Nước thắng được. Tidal Bash bỏ khóa prototype, Bash được cả vào quái đang choáng (quái bị hất ngược hướng phóng 3.5 u). Luồng khí nóng chỉ nâng khi đang lướt. Chạm dung nham = mất máu như rơi vực và về bờ; đòn Thủy chạm mặt dung nham (tầm 2.6 u) tạo đá nguội rộng 4.5 u trong 6 s. Spec chưa định nghĩa Solar Awakening nên tạm hiểu là "Chân Hỏa bùng nắng" như trên; trong scene cũ W + Shift trên không giờ là Chân Hỏa thay cho lướt lên.
+> - Test: EditMode 119/119, PlayMode 53/53, console 0 lỗi.
 
 ---
 

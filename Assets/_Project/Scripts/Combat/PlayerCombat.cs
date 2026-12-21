@@ -301,13 +301,20 @@ namespace SON.Combat
         /// Sóng chấn của Đập Đất Địa Chấn (P3-03): đánh hệ Thổ dưới vỏ chắn mọi mục tiêu trong <paramref name="area"/>
         /// và làm choáng <paramref name="stun"/> giây (choáng làm vỡ vỏ chắn mặt đất). Trả về số mục tiêu trúng.
         /// </summary>
-        public int GroundShock(Rect area, float damageScale, float armorScale, float stun)
+        public int GroundShock(Rect area, float damageScale, float armorScale, float stun) =>
+            ElementShock(area, ElementType.Tho, damageScale, armorScale, stun);
+
+        /// <summary>
+        /// Sóng nguyên tố quanh SON không theo hướng mặt (Đập Đất, Chân Hỏa bùng nắng): đánh mọi mục tiêu trong
+        /// <paramref name="area"/> bằng hệ <paramref name="e"/>, đi dưới khiên một phía, làm choáng <paramref name="stun"/> giây.
+        /// </summary>
+        public int ElementShock(Rect area, ElementType e, float damageScale, float armorScale, float stun)
         {
             if (tuning == null) return 0;
             _groundWave = true;
-            int n = Strike(area, ElementType.Tho, damageScale, armorScale, 0f, 0f, 0, out _);
+            int n = Strike(area, e, damageScale, armorScale, 0f, 0f, 0, out _);
             _groundWave = false;
-            for (int i = 0; i < n; i++) _hits[i].ApplyStun(stun);
+            if (stun > 0f) for (int i = 0; i < n; i++) _hits[i].ApplyStun(stun);
             return n;
         }
 

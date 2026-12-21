@@ -108,6 +108,7 @@ namespace SON.Traversal
                 ElementGate g = s_all[i];
                 if (!g.IsOpen && g._bounds.Overlaps(area) && g.TryOpen(GateKey.ElementStrike, e)) opened++;
             }
+            LavaPool.Strike(area, e); // P3-04: đòn Thủy làm nguội dung nham
             return opened;
         }
 

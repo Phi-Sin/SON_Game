@@ -21,7 +21,7 @@ namespace SON.Combat
     }
 
     [NoAutoStaticsCleanup] // danh sách tự dọn qua OnEnable/OnDisable
-    public class CombatTarget : MonoBehaviour
+    public class CombatTarget : MonoBehaviour, SON.Player.IBashTarget
     {
         static readonly List<CombatTarget> s_active = new List<CombatTarget>(32);
 
@@ -105,8 +105,39 @@ namespace SON.Combat
             _homeX = transform.position.x;
         }
 
-        void OnEnable() => s_active.Add(this);
-        void OnDisable() => s_active.Remove(this);
+        void OnEnable()
+        {
+            s_active.Add(this);
+            SON.Player.BashTarget.Register(this);
+        }
+
+        void OnDisable()
+        {
+            s_active.Remove(this);
+            SON.Player.BashTarget.Unregister(this);
+        }
+
+        // --- Tidal Bash chính thức (P3-04, spec §4.2): quái đang choáng là điểm Bash, bị hất ngược hướng phóng ---
+        const float BashKnockDistance = 3.5f;
+        const float RebashDelay = 0.5f;
+        float _bashReadyAt;
+
+        /// <summary>Đang sáng lên vì SON trong tầm Bash.</summary>
+        public bool BashHighlighted { get; private set; }
+        Vector2 SON.Player.IBashTarget.Position => Center;
+        bool SON.Player.IBashTarget.CanBeBashed => isActiveAndEnabled && IsAlive && IsStunned && !Invulnerable && Time.time >= _bashReadyAt;
+        void SON.Player.IBashTarget.SetHighlighted(bool on) => BashHighlighted = on;
+
+        void SON.Player.IBashTarget.OnBashed(Vector2 launchDirection)
+        {
+            _bashReadyAt = Time.time + RebashDelay;
+            float x = -launchDirection.x;
+            int dir = Mathf.Abs(x) > 0.05f ? (x > 0f ? 1 : -1) : 0;
+            if (dir != 0) Knockback(BashKnockDistance, dir);
+            CombatFeed.Push(new FeedEntry { Position = Center + Vector2.up, Kind = FeedKind.Notice, Label = BashedLabel, Element = ElementType.Thuy, Time = Time.time });
+        }
+
+        const string BashedLabel = "Bật!";
 
         public HitReport TakeHit(ElementType attacker, float damage, bool critical) => TakeHit(attacker, damage, critical, 1f);
 

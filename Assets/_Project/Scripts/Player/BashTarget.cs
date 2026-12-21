@@ -6,13 +6,20 @@ using UnityEngine;
 namespace SON.Player
 {
     /// <summary>
-    /// Mục tiêu Tidal Bash đặt trong màn (bản prototype: giọt sương lơ lửng).
+    /// Mục tiêu Tidal Bash đặt trong màn: giọt sương lơ lửng. Mục tiêu khác (quái đang choáng) đăng ký qua
+    /// <see cref="Register"/> để Tidal Bash tìm chung.
     /// Bị Bash thì giật ngược theo hướng ngược lại rồi trôi về chỗ cũ.
     /// </summary>
     [NoAutoStaticsCleanup] // danh sách tự dọn qua OnEnable/OnDisable
     public class BashTarget : MonoBehaviour, IBashTarget
     {
         static readonly List<BashTarget> s_active = new List<BashTarget>(32);
+        static readonly List<IBashTarget> s_external = new List<IBashTarget>(32);
+
+        /// <summary>Thêm một mục tiêu Bash không phải giọt sương (quái đang choáng). Gọi trong OnEnable.</summary>
+        public static void Register(IBashTarget target) { if (!s_external.Contains(target)) s_external.Add(target); }
+        /// <summary>Gỡ mục tiêu đã thêm. Gọi trong OnDisable.</summary>
+        public static void Unregister(IBashTarget target) => s_external.Remove(target);
 
         [Tooltip("Sau khi bị Bash, chờ bao lâu mới Bash lại được.")]
         [SerializeField, Min(0f)] float rebashDelay = 0.35f;
@@ -104,6 +111,17 @@ namespace SON.Player
                 for (int i = 0; i < s_active.Count; i++)
                 {
                     BashTarget t = s_active[i];
+                    if (!t.CanBeBashed) continue;
+                    float d = (t.Position - center).sqrMagnitude;
+                    if (d <= best)
+                    {
+                        best = d;
+                        target = t;
+                    }
+                }
+                for (int i = 0; i < s_external.Count; i++)
+                {
+                    IBashTarget t = s_external[i];
                     if (!t.CanBeBashed) continue;
                     float d = (t.Position - center).sqrMagnitude;
                     if (d <= best)

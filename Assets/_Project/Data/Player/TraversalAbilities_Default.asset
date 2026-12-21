@@ -32,5 +32,14 @@ MonoBehaviour:
   latchVfx: {fileID: 11400000, guid: 7461027057e647b41b9fbba7aef7eb34, type: 2}
   ropeMaterial: {fileID: 2100000, guid: 13ccf1f9358248a4093bd491cb80e20e, type: 2}
   ropeWidth: 0.14
+  splashVfx: {fileID: 11400000, guid: 85817f98b678eea44871c7fd970f3b6e, type: 2}
+  hydroDashVfx: {fileID: 11400000, guid: 6d008f6bb01e87540a62c5b33d0c7430, type: 2}
+  glideVfx: {fileID: 11400000, guid: 3ac8bcb12bfd09841b2b50bc2d8f6cba, type: 2}
+  solarRadius: 3.2
+  solarDamage: 1
+  solarArmorScale: 1.2
+  solarVfx: {fileID: 11400000, guid: 2a364f65f0aaea14489fa1ef9467a9e4, type: 2}
+  lavaCoolVfx: {fileID: 11400000, guid: dc84e77a76b464c4da4cde6f09987a4b, type: 2}
+  lavaCrustMaterial: {fileID: 2100000, guid: 590c37cfa3b491d4b827105198091f47, type: 2}
   pickupVfx: {fileID: 11400000, guid: cbcead18ccb3fc543b2d7efeb471ed9e, type: 2}
   deniedVfx: {fileID: 11400000, guid: 21f2e17a76a332e40a272f652c7d3870, type: 2}
