@@ -73,6 +73,29 @@ function clank(d, at, g, pan, seed) {
   event(d, at, 2.2, (t) => modes.reduce((s, [f, dec, a]) => s + Math.sin(2 * Math.PI * f * t) * Math.exp(-t * dec) * a, 0) * 0.4, g, pan);
 }
 
+/** soft bell pings on a pentatonic scale, long decay (crystals, chimes, the healed land's shimmer) */
+function chimes(d, seed, count, g, base = 880) {
+  const r = rng(seed), scale = [1, 9 / 8, 5 / 4, 3 / 2, 5 / 3, 2, 9 / 4];
+  for (let k = 0; k < count; k++) {
+    const at = Math.floor(r() * (N - SR * 3)), f = base * scale[Math.floor(r() * scale.length)], pan = r() * 1.6 - 0.8;
+    event(d, at, 3, (t) => (Math.sin(2 * Math.PI * f * t) + 0.3 * Math.sin(2 * Math.PI * f * 2.76 * t) * Math.exp(-t * 4)) * Math.exp(-t * 1.6) * Math.min(1, t * 400), g, pan);
+  }
+}
+/** a songbird: phrases of quick rising/falling notes */
+function birds(d, seed, count, g, lo = 2200, hi = 4600) {
+  const r = rng(seed);
+  for (let k = 0; k < count; k++) { const at = Math.floor(r() * N), f = lo + r() * (hi - lo), pan = r() * 2 - 1; for (let n = 0; n < 2 + Math.floor(r() * 5); n++) chirp(d, at + n * Math.floor(SR * (0.08 + r() * 0.1)), f, f * (0.8 + r() * 0.5), 0.06 + r() * 0.06, g, pan, 60); }
+}
+/** a breeze: band noise swelling slowly */
+function breeze(d, seed, g, fc = 600) {
+  const w = noise(seed), m = slow(seed + 1, 0.15); bp(w, (i) => fc + fc * m(i), 1.2); for (let i = 0; i < N; i++) w[i] *= 0.3 + 0.7 * m(i); mix(d, w, g);
+}
+/** running water: a brook (bright bubbling) */
+function brook(d, seed, g, pan = 0) {
+  const b = noise(seed); bp(b, (i) => 1800 + 600 * slow(seed + 1, 2)(i), 1.5); mix(d, b, g, pan);
+  const r = rng(seed + 2); for (let k = 0; k < 120; k++) drip(d, Math.floor(r() * N), 0.025, pan + (r() - 0.5) * 0.6, 1400 + r() * 1800);
+}
+
 const R = {
   Hoa(d) {
     const rum = brown(11); lp(rum, 70); const m = slow(12, 0.15); for (let i = 0; i < N; i++) rum[i] *= 0.6 + 0.6 * m(i); mix(d, rum, 0.9);
@@ -131,8 +154,49 @@ const R = {
     const brook = noise(83); bp(brook, (i) => 1800 + 600 * slow(84, 2)(i), 1.5); mix(d, brook, 0.05, 0.5);
     const r = rng(85);
     for (let k = 0; k < 20; k++) { const at = Math.floor(r() * N), f = 2200 + r() * 2400, pan = r() * 2 - 1; for (let n = 0; n < 2 + Math.floor(r() * 5); n++) chirp(d, at + n * Math.floor(SR * (0.08 + r() * 0.1)), f, f * (0.8 + r() * 0.5), 0.06 + r() * 0.06, 0.07, pan, 60); }
-    for (let k = 0; k < 6; k++) clank(d, Math.floor((1 + k * 4 + r()) * SR), 0.05, -0.6, 86 + k);   // the forge hammer, far left
+    chimes(d, 87, 10, 0.05, 1046);   // the healed valley's shimmer (the Đài Hoa Lõi)
     reverb(d, 1.2, 0.6, 0.2);
+  },
+  // the regions after they are freed: calm, open, alive
+  Hoa_Restored(d) {
+    breeze(d, 91, 0.12, 500);
+    for (const [f, pan, s] of [[3800, -0.5, 92], [4300, 0.6, 93]]) {   // crickets of a warm evening
+      const env = slow(s, 0.1), x = new Float32Array(N);
+      for (let i = 0; i < N; i++) { const t = i / SR; x[i] = Math.sin(2 * Math.PI * f * t) * (Math.sin(2 * Math.PI * 24 * t) > 0.3 ? 1 : 0) * Math.max(0, env(i) * 1.4 - 0.4); }
+      mix(d, x, 0.03, pan);
+    }
+    const rum = brown(94); lp(rum, 50); mix(d, rum, 0.12);   // the sleeping mountain, barely
+    birds(d, 95, 8, 0.06, 1800, 3600);
+    reverb(d, 1.4, 0.6, 0.25);
+  },
+  Thuy_Restored(d) {
+    const fall = brown(101); lp(fall, 900); hp(fall, 60); mix(d, fall, 0.45, 0.35);
+    const fallHi = noise(102); bp(fallHi, () => 1200, 0.5); mix(d, fallHi, 0.05, 0.4);
+    brook(d, 103, 0.05, -0.3);
+    birds(d, 104, 18, 0.07);
+    breeze(d, 105, 0.06, 700);
+    reverb(d, 1.2, 0.6, 0.22);
+  },
+  Moc_Restored(d) {
+    breeze(d, 111, 0.1, 900);
+    birds(d, 112, 30, 0.07, 1800, 5200);
+    for (let k = 0; k < 6; k++) { const r = rng(113 + k), at = Math.floor(r() * N); for (let n = 0; n < 3; n++) chirp(d, at + n * Math.floor(SR * 0.5), 700, 520, 0.35, 0.05, r() * 2 - 1, 4); }   // a dove, far
+    chimes(d, 114, 6, 0.03, 1318);
+    reverb(d, 1.3, 0.6, 0.25);
+  },
+  Tho_Restored(d) {
+    breeze(d, 121, 0.14, 420);
+    brook(d, 122, 0.04, 0.4);   // the oasis spring
+    birds(d, 123, 10, 0.06, 2000, 4000);
+    chimes(d, 124, 12, 0.04, 784);   // crystals singing in the sun
+    reverb(d, 2.0, 0.7, 0.35);
+  },
+  Kim_Restored(d) {
+    breeze(d, 131, 0.12, 550);
+    const hum = new Float32Array(N); for (let i = 0; i < N; i++) { const t = i / SR; hum[i] = Math.sin(2 * Math.PI * 110 * t) * 0.5 + Math.sin(2 * Math.PI * 165 * t) * 0.25; } mix(d, hum, 0.03);   // the core, content
+    chimes(d, 132, 16, 0.05, 1046);   // wind chimes of brass
+    birds(d, 133, 14, 0.06);
+    reverb(d, 1.6, 0.65, 0.3);
   },
 };
 
@@ -150,6 +214,8 @@ function writeWav(file, d) {
   fs.writeFileSync(file, b);
 }
 
+const only = process.argv.slice(3);
 for (const [name, fn] of Object.entries(R)) {
+  if (only.length && !only.includes(name)) continue;
   const d = buf(); fn(d); writeWav(path.join(out, `Amb_${name}.wav`), d); console.log('wrote', name);
 }

@@ -11,6 +11,12 @@ for a in "$@"; do
     moc) one moc Biome_Moc ;;
     tho) one tho Biome_Tho ;;
     kim) one kim Biome_Kim ;;
+    hoaR) one hoa Biome_Hoa_Restored restored=1 ;;
+    thuyR) one thuy Biome_Thuy_Restored restored=1 ;;
+    mocR) one moc Biome_Moc_Restored restored=1 ;;
+    thoR) one tho Biome_Tho_Restored restored=1 ;;
+    kimR) one kim Biome_Kim_Restored restored=1 ;;
     hub) for s in 0 1 2 3 4 5; do one hub Hub_Stage$s "stage=$s"; done ;;
+    hub[0-5]) s=${a#hub}; one hub Hub_Stage$s "stage=$s" ;;
   esac
 done

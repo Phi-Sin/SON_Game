@@ -7,16 +7,16 @@
   ],
   "pixelsPerUnit": 16,
   "sun": {
-    "x": 640,
-    "y": 220
+    "x": 600,
+    "y": 250
   },
   "hero": {
     "x": 470,
     "y": 450
   },
   "focus": {
-    "x": 480,
-    "y": 360
+    "x": 520,
+    "y": 380
   },
   "layers": [
     {
@@ -71,39 +71,47 @@
   ],
   "animations": [
     {
-      "name": "village",
-      "src": "anim_village.png",
-      "x": 510,
-      "y": 300,
-      "w": 39,
-      "h": 50,
-      "frames": 8,
-      "fps": 8,
-      "after": "valley"
-    },
-    {
-      "name": "hearth",
-      "src": "anim_hearth.png",
-      "x": 155,
-      "y": 139,
-      "w": 60,
-      "h": 10,
+      "name": "shrine",
+      "src": "anim_shrine.png",
+      "x": 593,
+      "y": 368,
+      "w": 15,
+      "h": 19,
       "frames": 8,
       "fps": 4,
-      "after": "midwall"
+      "after": "valley"
     }
   ],
   "lights": [
     {
-      "name": "hearth",
-      "x": 180,
-      "y": 140,
-      "size": 0.14,
-      "color": "#ff8a2a",
-      "alpha": 0.3,
-      "anim": "flicker",
-      "after": "midwall"
+      "name": "shrine",
+      "x": 600,
+      "y": 378,
+      "size": 0.12,
+      "color": "#ffc870",
+      "alpha": 0.33,
+      "anim": "pulse",
+      "after": "valley"
     }
   ],
-  "emitters": []
+  "emitters": [
+    {
+      "kind": "dust",
+      "x": 0,
+      "y": 300,
+      "w": 960,
+      "h": 240,
+      "count": 40,
+      "after": "valley"
+    },
+    {
+      "kind": "sparkle",
+      "x": 500,
+      "y": 288,
+      "w": 200,
+      "h": 130,
+      "count": 10,
+      "after": "valley"
+    }
+  ]
 }

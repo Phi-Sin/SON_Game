@@ -3,6 +3,8 @@
 // mist the Cổ Thụ rises like a mountain, its trunk wider than a hill, its crown beyond the top of the frame, a gold-green
 // core glowing in a hollow between its roots. Canopy behind canopy in haze; giant buttress trunks hung with lianas
 // tower behind the play plane; a carnivorous pitcher sways among ferns; pairs of eyes blink in the undergrowth.
+// ?restored=1 — after Cự Viên falls: sunlight pours through the crown, the greens turn bright, the watching eyes are gone,
+// flowers open on every bush and liana, butterflies and petals drift, the core glows gold and kind.
 import {
   rampFrom, mixRamps, litRamp, hexToLinear, keyLight, Plate, skyGradient, cloudField, crownMass, treeTrunk, frameLeaves,
   bladeFan, fogBank, patternOf, strand, hash2,
@@ -10,23 +12,24 @@ import {
 import { vistaStack, fbm, profile, massFromTop, massShape, glowPath, wander, clamp, smooth } from './lib.js';
 import { shapeFn } from '../engine/pixelcore.js';
 
-export default function moc({ W, H, frame }) {
-  const FR = 8, ph = frame / FR;
-  const SKY = rampFrom([0x0a1410, 0x132a1e, 0x1e4230, 0x356046, 0x5a8460, 0x9cbc84, 0xdce8b0], 11);
-  const LEAF = rampFrom([0x060e0a, 0x0c1c12, 0x14301a, 0x1e4822, 0x2e642a, 0x4a8434, 0x76a840, 0xa8c858], 13);
-  const BARK = rampFrom([0x0a0c0a, 0x181a14, 0x2a2a1e, 0x3e3c2a, 0x585236, 0x766c48], 11);
-  const CORE = [0x3a6a18, 0x7ab42a, 0xc6e85a, 0xf4ffb0];
+export default function moc({ W, H, frame, restored }) {
+  const FR = 8, ph = frame / FR, R = !!restored;
+  const SKY = rampFrom(R ? [0x1e4a3a, 0x2e6a48, 0x4a8e58, 0x7ab468, 0xb8d882, 0xeef0b0, 0xfffbe0] : [0x0a1410, 0x132a1e, 0x1e4230, 0x356046, 0x5a8460, 0x9cbc84, 0xdce8b0], 11);
+  const LEAF = rampFrom(R ? [0x0a1c0e, 0x123018, 0x1c4a20, 0x2a6a28, 0x3e8c30, 0x62ac3a, 0x96cc48, 0xd2ea6a] : [0x060e0a, 0x0c1c12, 0x14301a, 0x1e4822, 0x2e642a, 0x4a8434, 0x76a840, 0xa8c858], 13);
+  const BARK = rampFrom(R ? [0x140e0a, 0x261c14, 0x3c2e1e, 0x58442a, 0x7a603a, 0x9c8050] : [0x0a0c0a, 0x181a14, 0x2a2a1e, 0x3e3c2a, 0x585236, 0x766c48], 11);
+  const CORE = R ? [0x8a6a10, 0xe0b830, 0xfff07a, 0xffffe0] : [0x3a6a18, 0x7ab42a, 0xc6e85a, 0xf4ffb0];
+  const FLOWER = [0xff6a8a, 0xffd050, 0xffffff, 0xff9ad8, 0x9ad0ff];
   const EYE = [0xc8ff60, 0xfff4a0];
   const PIT = rampFrom([0x2a0a14, 0x4a1424, 0x702838, 0x9a4a40, 0xc47a48], 8);   // the pitcher plant: wine red
-  const HAZE = 0x3e6a4e;
-  const stack = vistaStack({ color: HAZE, from: 0.08, to: 0.5 });
+  const HAZE = R ? 0x9cc490 : 0x3e6a4e;
+  const stack = vistaStack({ color: HAZE, from: 0.08, to: R ? 0.42 : 0.5 });
 
   const key = keyLight({ azimuth: 110, elevation: 64 });
-  const SUN = [1.0, 0.95, 0.7], SUNI = 0.85;
+  const SUN = [1.0, 0.95, 0.7], SUNI = R ? 1.3 : 0.85;
   const env = {
     ...key,
     sun: { ...key.sun, color: SUN, intensity: SUNI, wrap: 0.8 },
-    ambient: { near: [0.05, 0.09, 0.07], far: [0.14, 0.22, 0.16], form: 0.5 },
+    ambient: R ? { near: [0.12, 0.16, 0.11], far: [0.28, 0.36, 0.26], form: 0.5 } : { near: [0.05, 0.09, 0.07], far: [0.14, 0.22, 0.16], form: 0.5 },
     gi: { sky: [0.05, 0.09, 0.06], emissiveGain: 1.8, bgGain: 0.6 },
     fog: { hue: 0.3, form: 0.6 },
     bloom: { threshold: 0.84, intensity: 1.3, halo: 0 },
@@ -34,7 +37,7 @@ export default function moc({ W, H, frame }) {
     litClamp: 0.85,
   };
   const sunMax = SUN.map((c) => c * SUNI * 1.7), coreL = hexToLinear(0xc6e85a).map((c) => c * 2);
-  const ramps = [SKY, LEAF, BARK, CORE, EYE, PIT,
+  const ramps = [SKY, LEAF, BARK, CORE, EYE, PIT, ...(R ? [FLOWER] : []),
     ...mixRamps([LEAF.slice(1, 9), BARK.slice(1, 7)], [sunMax, coreL], { fill: env.ambient.near, steps: 7, from: 0, to: 1 }),
     litRamp(LEAF.slice(2, 8), sunMax, { fill: env.ambient.far, fog: hexToLinear(HAZE), fogAmount: 0.5, steps: 6, from: 0, to: 1 }),
   ];
@@ -104,14 +107,21 @@ export default function moc({ W, H, frame }) {
       // eyes in the dark of the bushes: pairs that blink at their own phase
       for (let i = 0; i < 7; i++) {
         const x = Math.round(60 + i * 140 + hash2(i, 1, 58) * 60), y = ground[Math.min(W - 1, x)] - 14 - Math.round(hash2(i, 2, 58) * 10);
+        if (R) continue;
         const shut = (frame + Math.floor(hash2(i, 3, 58) * FR)) % FR === 0;
         if (shut) continue;
         V.brush({ z: 0.741, emis: 160, occ: 0 });
         V.put(x, y, EYE[0]); V.put(x + 1, y, EYE[1]); V.put(x + 5, y, EYE[1]); V.put(x + 6, y, EYE[0]);
         V.brush({ emis: 0 });
       }
+      if (R) for (let i = 0; i < 160; i++) {   // flowers open on the bushes and in the grass
+        const x = Math.round(hash2(i, 1, 59) * W), y = ground[x] - 20 + Math.round(hash2(i, 2, 59) * 150);
+        if (y > H - 2) continue;
+        V.brush({ z: 0.738, emis: 40, occ: 0 }); V.rect(x - 1, y, 4, 2, FLOWER[i % FLOWER.length]); V.rect(x, y - 1, 2, 4, FLOWER[i % FLOWER.length]); V.put(x, y, FLOWER[1]);
+      }
+      V.brush({ emis: 0 });
       const P = new Plate(W, H);
-      fogBank(P, { top: 330, depth: 60, seed: 59, cell: 130, tones: { deep: 1, body: 2, lit: 3, glow: 4 }, light: [0.2, 1], wisps: 0.6 });
+      fogBank(P, { top: R ? 370 : 330, depth: R ? 30 : 60, seed: 59, cell: 130, tones: { deep: 1, body: 2, lit: 3, glow: 4 }, light: [0.2, 1], wisps: 0.6 });
       V.brush({ z: 0.738, occ: 0 });
       P.flush(V, [SKY[2], SKY[3], SKY[4], SKY[5]]);
     } },
@@ -133,6 +143,7 @@ export default function moc({ W, H, frame }) {
         M.brush({ z: 0.684, occ: 0 });
         strand(M, x + sway, 0, len, [LEAF[2], LEAF[3], LEAF[5]], { sway: 0.15, seed: 64 + k });
         strand(M, x + sway + 1, 0, len - 6, [LEAF[1], LEAF[2], LEAF[4]], { sway: 0.15, seed: 64 + k });
+        if (R && k % 2 === 0) for (let f = 60 + Math.round(hash2(k, 5, 63) * 40); f < len; f += 70 + Math.round(hash2(k, f, 63) * 60)) { const c = FLOWER[(k + f) % FLOWER.length], fx = x + sway; M.brush({ z: 0.678, emis: 50 }); M.rect(fx - 2, f, 6, 3, c); M.rect(fx - 1, f - 1, 4, 5, c); M.put(fx, f + 1, FLOWER[1]); M.brush({ emis: 0 }); }
       }
       // a giant pitcher plant on the left root and a flytrap mouth on the right
       M.brush({ z: 0.68, occ: 0 });
@@ -156,14 +167,22 @@ export default function moc({ W, H, frame }) {
     seed: 21, stack, ramps, env, stages, hero: [470, 478], frames: FR,
     lights: [
       { name: 'core', x: TX - 10, y: 216, color: [0.75, 1, 0.35], intensity: 1.4, radius: 260, important: true },
-      { name: 'gap', x: 420, y: 40, color: [1, 0.96, 0.7], intensity: 0.6, radius: 400, soft: true },
+      { name: 'gap', x: 420, y: 40, color: [1, 0.96, 0.7], intensity: R ? 1.1 : 0.6, radius: R ? 520 : 400, soft: true },
     ],
     manifest: {
       sun: { x: 420, y: 40 }, focus: { x: TX, y: 216 }, hero: { x: 470, y: 450 },
       drift: {},
-      lights: [{ name: 'core', x: TX - 10, y: 216, size: 0.3, color: '#c6ff5a', alpha: 0.55, anim: 'pulse', after: 'far' }],
+      lights: R ? [
+        { name: 'core', x: TX - 10, y: 216, size: 0.35, color: '#fff07a', alpha: 0.6, anim: 'pulse', after: 'far' },
+        { name: 'sun', x: 420, y: 30, size: 0.6, color: '#fff6c8', alpha: 0.45, anim: 'pulse', after: 'clouds' },
+      ] : [{ name: 'core', x: TX - 10, y: 216, size: 0.3, color: '#c6ff5a', alpha: 0.55, anim: 'pulse', after: 'far' }],
       rays: { x: 420, y: 20, after: 'mid' },
-      emitters: [
+      emitters: R ? [
+        { kind: 'petals', x: 0, y: 0, w: 960, h: 500, count: 40, after: 'midwall' },
+        { kind: 'motes', x: 0, y: 0, w: 960, h: 540, count: 70, after: 'midwall' },
+        { kind: 'birds', x: 200, y: 60, w: 500, h: 80, count: 5, after: 'clouds' },
+        { kind: 'fireflies', x: 0, y: 300, w: 960, h: 220, count: 20, after: 'valley' },
+      ] : [
         { kind: 'fireflies', x: 0, y: 260, w: 960, h: 260, count: 50, after: 'valley' },
         { kind: 'motes', x: 0, y: 0, w: 960, h: 540, count: 60, after: 'midwall' },
         { kind: 'leaves', x: 0, y: -20, w: 960, h: 300, count: 14, after: 'midwall' },

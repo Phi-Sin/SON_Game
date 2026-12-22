@@ -36,7 +36,7 @@ namespace SON.EditorTools
         [MenuItem("SON/Scenes/Open Art Benchmark (Core + Benchmark)", priority = 2)]
         static void OpenBenchmark() => Open(ArtBenchmark);
 
-        [MenuItem("SON/Scenes/Open World Showcase (Core + 5 vùng + Làng)", priority = 3)]
+        [MenuItem("SON/Scenes/Open World Showcase (Core + Thung Lũng Lõi + 5 vùng)", priority = 3)]
         static void OpenWorldShowcase()
         {
             if (!System.IO.File.Exists(SON.EditorTools.World.WorldShowcaseBuilder.ScenePath)) SON.EditorTools.World.WorldShowcaseBuilder.Build();

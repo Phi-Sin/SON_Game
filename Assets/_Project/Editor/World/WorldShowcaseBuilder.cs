@@ -10,7 +10,8 @@ namespace SON.EditorTools.World
 {
     /// <summary>
     /// P7-01: dựng bộ nền thế giới từ <c>Art/World/&lt;Vùng&gt;/manifest.json</c> (sinh bởi <c>Tools/son-world</c>) thành prefab,
-    /// đặt âm nền lặp, rồi dựng scene <c>World_Showcase</c>: một dải đất dài cho SON chạy, đổi vùng bằng phím [ ].
+    /// đặt âm nền lặp, rồi dựng scene <c>World_Showcase</c>: một dải đất dài cho SON chạy, đổi vùng bằng phím [ ], phím R
+    /// chuyển một vùng sang bản đã giải phóng (thư mục <c>&lt;Vùng&gt;_Restored</c>).
     /// </summary>
     [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup] // chỉ có bảng hằng
     public static class WorldShowcaseBuilder
@@ -19,21 +20,31 @@ namespace SON.EditorTools.World
         public const string AmbienceDir = "Assets/_Project/Audio/Ambience";
         public const string ScenePath = "Assets/_Project/Scenes/World_Showcase.unity";
 
-        /// <summary>Thứ tự trong scene: thư mục tranh, nhãn, âm nền, âm lượng.</summary>
+        /// <summary>Thứ tự trong scene: thư mục tranh, nhãn, âm nền, âm lượng. Vùng nào có thư mục <c>&lt;folder&gt;_Restored</c>
+        /// thì có thêm bản đã giải phóng, âm nền <c>&lt;ambience&gt;_Restored</c>.</summary>
         public static readonly (string folder, string label, string ambience, float volume)[] Regions =
         {
-            ("Hub_Stage0", "Làng Tro — giai đoạn 0 (tro tàn)", "Amb_Hub_Ash", 0.6f),
-            ("Hub_Stage1", "Làng Tro — giai đoạn 1 (sau Kim: lò rèn, đèn)", "Amb_Hub_Ash", 0.5f),
-            ("Hub_Stage2", "Làng Tro — giai đoạn 2 (sau Mộc: cỏ, cây, hoa)", "Amb_Hub_Alive", 0.5f),
-            ("Hub_Stage3", "Làng Tro — giai đoạn 3 (sau Thổ: đường đá, nhà đá)", "Amb_Hub_Alive", 0.55f),
-            ("Hub_Stage4", "Làng Tro — giai đoạn 4 (sau Thủy: suối, cối nước)", "Amb_Hub_Alive", 0.6f),
-            ("Hub_Stage5", "Làng Tro — giai đoạn 5 (sau Hỏa: Lò Chân Hỏa rực sáng)", "Amb_Hub_Alive", 0.65f),
+            ("Hub_Stage0", "Thung Lũng Lõi — giai đoạn 0 (đất hoang)", "Amb_Hub_Ash", 0.6f),
+            ("Hub_Stage1", "Thung Lũng Lõi — giai đoạn 1 (sau Kim: vòm bạc)", "Amb_Hub_Ash", 0.5f),
+            ("Hub_Stage2", "Thung Lũng Lõi — giai đoạn 2 (sau Mộc: cỏ, cây, hoa)", "Amb_Hub_Alive", 0.5f),
+            ("Hub_Stage3", "Thung Lũng Lõi — giai đoạn 3 (sau Thổ: đá, pha lê hổ phách)", "Amb_Hub_Alive", 0.55f),
+            ("Hub_Stage4", "Thung Lũng Lõi — giai đoạn 4 (sau Thủy: thác, suối, hồ sen)", "Amb_Hub_Alive", 0.6f),
+            ("Hub_Stage5", "Thung Lũng Lõi — giai đoạn 5 (sau Hỏa: trời vàng, hoa lõi nở)", "Amb_Hub_Alive", 0.65f),
             ("Biome_Kim", "Kim — Phế Đô Giả Kim", "Amb_Kim", 0.6f),
             ("Biome_Moc", "Mộc — Rừng Nguyên Sinh Cổ Thụ", "Amb_Moc", 0.6f),
             ("Biome_Tho", "Thổ — Dãy Núi Vạn Động", "Amb_Tho", 0.6f),
             ("Biome_Thuy", "Thủy — Lưu Vực Mưa", "Amb_Thuy", 0.6f),
             ("Biome_Hoa", "Hỏa — Đỉnh Hỏa Diệm", "Amb_Hoa", 0.65f),
         };
+
+        public const string RestoredSuffix = "_Restored";
+
+        static GameObject ImportFolder(string folder)
+        {
+            string manifest = $"{ArtDir}/{folder}/manifest.json";
+            if (!File.Exists(manifest)) return null;
+            return WorldManifestImporter.Import(manifest, $"{WorldManifestImporter.PrefabDir}/{folder}.prefab", new WorldManifestImporter.Options());
+        }
 
         [MenuItem("SON/World/Build World Showcase (import all regions)")]
         public static void BuildMenu()
@@ -48,10 +59,14 @@ namespace SON.EditorTools.World
             var list = new List<WorldShowcase.Entry>();
             foreach (var (folder, label, ambience, volume) in Regions)
             {
-                string manifest = $"{ArtDir}/{folder}/manifest.json";
-                if (!File.Exists(manifest)) { Debug.LogWarning($"[SON] Chưa có {manifest}, bỏ qua."); continue; }
-                var prefab = WorldManifestImporter.Import(manifest, $"{WorldManifestImporter.PrefabDir}/{folder}.prefab", new WorldManifestImporter.Options());
-                list.Add(new WorldShowcase.Entry { label = label, prefab = prefab, ambience = LoadAmbience(ambience), volume = volume });
+                var prefab = ImportFolder(folder);
+                if (prefab == null) { Debug.LogWarning($"[SON] Chưa có {ArtDir}/{folder}/manifest.json, bỏ qua."); continue; }
+                var restored = ImportFolder(folder + RestoredSuffix);
+                list.Add(new WorldShowcase.Entry
+                {
+                    label = label, prefab = prefab, ambience = LoadAmbience(ambience), volume = volume,
+                    restoredPrefab = restored, restoredAmbience = restored != null ? LoadAmbience(ambience + RestoredSuffix) : null,
+                });
             }
             return list;
         }

@@ -10,7 +10,9 @@ thành các lớp `manifest.json` v2 mà Unity nhập bằng `WorldManifestImpor
 | Mộc — Rừng Nguyên Sinh Cổ Thụ | `biomes/moc.js` | `Art/World/Biome_Moc` |
 | Thổ — Dãy Núi Vạn Động | `biomes/tho.js` | `Art/World/Biome_Tho` |
 | Kim — Phế Đô Giả Kim | `biomes/kim.js` | `Art/World/Biome_Kim` |
-| Làng Tro, giai đoạn 0–5 | `biomes/hub.js` (`?stage=k`) | `Art/World/Hub_Stage0..5` |
+| Thung Lũng Lõi, giai đoạn 0–5 (đất hoang → lung linh) | `biomes/hub.js` (`?stage=k`) | `Art/World/Hub_Stage0..5` |
+
+Mỗi vùng còn có bản **đã giải phóng** (`?restored=1`, sáng và tươi hơn) xuất vào `Art/World/Biome_<Vùng>_Restored`; âm nền tương ứng `Amb_<Vùng>_Restored`.
 
 Mỗi vùng là một chồng 7 lớp: `sky · clouds · far · mid · valley · midwall · nearwall` (trùng tên tầng Z của
 `ParallaxDepthTableSO`). Khung 960×540, 16 PPU; SON cao 56 px nên mọi khối lớn đều to hơn SON 7–10 lần.
@@ -32,9 +34,9 @@ export PX_PORT=8126
 node <pixelcore>/scripts/serve.mjs --port $PX_PORT --detach      # máy chủ trang tĩnh
 node tools/look.mjs hoa                                            # xem nhanh: shots/hoa.png (có hình SON giữ chỗ)
 node tools/look.mjs hub --extra "hero=1&stage=3" --out shots/hub3.png
-sh tools/export-all.sh hoa thuy moc tho kim hub                   # xuất ra out/<Vùng>
+sh tools/export-all.sh hoa thuy moc tho kim hub hoaR thuyR mocR thoR kimR   # xuất ra out/<Vùng>
 node tools/recompose.mjs out/Biome_Hoa                             # tự kiểm: ghép lại các lớp, so với preview.png
-node tools/ambience.mjs out/audio                                  # âm nền lặp 24 s, 44.1 kHz stereo
+node tools/ambience.mjs out/audio [Tên ...]                        # âm nền lặp 24 s, 44.1 kHz stereo (để trống = tất cả)
 ```
 
 Chép `out/<Vùng>/*` (trừ `preview.png`, `_recomposed*.png`) vào `Assets/_Project/Art/World/<Vùng>/`, các file

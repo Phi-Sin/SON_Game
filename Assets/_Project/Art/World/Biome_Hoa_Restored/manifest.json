@@ -1,0 +1,161 @@
+{
+  "name": "Biome_Hoa_Restored",
+  "version": 2,
+  "size": [
+    960,
+    540
+  ],
+  "pixelsPerUnit": 16,
+  "sun": {
+    "x": 300,
+    "y": 200
+  },
+  "hero": {
+    "x": 470,
+    "y": 450
+  },
+  "focus": {
+    "x": 480,
+    "y": 300
+  },
+  "layers": [
+    {
+      "name": "sky",
+      "src": "sky.png",
+      "group": "sky",
+      "depth": 0.05,
+      "drift": 0
+    },
+    {
+      "name": "clouds",
+      "src": "clouds.png",
+      "group": "clouds",
+      "depth": 0.25,
+      "drift": 700
+    },
+    {
+      "name": "far",
+      "src": "far.png",
+      "group": "far",
+      "depth": 0.375,
+      "drift": 0
+    },
+    {
+      "name": "mid",
+      "src": "mid.png",
+      "group": "mid",
+      "depth": 0.5,
+      "drift": 0
+    },
+    {
+      "name": "valley",
+      "src": "valley.png",
+      "group": "valley",
+      "depth": 0.625,
+      "drift": 0
+    },
+    {
+      "name": "midwall",
+      "src": "midwall.png",
+      "group": "midwall",
+      "depth": 0.75,
+      "drift": 0
+    },
+    {
+      "name": "nearwall",
+      "src": "nearwall.png",
+      "group": "nearwall",
+      "depth": 1.1,
+      "drift": 0
+    }
+  ],
+  "animations": [
+    {
+      "name": "plume",
+      "src": "anim_plume.png",
+      "x": 554,
+      "y": 0,
+      "w": 134,
+      "h": 102,
+      "frames": 8,
+      "fps": 5,
+      "after": "far"
+    },
+    {
+      "name": "meadow",
+      "src": "anim_meadow.png",
+      "x": 0,
+      "y": 370,
+      "w": 960,
+      "h": 145,
+      "frames": 8,
+      "fps": 8,
+      "after": "valley"
+    }
+  ],
+  "lights": [
+    {
+      "name": "sun",
+      "x": 300,
+      "y": 220,
+      "size": 0.55,
+      "color": "#ffd8a0",
+      "alpha": 0.45,
+      "anim": "pulse",
+      "after": "clouds"
+    },
+    {
+      "name": "crater",
+      "x": 590,
+      "y": 94,
+      "size": 0.16,
+      "color": "#ff9a4a",
+      "alpha": 0.35,
+      "anim": "pulse",
+      "after": "far"
+    }
+  ],
+  "emitters": [
+    {
+      "kind": "fireflies",
+      "x": 0,
+      "y": 300,
+      "w": 960,
+      "h": 240,
+      "count": 50,
+      "after": "valley"
+    },
+    {
+      "kind": "petals",
+      "x": 0,
+      "y": 100,
+      "w": 960,
+      "h": 400,
+      "count": 24,
+      "after": "midwall"
+    },
+    {
+      "kind": "birds",
+      "x": 200,
+      "y": 60,
+      "w": 600,
+      "h": 80,
+      "count": 4,
+      "after": "clouds"
+    },
+    {
+      "kind": "motes",
+      "x": 0,
+      "y": 100,
+      "w": 960,
+      "h": 440,
+      "count": 30,
+      "after": "valley"
+    }
+  ],
+  "rays": {
+    "x": 300,
+    "y": 200,
+    "after": "clouds"
+  }
+}

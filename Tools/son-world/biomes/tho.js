@@ -3,29 +3,34 @@
 // the far plane, a cave mouth at its foot breathing amber light (the way to the core); a sandstorm front rolls in from
 // the left; mesas and a canyon; an old mine — scaffolds, rails, a lantern — on the desert floor; colossal sandstone
 // walls veined with ore and crystal tower behind the play plane.
+// ?restored=1 — after Cự Rết falls: the storm is gone, a high clear blue sky, the strata glowing gold in clean sun, an oasis
+// of palms and a spring-fed pool beside the mine, flowers on the dunes, the ore and crystals shining.
 import {
   rampFrom, mixRamps, litRamp, hexToLinear, keyLight, Plate, skyGradient, cloudField, puffMass, frameRock, fogBank,
-  patternOf, cliffFace, buildTruss, cable, hash2, shapeFn,
+  patternOf, cliffFace, buildTruss, cable, hash2, shapeFn, treeTrunk, bladeFan, crownMass,
 } from '../engine/pixelcore.js';
 import { vistaStack, fbm, ridged, profile, massFromTop, massShape, glowPath, wander, clamp, smooth } from './lib.js';
 
-export default function tho({ W, H, frame }) {
-  const FR = 8, ph = frame / FR;
-  const SKY = rampFrom([0x2a1a14, 0x4a2e1e, 0x6e4628, 0x946434, 0xbc8a48, 0xdcb470, 0xf2dca4], 11);
+export default function tho({ W, H, frame, restored }) {
+  const FR = 8, ph = frame / FR, R = !!restored;
+  const SKY = rampFrom(R ? [0x1c3c84, 0x2c5eb0, 0x4a84d0, 0x78ace4, 0xb2d4f0, 0xf0e8d0, 0xfff8e8] : [0x2a1a14, 0x4a2e1e, 0x6e4628, 0x946434, 0xbc8a48, 0xdcb470, 0xf2dca4], 11);
+  const GREEN = rampFrom([0x10260e, 0x1c4216, 0x2e621e, 0x488428, 0x6ea634, 0xa2c84c], 9);
+  const WATER = [0x145a72, 0x2286a0, 0x48b4c4, 0x8ae0e0, 0xe0fff8];
+  const BLOOM = [0xff7aa0, 0xffd860, 0xffffff, 0xd09aff];
   const STONE = rampFrom([0x140c0a, 0x281a14, 0x3e2a1e, 0x56402a, 0x705636, 0x8c7046, 0xaa8c5a, 0xc8ac78], 13);
   const SAND = rampFrom([0x4a3420, 0x6e5030, 0x947040, 0xb89458, 0xd8b878, 0xecd49c], 9);
   const ORE = [0x1c4a6a, 0x2e86b0, 0x6ad0f0, 0xd0f8ff];        // blue crystal
   const AMB = [0x7a3a10, 0xd07a20, 0xffc050, 0xfff0b0];         // amber light / gold ore
   const WOOD = rampFrom([0x1a100a, 0x2e1e12, 0x4a321c, 0x6a4a2a], 6);
-  const HAZE = 0xa07a4e;
-  const stack = vistaStack({ color: HAZE, from: 0.12, to: 0.68 });
+  const HAZE = R ? 0xd4bc98 : 0xa07a4e;
+  const stack = vistaStack({ color: HAZE, from: 0.12, to: R ? 0.5 : 0.68 });
 
   const key = keyLight({ azimuth: 35, elevation: 28 });
-  const SUN = [1.0, 0.82, 0.55], SUNI = 1.0;
+  const SUN = R ? [1.0, 0.92, 0.75] : [1.0, 0.82, 0.55], SUNI = R ? 1.3 : 1.0;
   const env = {
     ...key,
     sun: { ...key.sun, color: SUN, intensity: SUNI, wrap: 0.6 },
-    ambient: { near: [0.1, 0.07, 0.05], far: [0.26, 0.19, 0.12], form: 0.5 },
+    ambient: R ? { near: [0.15, 0.12, 0.09], far: [0.34, 0.27, 0.2], form: 0.5 } : { near: [0.1, 0.07, 0.05], far: [0.26, 0.19, 0.12], form: 0.5 },
     gi: { sky: [0.1, 0.07, 0.04], emissiveGain: 1.8, bgGain: 0.6 },
     fog: { hue: 0.3, form: 0.6 },
     bloom: { threshold: 0.86, intensity: 1.1, halo: 0 },
@@ -33,8 +38,8 @@ export default function tho({ W, H, frame }) {
     litClamp: 0.88,
   };
   const sunMax = SUN.map((c) => c * SUNI * 1.7), ambL = hexToLinear(0xffb040).map((c) => c * 2);
-  const ramps = [SKY, STONE, SAND, ORE, AMB, WOOD,
-    ...mixRamps([STONE.slice(1, 10)], [sunMax, ambL], { fill: env.ambient.near, steps: 7, from: 0, to: 1 }),
+  const ramps = [SKY, STONE, SAND, ORE, AMB, WOOD, ...(R ? [GREEN, WATER, BLOOM] : []),
+    ...mixRamps(R ? [STONE.slice(1, 10), GREEN.slice(1, 7)] : [STONE.slice(1, 10)], [sunMax, ambL], { fill: env.ambient.near, steps: 7, from: 0, to: 1 }),
     litRamp(STONE.slice(2, 9), sunMax, { fill: env.ambient.far, fog: hexToLinear(HAZE), fogAmount: 0.5, steps: 6, from: 0, to: 1 }),
   ];
 
@@ -56,13 +61,13 @@ export default function tho({ W, H, frame }) {
     { name: 'clouds', paint(ctx) {   // the storm front: a rolling wall of dust on the left
       const C = ctx.layers.clouds;
       const P = new Plate(W, H);
-      for (let i = 0; i < 16; i++) {
+      if (!R) for (let i = 0; i < 16; i++) {
         const t = i / 15, x = -40 + t * 380, y = 380 - Math.sin(t * Math.PI) * 170 - hash2(i, 1, 21) * 60;
         puffMass(P, x, y, 70 + hash2(i, 2, 21) * 60, 50 + hash2(i, 3, 21) * 30, { under: 1, body: 2, cap: 3 }, 22 + i, { lightX: 0.6 });
       }
-      cloudField(P, { top: 30, bottom: 140, cover: 0.3, cell: [200, 14], tones: { shade: 1, body: 2, lit: 3, rim: 4 }, light: [0.4, 1], seed: 23 });
+      cloudField(P, { top: 30, bottom: R ? 190 : 140, cover: R ? 0.25 : 0.3, cell: [200, R ? 26 : 14], tones: { shade: 1, body: 2, lit: 3, rim: 4 }, light: [0.4, 1], seed: 23 });
       C.brush({ z: 0.92, occ: 0 });
-      P.flush(C, [SAND[1], SAND[2], SAND[3], SAND[4]]);
+      P.flush(C, R ? [SKY[5], SKY[7], SKY[9], SKY[10]] : [SAND[1], SAND[2], SAND[3], SAND[4]]);
     } },
     { name: 'far', paint(ctx) {   // THE GREAT PEAK in strata, a range on each side, the cave mouth
       const F = ctx.layers.far, det = stack.planes[3].detail;
@@ -119,6 +124,32 @@ export default function tho({ W, H, frame }) {
       V.brush({ emis: 0 });
       // rails running into a tunnel cut in a dune
       for (let x = 500; x < 760; x++) { const y = ground[x] - 1; V.put(x, y, WOOD[2]); if (x % 7 === 0) V.rect(x, y - 1, 2, 3, WOOD[1]); }
+      if (R) {   // the oasis: a spring-fed pool, palms, reeds, flowers on the dunes
+        const OX = 690, OY = 470;
+        V.brush({ z: 0.73, occ: 0 });
+        for (let y = OY - 16; y < OY + 16; y++) for (let x = OX - 120; x < OX + 120; x++) {
+          const e = ((x - OX) / 120) ** 2 + ((y - OY) / 16) ** 2; if (e > 1) continue;
+          const cell = Math.floor(x / 6), on = (hash2(cell, y, 56) + ph) % 1 < 0.18 && hash2(cell, y, 57) > 0.55;
+          V.put(x, y, e > 0.82 ? WATER[3] : on ? WATER[4] : WATER[y < OY - 6 ? 2 : 1]);
+        }
+        for (let i = 0; i < 5; i++) {
+          const x = OX - 150 + i * 70 + Math.round(hash2(i, 1, 58) * 20), g = OY - 8 + Math.round(hash2(i, 2, 58) * 10);
+          V.brush({ z: 0.728, occ: 0 });
+          const r = treeTrunk(V, { x, y: g, h: 60 + hash2(i, 3, 58) * 40, w: 4, lean: (hash2(i, 4, 58) - 0.5) * 30, bend: 6, limbs: 0, ramp: WOOD, body: 3, seed: 59 + i });
+          const wave = Math.sin(ph * Math.PI * 2 + i);
+          V.brush({ z: 0.726 });
+          bladeFan(V, r.top[0], r.top[1], { n: 8, len: [24, 36], width: 5, spread: 2.6, dir: -Math.PI / 2 + 0.08 * wave, droop: 0.7, ramp: GREEN, body: 3, seed: 64 + i });
+        }
+        for (let i = 0; i < 70; i++) {
+          const x = Math.round(hash2(i, 1, 69) * W), g = ground[x] + Math.round(hash2(i, 2, 69) * 100);
+          if (g > H - 2) continue;
+          V.brush({ z: 0.727, occ: 0 });
+          if (Math.abs(x - OX) < 170) bladeFan(V, x, g, { n: 4, len: [6, 14], width: 2, spread: 0.6, ramp: GREEN, body: 3, seed: 70 + i });
+          else if (i % 2 === 0) { V.brush({ z: 0.727, emis: 30 }); V.rect(x, g - 3, 3, 2, BLOOM[i % BLOOM.length]); V.rect(x + 1, g - 1, 1, 2, GREEN[3]); }
+        }
+        V.brush({ emis: 0 });
+        return;
+      }
       const P = new Plate(W, H);
       fogBank(P, { top: 440, depth: 30, seed: 54, cell: 120, tones: { deep: 1, body: 2, lit: 3, glow: 4 }, light: [0.6, 1], wisps: 0.7 });
       V.brush({ z: 0.738, occ: 0 });
@@ -146,7 +177,7 @@ export default function tho({ W, H, frame }) {
         // crystal clusters
         for (let k = 0; k < 4; k++) {
           const cx = i ? x0 + 6 + hash2(k, 5, 67) * 30 : x1 - 6 - hash2(k, 5, 67) * 30, cy = 200 + hash2(k, 6, 67) * 300;
-          M.brush({ z: 0.68, emis: 40, occ: 0 });
+          M.brush({ z: 0.68, emis: R ? 90 : 40, occ: 0 });
           for (let s = 0; s < 4; s++) {
             const ang = (i ? -1 : 1) * (0.3 + s * 0.35) - Math.PI / 2 * 0, len = 10 + hash2(k, s, 68) * 18;
             const dx = Math.cos(ang) * (i ? -1 : 1), dy = -Math.sin(0.5 + s * 0.4);
@@ -175,18 +206,24 @@ export default function tho({ W, H, frame }) {
       sun: { x: 250, y: 150 }, focus: { x: PX, y: 300 }, hero: { x: 470, y: 450 },
       drift: { clouds: 160 },
       lights: [
-        { name: 'sun', x: 250, y: 150, size: 0.35, color: '#ffe0a0', alpha: 0.4, anim: 'pulse', after: 'sky' },
+        { name: 'sun', x: 250, y: 150, size: R ? 0.6 : 0.35, color: R ? '#fff6d8' : '#ffe0a0', alpha: R ? 0.5 : 0.4, anim: 'pulse', after: 'sky' },
         { name: 'cave', x: CAVE[0], y: CAVE[1] - 10, size: 0.22, color: '#ffb040', alpha: 0.5, anim: 'pulse', after: 'far' },
         { name: 'lantern', x: 404, y: 344, size: 0.08, color: '#ffc060', alpha: 0.5, anim: 'flicker', after: 'valley' },
       ],
-      emitters: [
+      emitters: R ? [
+        { kind: 'birds', x: 150, y: 60, w: 600, h: 90, count: 6, after: 'clouds' },
+        { kind: 'sparkle', x: 0, y: 80, w: 220, h: 440, count: 14, after: 'midwall' },
+        { kind: 'sparkle', x: 760, y: 80, w: 200, h: 440, count: 14, after: 'midwall' },
+        { kind: 'sparkle', x: 570, y: 440, w: 240, h: 60, count: 12, after: 'valley' },
+        { kind: 'motes', x: 0, y: 100, w: 960, h: 440, count: 30, after: 'valley' },
+      ] : [
         { kind: 'sand', x: -100, y: 120, w: 1100, h: 420, count: 160, after: 'midwall' },
         { kind: 'dust', x: 0, y: 0, w: 960, h: 540, count: 50, after: 'valley' },
       ],
     },
     anims: [
       { name: 'cave', layer: 'far', box: [560, 300, 110, 110], fps: 4 },
-      { name: 'lantern', layer: 'valley', box: [380, 300, 50, 60], fps: 6 },
+      { name: 'lantern', layer: 'valley', box: R ? [380, 300, 460, 240] : [380, 300, 50, 60], fps: 6 },
       { name: 'ore', layer: 'midwall', box: [0, 0, 960, 540], fps: 6 },
     ],
   };

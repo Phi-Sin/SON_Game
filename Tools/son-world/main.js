@@ -14,10 +14,11 @@ const BIOME = q.get('biome') || 'hoa';
 const UPTO = q.get('upto') || '';
 const FRAME = Number(q.get('frame') || 0) | 0;
 const STAGE = Number(q.get('stage') || 0) | 0;
+const RESTORED = q.get('restored') === '1';   // the region after it is freed (Hồi Sinh Màu Sắc, spec §8.5)
 const HERO = q.get('hero') === '1';
 
 const mod = await import(`./biomes/${BIOME}.js`);
-let B = mod.default({ W, H, S, frame: FRAME, stage: STAGE });
+let B = mod.default({ W, H, S, frame: FRAME, stage: STAGE, restored: RESTORED });
 
 const budget = paletteBudget({ ramps: B.ramps });
 if (budget.count > 250) console.warn('[son] palette', budget.message || budget.count);
@@ -66,7 +67,7 @@ const px = /** @type {any} */ (globalThis).__px;
 if (px) {
   px.son = () => ({ order: ORDER, parallax: Object.fromEntries(B.stack.layers.map((/** @type {any} */ l) => [l.name, Array.isArray(l.parallax) ? l.parallax[0] : l.parallax])), manifest: B.manifest || {}, anims: B.anims || [], frames: B.frames || 8 });
   // exporter hooks: re-bake at another animation phase, show the layers up to one, read one layer's coverage
-  px.sonFrame = (/** @type {number} */ k) => { B = mod.default({ W, H, S, frame: k, stage: STAGE }); bake(); app.setLayers(shownLayers()); return true; };
+  px.sonFrame = (/** @type {number} */ k) => { B = mod.default({ W, H, S, frame: k, stage: STAGE, restored: RESTORED }); bake(); app.setLayers(shownLayers()); return true; };
   px.sonUpto = (/** @type {string} */ name) => { cut = ORDER.indexOf(name); app.setLayers(shownLayers()); return cut; };
   px.sonMask = (/** @type {string} */ name) => { const pb = baked.buffers[name]; if (!pb) return ''; const n = W * H, m = new Uint8Array(n); for (let i = 0; i < n; i++) m[i] = pb.aux[i * 4] ? 255 : 0; let s = ''; for (let i = 0; i < n; i += 8192) s += String.fromCharCode.apply(null, Array.from(m.subarray(i, i + 8192))); return btoa(s); };
 }

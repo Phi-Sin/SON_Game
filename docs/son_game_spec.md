@@ -137,7 +137,7 @@ flowchart TD
 
 | Vùng | Chuỗi tiểu vùng (ngoài → trong) | Nơi đặt Lõi | Thủ Hộ Thú (Boss) |
 | :--- | :--- | :--- | :--- |
-| **0 · Thung Lũng Lõi** | Thung lũng tro tàn → làng tái thiết dần | Đài Hoa Lõi | — (hub, an toàn) |
+| **0 · Thung Lũng Lõi** | Đất hoang trống trải, u ám → khôi phục dần thành thung lũng tươi tốt, lung linh | Đài Hoa Lõi | — (hub, an toàn) |
 | **1 · Kim — Phế Đô Giả Kim** | Ngoại ô đổ nát → xưởng giả kim → thư viện công thức → kho vũ khí → đại tàn tích | Lò phản ứng giả kim trong đại tàn tích lớn nhất | Goblin Thép Khổng Lồ |
 | **2 · Mộc — Rừng Nguyên Sinh Cổ Thụ** | Đồng cỏ lớn → bìa rừng → rừng nguyên sinh rậm → rễ cổ thụ → lòng cây cổ thụ | Trong thân cây cổ thụ siêu lớn | Cự Viên Cổ Thụ (King Kong) |
 | **3 · Thổ — Dãy Núi Vạn Động** | Chân núi & hẻm núi → sa mạc đá có bão cát → hang tối → mỏ quặng sâu → lòng núi lớn nhất | Lòng ngọn núi lớn nhất | Cự Rết Lòng Núi |
@@ -145,20 +145,20 @@ flowchart TD
 | **5 · Hỏa — Đỉnh Hỏa Diệm** | Rừng cháy → đồng tro bụi & khói → sườn núi lửa → miệng núi lửa | Tổ phượng trong miệng núi lửa | Hỏa Phượng (giữ Tinh Linh Hỏa) |
 
 #### Vùng 0: Thung Lũng Lõi (Trung Tâm — Hub & Hầm Ngục Cuối)
-- **Tông màu chủ đạo:** `#141238` (đêm sâu) · `#8b86c6` (sương tím) · `#ffd36a` (ánh vàng lõi) · `#f48cbf` (cánh hoa hồng khi hồi sinh).
-- **Cảnh quan & Tầm nhìn:** Một vùng **bình thường** nằm giữa vòng cung núi, đứng từ mỏm đá nhìn thấy cả 5 vùng đất ở chân trời (tháp giả kim, tán cây cổ thụ khổng lồ, dãy núi đá, mây mưa trên biển, cột khói núi lửa). Ban đầu **hoang tàn**: tro phủ, nhà đổ, cây chết, Đài Hoa Lõi chỉ còn một đốm lửa nhỏ.
-- **Phát triển dần (Hub Town):** Thung lũng có **6 giai đoạn hình ảnh** (0 → 5) theo số vùng đã chinh phục, và đẹp thêm từng chút khi người chơi khám phá nhiều (cứu NPC, mở công trình §6.3):
+- **Tông màu chủ đạo:** lúc đầu `#2e2a34` (xám tím u ám) · `#463d31` (đất khô nứt) · `#ffd36a` (đốm lửa lõi); khi hồi sinh `#4a8ed0` (trời xanh) · `#62b246` (cỏ) · `#f08cb8` (hoa) · `#fff6dc` (nắng vàng).
+- **Cảnh quan & Tầm nhìn (cập nhật theo Phi 22/12/2026):** **Không phải một ngôi làng.** Lúc đầu là một **vùng đất hoang trống trải, không có gì và u ám** nằm giữa vòng cung núi khổng lồ: đất xám nứt nẻ, gốc cây chết, đá vụn, bụi bay, trời xám tím nặng nề, một **cây cổ thụ chết** khổng lồ bên trái, vách đá trơ trụi bên phải. Giữa thung lũng là **Đài Hoa Lõi**: bệ đá bậc thang và một nụ hoa đá khép kín chỉ còn một đốm lửa nhỏ. Qua chỗ trũng của vòng núi nhìn thấy cả 5 vùng ở chân trời (tháp giả kim, cây cổ thụ, đỉnh núi, mây mưa trên biển, núi lửa).
+- **Hồi sinh dần:** Mỗi vùng được giải phóng trả lại cho thung lũng một thứ, đến cuối thành **một nơi tuyệt vời: tươi tốt, trong sáng, đẹp đẽ, lung linh**. Ở chân trời, vùng nào đã giải phóng thì có một **cột sáng** màu nguyên tố của nó. Nhà cửa, trạm chế tạo, NPC (§6.3) là vật thể trong phòng chơi, không vẽ vào nền.
 
   | Giai đoạn | Mốc mở | Thay đổi nhìn thấy |
   | :---: | :--- | :--- |
-  | 0 | Chương 0 | Tro phủ, nhà sụp, cây khô, trời xám tím, gió hú. |
-  | 1 | Hạ boss Kim | Lò Rèn Bạc sáng lửa, mái kim loại sửa lại, đèn treo dọc đường. |
-  | 2 | Hạ boss Mộc | Cỏ xanh, cây non, dây leo có hoa hồng phủ tường, cánh hoa bay. |
-  | 3 | Hạ boss Thổ | Đường lát đá, nhà đá vững chãi, đèn tinh thể hổ phách. |
-  | 4 | Hạ boss Thủy | Suối chảy lại qua làng, hồ nước, mưa nhẹ tưới vườn, cối nước quay. |
-  | 5 | Hạ boss Hỏa | Trời tách mây, nắng vàng ấm, Lò Chân Hỏa, làng rực rỡ như ngày hội. |
+  | 0 | Chương 0 | Đất hoang: đất nứt, cây chết, bụi gió, trời xám tím, nụ hoa đá khép với một đốm lửa. |
+  | 1 | Hạ boss Kim | Vòng **vòm bạc** dựng lại quanh Đài Hoa, ánh kim lấp lánh; trời bớt nặng. |
+  | 2 | Hạ boss Mộc | **Cỏ xanh phủ kín**, hoa dại, cây non, cây cổ thụ đâm lá, dây leo, cánh hoa bay; nụ hoa xanh lại và hé mở. |
+  | 3 | Hạ boss Thổ | **Đường đá bậc** dẫn tới Đài Hoa, **pha lê hổ phách** phát sáng trên đồi và quanh bệ. |
+  | 4 | Hạ boss Thủy | **Thác nước** đổ xuống vách phải, **suối** chảy qua thung lũng vào **hồ sen** cạnh Đài Hoa, đom đóm. |
+  | 5 | Hạ boss Hỏa | **Trời mở vàng xanh**, nắng ấm, cây cổ thụ nở hoa hồng kín tán với đèn sáng, **hoa lõi nở lớn tỏa sáng**, đom đóm, hạt sáng — nơi đẹp nhất game. |
 
-  Giữa các mốc, các chi tiết nhỏ (đèn, hoa, chim, NPC đi lại) tăng theo tỉ lệ khám phá (`_RestorationFactor` của Hub).
+  Giữa các mốc, các chi tiết nhỏ (hoa, chim, đom đóm, hạt sáng) tăng theo tỉ lệ khám phá (`_RestorationFactor` của Hub). Trong game, chuyển giữa hai giai đoạn là hiệu ứng Hồi Sinh Màu Sắc (§8.5): giai đoạn mới hiện dần đè lên giai đoạn cũ.
 - **Cấu trúc gồm 2 tầng:**
   - *Tầng Mặt Đất (Căn Cứ Khởi Nguyên):* An toàn, chứa Đài Hoa Lõi, nơi cư trú của 6 NPC, trạm chế tạo tuyến tính, và chiến trường khi xảy ra **Sự kiện Đột Kích Căn Cứ**.
   - *Tầng Sâu (Huyết Mạch Địa Cầu — mở ở Chương 6):* Hành lang thẳng đứng lao sâu xuống lòng khối than, hội tụ cả 5 thử thách di chuyển trước phòng Trùm Cuối.
@@ -498,8 +498,15 @@ Phi muốn **mọi thứ hùng vĩ, khổng lồ để SON trông thật nhỏ b
 - **Bộ nền mỗi vùng** = một `manifest.json` v2 khổ 960×540, 16 PPU, nạp bằng `SON/World/Import World Manifest`: `sky`, `clouds` (trôi), `far`, `mid`, `valley`, `midwall` (dính thế giới, ngay sau mặt chơi), `nearwall` (tiền cảnh tối tạo khung). Mỗi lớp là PNG trong suốt, cùng mật độ 1 px tranh = 1 px màn hình ở vị trí tham chiếu (chống mixels).
 - **Ánh sáng tính, không vẽ sẵn:** từng khối có hướng mặt (normal) và vật liệu; ánh sáng chính, ánh lửa/đèn, sương theo tầng được tính rồi chốt về bảng màu (palette snap). Tầng càng xa càng nhạt về màu sương của vùng, ít tông hơn; tiền cảnh dùng 2–3 tông tối nhất.
 - **Chuyển động:** dải hình (sprite sheet) cho dung nham chảy, thác nước, cột khói, mắt sinh vật trong rừng, lửa cháy; hạt bay (tàn lửa, mưa, tro, bụi cát, đom đóm, bong bóng, lá) do ParticleSystem lo theo `emitters[]`.
-- **Âm thanh nền (ambience)** lặp liền mạch cho từng vùng: gió & lửa reo (Hỏa), mưa & thác (Thủy mặt), nước sâu ù ù (Thủy đáy), côn trùng & chim lạ (Mộc), gió hang & giọt nước & bão cát (Thổ), kim loại kẽo kẹt & máy cũ (Kim), gió hoang (Hub giai đoạn 0) → chim hót & suối (Hub giai đoạn 5).
+- **Âm thanh nền (ambience)** lặp liền mạch cho từng vùng: gió & lửa reo (Hỏa), mưa & thác (Thủy mặt), nước sâu ù ù (Thủy đáy), côn trùng & chim lạ (Mộc), gió hang & giọt nước & bão cát (Thổ), kim loại kẽo kẹt & máy cũ (Kim), gió hoang (Hub giai đoạn 0) → chim hót, suối & chuông pha lê (Hub giai đoạn 5); mỗi vùng thêm một vòng yên bình cho bản đã giải phóng (chim, gió nhẹ, suối, chuông gió).
 - **Công cụ:** `Tools/son-world/` (dựng bằng engine pixelcore: hình khối + ánh sáng + bảng màu) xuất PNG từng lớp, sprite sheet và `manifest.json` vào `Assets/_Project/Art/World/<Vùng>/`. Chạy lại được, không có ảnh vẽ tay dán vào.
+- **Hồi Sinh Màu Sắc — mỗi vùng có hai bộ nền (cập nhật theo Phi 22/12/2026):** bản **u ám** lúc người chơi chinh phục, và bản **đã giải phóng** sau khi hạ Thủ Hộ Thú: sáng hơn, tươi hơn, dễ chơi và dễ nhìn hơn. Khi boss ngã, bản đã giải phóng hiện dần đè lên bản u ám (`WorldArtFade`), âm nền chuyển sang bản yên bình (`Amb_<Vùng>_Restored`).
+  - *Hỏa:* chiều vàng, núi lửa ngủ dưới một làn khói trắng mảnh, sườn núi và thung lũng xanh trở lại với cây hoa lửa, thân cây cổ thụ cháy sém mọc rêu và hoa, đom đóm thay tro.
+  - *Thủy:* hết bão, trời xanh mây trắng, **cầu vồng** trước thác lớn, nước xanh ngọc, rêu sáng, hoa trên bờ, chim bay thay mưa.
+  - *Mộc:* nắng rọi qua tán, màu lá tươi sáng, **những đôi mắt rình rập biến mất**, hoa nở trên bụi cây và dây leo, bướm và cánh hoa bay, lõi sáng vàng hiền hòa.
+  - *Thổ:* hết bão cát, trời cao trong xanh, vách núi vàng óng dưới nắng, **ốc đảo** với hàng cọ và hồ nước bên khu mỏ, hoa trên đồi cát, pha lê lấp lánh.
+  - *Kim:* sương độc tan, trời sáng, đồng thau và thép ánh lên, cỏ hoa phủ lại cánh đồng gỉ giữa các thanh kiếm, dây thường xuân leo giàn thép, vườn trên mái, chim bay.
+  - Thung Lũng Lõi thay vì hai bản thì có 6 giai đoạn (§3.2).
 - **Không đưa tranh tham khảo** (bộ tranh trên web, ảnh trong `E:\Code\SON\images`, ảnh AI cũ) vào game.
 
 ---

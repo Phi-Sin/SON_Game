@@ -39,6 +39,21 @@ namespace SON.Tests
         }
 
         [Test]
+        public void EveryRegion_HasARestoredVariantWithItsAmbience()
+        {
+            foreach (var (folder, _, ambience, _) in WorldShowcaseBuilder.Regions)
+            {
+                if (folder.StartsWith("Hub_")) continue;   // Thung Lũng Lõi hồi sinh qua 6 giai đoạn thay vì một bản riêng
+                string dir = $"{WorldShowcaseBuilder.ArtDir}/{folder}{WorldShowcaseBuilder.RestoredSuffix}";
+                Assert.IsTrue(File.Exists($"{dir}/manifest.json"), $"thiếu bản đã giải phóng {dir}");
+                var m = WorldManifest.Parse(File.ReadAllText($"{dir}/manifest.json"));
+                CollectionAssert.AreEqual(Layers, System.Array.ConvertAll(m.layers, l => l.name), dir);
+                Assert.IsNotNull(AssetDatabase.LoadAssetAtPath<AudioClip>($"{WorldShowcaseBuilder.AmbienceDir}/{ambience}{WorldShowcaseBuilder.RestoredSuffix}.wav"), $"thiếu âm nền {ambience}_Restored");
+                Assert.IsNotNull(AssetDatabase.LoadAssetAtPath<GameObject>($"{WorldManifestImporter.PrefabDir}/{folder}{WorldShowcaseBuilder.RestoredSuffix}.prefab"), $"chưa dựng prefab {folder}_Restored");
+            }
+        }
+
+        [Test]
         public void ImportedPrefabs_HaveAllParallaxLayers()
         {
             foreach (var (folder, _, _, _) in WorldShowcaseBuilder.Regions)

@@ -210,13 +210,14 @@ Spec: §8.1, §8.3, §10.
 
 Spec: §3.2, §2.4, §6.3, §7, §8.
 
-> 21/12/2026: Phi yêu cầu bắt đầu đồ họa thế giới sớm (bỏ asset Gemini, làm lại theo §3.2 / §8.5). Đã có bản đầu của nền 5 vùng + Làng Tro 6 giai đoạn, âm nền, hạt thời tiết và scene xem thử `SON/World/Build World Showcase`. Bộ vẽ ở `Tools/son-world`.
+> 21/12/2026: Phi yêu cầu bắt đầu đồ họa thế giới sớm (bỏ asset Gemini, làm lại theo §3.2 / §8.5). Đã có bản đầu của nền 5 vùng + Thung Lũng Lõi 6 giai đoạn, âm nền, hạt thời tiết và scene xem thử `SON/World/Build World Showcase`. Bộ vẽ ở `Tools/son-world`.
+> 22/12/2026: theo góp ý của Phi, Thung Lũng Lõi vẽ lại thành đất hoang trống trải → nơi tươi tốt, lung linh (không còn làng); thêm bản **đã giải phóng** (sáng, tươi) cho cả 5 vùng + âm nền yên bình, chuyển dần bằng `WorldArtFade` (phím R trong scene xem thử).
 
 - [ ] P7-01 (**đang làm**) Chốt hướng đồ họa map với Phi: quy mô hùng vĩ, SON nhỏ như Ori (§8.5); bản đầu 5 vùng + Hub đã có, chờ Phi xem và góp ý; Art Benchmark cho map
 - [ ] P7-01b Vista phụ: Thủy dưới nước (Thành Phố Chìm, bóng Megalodon), Thổ trong lòng núi (hang tối, quặng phát sáng), Mộc trong lòng Cổ Thụ, Kim trong Đại Lò Luyện, Hỏa miệng núi lửa
 - [ ] P7-02 Modular 3D Terrain Kit (15–20 khối dùng chung) + atlas từng vùng, thay khối greybox
 - [ ] P7-03 (**đang làm**) Nền parallax từng vùng qua `WorldManifestImporter` (bản đầu 5 vùng + Hub 6 giai đoạn trong `Art/World`, prefab ở `Prefabs/World`; còn chỉnh theo góp ý)
-- [ ] P7-04 Shader Hồi Sinh Màu Sắc (RestorationLUT: color grading, mật độ cánh hoa, độ ấm nắng), ánh sáng, nước phản chiếu
+- [ ] P7-04 Hồi Sinh Màu Sắc: đã có hai bộ nền u ám / đã giải phóng cho mỗi vùng + hiện dần (`WorldArtFade`); còn nối vào tiến trình (hạ boss → đổi bộ nền + âm nền, Hub đổi giai đoạn theo số vùng), RestorationLUT cho địa hình 3D, ánh sáng, nước phản chiếu
 - [ ] P7-05 Thung Lũng Lõi + Vùng Kim 12–15 phòng, 3–4 Đài Hoa Nhụy; 4 loại quái Kim + Boss **Goblin Thép Khổng Lồ** (spec §2.3; bản thử Ký Sinh Thiết Lân chuyển sang làm khung cho Cự Rết Lòng Núi của Thổ); NPC Oru + Kiem; MQ-01, MQ-02 + 2 nhiệm vụ phụ
 - [ ] P7-06 Nhạc nền động 3 lớp cho Hub + Kim; SFX Phá Giáp / Trung tính / Hấp thụ (âm nền môi trường từng vùng đã có bản đầu: `Audio/Ambience`)
 - [ ] P7-07 Hiệu năng: 60 FPS GTX 1060, < 150 batches, VRAM < 512 MB

@@ -7,16 +7,16 @@
   ],
   "pixelsPerUnit": 16,
   "sun": {
-    "x": 640,
-    "y": 220
+    "x": 600,
+    "y": 250
   },
   "hero": {
     "x": 470,
     "y": 450
   },
   "focus": {
-    "x": 480,
-    "y": 360
+    "x": 520,
+    "y": 380
   },
   "layers": [
     {
@@ -31,7 +31,7 @@
       "src": "clouds.png",
       "group": "clouds",
       "depth": 0.25,
-      "drift": 360
+      "drift": 300
     },
     {
       "name": "far",
@@ -69,17 +69,49 @@
       "drift": 0
     }
   ],
-  "animations": [],
-  "lights": [],
+  "animations": [
+    {
+      "name": "shrine",
+      "src": "anim_shrine.png",
+      "x": 595,
+      "y": 372,
+      "w": 11,
+      "h": 11,
+      "frames": 8,
+      "fps": 4,
+      "after": "valley"
+    }
+  ],
+  "lights": [
+    {
+      "name": "shrine",
+      "x": 600,
+      "y": 378,
+      "size": 0.06,
+      "color": "#ffc870",
+      "alpha": 0.25,
+      "anim": "pulse",
+      "after": "valley"
+    }
+  ],
   "emitters": [
+    {
+      "kind": "dust",
+      "x": 0,
+      "y": 300,
+      "w": 960,
+      "h": 240,
+      "count": 70,
+      "after": "valley"
+    },
     {
       "kind": "ash",
       "x": 0,
       "y": 0,
       "w": 960,
       "h": 540,
-      "count": 60,
-      "after": "valley"
+      "count": 30,
+      "after": "midwall"
     }
   ]
 }

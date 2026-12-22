@@ -1,0 +1,167 @@
+{
+  "name": "Biome_Kim_Restored",
+  "version": 2,
+  "size": [
+    960,
+    540
+  ],
+  "pixelsPerUnit": 16,
+  "sun": {
+    "x": 820,
+    "y": 230
+  },
+  "hero": {
+    "x": 470,
+    "y": 450
+  },
+  "focus": {
+    "x": 560,
+    "y": 200
+  },
+  "layers": [
+    {
+      "name": "sky",
+      "src": "sky.png",
+      "group": "sky",
+      "depth": 0.05,
+      "drift": 0
+    },
+    {
+      "name": "clouds",
+      "src": "clouds.png",
+      "group": "clouds",
+      "depth": 0.25,
+      "drift": 520
+    },
+    {
+      "name": "far",
+      "src": "far.png",
+      "group": "far",
+      "depth": 0.375,
+      "drift": 0
+    },
+    {
+      "name": "mid",
+      "src": "mid.png",
+      "group": "mid",
+      "depth": 0.5,
+      "drift": 0
+    },
+    {
+      "name": "valley",
+      "src": "valley.png",
+      "group": "valley",
+      "depth": 0.625,
+      "drift": 0
+    },
+    {
+      "name": "midwall",
+      "src": "midwall.png",
+      "group": "midwall",
+      "depth": 0.75,
+      "drift": 0
+    },
+    {
+      "name": "nearwall",
+      "src": "nearwall.png",
+      "group": "nearwall",
+      "depth": 1.1,
+      "drift": 0
+    }
+  ],
+  "animations": [
+    {
+      "name": "core",
+      "src": "anim_core.png",
+      "x": 236,
+      "y": 0,
+      "w": 699,
+      "h": 128,
+      "frames": 8,
+      "fps": 6,
+      "after": "far"
+    },
+    {
+      "name": "field",
+      "src": "anim_field.png",
+      "x": 5,
+      "y": 326,
+      "w": 955,
+      "h": 214,
+      "frames": 8,
+      "fps": 8,
+      "after": "valley"
+    },
+    {
+      "name": "chains",
+      "src": "anim_chains.png",
+      "x": 169,
+      "y": 93,
+      "w": 742,
+      "h": 209,
+      "frames": 8,
+      "fps": 6,
+      "after": "midwall"
+    }
+  ],
+  "lights": [
+    {
+      "name": "core",
+      "x": 560,
+      "y": 27,
+      "size": 0.3,
+      "color": "#9af4ff",
+      "alpha": 0.6,
+      "anim": "pulse",
+      "after": "far"
+    },
+    {
+      "name": "sigil",
+      "x": 866,
+      "y": 250,
+      "size": 0.16,
+      "color": "#c08aff",
+      "alpha": 0.4,
+      "anim": "pulse",
+      "after": "midwall"
+    }
+  ],
+  "emitters": [
+    {
+      "kind": "sparkle",
+      "x": 300,
+      "y": 0,
+      "w": 500,
+      "h": 300,
+      "count": 20,
+      "after": "far"
+    },
+    {
+      "kind": "petals",
+      "x": 0,
+      "y": 150,
+      "w": 960,
+      "h": 350,
+      "count": 24,
+      "after": "midwall"
+    },
+    {
+      "kind": "birds",
+      "x": 150,
+      "y": 60,
+      "w": 600,
+      "h": 100,
+      "count": 6,
+      "after": "clouds"
+    },
+    {
+      "kind": "motes",
+      "x": 0,
+      "y": 100,
+      "w": 960,
+      "h": 440,
+      "count": 30,
+      "after": "valley"
+    }
+  ]
+}

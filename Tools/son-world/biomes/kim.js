@@ -4,9 +4,11 @@
 // chimneys and broken towers around it; a field of rust in the valley, a colossal gear half buried and still turning,
 // swords of a lost army standing in the ground, steam leaking from pipes; riveted girders, chains and a glowing
 // transmutation circle right behind the play plane.
+// ?restored=1 — after the Goblin falls: the smog lifts to a clean bright sky, brass and steel gleam, the core shines,
+// green takes the rust field back — grass and flowers among the swords, ivy up the girders — white steam, birds.
 import {
   rampFrom, mixRamps, litRamp, hexToLinear, keyLight, Plate, skyGradient, cloudField, puffMass, frameRock, fogBank,
-  patternOf, buildTruss, cable, hash2, shapeFn,
+  patternOf, buildTruss, cable, hash2, shapeFn, bladeFan, crownMass, frameLeaves, strand,
 } from '../engine/pixelcore.js';
 import { vistaStack, fbm, ridged, profile, massFromTop, massShape, glowPath, wander, clamp, smooth } from './lib.js';
 
@@ -28,24 +30,26 @@ function gear(L, cx, cy, r, teeth, angle, o) {
   return shape;
 }
 
-export default function kim({ W, H, frame }) {
-  const FR = 8, ph = frame / FR;
-  const SKY = rampFrom([0x0c1210, 0x16221e, 0x24342c, 0x3a4c3a, 0x5a6a48, 0x8a8a58, 0xc0b078], 11);
-  const IRON = rampFrom([0x0a0c0e, 0x161a1e, 0x24292e, 0x363c40, 0x4c5254, 0x666c6a, 0x868a82, 0xaaa898], 13);
+export default function kim({ W, H, frame, restored }) {
+  const FR = 8, ph = frame / FR, RES = !!restored;
+  const SKY = rampFrom(RES ? [0x1e3a70, 0x2e5a98, 0x4c80bc, 0x80acd8, 0xbcd6ea, 0xf2e6c4, 0xfff8e4] : [0x0c1210, 0x16221e, 0x24342c, 0x3a4c3a, 0x5a6a48, 0x8a8a58, 0xc0b078], 11);
+  const IRON = rampFrom(RES ? [0x14120e, 0x2a261e, 0x423a2c, 0x5e523c, 0x7e6e50, 0xa08c68, 0xc8b48a, 0xf0e2b8] : [0x0a0c0e, 0x161a1e, 0x24292e, 0x363c40, 0x4c5254, 0x666c6a, 0x868a82, 0xaaa898], 13);
+  const GREEN = rampFrom([0x10260e, 0x1a4018, 0x2a5e22, 0x427e2c, 0x66a038, 0x9cc44c, 0xd4e46a], 10);
+  const BLOOM = [0xff7aa0, 0xffd860, 0xffffff, 0x9ad8ff, 0xd09aff];
   const RUST = rampFrom([0x1e0e08, 0x3a1a0e, 0x5e2c14, 0x84441c, 0xa86428, 0xc88a40], 10);
   const COPPER = rampFrom([0x10261e, 0x1e4636, 0x2e6a50, 0x4a9070, 0x7ab896], 8);   // verdigris
   const CORE = [0x2a7a8a, 0x5ad0e0, 0xb0fcff, 0xffffff];
   const SIGIL = [0x6a3a8a, 0xb06ae0, 0xe8c0ff];
-  const SMOG = rampFrom([0x141c18, 0x26302a, 0x3c463a, 0x5a604a, 0x7e7c5c], 8);
-  const HAZE = 0x4a5a46;
-  const stack = vistaStack({ color: HAZE, from: 0.12, to: 0.66 });
+  const SMOG = rampFrom(RES ? [0x7088a8, 0x98b0c8, 0xc8d8e6, 0xeef4f8, 0xffffff] : [0x141c18, 0x26302a, 0x3c463a, 0x5a604a, 0x7e7c5c], 8);
+  const HAZE = RES ? 0x9cb4c8 : 0x4a5a46;
+  const stack = vistaStack({ color: HAZE, from: 0.12, to: RES ? 0.36 : 0.66 });
 
-  const key = keyLight({ azimuth: 140, elevation: 34 });
-  const SUN = [1.0, 0.86, 0.6], SUNI = 0.8;
+  const key = keyLight({ azimuth: RES ? 50 : 140, elevation: RES ? 30 : 34 });
+  const SUN = [1.0, 0.86, 0.6], SUNI = RES ? 1.3 : 0.8;
   const env = {
     ...key,
     sun: { ...key.sun, color: SUN, intensity: SUNI, wrap: 0.6 },
-    ambient: { near: [0.07, 0.08, 0.08], far: [0.18, 0.2, 0.16], form: 0.5 },
+    ambient: RES ? { near: [0.13, 0.14, 0.15], far: [0.3, 0.33, 0.36], form: 0.5 } : { near: [0.07, 0.08, 0.08], far: [0.18, 0.2, 0.16], form: 0.5 },
     gi: { sky: [0.06, 0.07, 0.05], emissiveGain: 1.8, bgGain: 0.6 },
     fog: { hue: 0.3, form: 0.6 },
     bloom: { threshold: 0.84, intensity: 1.3, halo: 0 },
@@ -53,8 +57,8 @@ export default function kim({ W, H, frame }) {
     litClamp: 0.88,
   };
   const sunMax = SUN.map((c) => c * SUNI * 1.7), coreL = hexToLinear(0x8af0ff).map((c) => c * 2);
-  const ramps = [SKY, IRON, RUST, COPPER, CORE, SIGIL, SMOG,
-    ...mixRamps([IRON.slice(1, 9), RUST.slice(1, 6)], [sunMax, coreL], { fill: env.ambient.near, steps: 7, from: 0, to: 1 }),
+  const ramps = [SKY, IRON, RUST, COPPER, CORE, SIGIL, SMOG, ...(RES ? [GREEN, BLOOM] : []),
+    ...mixRamps(RES ? [IRON.slice(1, 9), RUST.slice(1, 6), GREEN.slice(1, 7)] : [IRON.slice(1, 9), RUST.slice(1, 6)], [sunMax, coreL], { fill: env.ambient.near, steps: 7, from: 0, to: 1 }),
     litRamp(IRON.slice(2, 8), sunMax, { fill: env.ambient.far, fog: hexToLinear(HAZE), fogAmount: 0.5, steps: 6, from: 0, to: 1 }),
   ];
 
@@ -64,7 +68,7 @@ export default function kim({ W, H, frame }) {
       const S = ctx.layers.sky;
       skyGradient(S, 0, 0, W, H, SKY.slice(1, 10), { seam: 6, warp: 9, curve: 0.8, glow: { x: 820, y: 230, r: 360, ry: 200, steps: 3 }, seed: 3 });
       const P = new Plate(W, H);
-      cloudField(P, { top: 0, bottom: 140, cover: 0.5, cell: [220, 22], tones: { shade: 1, body: 2, lit: 3, rim: 4 }, light: [0.5, 1], seed: 4 });
+      cloudField(P, { top: 0, bottom: 140, cover: RES ? 0.25 : 0.5, cell: [220, 22], tones: { shade: 1, body: 2, lit: 3, rim: 4 }, light: [0.5, 1], seed: 4 });
       P.flush(S, [SMOG[1], SMOG[2], SMOG[3], SMOG[4]]);
     } },
     { name: 'clouds', paint(ctx) {   // smog bands
@@ -130,6 +134,12 @@ export default function kim({ W, H, frame }) {
       });
       massFromTop(M, top, { ramp: IRON, body: 3, seed: 42, detail: det, round: 3, z: 0.8, bottom: 480, bumps: [[0.06, 2]],
         pattern: patternOf('panels', { cell: [12, 14], seed: 43 }), ledges: { every: 14, lip: 1, shade: 2, gaps: 0.5, wobble: 1 } });
+      if (RES) for (let i = 0; i < 70; i++) {   // rooftop gardens
+        const x = Math.round(hash2(i, 1, 46) * W);
+        if (Math.abs(x - AX) < 150) continue;
+        M.brush({ z: 0.79, occ: 0 });
+        crownMass(M, { x, y: top[x] + 2, rx: 8 + hash2(i, 2, 46) * 10, ry: 5 + hash2(i, 3, 46) * 4, ramp: i % 5 === 0 ? BLOOM : GREEN, body: i % 5 === 0 ? 0 : 3, clumps: 3, droop: 0.5, seed: 47 + i });
+      }
       // arches and the head of a fallen colossus-robot
       M.brush({ z: 0.795, occ: 0 });
       const head = shapeFn(700, 330, 120, 90, (x, y) => { const dx = (x - 760) / 56, dy = (y - 380) / 46; return dx * dx + dy * dy < 1 && !(Math.hypot(x - 745, y - 372) < 9) ? 1 : 0; });
@@ -139,7 +149,7 @@ export default function kim({ W, H, frame }) {
     { name: 'valley', paint(ctx) {   // the field of rust: the turning gear, swords, pipes
       const V = ctx.layers.valley, det = stack.planes[1].detail;
       const ground = profile(W, (x) => 430 + 10 * fbm(x * 0.02, 1, 51) + 6 * Math.sin(x * 0.05));
-      massFromTop(V, ground, { ramp: RUST, body: 2, seed: 52, detail: det, round: 8, z: 0.75, pattern: patternOf('clumps', { cell: 7, seed: 53 }) });
+      massFromTop(V, ground, { ramp: RES ? GREEN : RUST, body: RES ? 3 : 2, seed: 52, detail: det, round: 8, z: 0.75, pattern: patternOf('clumps', { cell: 7, seed: 53 }) });
       // THE GEAR: 150 px across, half sunk, still turning
       gear(V, 230, ground[230] - 10, 78, 16, (ph * Math.PI * 2) / 16, { ramp: IRON, body: 4, seed: 54, z: 0.748, spokes: true });
       // swords and spears of a lost army
@@ -150,12 +160,20 @@ export default function kim({ W, H, frame }) {
         for (let t = 0; t < h; t++) { const xx = Math.round(x + lean * t); V.put(xx, g - t, IRON[t > h - 3 ? 6 : 4]); V.put(xx + 1, g - t, IRON[3]); }
         V.rect(Math.round(x + lean * (h * 0.3)) - 3, g - Math.round(h * 0.3), 8, 2, RUST[3]);   // the guard
       }
+      if (RES) for (let i = 0; i < 230; i++) {
+        const x = Math.round(hash2(i, 1, 59) * W), g = ground[x] + Math.round(hash2(i, 2, 59) * 100);
+        if (g > H - 2 || Math.hypot(x - 230, g - ground[230] + 10) < 90) continue;
+        const wave = Math.sin((x / W) * Math.PI * 4 - ph * Math.PI * 2);
+        V.brush({ z: 0.73, occ: 0 });
+        bladeFan(V, x, g, { n: 3 + (i % 3), len: [5, 13], width: 2, spread: 0.6, dir: -Math.PI / 2 + 0.2 * wave, droop: 0.1, ramp: GREEN, body: 3 + (i % 3), seed: 160 + i });
+        if (i % 3 === 0) { V.brush({ z: 0.727, emis: 35 }); V.rect(Math.round(x + 3 * wave), g - 11 - (i % 4), 2, 2, BLOOM[i % BLOOM.length]); V.brush({ emis: 0 }); }
+      }
       // a pipe run with a leaking valve
       V.brush({ z: 0.744, occ: 0 });
       for (let x = 520; x < 960; x++) { const y = ground[520] - 26 + Math.round((x - 520) * 0.02); V.put(x, y, COPPER[3]); V.put(x, y + 1, COPPER[2]); V.put(x, y + 2, COPPER[2]); V.put(x, y + 3, COPPER[1]); if (x % 60 === 0) V.rect(x - 1, y - 1, 4, 6, COPPER[4]); }
       const P = new Plate(W, H);
       for (let i = 0; i < 5; i++) { const t = i / 4; puffMass(P, 640 + t * 20 + Math.round(ph * 6), ground[640] - 34 - t * 50 - Math.round(ph * 10), 6 + t * 14, 5 + t * 9, { under: 1, body: 2, cap: 3 }, 56 + i, { lightX: 0.6 }); }
-      fogBank(P, { top: 450, depth: 28, seed: 57, cell: 130, tones: { deep: 1, body: 2, lit: 3, glow: 4 }, light: [0.5, 1], wisps: 0.5 });
+      if (!RES) fogBank(P, { top: 450, depth: 28, seed: 57, cell: 130, tones: { deep: 1, body: 2, lit: 3, glow: 4 }, light: [0.5, 1], wisps: 0.5 });
       V.brush({ z: 0.738, occ: 0 });
       P.flush(V, [SMOG[2], SMOG[3], SMOG[4], SKY[6]]);
     } },
@@ -171,6 +189,16 @@ export default function kim({ W, H, frame }) {
         const x = 170 + k * 62, sw = Math.round(Math.sin(ph * Math.PI * 2 + k) * 1.5), len = 60 + Math.round(hash2(k, 1, 61) * 150);
         M.brush({ z: 0.686 });
         for (let y = 60 + Math.round(k * 5.7); y < 60 + k * 5.7 + len; y++) { const sx = x + Math.round(sw * (y - 60) / len); M.put(sx, y, (y >> 1) % 2 ? IRON[5] : IRON[3]); M.put(sx + 1, y, IRON[2]); }
+      }
+      if (RES) {
+        for (let k = 0; k < 8; k++) {
+          const x = (k < 4 ? 60 : 830) + (k % 4) * 30, len = 140 + Math.round(hash2(k, 2, 62) * 260);
+          M.brush({ z: 0.676, occ: 0 });
+          strand(M, x, H - len, len, [GREEN[2], GREEN[3], GREEN[5]], { sway: 0.2, seed: 63 + k });
+          for (let f = 20; f < len; f += 40 + Math.round(hash2(k, f, 64) * 40)) { M.brush({ z: 0.674, emis: 40 }); M.rect(x - 1, H - len + f, 4, 3, BLOOM[(k + f) % BLOOM.length]); }
+        }
+        M.brush({ z: 0.676, emis: 0 });
+        for (let c = 0; c < 6; c++) crownMass(M, { x: 140 + c * 90, y: 66 + (c % 2) * 10, rx: 26, ry: 12, ramp: GREEN, body: 3, clumps: 4, droop: 0.6, seed: 65 + c });
       }
       // the transmutation circle on the right column, pulsing
       const CX = 866, CY = 250, R = 46, pulse = 0.5 + 0.5 * Math.cos(ph * Math.PI * 2);
@@ -194,6 +222,11 @@ export default function kim({ W, H, frame }) {
       N.brush({ z: 0.198 });
       buildTruss(N, -20, 70, 260, -10, 26, { ramp: IRON, body: 1, bay: 26, pattern: 'z', chord: 4, web: 2 });
       cable(N, 260, 0, 420, 0, { sag: 60, color: IRON[1], thick: 2 });
+      if (RES) {
+        N.brush({ z: 0.194 });
+        frameLeaves(N, { x: 0, y: H, dir: [1, -0.6], reach: 160, droop: -8, clusters: 6, leaf: [16, 6], leaves: 7, ramp: GREEN, body: 1, seed: 74 });
+        frameLeaves(N, { x: W, y: H, dir: [-1, -0.7], reach: 150, droop: -6, clusters: 5, leaf: [16, 6], leaves: 7, ramp: GREEN, body: 1, seed: 75 });
+      }
     } },
   ];
 
@@ -210,7 +243,12 @@ export default function kim({ W, H, frame }) {
         { name: 'core', x: AX, y: 27, size: 0.3, color: '#9af4ff', alpha: 0.6, anim: 'pulse', after: 'far' },
         { name: 'sigil', x: 866, y: 250, size: 0.16, color: '#c08aff', alpha: 0.4, anim: 'pulse', after: 'midwall' },
       ],
-      emitters: [
+      emitters: RES ? [
+        { kind: 'sparkle', x: 300, y: 0, w: 500, h: 300, count: 20, after: 'far' },
+        { kind: 'petals', x: 0, y: 150, w: 960, h: 350, count: 24, after: 'midwall' },
+        { kind: 'birds', x: 150, y: 60, w: 600, h: 100, count: 6, after: 'clouds' },
+        { kind: 'motes', x: 0, y: 100, w: 960, h: 440, count: 30, after: 'valley' },
+      ] : [
         { kind: 'sparks', x: 600, y: 380, w: 80, h: 40, count: 24, after: 'valley' },
         { kind: 'dust', x: 0, y: 0, w: 960, h: 540, count: 60, after: 'midwall' },
         { kind: 'ash', x: 0, y: 0, w: 960, h: 540, count: 40, after: 'mid' },
@@ -218,8 +256,9 @@ export default function kim({ W, H, frame }) {
     },
     anims: [
       { name: 'core', layer: 'far', box: [200, 0, 760, 160], fps: 6 },
-      { name: 'gear', layer: 'valley', box: [130, 330, 200, 210], fps: 8 },
-      { name: 'steam', layer: 'valley', box: [600, 300, 120, 120], fps: 8 },
+      ...(RES ? [{ name: 'field', layer: 'valley', box: [0, 300, 960, 240], fps: 8 }] : [
+        { name: 'gear', layer: 'valley', box: [130, 330, 200, 210], fps: 8 },
+        { name: 'steam', layer: 'valley', box: [600, 300, 120, 120], fps: 8 }]),
       { name: 'chains', layer: 'midwall', box: [150, 50, 820, 280], fps: 6 },
     ],
   };

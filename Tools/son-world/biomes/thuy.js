@@ -3,6 +3,8 @@
 // off its lip into a gorge of mist; the open sea glitters to the left under a rift of light; forested shoulders, a
 // river of white water and boulders in the valley; mossy rock pillars streaming with water right behind the play plane;
 // wet dark rock and ferns frame the front. Rain is added by Unity (emitter 'rain').
+// ?restored=1 — after the Megalodon falls: the storm is gone, a clear blue sky and white clouds, a rainbow over the
+// great fall, turquoise water, bright moss and flowers on the banks; spray and birds instead of rain.
 import {
   rampFrom, mixRamps, litRamp, hexToLinear, keyLight, Plate, skyGradient, cloudField, puffMass, crownMass, frameRock,
   frameLeaves, fogBank, patternOf, streakField, cliffFace, hash2,
@@ -39,22 +41,23 @@ function fallSheet(L, o) {
   L.brush({ emis: 0 });
 }
 
-export default function thuy({ W, H, frame }) {
-  const FR = 8, ph = frame / FR;
-  const SKY = rampFrom([0x101a22, 0x1c2c38, 0x2c4450, 0x466670, 0x6e9096, 0xa6c4c2, 0xdcecdc], 11);
-  const ROCK = rampFrom([0x0c1216, 0x18242a, 0x26363c, 0x38494c, 0x4e6260, 0x6a7e78, 0x8c9e92], 12);   // wet slate
-  const MOSS = rampFrom([0x0c1a12, 0x14301c, 0x1e4626, 0x2e6030, 0x4a7c3a, 0x76a04c], 10);
-  const WATER = [0x1e3e4a, 0x3a6a76, 0x5e9aa2, 0x8cc4c4, 0xc4e6de, 0xf0fff4];
-  const CLOUD = rampFrom([0x18242c, 0x2a3a44, 0x40545c, 0x5c7276, 0x8aa0a0], 8);
-  const HAZE = 0x5a7a80;
-  const stack = vistaStack({ color: HAZE, from: 0.1, to: 0.66 });
+export default function thuy({ W, H, frame, restored }) {
+  const FR = 8, ph = frame / FR, R = !!restored;
+  const SKY = rampFrom(R ? [0x1a3e86, 0x2a5eae, 0x3e80cc, 0x62a6e0, 0x96cceb, 0xcce8f2, 0xf4fbff] : [0x101a22, 0x1c2c38, 0x2c4450, 0x466670, 0x6e9096, 0xa6c4c2, 0xdcecdc], 11);
+  const ROCK = rampFrom(R ? [0x121a22, 0x222e38, 0x34444e, 0x4a5c64, 0x627a7c, 0x80989a, 0xa6bcb8] : [0x0c1216, 0x18242a, 0x26363c, 0x38494c, 0x4e6260, 0x6a7e78, 0x8c9e92], 12);   // wet slate
+  const MOSS = rampFrom(R ? [0x0e2414, 0x184020, 0x245e2a, 0x387e34, 0x5aa040, 0x8cc456, 0xc4e470] : [0x0c1a12, 0x14301c, 0x1e4626, 0x2e6030, 0x4a7c3a, 0x76a04c], 10);
+  const WATER = R ? [0x12586a, 0x1e8090, 0x3aaab4, 0x74d4d4, 0xbaf2ea, 0xffffff] : [0x1e3e4a, 0x3a6a76, 0x5e9aa2, 0x8cc4c4, 0xc4e6de, 0xf0fff4];
+  const CLOUD = rampFrom(R ? [0x6a88aa, 0x94b0cc, 0xc4d8ea, 0xe8f2fa, 0xffffff] : [0x18242c, 0x2a3a44, 0x40545c, 0x5c7276, 0x8aa0a0], 8);
+  const FLOWER = [0xffe070, 0xff9ac8, 0xffffff, 0xb8a0ff];
+  const HAZE = R ? 0x9ac4dc : 0x5a7a80;
+  const stack = vistaStack({ color: HAZE, from: 0.1, to: R ? 0.55 : 0.66 });
 
   const key = keyLight({ azimuth: 130, elevation: 52 });
-  const SUN = [0.82, 0.92, 1.0], SUNI = 0.95;
+  const SUN = R ? [1.0, 0.96, 0.86] : [0.82, 0.92, 1.0], SUNI = R ? 1.3 : 0.95;
   const env = {
     ...key,
     sun: { ...key.sun, color: SUN, intensity: SUNI, wrap: 0.7 },
-    ambient: { near: [0.1, 0.13, 0.15], far: [0.2, 0.26, 0.28], form: 0.5 },
+    ambient: R ? { near: [0.14, 0.17, 0.2], far: [0.3, 0.36, 0.4], form: 0.5 } : { near: [0.1, 0.13, 0.15], far: [0.2, 0.26, 0.28], form: 0.5 },
     gi: { sky: [0.08, 0.11, 0.12], emissiveGain: 1.2, bgGain: 0.6 },
     fog: { hue: 0.25, form: 0.5 },
     bloom: { threshold: 0.86, intensity: 1.0, halo: 0 },
@@ -62,7 +65,7 @@ export default function thuy({ W, H, frame }) {
     litClamp: 0.85,
   };
   const sunMax = SUN.map((c) => c * SUNI * 1.7);
-  const ramps = [SKY, ROCK, MOSS, WATER, CLOUD,
+  const ramps = [SKY, ROCK, MOSS, WATER, CLOUD, ...(R ? [FLOWER] : []),
     ...mixRamps([ROCK.slice(1, 9), MOSS.slice(0, 6)], [sunMax], { fill: env.ambient.near, steps: 7, from: 0, to: 1 }),
     litRamp(ROCK.slice(2, 8), sunMax, { fill: env.ambient.far, fog: hexToLinear(HAZE), fogAmount: 0.5, steps: 6, from: 0, to: 1 }),
   ];
@@ -76,17 +79,17 @@ export default function thuy({ W, H, frame }) {
       const S = ctx.layers.sky;
       skyGradient(S, 0, 0, W, H, SKY.slice(0, 10), { seam: 6, warp: 10, curve: 0.9, glow: { x: 200, y: 120, r: 380, ry: 200, steps: 3 }, seed: 3 });
       const P = new Plate(W, H);
-      cloudField(P, { top: 0, bottom: 170, cover: 0.62, cell: [200, 30], tones: { shade: 1, body: 2, lit: 3, rim: 4 }, light: [-0.4, 1], seed: 4 });
+      cloudField(P, { top: 0, bottom: 170, cover: R ? 0.22 : 0.62, cell: [200, 30], tones: { shade: 1, body: 2, lit: 3, rim: 4 }, light: [-0.4, 1], seed: 4 });
       P.flush(S, [CLOUD[1], CLOUD[2], CLOUD[3], CLOUD[5]]);
     } },
     { name: 'clouds', paint(ctx) {   // rain clouds with dark bellies and hanging curtains of far rain
       const C = ctx.layers.clouds;
       const P = new Plate(W, H);
-      cloudField(P, { top: 10, bottom: 200, cover: 0.5, cell: [170, 34], tones: { shade: 1, body: 2, lit: 3, rim: 4 }, light: [-0.3, 1], belly: 8, seed: 9 });
+      cloudField(P, { top: 10, bottom: 200, cover: R ? 0.3 : 0.5, cell: [170, 34], tones: { shade: 1, body: 2, lit: 3, rim: 4 }, light: [-0.3, 1], belly: 8, seed: 9 });
       C.brush({ z: 0.92, occ: 0 });
       P.flush(C, [CLOUD[0], CLOUD[1], CLOUD[3], CLOUD[4]]);
       // rain curtains: slanted streaks below two cloud masses
-      for (const [cx, cw] of [[150, 220], [760, 180]]) {
+      if (!R) for (const [cx, cw] of [[150, 220], [760, 180]]) {
         for (let x = cx; x < cx + cw; x++) for (let y = 150; y < 330; y++) {
           const sx = x + Math.round((y - 150) * 0.18);
           if (hash2(x, Math.floor(y / 9), 21) > 0.82 && fbm(x * 0.03, y * 0.01, 22) > 0.42 - (y - 150) / 900) {
@@ -126,6 +129,14 @@ export default function thuy({ W, H, frame }) {
       }
       F.brush({ z: 0.826, occ: 0 });
       P.flush(F, [WATER[2], WATER[3], WATER[4], WATER[5]]);
+      if (R) {   // the rainbow standing in the spray
+        const RB = [0xff7a7a, 0xffb060, 0xfff080, 0x90e890, 0x80c8ff, 0xa890ff];
+        for (let a = 8; a < 172; a += 0.2) for (let b = 0; b < 6; b++) {
+          const r = 170 - b * 3, x = Math.round(604 + Math.cos((a * Math.PI) / 180) * r), y = Math.round(420 - Math.sin((a * Math.PI) / 180) * r * 0.95);
+          if (hash2(x, y, 37) < 0.55 + 0.45 * Math.sin((a * Math.PI) / 180)) { F.brush({ z: 0.82, emis: 70, occ: 0 }); F.put(x, y, RB[b]); }
+        }
+        F.brush({ emis: 0 });
+      }
     } },
     { name: 'mid', paint(ctx) {   // forested shoulders of the gorge
       const M = ctx.layers.mid, det = stack.planes[2].detail;
@@ -134,7 +145,7 @@ export default function thuy({ W, H, frame }) {
       const right = profile(W, (x) => 330 - 60 * smooth(700, 960, x) - 24 * ridged(x * 0.012, 2, 43) + 200 * (1 - smooth(700, 780, x)));
       massFromTop(M, right, { ramp: ROCK, body: 3, seed: 44, detail: det, round: 10, z: 0.8, x0: 700, x1: W });
       // conifer crowns on both shoulders
-      for (let i = 0; i < 40; i++) {
+      for (let i = 0; i < (R ? 110 : 40); i++) {
         const x = Math.round(hash2(i, 1, 45) * W);
         if (x > 470 && x < 720) continue;
         const t = x < 470 ? left[x] : right[x];
@@ -163,8 +174,17 @@ export default function thuy({ W, H, frame }) {
         const top = profile(W, (xx) => (Math.abs(xx - x) < r ? y - r * 0.7 * Math.sqrt(1 - Math.pow((xx - x) / r, 2)) : 999));
         massFromTop(V, top, { ramp: ROCK, body: 3, seed: 56 + i, detail: det, round: 4, z: 0.724, bottom: y + 3, x0: Math.max(0, Math.floor(x - r)), x1: Math.min(W, Math.ceil(x + r)) });
       }
+      if (R) for (let i = 0; i < 120; i++) {
+        const x = Math.round(hash2(i, 1, 58) * W), y = bank[x] + Math.round(hash2(i, 2, 58) * 120);
+        if (y > H - 2) continue;
+        const cx = 585 + 20 * Math.sin(y * 0.02), half = 34 + (y - 404) * 1.5;
+        if (Math.abs(x - cx) < half + 4) continue;
+        V.brush({ z: 0.722, emis: 30, occ: 0 }); V.rect(x, y, 2, 2, FLOWER[i % FLOWER.length]); V.rect(x - 1, y + 2, 1, 2, MOSS[5]);
+      }
+      V.brush({ emis: 0 });
+      if (R) return;
       const P = new Plate(W, H);
-      fogBank(P, { top: 360, depth: 70, seed: 57, cell: 120, tones: { deep: 1, body: 2, lit: 3, glow: 4 }, light: [0.5, 1], wisps: 0.6 });
+      fogBank(P, { top: R ? 380 : 360, depth: R ? 30 : 70, seed: 57, cell: 120, tones: { deep: 1, body: 2, lit: 3, glow: 4 }, light: [0.5, 1], wisps: 0.6 });
       V.brush({ z: 0.72, occ: 0 });
       P.flush(V, [ROCK[4], ROCK[5], WATER[3], WATER[4]]);
     } },
@@ -203,13 +223,18 @@ export default function thuy({ W, H, frame }) {
 
   return {
     seed: 11, stack, ramps, env, stages, hero: [470, 478], frames: FR,
-    lights: [{ name: 'rift', x: 200, y: 60, color: [0.85, 0.95, 1], intensity: 0.7, radius: 420, soft: true }],
+    lights: [{ name: 'rift', x: 200, y: 60, color: R ? [1, 0.96, 0.85] : [0.85, 0.95, 1], intensity: R ? 1.0 : 0.7, radius: 420, soft: true }],
     manifest: {
       sun: { x: 200, y: 90 }, focus: { x: 600, y: 260 }, hero: { x: 470, y: 450 },
       drift: { clouds: 300 },
-      lights: [{ name: 'sun', x: 200, y: 90, size: 0.5, color: '#cfe8ff', alpha: 0.35, anim: 'pulse', after: 'clouds' }],
+      lights: [{ name: 'sun', x: 200, y: 90, size: R ? 0.6 : 0.5, color: R ? '#fff6d8' : '#cfe8ff', alpha: R ? 0.5 : 0.35, anim: 'pulse', after: 'clouds' }],
       rays: { x: 200, y: 110, after: 'clouds' },
-      emitters: [
+      emitters: R ? [
+        { kind: 'spray', x: 520, y: 340, w: 180, h: 80, count: 60, after: 'far' },
+        { kind: 'sparkle', x: 420, y: 420, w: 330, h: 120, count: 24, after: 'valley' },
+        { kind: 'birds', x: 80, y: 90, w: 500, h: 100, count: 8, after: 'clouds' },
+        { kind: 'petals', x: 0, y: 200, w: 960, h: 300, count: 16, after: 'midwall' },
+      ] : [
         { kind: 'spray', x: 520, y: 340, w: 180, h: 80, count: 60, after: 'far' },
         { kind: 'rain', x: 0, y: -40, w: 960, h: 580, count: 260, after: 'midwall' },
         { kind: 'birds', x: 80, y: 120, w: 300, h: 80, count: 5, after: 'clouds' },
