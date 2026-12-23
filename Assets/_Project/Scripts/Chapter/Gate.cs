@@ -6,7 +6,6 @@ using UnityEngine;
 namespace SON.Chapter
 {
     /// <summary>Cổng khóa nguyên tố có hình riêng: cổng thép chảy ra (Hỏa), xích đứt (Kim). Nhớ đã mở bằng cờ.</summary>
-    [RequireComponent(typeof(ElementGate))]
     public class Gate : MonoBehaviour
     {
         [SerializeField] string flag;
@@ -19,7 +18,7 @@ namespace SON.Chapter
 
         void Awake()
         {
-            _gate = GetComponent<ElementGate>();
+            _gate = GetComponentInChildren<ElementGate>(); // ổ khóa nằm ở con "Lock"
             _gate.Opened += OnOpened;
         }
 

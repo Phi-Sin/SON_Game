@@ -1,0 +1,300 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using SON.Chapter;
+using SON.Combat;
+using SON.Core;
+using SON.Enemies;
+using SON.Player;
+using SON.Traversal;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+
+namespace SON.EditorTools.Chapter
+{
+    /// <summary>
+    /// Người chơi máy: chạy chương 1 thật trong Play Mode, đi theo <see cref="ChapterReach.Route"/>, đánh mọi quái trên đường bằng phím J,
+    /// nói chuyện, mở cổng, hạ boss. Dùng để chứng minh chương đi hết được và đo thời gian. SON được hồi đầy máu liên tục (máy không né đòn),
+    /// tổng sát thương nhận được vẫn ghi lại.
+    /// </summary>
+    public static class ChapterBot
+    {
+        sealed class Goal { public string Name; public Rect Box; public Func<bool> Done; public Action Act; public bool Fight; }
+
+        sealed class Source : IMotorInputSource { public MotorInput ConsumeFixedInput() => Fixed(); }
+
+        static readonly StringBuilder s_log = new StringBuilder();
+        static ChapterReach.Route s_route;
+        static readonly Queue<Goal> s_goals = new Queue<Goal>();
+        static Goal s_goal;
+        static string s_area;
+        static ChapterReach.Macro s_macro;
+        static int s_step, s_steps, s_side;
+        static bool s_busy, s_left;
+        static float s_areaStart, s_start, s_fight, s_talk, s_goalStart, s_hurt;
+        static int s_kills, s_stuck, s_falls;
+        static bool s_key, s_wall, s_fighting;
+        static CombatTarget s_enemy;
+        static readonly Dictionary<CombatTarget, float> s_skip = new Dictionary<CombatTarget, float>();
+        static readonly List<Rect> s_moving = new List<Rect>();
+        static MovingPlatform[] s_plats;
+        static CrumblePlatform[] s_crumbles;
+        static InputSettings.EditorInputBehaviorInPlayMode s_oldInput;
+        static InputSettings.BackgroundBehavior s_oldBack;
+
+        public static bool Running { get; private set; }
+        public static string Log => s_log.ToString();
+        public static string Status => $"{(Running ? "đang chạy" : "dừng")} {s_area} đích={s_goal?.Name} còn {s_rest:0}s vị trí={(PlayerHealth.Current != null ? (Vector2)PlayerHealth.Current.transform.position : Vector2.zero)} t={Time.time - s_start:0} {GameFlow.State}";
+
+        /// <summary>Bắt đầu từ trạng thái hiện tại (sau NewGame hoặc StartAt).</summary>
+        public static void Run()
+        {
+            s_log.Clear();
+            s_area = null;
+            s_goals.Clear();
+            s_goal = null;
+            s_start = Time.time;
+            s_fight = s_talk = s_hurt = 0f;
+            s_kills = s_falls = 0;
+            s_oldInput = InputSystem.settings.editorInputBehaviorInPlayMode;
+            s_oldBack = InputSystem.settings.backgroundBehavior;
+            InputSystem.settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+            InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
+            Time.captureDeltaTime = 1f / 60f;
+            PlayerHealth p = PlayerHealth.Current;
+            p.GetComponent<OriMovementController>().SetInputSource(new Source());
+            p.Damaged += OnHurt;
+            p.Fell += OnFell;
+            Running = true;
+            EditorApplication.update += Tick;
+            EditorApplication.playModeStateChanged += OnMode;
+        }
+
+        public static void Stop()
+        {
+            if (!Running) return;
+            Running = false;
+            EditorApplication.update -= Tick;
+            EditorApplication.playModeStateChanged -= OnMode;
+            Time.captureDeltaTime = 0f;
+            InputSystem.settings.editorInputBehaviorInPlayMode = s_oldInput;
+            InputSystem.settings.backgroundBehavior = s_oldBack;
+            PlayerHealth p = PlayerHealth.Current;
+            if (p == null) return;
+            p.Damaged -= OnHurt;
+            p.Fell -= OnFell;
+            p.GetComponent<OriMovementController>().SetInputSource(p.GetComponent<PlayerInputReader>());
+        }
+
+        static void OnMode(PlayModeStateChange c) { if (c == PlayModeStateChange.ExitingPlayMode) Stop(); }
+        static void OnHurt(float a) => s_hurt += a;
+        static void OnFell() { Say($"  rơi / bẫy ở {(Vector2)PlayerHealth.Current.transform.position}"); s_falls++; s_busy = false; }
+
+        static void Say(string s) => s_log.AppendLine($"[{Time.time - s_start,6:0.0}] {s}");
+
+        static void Press(Key k)
+        {
+            if (Keyboard.current == null) InputSystem.AddDevice<Keyboard>();
+            s_key = !s_key;
+            InputSystem.QueueStateEvent(Keyboard.current, s_key ? new KeyboardState(k) : new KeyboardState());
+        }
+
+        static int s_frame;
+        static readonly System.Reflection.FieldInfo s_shield = typeof(PlayerHealth).GetField("_invulnerable", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
+
+        static void Tick()
+        {
+            if (!Application.isPlaying || Time.frameCount == s_frame) return;
+            s_frame = Time.frameCount;
+            PlayerHealth p = PlayerHealth.Current;
+            if (p == null) return;
+            if (!p.IsDead) p.Vitals.RestoreAll();
+            if (!s_fighting) s_shield.SetValue(p, 0.2f); // đang nhảy bệ thì không để quái hất rơi: máy không biết né
+            if (ChapterUI.Talking || ChapterUI.MenuOpen) { s_talk += Time.unscaledDeltaTime; if (s_frame % 3 == 0) Press(Key.Enter); return; }
+            if (GameFlow.State != GameFlow.Mode.Playing || Area.Current == null) return;
+            if (Area.Current.areaName != s_area) Enter(Area.Current.areaName);
+            if (s_fighting) { if (s_frame % 4 == 0) Press(Key.J); }
+            else if (s_key) Press(Key.J);
+            if (s_goal == null || PlayerControl.Blocked) return;
+            if (s_goal.Done()) { Say($"  xong {s_goal.Name} ({Time.time - s_goalStart:0.0}s)"); Next(); return; }
+            if (Time.time - s_progress > (InFight ? 240f : 150f)) { Say($"  KẸT ở {s_goal.Name}, vị trí {(Vector2)p.transform.position}"); Stop(); return; }
+            if (s_goal.Act != null && s_goal.Box.Contains(p.transform.position) && !s_busy && s_frame % 12 == 0) s_goal.Act();
+        }
+
+        static void Next()
+        {
+            s_goal = s_goals.Count > 0 ? s_goals.Dequeue() : null;
+            s_goalStart = s_progress = Time.time;
+            s_rest = 9999f;
+            s_busy = false;
+            if (s_goal == null) { Say("HẾT MỤC TIÊU"); Report(); Stop(); return; }
+            bool wall = PlayerAbilities.Current.Set.Has(Ability.WallCling);
+            if (wall != s_wall || s_route == null) Build(wall);
+            if (!s_route.SetGoal(s_goal.Box)) Say($"  không có đường tới {s_goal.Name}");
+        }
+
+        static void Build(bool wall)
+        {
+            s_wall = wall;
+            s_route = new ChapterReach.Route(ChapterReach.Load(s_area), wall).Flood(PlayerHealth.Current.transform.position);
+        }
+
+        static void Report() => Say($"{s_area}: {Time.time - s_areaStart:0}s, trong đó đánh {s_fight:0}s, thoại {s_talk:0}s; hạ {s_kills} quái, mất {s_hurt:0} máu, rơi {s_falls} lần");
+
+        static void Enter(string area)
+        {
+            if (s_area != null) Report();
+            s_area = area;
+            s_areaStart = Time.time;
+            s_fight = s_talk = s_hurt = 0f;
+            s_kills = s_falls = 0;
+            s_skip.Clear();
+            s_spent.Clear();
+            s_enemy = null;
+            s_route = null;
+            s_plats = UnityEngine.Object.FindObjectsByType<MovingPlatform>(FindObjectsInactive.Exclude);
+            s_crumbles = UnityEngine.Object.FindObjectsByType<CrumblePlatform>(FindObjectsInactive.Exclude);
+            s_goals.Clear();
+            LevelFile l = ChapterReach.Load(area);
+            LevelEnt E(string id) => l.ents.First(e => e.id == id);
+            Rect Box(LevelEnt e, float w = 3f) => new Rect(e.x - w * 0.5f, e.y - 0.6f, w, 3f);
+            void Use(string id, string flag) { LevelEnt e = E(id); s_goals.Enqueue(new Goal { Name = id, Box = Box(e), Done = () => WorldState.Has(flag), Act = () => Interactable.All.Where(i => i.Available).OrderBy(i => Vector2.Distance(i.transform.position, new Vector2(e.x, e.y))).First().Interact() }); }
+            void Get(string id) { s_goals.Enqueue(new Goal { Name = id, Box = Box(E(id), 2.4f), Done = () => WorldState.Has(id) }); }
+            void Zone(string id, string flag) { LevelEnt e = E(id); s_goals.Enqueue(new Goal { Name = id, Box = new Rect(e.x - 3f, e.y - 0.6f, 6f, 3f), Done = () => WorldState.Has(flag), Fight = true }); }
+            void Open(string id, ElementType el)
+            {
+                LevelEnt e = E(id);
+                float side = 0f;
+                s_goals.Enqueue(new Goal { Name = id, Box = new Rect(e.x - 5f, e.y - 0.6f, 10f, 3f), Done = () => WorldState.Has(id), Act = () =>
+                {
+                    PlayerCombat c = PlayerHealth.Current.GetComponent<PlayerCombat>();
+                    c.Stance.Select(el);
+                    side = e.x - c.transform.position.x;
+                    if (c.Facing != (int)Mathf.Sign(side)) s_turn = (int)Mathf.Sign(side); else s_swing = 8;
+                } });
+            }
+            void Exit() { LevelEnt e = l.ents.Last(x => x.t == "exit"); s_goals.Enqueue(new Goal { Name = "lối ra", Box = new Rect(e.x - 2f, e.y - 0.6f, 4f, 4f), Done = () => false }); }
+            switch (area)
+            {
+                case "LongThan": Use("stele_0", "stele_0"); Exit(); break;
+                case "DatHoang":
+                    if (WorldState.Has(WorldState.Restored)) Use("oru", "oru_end");
+                    else { Use("oru", "oru_met"); Open("gate_city", ElementType.Hoa); Exit(); }
+                    break;
+                case "NgoaiO": Use("stele_1", "stele_1"); Zone("zone_ngoaio", "zone_NgoaiO_zone_ngoaio"); Exit(); break;
+                case "XuongGiaKim":
+                    if (WorldState.Has("hammer")) { Use("kiem", "sq01_done"); break; }
+                    Use("stele_2", "stele_2"); Zone("zone_kiem", "kiem_free"); Use("kiem", "kiem_talk"); Open("gate_xuong", ElementType.Hoa); Exit(); break;
+                case "ThuVien": Use("ab_wall", "ab_wall"); Zone("zone_tv", "zone_ThuVien_zone_tv"); Exit(); break;
+                case "KhoVuKhi": Get("hammer"); Zone("zone_elite", "elite_down"); Use("ab_kim", "ab_kim"); Use("stele_3", "stele_3"); Open("gate_kho1", ElementType.Kim); Open("gate_kho2", ElementType.Kim); Exit(); break;
+                case "DaiTanTich": Get("dew_trial"); Open("gate_boss", ElementType.Kim); Exit(); break;
+                case "LoPhanUng": s_goals.Enqueue(new Goal { Name = "boss", Box = new Rect(120f, 13f, 12f, 4f), Done = () => WorldState.Has(GoblinBoss.DefeatFlag) && UnityEngine.Object.FindAnyObjectByType<GoblinBoss>().StateName == "Gone", Fight = true }); Get("core_kim"); Exit(); break;
+            }
+            Say($"== {area}");
+            Next();
+        }
+
+        static int s_turn, s_swing;
+        /// <summary>Đang đứng trong phòng khóa hoặc sân boss (không bỏ qua quái nào).</summary>
+        static bool InFight => s_goal != null && s_goal.Fight && Vector2.Distance(s_goal.Box.center, PlayerHealth.Current.Center) < (s_goal.Name == "boss" ? 60f : 17f);
+
+        static bool Hostile(CombatTarget t) => t != null && t.IsAlive && t.isActiveAndEnabled && !(s_skip.TryGetValue(t, out float until) && Time.time < until) && (t.GetComponent<EnemyController>() != null || t.GetComponentInParent<GoblinBoss>() != null);
+
+        static CombatTarget Find(Vector2 c)
+        {
+            CombatTarget best = null;
+            float min = InFight ? 60f : 11f;
+            foreach (CombatTarget t in CombatTarget.Active)
+            {
+                if (!Hostile(t)) continue;
+                Vector2 d = t.Center - c;
+                float high = t.GetComponentInParent<GoblinBoss>() != null || InFight ? 14f : 6f;
+                if (Mathf.Abs(d.y) > high || Mathf.Abs(d.x) > min || !InFight && !Clear(c, t.Center)) continue;
+                min = Mathf.Abs(d.x);
+                best = t;
+            }
+            return best;
+        }
+
+        /// <summary>Không có gạch đặc chắn giữa hai điểm.</summary>
+        static bool Clear(Vector2 a, Vector2 b)
+        {
+            for (int i = 1; i < 12; i++) { Vector2 q = Vector2.Lerp(a, b, i / 12f); if (s_route.Level.Solid(Mathf.FloorToInt(q.x / 2f), Mathf.FloorToInt(q.y / 2f))) return false; }
+            return true;
+        }
+
+        static readonly Dictionary<CombatTarget, float> s_spent = new Dictionary<CombatTarget, float>();
+
+        static MotorInput Fixed()
+        {
+            PlayerHealth p = PlayerHealth.Current;
+            if (!Running || p == null || PlayerControl.Blocked || s_goal == null || s_route == null) { s_fighting = false; return MotorInput.None; }
+            var ctl = p.GetComponent<OriMovementController>();
+            PlayerMotor motor = ctl.Motor;
+            Vector2 at = p.transform.position;
+            float dt = Time.fixedDeltaTime;
+            if (s_turn != 0) { int d = s_turn; s_turn = 0; return new MotorInput { MoveX = d }; }
+            if (s_swing > 0) { s_swing--; s_fighting = true; return MotorInput.None; }
+
+            if (s_busy)
+            {
+                bool cling = motor.IsWallClinging;
+                if (!motor.Grounded && !cling) s_left = true;
+                bool end = s_step >= s_steps ? motor.Grounded || cling : s_step > 3 && s_left && (motor.Grounded || cling && s_macro.Climb == 0);
+                if (!end && s_step < s_macro.Steps) return ChapterReach.Route.InputAt(s_macro, s_step++, s_side);
+                if (!end && !motor.Grounded && !cling) return new MotorInput { GrabHeld = s_macro.Grab };
+                s_busy = false;
+            }
+
+            // đánh quái gần đó trước khi đi tiếp
+            s_enemy = Find(p.Center);
+            s_fighting = s_enemy != null;
+            if (s_enemy != null && !motor.IsWallClinging)
+            {
+                s_fight += dt;
+                p.GetComponent<PlayerCombat>().Stance.Select(ElementType.Hoa); // Hỏa khắc Kim
+                s_spent.TryGetValue(s_enemy, out float spent);
+                s_spent[s_enemy] = spent + dt;
+                if (spent > (InFight ? 200f : 12f)) { s_skip[s_enemy] = Time.time + 6f; s_spent[s_enemy] = 6f; Say($"  bỏ qua {s_enemy.name} ở {s_enemy.Center}, SON {at}"); }
+                Vector2 d = s_enemy.Center - p.Center;
+                int dir = d.x >= 0f ? 1 : -1;
+                float reach = 1.6f + s_enemy.Size.x * 0.5f;
+                MotorInput m = default;
+                if (Mathf.Abs(d.x) > reach) { if (!motor.Grounded || s_route.SafeWalk(at, dir, Moving())) m.MoveX = dir; else if (!InFight && d.y < 2.6f) s_skip[s_enemy] = Time.time + 5f; }
+                else if (motor.Facing != dir) m.MoveX = dir;
+                if (d.y > 2.6f && Mathf.Abs(d.x) < 5f) { m.JumpPressed = motor.Grounded; m.JumpHeld = true; }
+                s_last = s_enemy;
+                return m;
+            }
+            if (s_last != null) { if (!s_last.IsAlive) s_kills++; s_last = null; }
+
+            if (motor.Grounded && s_goal.Box.Contains(at)) return MotorInput.None;
+            if (!motor.Grounded && !motor.IsWallClinging) return MotorInput.None;
+            s_side = motor.IsWallClinging ? motor.WallSide : 0;
+            if (!s_route.Best(at, s_side, Moving(), out s_macro, out s_steps, out float rest))
+            {
+                if (++s_stuck % 240 == 0) Say($"  chờ đường ở {at} tới {s_goal.Name}");
+                return new MotorInput { GrabHeld = s_side != 0 };
+            }
+            if (rest < s_rest - 0.5f) { s_rest = rest; s_progress = Time.time; }
+            s_busy = true;
+            s_left = false;
+            s_step = 1;
+            return ChapterReach.Route.InputAt(s_macro, 0, s_side);
+        }
+
+        static CombatTarget s_last;
+        static float s_rest, s_progress;
+
+        static List<Rect> Moving()
+        {
+            s_moving.Clear();
+            foreach (MovingPlatform m in s_plats) { Bounds b = m.GetComponentInChildren<Collider>().bounds; s_moving.Add(new Rect(b.min.x, b.max.y - 0.4f, b.size.x, 0.4f)); }
+            foreach (CrumblePlatform m in s_crumbles) { Collider c = m.GetComponentInChildren<Collider>(); if (c == null || !c.enabled) continue; Bounds b = c.bounds; s_moving.Add(new Rect(b.min.x, b.max.y - 0.4f, b.size.x, 0.4f)); }
+            return s_moving;
+        }
+    }
+}
