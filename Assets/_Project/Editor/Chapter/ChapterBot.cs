@@ -112,7 +112,7 @@ namespace SON.EditorTools.Chapter
             PlayerHealth p = PlayerHealth.Current;
             if (p == null) return;
             if (!p.IsDead) p.Vitals.RestoreAll();
-            if (!s_fighting) s_shield.SetValue(p, 0.2f); // đang nhảy bệ thì không để quái hất rơi: máy không biết né
+            if (!s_fighting || !InFight) s_shield.SetValue(p, 0.2f); // ngoài phòng khóa thì không để quái hất rơi khỏi bệ: máy không biết né
             if (ChapterUI.Talking || ChapterUI.MenuOpen) { s_talk += Time.unscaledDeltaTime; if (s_frame % 3 == 0) Press(Key.Enter); return; }
             if (GameFlow.State != GameFlow.Mode.Playing || Area.Current == null) return;
             if (Area.Current.areaName != s_area) Enter(Area.Current.areaName);
@@ -120,7 +120,7 @@ namespace SON.EditorTools.Chapter
             else if (s_key) Press(Key.J);
             if (s_goal == null || PlayerControl.Blocked) return;
             if (s_goal.Done()) { Say($"  xong {s_goal.Name} ({Time.time - s_goalStart:0.0}s)"); Next(); return; }
-            if (Time.time - s_progress > (InFight ? 240f : 150f)) { Say($"  KẸT ở {s_goal.Name}, vị trí {(Vector2)p.transform.position}"); Stop(); return; }
+            if (Time.time - s_progress > (InFight ? 240f : 300f)) { Say($"  KẸT ở {s_goal.Name}, vị trí {(Vector2)p.transform.position}"); Stop(); return; }
             if (s_goal.Act != null && s_goal.Box.Contains(p.transform.position) && !s_busy && s_frame % 12 == 0) s_goal.Act();
         }
 
@@ -236,6 +236,9 @@ namespace SON.EditorTools.Chapter
             PlayerMotor motor = ctl.Motor;
             Vector2 at = p.transform.position;
             float dt = Time.fixedDeltaTime;
+            // game đang khóa điều khiển (vừa rơi, hội thoại): không bấm gì, kẻo cú nhảy sau bị cụt nửa đầu
+            if (PlayerControl.Blocked) { s_busy = false; s_wait = 6 + s_falls % 5; return MotorInput.None; }
+            if (s_wait > 0) { s_wait--; return MotorInput.None; }
             if (s_turn != 0) { int d = s_turn; s_turn = 0; return new MotorInput { MoveX = d }; }
             if (s_swing > 0) { s_swing--; s_fighting = true; return MotorInput.None; }
 
@@ -255,6 +258,7 @@ namespace SON.EditorTools.Chapter
             if (s_enemy != null && !motor.IsWallClinging)
             {
                 s_fight += dt;
+                if (motor.Grounded) s_ground = at;
                 p.GetComponent<PlayerCombat>().Stance.Select(ElementType.Hoa); // Hỏa khắc Kim
                 s_spent.TryGetValue(s_enemy, out float spent);
                 s_spent[s_enemy] = spent + dt;
@@ -263,7 +267,7 @@ namespace SON.EditorTools.Chapter
                 int dir = d.x >= 0f ? 1 : -1;
                 float reach = 1.6f + s_enemy.Size.x * 0.5f;
                 MotorInput m = default;
-                if (Mathf.Abs(d.x) > reach) { if (!motor.Grounded || s_route.SafeWalk(at, dir, Moving())) m.MoveX = dir; else if (!InFight && d.y < 2.6f) s_skip[s_enemy] = Time.time + 5f; }
+                if (Mathf.Abs(d.x) > reach) { if (motor.Grounded ? s_route.SafeWalk(at, dir, Moving()) : InFight || (at.x - s_ground.x) * dir < 0.6f) m.MoveX = dir; else if (!InFight && d.y < 2.6f) s_skip[s_enemy] = Time.time + 5f; }
                 else if (motor.Facing != dir) m.MoveX = dir;
                 if (d.y > 2.6f && Mathf.Abs(d.x) < 5f) { m.JumpPressed = motor.Grounded; m.JumpHeld = true; }
                 s_last = s_enemy;
@@ -276,8 +280,10 @@ namespace SON.EditorTools.Chapter
             s_side = motor.IsWallClinging ? motor.WallSide : 0;
             if (!s_route.Best(at, s_side, Moving(), out s_macro, out s_steps, out float rest))
             {
-                if (++s_stuck % 240 == 0) Say($"  chờ đường ở {at} tới {s_goal.Name}");
-                return new MotorInput { GrabHeld = s_side != 0 };
+                // ngoài bản đồ đã dò: buông tường, hoặc nhích qua lại cho tới chỗ có đường
+                if (++s_stuck % 1200 == 0) Say($"  chờ đường ở {at} tới {s_goal.Name}");
+                if (s_side != 0) return MotorInput.None;
+                return new MotorInput { MoveX = s_stuck % 240 < 40 ? (s_stuck / 240 % 2 == 0 ? 1 : -1) : 0 };
             }
             if (rest < s_rest - 0.5f) { s_rest = rest; s_progress = Time.time; }
             s_busy = true;
@@ -288,6 +294,8 @@ namespace SON.EditorTools.Chapter
 
         static CombatTarget s_last;
         static float s_rest, s_progress;
+        static Vector2 s_ground;
+        static int s_wait;
 
         static List<Rect> Moving()
         {

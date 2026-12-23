@@ -76,6 +76,7 @@ export function ThuVien() {
   c.run(153, 8, 'f3 @entry:id=start f5 @sign:text=sign_thuvien f8 @enemy:kind=maygac f8 u2 f6 @enemy:kind=vaybac f8 g4^ f5 @enemy:kind=chim>1^6 f8 u2 f6 g5^ f6 @enemy:kind=ret f9 @ore:n=2 f5', { dir: -1, clear: 12 });
   c.sol(64, 8, 4, 4); c.plat(66, 13, 5); c.plat(73, 15, 6); c.plat(66, 17, 5); c.plat(73, 19, 7); c.sol(82, 21, 14, 1); c.e('enemy', 89, 22, { kind: 'vaybac' }); c.plat(98, 23, 5); c.plat(105, 25, 6); c.sol(112, 27, 14, 1); c.e('enemy', 120, 28, { kind: 'maygac' });
   c.plat(128, 29, 5); c.plat(134, 31, 6); c.plat(127, 33, 5); c.sol(108, 35, 17, 1); c.e('enemy', 114, 36, { kind: 'chim' }); c.e('ore', 122, 36, { n: 3 }); c.plat(101, 37, 5); c.plat(94, 39, 5); c.sol(64, 39, 27, 1); c.e('enemy', 82, 40, { kind: 'vaybac' }); c.e('enemy', 73, 40, { kind: 'vaybac' }); c.e('shrine', 67, 40, { id: 'thuvien' });
+  c.plat(124, 25, 15); c.plat(98, 19, 18); // bệ hứng: trượt chân ở đoạn leo thì không rơi về tận sảnh
   // phòng 2: buồng khắc ấn từ tính
   c.hole(34, 40, 30, 8); c.sol(60, 48, 4, 1); c.hole(32, 40, 28, 14); c.e('ability', 41, 40, { kind: 'WallCling', id: 'ab_wall' }); c.e('zone', 47, 40, { id: 'zone_tv', w: 24, h: 12, waves: 'maygac+chim|chim+chim+vaybac' }); c.e('hint', 36, 40, { text: 'wall' });
   // phòng 3: giếng leo dọc
