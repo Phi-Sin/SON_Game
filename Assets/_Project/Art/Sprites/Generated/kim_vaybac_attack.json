@@ -5,60 +5,61 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 104,
-    "h": 72
+    "w": 208,
+    "h": 144
    }
   },
   {
    "filename": "kim_vaybac_attack_1",
    "frame": {
-    "x": 104,
+    "x": 208,
     "y": 0,
-    "w": 104,
-    "h": 72
+    "w": 208,
+    "h": 144
    }
   },
   {
    "filename": "kim_vaybac_attack_2",
    "frame": {
-    "x": 208,
+    "x": 416,
     "y": 0,
-    "w": 104,
-    "h": 72
+    "w": 208,
+    "h": 144
    }
   },
   {
    "filename": "kim_vaybac_attack_3",
    "frame": {
-    "x": 312,
+    "x": 624,
     "y": 0,
-    "w": 104,
-    "h": 72
+    "w": 208,
+    "h": 144
    }
   },
   {
    "filename": "kim_vaybac_attack_4",
    "frame": {
-    "x": 416,
+    "x": 832,
     "y": 0,
-    "w": 104,
-    "h": 72
+    "w": 208,
+    "h": 144
    }
   }
  ],
  "meta": {
   "image": "kim_vaybac_attack.png",
   "size": {
-   "w": 520,
-   "h": 72
+   "w": 1040,
+   "h": 144
   },
   "pixelfx": {
    "id": "son-sprites/kim_vaybac_attack",
    "fps": 16,
    "loop": false,
+   "ppu": 32,
    "pivot": [
-    50.5,
-    65
+    101,
+    130
    ]
   }
  }

@@ -5,87 +5,88 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 48,
-    "h": 56
+    "w": 96,
+    "h": 112
    }
   },
   {
    "filename": "prop_emblem_wall_1",
    "frame": {
-    "x": 48,
+    "x": 96,
     "y": 0,
-    "w": 48,
-    "h": 56
+    "w": 96,
+    "h": 112
    }
   },
   {
    "filename": "prop_emblem_wall_2",
    "frame": {
-    "x": 96,
+    "x": 192,
     "y": 0,
-    "w": 48,
-    "h": 56
+    "w": 96,
+    "h": 112
    }
   },
   {
    "filename": "prop_emblem_wall_3",
    "frame": {
-    "x": 144,
+    "x": 288,
     "y": 0,
-    "w": 48,
-    "h": 56
+    "w": 96,
+    "h": 112
    }
   },
   {
    "filename": "prop_emblem_wall_4",
    "frame": {
-    "x": 192,
+    "x": 384,
     "y": 0,
-    "w": 48,
-    "h": 56
+    "w": 96,
+    "h": 112
    }
   },
   {
    "filename": "prop_emblem_wall_5",
    "frame": {
-    "x": 240,
+    "x": 480,
     "y": 0,
-    "w": 48,
-    "h": 56
+    "w": 96,
+    "h": 112
    }
   },
   {
    "filename": "prop_emblem_wall_6",
    "frame": {
-    "x": 288,
+    "x": 576,
     "y": 0,
-    "w": 48,
-    "h": 56
+    "w": 96,
+    "h": 112
    }
   },
   {
    "filename": "prop_emblem_wall_7",
    "frame": {
-    "x": 336,
+    "x": 672,
     "y": 0,
-    "w": 48,
-    "h": 56
+    "w": 96,
+    "h": 112
    }
   }
  ],
  "meta": {
   "image": "prop_emblem_wall.png",
   "size": {
-   "w": 384,
-   "h": 56
+   "w": 768,
+   "h": 112
   },
   "pixelfx": {
    "id": "son-sprites/prop_emblem_wall",
    "fps": 9,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    24.5,
-    53
+    49,
+    106
    ]
   }
  }

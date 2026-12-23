@@ -5,42 +5,43 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   },
   {
    "filename": "kim_ret_hurt_1",
    "frame": {
-    "x": 136,
+    "x": 272,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   },
   {
    "filename": "kim_ret_hurt_2",
    "frame": {
-    "x": 272,
+    "x": 544,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   }
  ],
  "meta": {
   "image": "kim_ret_hurt.png",
   "size": {
-   "w": 408,
-   "h": 64
+   "w": 816,
+   "h": 128
   },
   "pixelfx": {
    "id": "son-sprites/kim_ret_hurt",
    "fps": 12,
    "loop": false,
+   "ppu": 32,
    "pivot": [
-    68.5,
-    57
+    137,
+    114
    ]
   }
  }

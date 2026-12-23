@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -107,8 +107,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 580
-        height: 440
+        width: 1160
+        height: 880
       alignment: 9
       pivot: {x: 0.44913793, y: 0.070454545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -127,10 +127,10 @@ TextureImporter:
       name: goblin_hurt_001
       rect:
         serializedVersion: 2
-        x: 580
+        x: 1160
         y: 0
-        width: 580
-        height: 440
+        width: 1160
+        height: 880
       alignment: 9
       pivot: {x: 0.44913793, y: 0.070454545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -149,10 +149,10 @@ TextureImporter:
       name: goblin_hurt_002
       rect:
         serializedVersion: 2
-        x: 1160
+        x: 2320
         y: 0
-        width: 580
-        height: 440
+        width: 1160
+        height: 880
       alignment: 9
       pivot: {x: 0.44913793, y: 0.070454545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -186,7 +186,7 @@ TextureImporter:
       goblin_hurt_002: -1899851402
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: b63fcde18e4cfce9bdf8954911f71534
+  userData: ea831595e8c22a43ec874a7d3a5e7ce7
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

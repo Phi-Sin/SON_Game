@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -107,8 +107,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 88
-        height: 88
+        width: 176
+        height: 176
       alignment: 9
       pivot: {x: 0.48295453, y: 0.07954545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -127,10 +127,10 @@ TextureImporter:
       name: kim_maygac_walk_001
       rect:
         serializedVersion: 2
-        x: 88
+        x: 176
         y: 0
-        width: 88
-        height: 88
+        width: 176
+        height: 176
       alignment: 9
       pivot: {x: 0.48295453, y: 0.07954545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -149,10 +149,10 @@ TextureImporter:
       name: kim_maygac_walk_002
       rect:
         serializedVersion: 2
-        x: 176
+        x: 352
         y: 0
-        width: 88
-        height: 88
+        width: 176
+        height: 176
       alignment: 9
       pivot: {x: 0.48295453, y: 0.07954545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -171,10 +171,10 @@ TextureImporter:
       name: kim_maygac_walk_003
       rect:
         serializedVersion: 2
-        x: 264
+        x: 528
         y: 0
-        width: 88
-        height: 88
+        width: 176
+        height: 176
       alignment: 9
       pivot: {x: 0.48295453, y: 0.07954545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -193,10 +193,10 @@ TextureImporter:
       name: kim_maygac_walk_004
       rect:
         serializedVersion: 2
-        x: 352
+        x: 704
         y: 0
-        width: 88
-        height: 88
+        width: 176
+        height: 176
       alignment: 9
       pivot: {x: 0.48295453, y: 0.07954545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -215,10 +215,10 @@ TextureImporter:
       name: kim_maygac_walk_005
       rect:
         serializedVersion: 2
-        x: 440
+        x: 880
         y: 0
-        width: 88
-        height: 88
+        width: 176
+        height: 176
       alignment: 9
       pivot: {x: 0.48295453, y: 0.07954545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -237,10 +237,10 @@ TextureImporter:
       name: kim_maygac_walk_006
       rect:
         serializedVersion: 2
-        x: 528
+        x: 1056
         y: 0
-        width: 88
-        height: 88
+        width: 176
+        height: 176
       alignment: 9
       pivot: {x: 0.48295453, y: 0.07954545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -259,10 +259,10 @@ TextureImporter:
       name: kim_maygac_walk_007
       rect:
         serializedVersion: 2
-        x: 616
+        x: 1232
         y: 0
-        width: 88
-        height: 88
+        width: 176
+        height: 176
       alignment: 9
       pivot: {x: 0.48295453, y: 0.07954545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -301,7 +301,7 @@ TextureImporter:
       kim_maygac_walk_007: -531506270
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 5b436825e2b10f452ea779d4ea69fc9a
+  userData: 9f5f18eb0ba9fbe3ca7fae221f5732f1
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

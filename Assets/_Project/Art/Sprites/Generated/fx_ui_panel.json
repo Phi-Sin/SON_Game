@@ -20,6 +20,7 @@
    "id": "son-sprites/fx_ui_panel",
    "fps": 1,
    "loop": true,
+   "ppu": 16,
    "pivot": [
     0.5,
     25

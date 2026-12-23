@@ -90,6 +90,7 @@ namespace SON.EditorTools.Chapter
             On<GameFlow>(game).Configure(cut, ui, new Behaviour[0]);
             Camera cam = scene.GetRootGameObjects().Select(g => g.GetComponent<Camera>()).First(c => c != null);
             On<ScreenShake>(cam.gameObject);
+            UnityEngine.Rendering.Universal.CameraExtensions.GetUniversalAdditionalCameraData(cam).renderPostProcessing = true;
             // khung hình: SON đứng hơi thấp hơn giữa màn hình để thấy nhiều trời, ít đất
             var composer = Object.FindAnyObjectByType<Unity.Cinemachine.CinemachinePositionComposer>(FindObjectsInactive.Include);
             if (composer != null)

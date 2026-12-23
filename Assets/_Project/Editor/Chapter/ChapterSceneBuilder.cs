@@ -48,7 +48,7 @@ namespace SON.EditorTools.Chapter
         // ---------- ngữ cảnh của khu đang dựng ----------
         static LevelFile s_l;
         static Transform s_root, s_props, s_actors, s_hazards, s_barren, s_alive;
-        static readonly List<AreaTerrain.Lamp> s_lamps = new List<AreaTerrain.Lamp>();
+        static readonly List<AreaFieldBaker.Lamp> s_lamps = new List<AreaFieldBaker.Lamp>();
         static readonly List<Area.Entry> s_entries = new List<Area.Entry>();
         static ChapterContentSO s_content;
 
@@ -97,7 +97,7 @@ namespace SON.EditorTools.Chapter
             return r;
         }
 
-        static void Light(float x, float y, float radius, Color c, float power) => s_lamps.Add(new AreaTerrain.Lamp { position = new Vector2(x, y), radius = radius, color = c * power });
+        static void Light(float x, float y, float radius, Color c, float power) => s_lamps.Add(new AreaFieldBaker.Lamp { position = new Vector2(x, y), radius = radius, color = c * power });
 
         static BoxCollider Box(GameObject g, Vector2 size, Vector2 center, int layer)
         {
@@ -134,19 +134,22 @@ namespace SON.EditorTools.Chapter
             foreach (LevelRoom r in s_l.rooms) Node("Room_" + r.name, rooms).gameObject.AddComponent<CameraRoom>().SetBounds(new Rect(r.x, r.y, r.w, r.h));
             foreach (LevelEnt e in s_l.ents) Ent(e);
             HazardTiles();
-            Life();
+            Arches();
             int boxes = Colliders(terrain);
-            Renderer[] terrainRenderers = Terrain(terrain, asset);
-            GameObject back = Backdrop(s_l.backdrop, "Backdrop");
-            string alive = s_l.backdrop == "DatHoang" ? "DatHoang1" : s_l.backdrop == "ThanhPho" ? "ThanhPho_R" : null;
+            AreaArtBuilder.Style style = AreaArtBuilder.StyleOf(s_l.theme);
+            var (field, light) = AreaFieldBaker.Bake(s_l, s_lamps);
             var off = new List<GameObject> { s_barren.gameObject };
             var on = new List<GameObject> { s_alive.gameObject };
-            if (alive != null) { off.Add(back); on.Add(Backdrop(alive, "Backdrop_Restored")); }
+            Backdrops(style, off, on);
+            var swaps = new List<AreaLook.Swap>();
+            AreaStage stage = AreaArtBuilder.Stage(s_l, s_root, field, light, style);
             Motes(s_l.theme);
+            AreaArtBuilder.Shells(s_l.theme, s_root, style, swaps);
+            AreaArtBuilder.Decor(s_l, asset, s_root, s_barren, s_alive, style);
+            var (falls, pools) = AreaArtBuilder.Waters(s_l, s_root, s_barren, s_alive, style);
 
             bool valley = s_l.theme == "HoangMac", still = s_l.theme == "Than";
-            rootGo.AddComponent<AreaLook>().Configure(terrainRenderers, SpriteSheets.TileMat(s_l.theme), valley ? SpriteSheets.TileMat("HoangMac_R") : null,
-                Color.white, still ? Color.white : valley ? new Color(1.12f, 1.12f, 1.08f) : new Color(1.3f, 1.27f, 1.18f), off.ToArray(), on.ToArray());
+            rootGo.AddComponent<AreaLook>().Configure(swaps.ToArray(), off.ToArray(), on.ToArray(), stage);
 
             area.areaName = name;
             area.title = s_l.title;
@@ -161,37 +164,10 @@ namespace SON.EditorTools.Chapter
             EditorSceneManager.MarkSceneDirty(scene);
             EditorSceneManager.SaveScene(scene, path);
             GreyboxRoomsBuilder.AddToBuildSettings(path);
-            return $"{name}: {boxes} khối va chạm, {s_l.ents.Length} vật thể, {s_lamps.Count} đèn, {terrainRenderers.Length} mảng địa hình";
+            return $"{name}: {boxes} khối va chạm, {s_l.ents.Length} vật thể, {s_lamps.Count} đèn, {falls} thác, {pools} vũng nước";
         }
 
         // ---------- địa hình ----------
-
-        static Renderer[] Terrain(Transform parent, TextAsset asset)
-        {
-            var chunks = new List<AreaTerrain.Chunk>();
-            var rs = new List<Renderer>();
-            Material m = SpriteSheets.TileMat(s_l.theme);
-            MeshFilter Part(string n, int order)
-            {
-                Transform t = Node(n, parent);
-                var f = t.gameObject.AddComponent<MeshFilter>();
-                var r = t.gameObject.AddComponent<MeshRenderer>();
-                r.sharedMaterial = m;
-                r.sortingOrder = order;
-                r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
-                r.receiveShadows = false;
-                r.lightProbeUsage = UnityEngine.Rendering.LightProbeUsage.Off;
-                rs.Add(r);
-                return f;
-            }
-            for (int y = 0; y < s_l.h; y += AreaTerrain.Size)
-                for (int x = 0; x < s_l.w; x += AreaTerrain.Size)
-                    chunks.Add(new AreaTerrain.Chunk { x = x, y = y, back = Part($"Back_{x}_{y}", SortOrder.BackWall), front = Part($"Front_{x}_{y}", SortOrder.Terrain) });
-            var at = parent.gameObject.AddComponent<AreaTerrain>();
-            at.Configure(asset, chunks.ToArray(), s_lamps.ToArray());
-            at.Build();
-            return rs.ToArray();
-        }
 
         static int Colliders(Transform parent)
         {
@@ -264,11 +240,7 @@ namespace SON.EditorTools.Chapter
                         var g = Obj("Toxic", s_hazards, x * T, y * T);
                         float top = (y + 1) * T;
                         g.AddComponent<HazardZone>().Configure(new Rect(x * T + 0.2f, (y - d + 1) * T, n * T - 0.4f, d * T - 0.9f), true);
-                        for (int i = 0; i < n; i++)
-                        {
-                            Actor(g.transform, "Top", "prop_toxic_top", (x + i) * T, y * T, -0.1f, SortOrder.Hazard);
-                            for (int j = 1; j < d; j++) Still(g.transform, "Body", "prop_toxic_body", (x + i) * T, (y - j) * T, -0.1f, SortOrder.Hazard);
-                        }
+                        AreaArtBuilder.Pool(g.transform, s_root, x * T, top - 0.55f, n * T, d * T - 0.3f, 5, -1f, 2.2f);
                         Glow(g.transform, (x + n * 0.5f) * T, top, 12f + n * 1.5f, new Color(0.35f, 0.9f, 0.3f, 0.32f));
                         Light((x + n * 0.5f) * T, top, 9f + n, Green, 0.34f);
                         x += n;
@@ -276,35 +248,35 @@ namespace SON.EditorTools.Chapter
                 }
         }
 
-        // ---------- sức sống sau khi khôi phục, và nét tàn tạ trước đó ----------
-
-        static void Life()
+        /// <summary>Hai cổng hoa bạc quanh Hoa Đàn lớn của vùng đất đã hồi sinh.</summary>
+        static void Arches()
         {
-            bool valley = s_l.theme == "HoangMac";
-            if (s_l.theme == "Than") return;
-            for (int y = 1; y < s_l.h; y++)
-                for (int x = 1; x < s_l.w - 1; x++)
+            if (s_l.theme != "HoangMac") return;
+            foreach (LevelEnt e in s_l.ents)
+                if (e.t == "shrine")
                 {
-                    if (!s_l.Solid(x, y - 1) || (s_l.At(x, y) != '.' && s_l.At(x, y) != ' ')) continue;
-                    bool open = s_l.At(x, y) == ' ' || s_l.At(x, Mathf.Min(s_l.h - 1, y + 4)) == ' ';
-                    float k = Hash(x, y, 1), px = (x + 0.5f) * T;
-                    if (k < (valley ? 0.95f : open ? 0.55f : 0.22f))
-                        Actor(s_alive, "Grass", "fx_grass_" + (int)(Hash(x, y, 2) * 2.99f), px + Hash(x, y, 4) - 0.5f, y * T, 0.2f, Hash(x, y, 5) < 0.3f ? SortOrder.Player + 6 : SortOrder.Props + 2, false, Hash(x, y, 6));
-                    if (Hash(x, y, 8) < (valley ? 0.12f : open ? 0.05f : 0.015f))
-                        Actor(s_alive, "Flower", "fx_flower_big", px, y * T, 1f, SortOrder.Props + 1, false, Hash(x, y, 9));
+                    Still(s_alive, "SilverArch", "prop_silver_arch", e.x - 16f, e.y, 1.6f, SortOrder.BackProps);
+                    Still(s_alive, "SilverArch", "prop_silver_arch", e.x + 26f, e.y, 1.6f, SortOrder.BackProps);
                 }
-            if (valley)
-                foreach (LevelEnt e in s_l.ents)
-                    if (e.t == "shrine")
-                    {
-                        Still(s_alive, "SilverArch", "prop_silver_arch", e.x - 16f, e.y, 1.6f, SortOrder.BackProps);
-                        Still(s_alive, "SilverArch", "prop_silver_arch", e.x + 26f, e.y, 1.6f, SortOrder.BackProps);
-                    }
         }
 
         // ---------- nền xa, bụi ----------
 
-        static GameObject Backdrop(string theme, string n)
+        /// <summary>Khu ngoài trời có hai nền (hoang, hồi sinh); phòng kín đè nền nội thất lên; khu toàn nội thất chỉ có nền nội thất.</summary>
+        static void Backdrops(AreaArtBuilder.Style style, List<GameObject> off, List<GameObject> on)
+        {
+            bool outdoor = style.hall == null || s_l.theme == "NgoaiO";
+            if (outdoor)
+            {
+                off.Add(Backdrop(s_l.backdrop, "Backdrop", 0, false, System.Array.Empty<Rect>()));
+                on.Add(Backdrop(s_l.backdrop == "DatHoang" ? "DatHoang1" : "ThanhPho_R", "Backdrop_Restored", 0, false, System.Array.Empty<Rect>()));
+            }
+            if (style.hall == null) return;
+            Rect[] rooms = outdoor ? s_l.rooms.Where(r => r.name.StartsWith("Cống")).Select(r => new Rect(r.x, r.y, r.w, r.h)).ToArray() : System.Array.Empty<Rect>();
+            if (!outdoor || rooms.Length > 0) Backdrop(style.hall, "Backdrop_Hall", 20, true, rooms);
+        }
+
+        static GameObject Backdrop(string theme, string n, int order, bool tiled, Rect[] rooms)
         {
             Transform b = Node(n, s_root);
             var rs = new Renderer[4];
@@ -317,11 +289,11 @@ namespace SON.EditorTools.Chapter
                 q.transform.localPosition = new Vector3(0f, 0f, 40f);
                 rs[i] = q.GetComponent<Renderer>();
                 rs[i].sharedMaterial = SpriteSheets.BackdropMat(theme, SpriteSheets.Layers[i]);
-                rs[i].sortingOrder = i == 0 ? SortOrder.Sky : SortOrder.Backdrop + i;
+                rs[i].sortingOrder = SortOrder.Sky + order + i * 5;
                 rs[i].shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
             }
             LevelEnt mark = s_l.ents.FirstOrDefault(e => e.t == "shrine") ?? s_l.ents.First(e => e.t == "entry");
-            b.gameObject.AddComponent<AreaBackdrop>().Configure(rs, mark.y + 14f);
+            b.gameObject.AddComponent<AreaBackdrop>().Configure(rs, mark.y + 6f, tiled, rooms);
             return b.gameObject;
         }
 
@@ -329,19 +301,19 @@ namespace SON.EditorTools.Chapter
         {
             switch (theme)
             {
-                case "Than": Mote(s_root, "Embers", new Color(1f, 0.55f, 0.2f, 0.9f), 26f, new Vector2(0.2f, 1.6f), 0.13f, true); break;
+                case "Than": Mote(s_root, "Embers", new Color(1f, 0.55f, 0.2f, 0.9f), 26f, new Vector2(0.2f, 1.6f), 0.2f, true); break;
                 case "HoangMac":
-                    Mote(s_barren, "Dust", new Color(0.8f, 0.76f, 0.78f, 0.4f), 30f, new Vector2(-2.4f, 0.1f), 0.13f, false);
-                    Mote(s_alive, "Pollen", new Color(1f, 0.93f, 0.6f, 0.9f), 26f, new Vector2(0.7f, 0.5f), 0.13f, true);
-                    Mote(s_alive, "Petals", new Color(1f, 0.66f, 0.82f, 0.95f), 12f, new Vector2(1.8f, -1.1f), 0.32f, false);
+                    Mote(s_barren, "Dust", new Color(0.8f, 0.76f, 0.78f, 0.4f), 30f, new Vector2(-2.4f, 0.1f), 0.2f, false);
+                    Mote(s_alive, "Pollen", new Color(1f, 0.93f, 0.6f, 0.9f), 26f, new Vector2(0.7f, 0.5f), 0.2f, true);
+                    Mote(s_alive, "Petals", new Color(1f, 0.66f, 0.82f, 0.95f), 12f, new Vector2(1.8f, -1.1f), 0.42f, false);
                     break;
-                case "Xuong": Mote(s_root, "Sparks", new Color(1f, 0.7f, 0.3f, 0.8f), 18f, new Vector2(0.4f, 1f), 0.13f, true); break;
-                case "ThuVien": Mote(s_root, "PaperDust", new Color(0.9f, 0.85f, 1f, 0.55f), 20f, new Vector2(0.3f, 0.35f), 0.13f, true); break;
-                case "KhoVuKhi": Mote(s_root, "Ash", new Color(1f, 0.6f, 0.45f, 0.6f), 20f, new Vector2(-0.6f, 0.5f), 0.13f, true); break;
-                case "DaiTanTich": Mote(s_root, "Glint", new Color(0.55f, 1f, 0.85f, 0.75f), 22f, new Vector2(0.2f, 0.7f), 0.13f, true); break;
-                default: Mote(s_root, "Rust", new Color(0.75f, 0.85f, 0.6f, 0.45f), 24f, new Vector2(-1.1f, 0.25f), 0.13f, false); break;
+                case "Xuong": Mote(s_root, "Sparks", new Color(1f, 0.7f, 0.3f, 0.8f), 18f, new Vector2(0.4f, 1f), 0.2f, true); break;
+                case "ThuVien": Mote(s_root, "PaperDust", new Color(0.9f, 0.85f, 1f, 0.55f), 20f, new Vector2(0.3f, 0.35f), 0.2f, true); break;
+                case "KhoVuKhi": Mote(s_root, "Ash", new Color(1f, 0.6f, 0.45f, 0.6f), 20f, new Vector2(-0.6f, 0.5f), 0.2f, true); break;
+                case "DaiTanTich": Mote(s_root, "Glint", new Color(0.55f, 1f, 0.85f, 0.75f), 22f, new Vector2(0.2f, 0.7f), 0.2f, true); break;
+                default: Mote(s_root, "Rust", new Color(0.75f, 0.85f, 0.6f, 0.45f), 24f, new Vector2(-1.1f, 0.25f), 0.2f, false); break;
             }
-            if (theme != "HoangMac" && theme != "Than") Mote(s_alive, "Petals", new Color(1f, 0.75f, 0.86f, 0.9f), 7f, new Vector2(1.4f, -0.9f), 0.28f, false);
+            if (theme != "HoangMac" && theme != "Than") Mote(s_alive, "Petals", new Color(1f, 0.75f, 0.86f, 0.9f), 7f, new Vector2(1.4f, -0.9f), 0.4f, false);
         }
 
         static void Mote(Transform parent, string n, Color c, float rate, Vector2 drift, float size, bool glow)
@@ -368,7 +340,9 @@ namespace SON.EditorTools.Chapter
             gr.SetKeys(new[] { new GradientColorKey(Color.white, 0f), new GradientColorKey(Color.white, 1f) }, new[] { new GradientAlphaKey(0f, 0f), new GradientAlphaKey(1f, 0.2f), new GradientAlphaKey(1f, 0.7f), new GradientAlphaKey(0f, 1f) });
             col.color = gr;
             var r = g.GetComponent<ParticleSystemRenderer>();
-            r.sharedMaterial = SpriteSheets.Mat(glow ? "MoteGlow" : "Mote", "SON/World", null, glow);
+            bool petal = n == "Petals";
+            if (petal) { main.startRotation = new ParticleSystem.MinMaxCurve(0f, 6.28f); var ro = ps.rotationOverLifetime; ro.enabled = true; ro.z = new ParticleSystem.MinMaxCurve(-1.4f, 1.4f); }
+            r.sharedMaterial = petal ? AssetDatabase.LoadAssetAtPath<Material>(SpriteSheets.MatDir + "/Leaf.mat") : SpriteSheets.Mat(glow ? "MoteGlow" : "Mote", "SON/World", SpriteSheets.Tex(SpriteSheets.DecorDir + "/Mote.png"), glow);
             r.sortingOrder = SortOrder.Foreground;
             r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
             g.AddComponent<CameraFollower>().Configure(new Vector3(0f, 0f, -1f));
@@ -542,14 +516,12 @@ namespace SON.EditorTools.Chapter
                     g.AddComponent<ToxicTrial>().Configure(new Rect(e.x - w * 0.5f, e.y, w, e.h * T), e.speed > 0f ? e.speed : 3.1f, s, "dew_trial", new Vector2(e.x, e.y - 16f + 0.1f));
                     break;
                 }
-                case "tree":
-                    Still(s_barren, "DeadTree", "prop_dead_tree", e.x, e.y, 1.4f, SortOrder.Props);
-                    Actor(s_alive, "Tree", "fx_tree_alive", e.x, e.y, 1.4f, SortOrder.Props);
-                    break;
+                case "tree": break; // cây do AreaDecor trồng
                 case "vista": Obj("Vista", s_actors, e.x, e.y).AddComponent<VistaZoneTrigger>().Configure(new Rect(e.x - e.w * 0.5f, e.y, e.w, e.h), Mathf.Max(0.25f, e.zoom)); break;
                 case "prop":
                 {
                     bool dead = e.name.StartsWith("dead_");
+                    if (dead) break; // cây khô, bụi khô do AreaDecor trồng
                     SpriteRenderer r = Still(dead && s_l.theme == "HoangMac" ? s_barren : s_props, e.name, "prop_" + e.name, e.x, e.y, e.z != 0f ? e.z : 1f, e.order != 0 ? e.order : SortOrder.Props);
                     r.flipX = e.flip;
                     if (r.sortingOrder < 0) { float k = Mathf.Lerp(1f, 0.82f, Hash(e.x, e.y, 12)); r.color = new Color(k, k, k); }

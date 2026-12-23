@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 448eff8061fb4fd489d53d0efe25598f, type: 3}
+  m_Name: ThuVien
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.AreaMoodSO
+  ambient: {r: 0.62, g: 0.57, b: 0.8, a: 1}
+  sun: {r: 0.96, g: 0.86, b: 1.08, a: 1}
+  sunDirection: {x: -0.5, y: 0.8, z: 0.4}
+  rim: {r: 0.86, g: 0.76, b: 1, a: 1}
+  self: {r: 0.5, g: 0.38, b: 0.32, a: 1}
+  selfRadius: 7
+  fog: {r: 0.5, g: 0.45, b: 0.7, a: 1}
+  mist: 0.4
+  ray: {r: 0.95, g: 0.9, b: 1, a: 1}
+  rays: 0.4
+  backdrop: {r: 1, g: 1, b: 1, a: 1}
+  wind: 0.35
+  windDirection: 1
+  gust: 0.6
+  leafA: {r: 0.9098039, g: 0.8627451, b: 0.78431374, a: 1}
+  leafB: {r: 0.72156864, g: 0.6431373, b: 0.84705883, a: 1}
+  exposure: 0
+  contrast: 6
+  saturation: 6
+  vignette: 0.3
+  bloom: 0.85
+  bloomThreshold: 0.92

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ground_DaiTanTich_Ledge
+  m_Shader: {fileID: 4800000, guid: 8deb4e8dc015e2d488f03a293d06734e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: b149aa34426f9fa4aa75b44948905491, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Bump: 3
+    - _Cover: 0.7
+    - _Fall: 0.42
+    - _Gloss: 0.55
+    - _Grow: 0.12
+    - _Haze: 0.06
+    - _Kind: 0
+    - _Reach: 5
+    - _Rough: 0.6
+    - _Tile: 32
+    m_Colors:
+    - _BaseColor: {r: 0.72, g: 0.72, b: 0.72, a: 1}
+    - _CoverA: {r: 0.10980392, g: 0.29803923, b: 0.26666668, a: 1}
+    - _CoverB: {r: 0.4862745, g: 0.68235296, b: 0.45490196, a: 1}
+    - _Deep: {r: 0.03137255, g: 0.101960786, b: 0.11764706, a: 1}
+    - _Ember: {r: 0, g: 0, b: 0, a: 0.94}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 96,
-    "h": 88
+    "w": 192,
+    "h": 176
    }
   },
   {
    "filename": "son_rest_1",
    "frame": {
-    "x": 96,
+    "x": 192,
     "y": 0,
-    "w": 96,
-    "h": 88
+    "w": 192,
+    "h": 176
    }
   },
   {
    "filename": "son_rest_2",
    "frame": {
-    "x": 192,
+    "x": 384,
     "y": 0,
-    "w": 96,
-    "h": 88
+    "w": 192,
+    "h": 176
    }
   },
   {
    "filename": "son_rest_3",
    "frame": {
-    "x": 288,
+    "x": 576,
     "y": 0,
-    "w": 96,
-    "h": 88
+    "w": 192,
+    "h": 176
    }
   },
   {
    "filename": "son_rest_4",
    "frame": {
-    "x": 384,
+    "x": 768,
     "y": 0,
-    "w": 96,
-    "h": 88
+    "w": 192,
+    "h": 176
    }
   },
   {
    "filename": "son_rest_5",
    "frame": {
-    "x": 480,
+    "x": 960,
     "y": 0,
-    "w": 96,
-    "h": 88
+    "w": 192,
+    "h": 176
    }
   }
  ],
  "meta": {
   "image": "son_rest.png",
   "size": {
-   "w": 576,
-   "h": 88
+   "w": 1152,
+   "h": 176
   },
   "pixelfx": {
    "id": "son-sprites/son_rest",
    "fps": 6,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    44.5,
-    79
+    89,
+    158
    ]
   }
  }

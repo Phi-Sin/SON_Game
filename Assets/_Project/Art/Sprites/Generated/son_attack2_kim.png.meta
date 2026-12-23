@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -107,8 +107,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 96
-        height: 88
+        width: 192
+        height: 176
       alignment: 9
       pivot: {x: 0.46354166, y: 0.10227273}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -127,10 +127,10 @@ TextureImporter:
       name: son_attack2_kim_001
       rect:
         serializedVersion: 2
-        x: 96
+        x: 192
         y: 0
-        width: 96
-        height: 88
+        width: 192
+        height: 176
       alignment: 9
       pivot: {x: 0.46354166, y: 0.10227273}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -149,10 +149,10 @@ TextureImporter:
       name: son_attack2_kim_002
       rect:
         serializedVersion: 2
-        x: 192
+        x: 384
         y: 0
-        width: 96
-        height: 88
+        width: 192
+        height: 176
       alignment: 9
       pivot: {x: 0.46354166, y: 0.10227273}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -171,10 +171,10 @@ TextureImporter:
       name: son_attack2_kim_003
       rect:
         serializedVersion: 2
-        x: 288
+        x: 576
         y: 0
-        width: 96
-        height: 88
+        width: 192
+        height: 176
       alignment: 9
       pivot: {x: 0.46354166, y: 0.10227273}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -193,10 +193,10 @@ TextureImporter:
       name: son_attack2_kim_004
       rect:
         serializedVersion: 2
-        x: 384
+        x: 768
         y: 0
-        width: 96
-        height: 88
+        width: 192
+        height: 176
       alignment: 9
       pivot: {x: 0.46354166, y: 0.10227273}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -215,10 +215,10 @@ TextureImporter:
       name: son_attack2_kim_005
       rect:
         serializedVersion: 2
-        x: 480
+        x: 960
         y: 0
-        width: 96
-        height: 88
+        width: 192
+        height: 176
       alignment: 9
       pivot: {x: 0.46354166, y: 0.10227273}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -237,10 +237,10 @@ TextureImporter:
       name: son_attack2_kim_006
       rect:
         serializedVersion: 2
-        x: 576
+        x: 1152
         y: 0
-        width: 96
-        height: 88
+        width: 192
+        height: 176
       alignment: 9
       pivot: {x: 0.46354166, y: 0.10227273}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -259,10 +259,10 @@ TextureImporter:
       name: son_attack2_kim_007
       rect:
         serializedVersion: 2
-        x: 672
+        x: 1344
         y: 0
-        width: 96
-        height: 88
+        width: 192
+        height: 176
       alignment: 9
       pivot: {x: 0.46354166, y: 0.10227273}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -301,7 +301,7 @@ TextureImporter:
       son_attack2_kim_007: 1142189561
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 3bdee83fc6e2c9e9bce455cc46965aa6
+  userData: a9950238889e8b90b1c744c970a7d363
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

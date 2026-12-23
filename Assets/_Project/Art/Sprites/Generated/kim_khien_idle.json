@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   },
   {
    "filename": "kim_khien_idle_1",
    "frame": {
-    "x": 136,
+    "x": 272,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   },
   {
    "filename": "kim_khien_idle_2",
    "frame": {
-    "x": 272,
+    "x": 544,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   },
   {
    "filename": "kim_khien_idle_3",
    "frame": {
-    "x": 408,
+    "x": 816,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   },
   {
    "filename": "kim_khien_idle_4",
    "frame": {
-    "x": 544,
+    "x": 1088,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   },
   {
    "filename": "kim_khien_idle_5",
    "frame": {
-    "x": 680,
+    "x": 1360,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   }
  ],
  "meta": {
   "image": "kim_khien_idle.png",
   "size": {
-   "w": 816,
-   "h": 120
+   "w": 1632,
+   "h": 240
   },
   "pixelfx": {
    "id": "son-sprites/kim_khien_idle",
    "fps": 7,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    62.5,
-    111
+    125,
+    222
    ]
   }
  }

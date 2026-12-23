@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 40,
-    "h": 96
+    "w": 80,
+    "h": 192
    }
   },
   {
    "filename": "prop_lamp_1",
    "frame": {
-    "x": 40,
+    "x": 80,
     "y": 0,
-    "w": 40,
-    "h": 96
+    "w": 80,
+    "h": 192
    }
   },
   {
    "filename": "prop_lamp_2",
    "frame": {
-    "x": 80,
+    "x": 160,
     "y": 0,
-    "w": 40,
-    "h": 96
+    "w": 80,
+    "h": 192
    }
   },
   {
    "filename": "prop_lamp_3",
    "frame": {
-    "x": 120,
+    "x": 240,
     "y": 0,
-    "w": 40,
-    "h": 96
+    "w": 80,
+    "h": 192
    }
   },
   {
    "filename": "prop_lamp_4",
    "frame": {
-    "x": 160,
+    "x": 320,
     "y": 0,
-    "w": 40,
-    "h": 96
+    "w": 80,
+    "h": 192
    }
   },
   {
    "filename": "prop_lamp_5",
    "frame": {
-    "x": 200,
+    "x": 400,
     "y": 0,
-    "w": 40,
-    "h": 96
+    "w": 80,
+    "h": 192
    }
   }
  ],
  "meta": {
   "image": "prop_lamp.png",
   "size": {
-   "w": 240,
-   "h": 96
+   "w": 480,
+   "h": 192
   },
   "pixelfx": {
    "id": "son-sprites/prop_lamp",
    "fps": 7,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    16.5,
-    93
+    33,
+    186
    ]
   }
  }

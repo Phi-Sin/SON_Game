@@ -5,24 +5,25 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 56,
-    "h": 128
+    "w": 112,
+    "h": 256
    }
   }
  ],
  "meta": {
   "image": "prop_sword_stuck.png",
   "size": {
-   "w": 56,
-   "h": 128
+   "w": 112,
+   "h": 256
   },
   "pixelfx": {
    "id": "son-sprites/prop_sword_stuck",
    "fps": 1,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    28.5,
-    125
+    57,
+    250
    ]
   }
  }

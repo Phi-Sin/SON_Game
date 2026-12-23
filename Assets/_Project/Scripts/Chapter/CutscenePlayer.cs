@@ -150,7 +150,8 @@ namespace SON.Chapter
                 if (tex == null) continue;
                 layers[i].texture = tex;
                 float par = i * 0.45f + 0.1f;
-                layers[i].uvRect = new Rect(Mathf.Round(scroll * par * 1024f) / 1024f, 0.02f, 0.9375f, 1f);
+                // lớp nền cao 42 u, khung hình 60×33,75 u: cắt đúng tỉ lệ
+                layers[i].uvRect = new Rect(scroll * par * 0.6f, 0.1f, 60f / (42f * tex.width / tex.height), 33.75f / 42f);
                 layers[i].color = new Color(1f, 1f, 1f, alpha);
                 layers[i].rectTransform.anchoredPosition = new Vector2(0f, i == 0 ? 0f : rise * par);
             }

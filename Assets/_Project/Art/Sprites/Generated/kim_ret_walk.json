@@ -5,87 +5,88 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   },
   {
    "filename": "kim_ret_walk_1",
    "frame": {
-    "x": 136,
+    "x": 272,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   },
   {
    "filename": "kim_ret_walk_2",
    "frame": {
-    "x": 272,
+    "x": 544,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   },
   {
    "filename": "kim_ret_walk_3",
    "frame": {
-    "x": 408,
+    "x": 816,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   },
   {
    "filename": "kim_ret_walk_4",
    "frame": {
-    "x": 544,
+    "x": 1088,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   },
   {
    "filename": "kim_ret_walk_5",
    "frame": {
-    "x": 680,
+    "x": 1360,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   },
   {
    "filename": "kim_ret_walk_6",
    "frame": {
-    "x": 816,
+    "x": 1632,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   },
   {
    "filename": "kim_ret_walk_7",
    "frame": {
-    "x": 952,
+    "x": 1904,
     "y": 0,
-    "w": 136,
-    "h": 64
+    "w": 272,
+    "h": 128
    }
   }
  ],
  "meta": {
   "image": "kim_ret_walk.png",
   "size": {
-   "w": 1088,
-   "h": 64
+   "w": 2176,
+   "h": 128
   },
   "pixelfx": {
    "id": "son-sprites/kim_ret_walk",
    "fps": 14,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    68.5,
-    57
+    137,
+    114
    ]
   }
  }

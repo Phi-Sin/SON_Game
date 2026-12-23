@@ -5,24 +5,25 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 56,
-    "h": 64
+    "w": 112,
+    "h": 128
    }
   }
  ],
  "meta": {
   "image": "prop_sign_post.png",
   "size": {
-   "w": 56,
-   "h": 64
+   "w": 112,
+   "h": 128
   },
   "pixelfx": {
    "id": "son-sprites/prop_sign_post",
    "fps": 1,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    28.5,
-    61
+    57,
+    122
    ]
   }
  }

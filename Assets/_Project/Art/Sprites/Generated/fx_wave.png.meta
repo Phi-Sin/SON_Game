@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -107,8 +107,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 56
-        height: 60
+        width: 112
+        height: 120
       alignment: 9
       pivot: {x: 0.5089286, y: 0.033333335}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -127,10 +127,10 @@ TextureImporter:
       name: fx_wave_001
       rect:
         serializedVersion: 2
-        x: 56
+        x: 112
         y: 0
-        width: 56
-        height: 60
+        width: 112
+        height: 120
       alignment: 9
       pivot: {x: 0.5089286, y: 0.033333335}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -149,10 +149,10 @@ TextureImporter:
       name: fx_wave_002
       rect:
         serializedVersion: 2
-        x: 112
+        x: 224
         y: 0
-        width: 56
-        height: 60
+        width: 112
+        height: 120
       alignment: 9
       pivot: {x: 0.5089286, y: 0.033333335}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -171,10 +171,10 @@ TextureImporter:
       name: fx_wave_003
       rect:
         serializedVersion: 2
-        x: 168
+        x: 336
         y: 0
-        width: 56
-        height: 60
+        width: 112
+        height: 120
       alignment: 9
       pivot: {x: 0.5089286, y: 0.033333335}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -193,10 +193,10 @@ TextureImporter:
       name: fx_wave_004
       rect:
         serializedVersion: 2
-        x: 224
+        x: 448
         y: 0
-        width: 56
-        height: 60
+        width: 112
+        height: 120
       alignment: 9
       pivot: {x: 0.5089286, y: 0.033333335}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -215,10 +215,10 @@ TextureImporter:
       name: fx_wave_005
       rect:
         serializedVersion: 2
-        x: 280
+        x: 560
         y: 0
-        width: 56
-        height: 60
+        width: 112
+        height: 120
       alignment: 9
       pivot: {x: 0.5089286, y: 0.033333335}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -255,7 +255,7 @@ TextureImporter:
       fx_wave_005: 610517303
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: b51bdaad22312ae7b48b190c03f771de
+  userData: 257e9a57e71db59e609a725c53f24947
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

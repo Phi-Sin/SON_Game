@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 80,
-    "h": 144
+    "w": 160,
+    "h": 288
    }
   },
   {
    "filename": "prop_gate_melt_1",
    "frame": {
-    "x": 80,
+    "x": 160,
     "y": 0,
-    "w": 80,
-    "h": 144
+    "w": 160,
+    "h": 288
    }
   },
   {
    "filename": "prop_gate_melt_2",
    "frame": {
-    "x": 160,
+    "x": 320,
     "y": 0,
-    "w": 80,
-    "h": 144
+    "w": 160,
+    "h": 288
    }
   },
   {
    "filename": "prop_gate_melt_3",
    "frame": {
-    "x": 240,
+    "x": 480,
     "y": 0,
-    "w": 80,
-    "h": 144
+    "w": 160,
+    "h": 288
    }
   },
   {
    "filename": "prop_gate_melt_4",
    "frame": {
-    "x": 320,
+    "x": 640,
     "y": 0,
-    "w": 80,
-    "h": 144
+    "w": 160,
+    "h": 288
    }
   },
   {
    "filename": "prop_gate_melt_5",
    "frame": {
-    "x": 400,
+    "x": 800,
     "y": 0,
-    "w": 80,
-    "h": 144
+    "w": 160,
+    "h": 288
    }
   }
  ],
  "meta": {
   "image": "prop_gate_melt.png",
   "size": {
-   "w": 480,
-   "h": 144
+   "w": 960,
+   "h": 288
   },
   "pixelfx": {
    "id": "son-sprites/prop_gate_melt",
    "fps": 12,
    "loop": false,
+   "ppu": 32,
    "pivot": [
-    40.5,
-    141
+    81,
+    282
    ]
   }
  }

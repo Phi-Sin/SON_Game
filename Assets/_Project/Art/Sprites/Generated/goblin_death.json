@@ -5,105 +5,106 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 580,
-    "h": 440
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_death_1",
    "frame": {
-    "x": 580,
+    "x": 1160,
     "y": 0,
-    "w": 580,
-    "h": 440
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_death_2",
    "frame": {
-    "x": 1160,
+    "x": 2320,
     "y": 0,
-    "w": 580,
-    "h": 440
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_death_3",
    "frame": {
-    "x": 1740,
-    "y": 0,
-    "w": 580,
-    "h": 440
+    "x": 0,
+    "y": 880,
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_death_4",
    "frame": {
-    "x": 2320,
-    "y": 0,
-    "w": 580,
-    "h": 440
+    "x": 1160,
+    "y": 880,
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_death_5",
    "frame": {
-    "x": 2900,
-    "y": 0,
-    "w": 580,
-    "h": 440
+    "x": 2320,
+    "y": 880,
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_death_6",
    "frame": {
-    "x": 3480,
-    "y": 0,
-    "w": 580,
-    "h": 440
+    "x": 0,
+    "y": 1760,
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_death_7",
    "frame": {
-    "x": 0,
-    "y": 440,
-    "w": 580,
-    "h": 440
+    "x": 1160,
+    "y": 1760,
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_death_8",
    "frame": {
-    "x": 580,
-    "y": 440,
-    "w": 580,
-    "h": 440
+    "x": 2320,
+    "y": 1760,
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_death_9",
    "frame": {
-    "x": 1160,
-    "y": 440,
-    "w": 580,
-    "h": 440
+    "x": 0,
+    "y": 2640,
+    "w": 1160,
+    "h": 880
    }
   }
  ],
  "meta": {
   "image": "goblin_death.png",
   "size": {
-   "w": 4060,
-   "h": 880
+   "w": 3480,
+   "h": 3520
   },
   "pixelfx": {
    "id": "son-sprites/goblin_death",
    "fps": 8,
    "loop": false,
+   "ppu": 32,
    "pivot": [
-    260.5,
-    409
+    521,
+    818
    ]
   }
  }

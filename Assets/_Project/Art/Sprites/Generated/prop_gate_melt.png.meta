@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -107,8 +107,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 80
-        height: 144
+        width: 160
+        height: 288
       alignment: 9
       pivot: {x: 0.50625, y: 0.020833334}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -127,10 +127,10 @@ TextureImporter:
       name: prop_gate_melt_001
       rect:
         serializedVersion: 2
-        x: 80
+        x: 160
         y: 0
-        width: 80
-        height: 144
+        width: 160
+        height: 288
       alignment: 9
       pivot: {x: 0.50625, y: 0.020833334}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -149,10 +149,10 @@ TextureImporter:
       name: prop_gate_melt_002
       rect:
         serializedVersion: 2
-        x: 160
+        x: 320
         y: 0
-        width: 80
-        height: 144
+        width: 160
+        height: 288
       alignment: 9
       pivot: {x: 0.50625, y: 0.020833334}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -171,10 +171,10 @@ TextureImporter:
       name: prop_gate_melt_003
       rect:
         serializedVersion: 2
-        x: 240
+        x: 480
         y: 0
-        width: 80
-        height: 144
+        width: 160
+        height: 288
       alignment: 9
       pivot: {x: 0.50625, y: 0.020833334}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -193,10 +193,10 @@ TextureImporter:
       name: prop_gate_melt_004
       rect:
         serializedVersion: 2
-        x: 320
+        x: 640
         y: 0
-        width: 80
-        height: 144
+        width: 160
+        height: 288
       alignment: 9
       pivot: {x: 0.50625, y: 0.020833334}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -215,10 +215,10 @@ TextureImporter:
       name: prop_gate_melt_005
       rect:
         serializedVersion: 2
-        x: 400
+        x: 800
         y: 0
-        width: 80
-        height: 144
+        width: 160
+        height: 288
       alignment: 9
       pivot: {x: 0.50625, y: 0.020833334}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -255,7 +255,7 @@ TextureImporter:
       prop_gate_melt_005: 672413958
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 4a212d61cd42a781ef2ebab857e6e839
+  userData: 44d1a5f9ff74fec1890731546bda704c
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

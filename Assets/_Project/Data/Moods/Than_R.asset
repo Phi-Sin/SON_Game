@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 448eff8061fb4fd489d53d0efe25598f, type: 3}
+  m_Name: Than_R
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.AreaMoodSO
+  ambient: {r: 0.56, g: 0.42, b: 0.46, a: 1}
+  sun: {r: 1.05, g: 0.56, b: 0.34, a: 1}
+  sunDirection: {x: 0.35, y: 0.8, z: 0.4}
+  rim: {r: 1, g: 0.5, b: 0.24, a: 1}
+  self: {r: 0.62, g: 0.42, b: 0.28, a: 1}
+  selfRadius: 7
+  fog: {r: 0.4, g: 0.2, b: 0.18, a: 1}
+  mist: 0.42
+  ray: {r: 1, g: 0.6, b: 0.35, a: 1}
+  rays: 0.26
+  backdrop: {r: 1, g: 1, b: 1, a: 1}
+  wind: 0.35
+  windDirection: 1
+  gust: 0.6
+  leafA: {r: 1, g: 0.6039216, b: 0.2509804, a: 1}
+  leafB: {r: 1, g: 0.84705883, b: 0.5647059, a: 1}
+  exposure: 0
+  contrast: 6
+  saturation: 8
+  vignette: 0.34
+  bloom: 1
+  bloomThreshold: 0.92

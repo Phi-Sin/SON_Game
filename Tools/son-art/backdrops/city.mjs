@@ -1,0 +1,36 @@
+// Thành phố hoang nhìn ngoài trời: bản khói bụi (ThanhPho) và bản hồi sinh (ThanhPho_R) cùng một bố cục.
+import { Buf, cloud, wisps, clamp, lerp, step, Rng, fbm, noise, ridge, mix, hex, ramp } from '../lib/sky.mjs';
+import { canopy, limb, barkOf, vine, rockFill, gradV, glow, shafts, grass } from '../lib/paint.mjs';
+import { tower, dome, gear, column, arcade, pipe, cable, chain, stack, truss } from '../lib/arch.mjs';
+import { ground, treeline } from './valley.mjs';
+function smoke(b, x, y, h, pal, seed) { const r = new Rng(seed); for (let i = 0; i < 9; i++) { const k = i / 9; cloud(b, x + k * h * 0.5 + r.g() * 14, y - k * h, h * (0.16 + k * 0.3), h * (0.12 + k * 0.16), pal, { seed: seed * 9 + i, n: 14, a: 0.55 * (1 - k * 0.8), soft: 0.4 }); } }
+function city(R) {
+  const L = [-0.5, -0.85], out = {}, C = R ? { sky: [0x4b93c8, 0x8ccbe0, 0xd6eedd, 0xfff0c0], cl: [0x93bcd4, 0xc8dfe2, 0xf6f3e2, 0xffffff], hz: hex(0xe0eccb), hm: hex(0xcfe0b4), hn: hex(0x9fbf8c), f: [0x5e8e98, 0x8fb6b0, 0xcfe0c8, 0xfbf4d6], m: [0x2f5358, 0x5b8480, 0x9fb8a0, 0xe0dcb4, 0xfff6d8], n: [0x16302f, 0x35504a, 0x6d7f68, 0xb4b088, 0xf4e6bc], sun: hex(0xfff2c0), lit: 0.05 }
+    : { sky: [0x16262c, 0x2c4a4c, 0x6b7f66, 0xd8a862], cl: [0x1c2c32, 0x35494a, 0x6a7460, 0xc89c62, 0xf4cc84], hz: hex(0xb79a68), hm: hex(0x75785c), hn: hex(0x36474a), f: [0x3d5452, 0x5f6e60, 0x9a9068, 0xe0b878], m: [0x14242a, 0x2a3d40, 0x4d5a50, 0x8e8058, 0xe0b06a], n: [0x080f16, 0x142029, 0x28363a, 0x505848, 0xa88c58, 0xf0c078], sun: hex(0xffd890), lit: 0.13 };
+  const pf = ramp(...C.f), pm = ramp(...C.m), pn = ramp(...C.n), green = ramp(0x17452c, 0x3a7a34, 0x86b53a, 0xdce86a), dry = ramp(0x101a18, 0x26352a, 0x4a5236, 0x8a7c48), leafy = R ? green : dry;
+  { const b = new Buf(1024, 672, true), c = C.sky.map(hex), g = gradV([[0, c[0]], [200, c[1]], [350, c[2]], [440, c[3]], [672, c[3]]]); b.fill((x, y) => g(y)); const p = ramp(...C.cl); for (const [x, y, w, h, s] of [[160, 210, 480, 130, 4], [600, 150, 560, 150, 6], [930, 300, 360, 100, 9], [420, 350, 420, 70, 13]]) cloud(b, x, y, w, h, p, { seed: s, n: 64, L: R ? L : [(560 - x) / 400, 0.5], soft: 0.66 }); wisps(b, 150, 430, c[3], 0.35, { seed: 19, st: 9 }); glow(b, 560, 350, 380, C.sun, 0.75, 1.6); b.blur(1); out.sky = b; }
+  { const b = new Buf(2048, 672, true); const r = new Rng(12), base = 470;
+    for (let i = 0; i < 30; i++) { const x = r.r(2048), w = r.r(26, 70); tower(b, x, w, base - r.r(60, 210), 672, pf, { seed: i, floor: 17, bay: 9, win: [3.4, 8], ruin: 0.5, lit: C.lit, chunk: 5, det: 2 }); }
+    gear(b, 1500, 330, 150, 26, pf, { spokes: 8, an: 0.1, dp: 0.09, thick: 0.03, cut: (x, y) => y - 470 }); for (const [x, y, k] of [[330, 356, 74], [960, 330, 96], [1830, 372, 60]]) { tower(b, x, k * 2.1, y, 672, pf, { seed: x, floor: 24, bay: 14, win: [6, 13], ruin: 0, det: 2, side: 12 }); dome(b, x, y + 2, k, pf, { seed: x, hole: 0.36, ribs: 6 }); stack(b, x, 4, 7, y - k * 1.6, y - k * 0.98, pf, { band: 14 }); }
+    for (const [x, t, s] of [[610, 200, 1], [660, 240, 2], [1220, 180, 3], [1700, 250, 4]]) { stack(b, x, 15, 24, t, 672, pf, { seed: s, band: 34 }); if (!R) smoke(b, x, t, 150, ramp(0x55615a, 0x8a8468, 0xc8a870), s); }
+    b.haze(C.hz, (x, y) => 0.36 + 0.5 * step(300, 480, y)); b.fill((x, y) => [...C.hz, step(400, 540, y) * 0.8]); b.blur(1); out.far = b; }
+  { const b = new Buf(3072, 1008, true), base = 760; arcade(b, 0, 12, 256, 560, base + 260, 62, pm, { seed: 7, top: 430, brick: 20, pt: 1.2, lip: 9 }); b.haze(C.hz, 0.36);
+    for (const [x, w, t, s] of [[250, 210, 250, 1], [760, 170, 380, 2], [1190, 240, 180, 3], [1720, 190, 330, 4], [2140, 230, 230, 5], [2700, 200, 300, 6]]) tower(b, x, w, t, 1008, pm, { seed: s * 7, floor: 78, bay: 42, win: [18, 44], ruin: 0.55, lit: C.lit, brick: 11, chunk: 16, side: w * 0.24, glow: hex(0xffc878) });
+    dome(b, 1190, 182, 104, pm, { seed: 3, hole: 0.44, ribs: 7 }); gear(b, 1960, 640, 180, 22, pm, { an: 0.2, thick: 0.09, dp: 0.13 }); gear(b, 480, 690, 120, 18, pm, { an: 0.1, thick: 0.1, dp: 0.14 });
+    for (const [x, t] of [[960, 170], [1010, 240], [2450, 120]]) { stack(b, x, 34, 52, t, 1008, pm, { seed: x, band: 70 }); if (!R) smoke(b, x, t, 210, ramp(0x2a3a3c, 0x5a6050, 0xa08a5c), x); }
+    pipe(b, [[0, 600], [700, 600], [700, 700], [1500, 700]], 12, pm, { flange: 90, seed: 4 }); pipe(b, [[2200, 520], [3072, 520]], 10, pm, { flange: 80, seed: 5 }); for (const [a, c, d, e, s] of [[330, 300, 700, 400, 60], [1290, 260, 1660, 350, 70], [2230, 280, 2620, 330, 80]]) cable(b, a, c, d, e, s, pm(0.05), 2);
+    const r = new Rng(8); for (let i = 0; i < 130; i++) { const x = r.r(3072), y = r.pick([432, 600, 700, 520]) + r.r(-4, 8); vine(b, x, y, r.r(30, 130), leafy, { rng: r, leaf: 5 }); }
+    const y0 = (x) => base + Math.sin((x / 3072) * 6.283 * 3) * 14 - 40 * ridge((x / 3072) * 18, 2, 4, 3, 18); if (R) { treeline(b, y0, 120, leafy, { seed: 6, n: 26, L, trunk: hex(0x4a5a40) }); ground(b, y0, leafy, { seed: 6, L }); } else rockFill(b, 0, 3072, y0, pm, { seed: 5, size: 64, L, sq: 1, edge: 14, bias: -0.1, fall: 260 });
+    b.haze(C.hm, (x, y) => 0.24 + 0.42 * step(520, 800, y)); shafts(b, [[420, 70], [700, 40, 0.7], [1500, 90], [1800, 46, 0.8], [2580, 80], [2900, 40, 0.6]], C.sun, 0.42, R ? 0.34 : 0.26); b.blur(1); out.mid = b; }
+  { const b = new Buf(4096, 1344, true), y0 = (x) => 1080 + Math.sin((x / 4096) * 6.283 * 2) * 20 - 90 * ridge((x / 4096) * 20, 2, 8, 3, 20);
+    for (const [x, w, t, s] of [[420, 330, 420, 1], [1650, 250, 640, 2], [2560, 380, 300, 3], [3560, 240, 700, 4]]) tower(b, x, w, t, 1344, pn, { seed: s * 11, floor: 128, bay: 70, win: [32, 74], ruin: 0.7, lit: C.lit * 0.8, brick: 16, chunk: 26, side: w * 0.2, glow: hex(0xffb860) });
+    truss(b, 1080, 520, 1344, 60, pn(0.14), 5, 60); truss(b, 860, 520, 575, 520, pn(0.14), 4, 52); cable(b, 860, 530, 860, 760, 0, pn(0.1), 3); gear(b, 860, 800, 60, 12, pn, { thick: 0.12, dp: 0.18 });
+    pipe(b, [[560, 760], [1000, 760], [1000, 1344]], 24, pn, { flange: 150, seed: 7 }); pipe(b, [[2750, 900], [3440, 900]], 20, pn, { flange: 130, seed: 8 }); gear(b, 2130, 1080, 190, 20, pn, { an: 0.3, thick: 0.1, dp: 0.14 }); gear(b, 3180, 1090, 120, 16, pn, { an: 0.1, thick: 0.1, dp: 0.16 });
+    for (const [a, c, d, e, s] of [[1100, 540, 1540, 700, 90], [1760, 680, 2380, 420, 120], [2740, 420, 3450, 760, 140]]) cable(b, a, c, d, e, s, pn(0.02), 3);
+    const r = new Rng(28); for (const [a, c, y] of [[560, 1000, 784], [2750, 3440, 920], [860, 1380, 575]]) for (let x = a; x < c; x += r.r(8, 30)) vine(b, x, y, r.r(30, 190), leafy, { rng: r, leaf: 9, thick: true });
+    if (R) { for (let i = 0; i < 22; i++) { const x = r.r(4096), k = r.r(60, 130); canopy(b, x, y0(x) - k * 0.3, k * 1.3, k * 0.8, leafy, { seed: 60 + i, L, clump: 28, leaf: [13, 4.4], den: 1.5, bias: -0.03 }); } ground(b, y0, leafy, { seed: 8, L, blades: 5000, h: 32 }); }
+    else { rockFill(b, 0, 4096, y0, pn, { seed: 15, size: 92, L, sq: 1, edge: 14, rim: 0.42, bias: -0.12, fall: 300 }); for (let i = 0; i < 300; i++) { const x = r.r(4096); grass(b, x, y0(x) + r.r(0, 30), r.i(3, 8), r.r(18, 46), leafy, { rng: r, w: 14 }); } }
+    b.haze(C.hn, (x, y) => 0.12 + 0.26 * step(760, 1120, y)); out.near = b; }
+  return out;
+}
+export const ThanhPho = () => city(false), ThanhPho_R = () => city(true);

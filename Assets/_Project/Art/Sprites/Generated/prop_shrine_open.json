@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 72,
-    "h": 72
+    "w": 144,
+    "h": 144
    }
   },
   {
    "filename": "prop_shrine_open_1",
    "frame": {
-    "x": 72,
+    "x": 144,
     "y": 0,
-    "w": 72,
-    "h": 72
+    "w": 144,
+    "h": 144
    }
   },
   {
    "filename": "prop_shrine_open_2",
    "frame": {
-    "x": 144,
+    "x": 288,
     "y": 0,
-    "w": 72,
-    "h": 72
+    "w": 144,
+    "h": 144
    }
   },
   {
    "filename": "prop_shrine_open_3",
    "frame": {
-    "x": 216,
+    "x": 432,
     "y": 0,
-    "w": 72,
-    "h": 72
+    "w": 144,
+    "h": 144
    }
   },
   {
    "filename": "prop_shrine_open_4",
    "frame": {
-    "x": 288,
+    "x": 576,
     "y": 0,
-    "w": 72,
-    "h": 72
+    "w": 144,
+    "h": 144
    }
   },
   {
    "filename": "prop_shrine_open_5",
    "frame": {
-    "x": 360,
+    "x": 720,
     "y": 0,
-    "w": 72,
-    "h": 72
+    "w": 144,
+    "h": 144
    }
   }
  ],
  "meta": {
   "image": "prop_shrine_open.png",
   "size": {
-   "w": 432,
-   "h": 72
+   "w": 864,
+   "h": 144
   },
   "pixelfx": {
    "id": "son-sprites/prop_shrine_open",
    "fps": 7,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    36.5,
-    69
+    73,
+    138
    ]
   }
  }

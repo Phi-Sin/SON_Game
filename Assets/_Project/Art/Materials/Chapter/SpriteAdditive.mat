@@ -36,6 +36,7 @@ Material:
     - PixelSnap: 0
     - _Dst: 1
     - _EnableExternalAlpha: 0
+    - _Lit: 0
     - _Src: 5
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}

@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 56,
-    "h": 56
+    "w": 112,
+    "h": 112
    }
   },
   {
    "filename": "prop_magnet_1",
    "frame": {
-    "x": 56,
+    "x": 112,
     "y": 0,
-    "w": 56,
-    "h": 56
+    "w": 112,
+    "h": 112
    }
   },
   {
    "filename": "prop_magnet_2",
    "frame": {
-    "x": 112,
+    "x": 224,
     "y": 0,
-    "w": 56,
-    "h": 56
+    "w": 112,
+    "h": 112
    }
   },
   {
    "filename": "prop_magnet_3",
    "frame": {
-    "x": 168,
+    "x": 336,
     "y": 0,
-    "w": 56,
-    "h": 56
+    "w": 112,
+    "h": 112
    }
   },
   {
    "filename": "prop_magnet_4",
    "frame": {
-    "x": 224,
+    "x": 448,
     "y": 0,
-    "w": 56,
-    "h": 56
+    "w": 112,
+    "h": 112
    }
   },
   {
    "filename": "prop_magnet_5",
    "frame": {
-    "x": 280,
+    "x": 560,
     "y": 0,
-    "w": 56,
-    "h": 56
+    "w": 112,
+    "h": 112
    }
   }
  ],
  "meta": {
   "image": "prop_magnet.png",
   "size": {
-   "w": 336,
-   "h": 56
+   "w": 672,
+   "h": 112
   },
   "pixelfx": {
    "id": "son-sprites/prop_magnet",
    "fps": 10,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    28.5,
-    29
+    57,
+    58
    ]
   }
  }

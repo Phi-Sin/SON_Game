@@ -5,6 +5,7 @@ Shader "SON/Sprite"
     {
         _MainTex ("Sprite Texture", 2D) = "white" {}
         _Flash ("Flash", Color) = (1,1,1,0)
+        _Lit ("Ăn sáng của khu", Range(0,1)) = 0
         [Enum(UnityEngine.Rendering.BlendMode)] _Src ("Src", Float) = 5
         [Enum(UnityEngine.Rendering.BlendMode)] _Dst ("Dst", Float) = 10
         [HideInInspector] _Color ("Tint", Color) = (1,1,1,1)
@@ -23,6 +24,7 @@ Shader "SON/Sprite"
         {
             HLSLPROGRAM
             #include "Packages/com.unity.render-pipelines.universal/Shaders/2D/Include/Core2D.hlsl"
+            #include "SonCommon.hlsl"
             #pragma vertex UnlitVertex
             #pragma fragment UnlitFragment
             struct Attributes
@@ -44,6 +46,7 @@ Shader "SON/Sprite"
                 half4 _Flash;
                 float _Src;
                 float _Dst;
+                float _Lit;
             CBUFFER_END
             Varyings UnlitVertex(Attributes input)
             {
@@ -52,10 +55,23 @@ Shader "SON/Sprite"
                 input.positionOS = UnityFlipSprite(input.positionOS, unity_SpriteProps.xy);
                 Varyings o = CommonUnlitVertex(input);
                 o.color = input.color * _Color * unity_SpriteColor;
+                if (_SonArea.w > 0.5)
+                {
+                    // cả hình dời theo điểm bám đất của nó nên không bị méo; ánh sáng lấy quanh thân
+                    float3 w = TransformObjectToWorld(input.positionOS); float2 pv = float2(UNITY_MATRIX_M._m03, UNITY_MATRIX_M._m13);
+                    float2 q = SonWarp(pv); float2 at = w.xy; w.xy += q - pv;
+                    o.positionCS = TransformWorldToHClip(w);
+                    half3 l = SonLitAt(lerp(pv + float2(0, 1.6), at, 0.45), w.xy);
+                    o.color.rgb *= lerp(half3(1, 1, 1), min(l * 0.86 + 0.16, 1.12), _Lit);
+                }
                 return o;
             }
             half4 UnlitFragment(Varyings input) : SV_Target
             {
+                // pixel sắc cạnh ở mọi tỉ lệ phóng: chỉ làm mềm đúng một điểm ảnh màn hình ở ranh giới hai texel
+                float2 ts; _MainTex.GetDimensions(ts.x, ts.y);
+                float2 px = input.uv * ts, seam = floor(px + 0.5);
+                input.uv = (seam + clamp((px - seam) / max(fwidth(px), 1e-4), -0.5, 0.5)) / ts;
                 half4 c = CommonUnlitFragment(input, input.color);
                 c.rgb = lerp(c.rgb, _Flash.rgb, _Flash.a);
                 return c;

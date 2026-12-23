@@ -5,51 +5,52 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 76,
-    "h": 76
+    "w": 152,
+    "h": 152
    }
   },
   {
    "filename": "prop_saw_1",
    "frame": {
-    "x": 76,
+    "x": 152,
     "y": 0,
-    "w": 76,
-    "h": 76
+    "w": 152,
+    "h": 152
    }
   },
   {
    "filename": "prop_saw_2",
    "frame": {
-    "x": 152,
+    "x": 304,
     "y": 0,
-    "w": 76,
-    "h": 76
+    "w": 152,
+    "h": 152
    }
   },
   {
    "filename": "prop_saw_3",
    "frame": {
-    "x": 228,
+    "x": 456,
     "y": 0,
-    "w": 76,
-    "h": 76
+    "w": 152,
+    "h": 152
    }
   }
  ],
  "meta": {
   "image": "prop_saw.png",
   "size": {
-   "w": 304,
-   "h": 76
+   "w": 608,
+   "h": 152
   },
   "pixelfx": {
    "id": "son-sprites/prop_saw",
    "fps": 24,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    38.5,
-    39
+    77,
+    78
    ]
   }
  }

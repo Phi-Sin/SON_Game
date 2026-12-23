@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 28,
-    "h": 88
+    "w": 56,
+    "h": 176
    }
   },
   {
    "filename": "prop_lantern_hang_1",
    "frame": {
-    "x": 28,
+    "x": 56,
     "y": 0,
-    "w": 28,
-    "h": 88
+    "w": 56,
+    "h": 176
    }
   },
   {
    "filename": "prop_lantern_hang_2",
    "frame": {
-    "x": 56,
+    "x": 112,
     "y": 0,
-    "w": 28,
-    "h": 88
+    "w": 56,
+    "h": 176
    }
   },
   {
    "filename": "prop_lantern_hang_3",
    "frame": {
-    "x": 84,
+    "x": 168,
     "y": 0,
-    "w": 28,
-    "h": 88
+    "w": 56,
+    "h": 176
    }
   },
   {
    "filename": "prop_lantern_hang_4",
    "frame": {
-    "x": 112,
+    "x": 224,
     "y": 0,
-    "w": 28,
-    "h": 88
+    "w": 56,
+    "h": 176
    }
   },
   {
    "filename": "prop_lantern_hang_5",
    "frame": {
-    "x": 140,
+    "x": 280,
     "y": 0,
-    "w": 28,
-    "h": 88
+    "w": 56,
+    "h": 176
    }
   }
  ],
  "meta": {
   "image": "prop_lantern_hang.png",
   "size": {
-   "w": 168,
-   "h": 88
+   "w": 336,
+   "h": 176
   },
   "pixelfx": {
    "id": "son-sprites/prop_lantern_hang",
    "fps": 7,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    14.5,
-    5
+    29,
+    10
    ]
   }
  }

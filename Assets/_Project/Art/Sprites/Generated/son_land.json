@@ -5,42 +5,43 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 96,
-    "h": 88
+    "w": 192,
+    "h": 176
    }
   },
   {
    "filename": "son_land_1",
    "frame": {
-    "x": 96,
+    "x": 192,
     "y": 0,
-    "w": 96,
-    "h": 88
+    "w": 192,
+    "h": 176
    }
   },
   {
    "filename": "son_land_2",
    "frame": {
-    "x": 192,
+    "x": 384,
     "y": 0,
-    "w": 96,
-    "h": 88
+    "w": 192,
+    "h": 176
    }
   }
  ],
  "meta": {
   "image": "son_land.png",
   "size": {
-   "w": 288,
-   "h": 88
+   "w": 576,
+   "h": 176
   },
   "pixelfx": {
    "id": "son-sprites/son_land",
    "fps": 18,
    "loop": false,
+   "ppu": 32,
    "pivot": [
-    44.5,
-    79
+    89,
+    158
    ]
   }
  }

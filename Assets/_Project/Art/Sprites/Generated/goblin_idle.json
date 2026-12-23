@@ -5,87 +5,88 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 580,
-    "h": 440
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_idle_1",
    "frame": {
-    "x": 580,
+    "x": 1160,
     "y": 0,
-    "w": 580,
-    "h": 440
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_idle_2",
    "frame": {
-    "x": 1160,
+    "x": 2320,
     "y": 0,
-    "w": 580,
-    "h": 440
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_idle_3",
    "frame": {
-    "x": 1740,
-    "y": 0,
-    "w": 580,
-    "h": 440
+    "x": 0,
+    "y": 880,
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_idle_4",
    "frame": {
-    "x": 2320,
-    "y": 0,
-    "w": 580,
-    "h": 440
+    "x": 1160,
+    "y": 880,
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_idle_5",
    "frame": {
-    "x": 2900,
-    "y": 0,
-    "w": 580,
-    "h": 440
+    "x": 2320,
+    "y": 880,
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_idle_6",
    "frame": {
-    "x": 3480,
-    "y": 0,
-    "w": 580,
-    "h": 440
+    "x": 0,
+    "y": 1760,
+    "w": 1160,
+    "h": 880
    }
   },
   {
    "filename": "goblin_idle_7",
    "frame": {
-    "x": 0,
-    "y": 440,
-    "w": 580,
-    "h": 440
+    "x": 1160,
+    "y": 1760,
+    "w": 1160,
+    "h": 880
    }
   }
  ],
  "meta": {
   "image": "goblin_idle.png",
   "size": {
-   "w": 4060,
-   "h": 880
+   "w": 3480,
+   "h": 2640
   },
   "pixelfx": {
    "id": "son-sprites/goblin_idle",
    "fps": 7,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    260.5,
-    409
+    521,
+    818
    ]
   }
  }

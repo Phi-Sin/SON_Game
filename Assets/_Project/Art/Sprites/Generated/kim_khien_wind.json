@@ -5,60 +5,61 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   },
   {
    "filename": "kim_khien_wind_1",
    "frame": {
-    "x": 136,
+    "x": 272,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   },
   {
    "filename": "kim_khien_wind_2",
    "frame": {
-    "x": 272,
+    "x": 544,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   },
   {
    "filename": "kim_khien_wind_3",
    "frame": {
-    "x": 408,
+    "x": 816,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   },
   {
    "filename": "kim_khien_wind_4",
    "frame": {
-    "x": 544,
+    "x": 1088,
     "y": 0,
-    "w": 136,
-    "h": 120
+    "w": 272,
+    "h": 240
    }
   }
  ],
  "meta": {
   "image": "kim_khien_wind.png",
   "size": {
-   "w": 680,
-   "h": 120
+   "w": 1360,
+   "h": 240
   },
   "pixelfx": {
    "id": "son-sprites/kim_khien_wind",
    "fps": 9,
    "loop": false,
+   "ppu": 32,
    "pivot": [
-    62.5,
-    111
+    125,
+    222
    ]
   }
  }

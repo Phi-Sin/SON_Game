@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 32,
-    "h": 40
+    "w": 64,
+    "h": 80
    }
   },
   {
    "filename": "prop_dew_1",
    "frame": {
-    "x": 32,
+    "x": 64,
     "y": 0,
-    "w": 32,
-    "h": 40
+    "w": 64,
+    "h": 80
    }
   },
   {
    "filename": "prop_dew_2",
    "frame": {
-    "x": 64,
+    "x": 128,
     "y": 0,
-    "w": 32,
-    "h": 40
+    "w": 64,
+    "h": 80
    }
   },
   {
    "filename": "prop_dew_3",
    "frame": {
-    "x": 96,
+    "x": 192,
     "y": 0,
-    "w": 32,
-    "h": 40
+    "w": 64,
+    "h": 80
    }
   },
   {
    "filename": "prop_dew_4",
    "frame": {
-    "x": 128,
+    "x": 256,
     "y": 0,
-    "w": 32,
-    "h": 40
+    "w": 64,
+    "h": 80
    }
   },
   {
    "filename": "prop_dew_5",
    "frame": {
-    "x": 160,
+    "x": 320,
     "y": 0,
-    "w": 32,
-    "h": 40
+    "w": 64,
+    "h": 80
    }
   }
  ],
  "meta": {
   "image": "prop_dew.png",
   "size": {
-   "w": 192,
-   "h": 40
+   "w": 384,
+   "h": 80
   },
   "pixelfx": {
    "id": "son-sprites/prop_dew",
    "fps": 8,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    16.5,
-    37
+    33,
+    74
    ]
   }
  }

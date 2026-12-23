@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 448eff8061fb4fd489d53d0efe25598f, type: 3}
+  m_Name: DaiTanTich_R
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.AreaMoodSO
+  ambient: {r: 0.717, g: 0.88776, b: 0.86676, a: 1.182}
+  sun: {r: 1.12, g: 1.16, b: 0.9, a: 1}
+  sunDirection: {x: -0.5, y: 0.8, z: 0.4}
+  rim: {r: 0.8, g: 0.8, b: 0.55, a: 1}
+  self: {r: 0.28800002, g: 0.24000001, b: 0.18, a: 0.6}
+  selfRadius: 7
+  fog: {r: 0.6, g: 0.82, b: 0.7, a: 1}
+  mist: 0.322
+  ray: {r: 1, g: 0.97, b: 0.82, a: 1}
+  rays: 0.42
+  backdrop: {r: 1.18, g: 1.2, b: 1.12, a: 1}
+  wind: 0.9
+  windDirection: 1
+  gust: 0.6
+  leafA: {r: 0.43529412, g: 0.68235296, b: 0.23529412, a: 1}
+  leafB: {r: 1, g: 0.8156863, b: 0.8784314, a: 1}
+  exposure: 0.1
+  contrast: 4
+  saturation: 12
+  vignette: 0.18
+  bloom: 0.8
+  bloomThreshold: 0.92

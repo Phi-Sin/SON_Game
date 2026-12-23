@@ -26,7 +26,7 @@ namespace SON.World
         CinemachinePositionComposer _composer;
         CinemachineConfiner3D _confiner;
         BoxCollider _volume;
-        float _baseDistance;
+        float _baseDistance, _homeDistance, _homeFov;
         float _zoomVelocity;
         CameraRoom _room;
         Rect _fromRoom, _toRoom;
@@ -43,6 +43,8 @@ namespace SON.World
             _confiner = GetComponent<CinemachineConfiner3D>();
             if (player == null) player = FindAnyObjectByType<OriMovementController>();
             _baseDistance = _composer != null ? _composer.CameraDistance : 63f;
+            _homeDistance = _baseDistance;
+            _homeFov = _camera.Lens.FieldOfView;
 
             var go = new GameObject("CameraRoomVolume") { layer = 2 }; // Ignore Raycast
             go.transform.SetParent(transform.parent, false);
@@ -50,6 +52,21 @@ namespace SON.World
             _volume.isTrigger = true;
             if (_confiner != null) _confiner.BoundingVolume = _volume;
         }
+
+        /// <summary>Đổi ống kính cho một khu (góc rộng hơn, đứng gần hơn thì lớp gần xa trượt rõ hơn); khung hình ở Z = 0 do cặp số quyết định.</summary>
+        public void SetView(float fieldOfView, float distance)
+        {
+            if (_camera == null || _composer == null) return;
+            float k = _composer.CameraDistance / _baseDistance;
+            _baseDistance = distance;
+            _composer.CameraDistance = distance * k;
+            LensSettings lens = _camera.Lens;
+            lens.FieldOfView = fieldOfView;
+            _camera.Lens = lens;
+            _zoomVelocity = 0f;
+        }
+
+        public void ResetView() => SetView(_homeFov, _homeDistance);
 
         void OnEnable()
         {

@@ -4,8 +4,12 @@ namespace SON.Chapter
     public static class SortOrder
     {
         public const int Sky = -200;
-        public const int Backdrop = -190;
+        /// <summary>Nền ngoài trời: xa -200, giữa -195, gần -190, sát -185; nội thất cộng thêm 20.</summary>
+        public const int Backdrop = -200;
+        public const int FarGround = -72;
+        public const int DeepGround = -66;
         public const int BackWall = -60;
+        public const int Ledge = -50;
         public const int BackProps = -40;
         public const int Glow = -35;
         public const int Props = -30;

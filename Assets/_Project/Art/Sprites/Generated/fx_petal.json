@@ -5,51 +5,52 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 8,
-    "h": 8
+    "w": 16,
+    "h": 16
    }
   },
   {
    "filename": "fx_petal_1",
    "frame": {
-    "x": 8,
+    "x": 16,
     "y": 0,
-    "w": 8,
-    "h": 8
+    "w": 16,
+    "h": 16
    }
   },
   {
    "filename": "fx_petal_2",
    "frame": {
-    "x": 16,
+    "x": 32,
     "y": 0,
-    "w": 8,
-    "h": 8
+    "w": 16,
+    "h": 16
    }
   },
   {
    "filename": "fx_petal_3",
    "frame": {
-    "x": 24,
+    "x": 48,
     "y": 0,
-    "w": 8,
-    "h": 8
+    "w": 16,
+    "h": 16
    }
   }
  ],
  "meta": {
   "image": "fx_petal.png",
   "size": {
-   "w": 32,
-   "h": 8
+   "w": 64,
+   "h": 16
   },
   "pixelfx": {
    "id": "son-sprites/fx_petal",
    "fps": 6,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    4.5,
-    5
+    9,
+    10
    ]
   }
  }

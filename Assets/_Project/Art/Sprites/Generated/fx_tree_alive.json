@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 232,
-    "h": 256
+    "w": 464,
+    "h": 512
    }
   },
   {
    "filename": "fx_tree_alive_1",
    "frame": {
-    "x": 232,
+    "x": 464,
     "y": 0,
-    "w": 232,
-    "h": 256
+    "w": 464,
+    "h": 512
    }
   },
   {
    "filename": "fx_tree_alive_2",
    "frame": {
-    "x": 464,
+    "x": 928,
     "y": 0,
-    "w": 232,
-    "h": 256
+    "w": 464,
+    "h": 512
    }
   },
   {
    "filename": "fx_tree_alive_3",
    "frame": {
-    "x": 696,
+    "x": 1392,
     "y": 0,
-    "w": 232,
-    "h": 256
+    "w": 464,
+    "h": 512
    }
   },
   {
    "filename": "fx_tree_alive_4",
    "frame": {
-    "x": 928,
+    "x": 1856,
     "y": 0,
-    "w": 232,
-    "h": 256
+    "w": 464,
+    "h": 512
    }
   },
   {
    "filename": "fx_tree_alive_5",
    "frame": {
-    "x": 1160,
+    "x": 2320,
     "y": 0,
-    "w": 232,
-    "h": 256
+    "w": 464,
+    "h": 512
    }
   }
  ],
  "meta": {
   "image": "fx_tree_alive.png",
   "size": {
-   "w": 1392,
-   "h": 256
+   "w": 2784,
+   "h": 512
   },
   "pixelfx": {
    "id": "son-sprites/fx_tree_alive",
    "fps": 5,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    116.5,
-    253
+    233,
+    506
    ]
   }
  }

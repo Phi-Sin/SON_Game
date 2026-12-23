@@ -5,24 +5,25 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 104,
-    "h": 80
+    "w": 208,
+    "h": 160
    }
   }
  ],
  "meta": {
   "image": "prop_flask_broken.png",
   "size": {
-   "w": 104,
-   "h": 80
+   "w": 208,
+   "h": 160
   },
   "pixelfx": {
    "id": "son-sprites/prop_flask_broken",
    "fps": 1,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    52.5,
-    77
+    105,
+    154
    ]
   }
  }

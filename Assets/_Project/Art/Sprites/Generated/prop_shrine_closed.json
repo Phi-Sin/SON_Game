@@ -5,24 +5,25 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 72,
-    "h": 72
+    "w": 144,
+    "h": 144
    }
   }
  ],
  "meta": {
   "image": "prop_shrine_closed.png",
   "size": {
-   "w": 72,
-   "h": 72
+   "w": 144,
+   "h": 144
   },
   "pixelfx": {
    "id": "son-sprites/prop_shrine_closed",
    "fps": 1,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    36.5,
-    69
+    73,
+    138
    ]
   }
  }

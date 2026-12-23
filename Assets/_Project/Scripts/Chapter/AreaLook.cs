@@ -1,29 +1,24 @@
+using System;
 using UnityEngine;
 
 namespace SON.Chapter
 {
     /// <summary>
     /// Hai diện mạo của một khu: hoang tàn, và đã hồi sinh sau khi lấy lại Lõi Kim (<see cref="WorldState.Restored"/>):
-    /// đổi gạch, nền xa, độ sáng và bật tắt các nhóm vật (cỏ hoa, cây, khung hoa bạc...).
+    /// đổi chất liệu đất đá, nền xa, không khí (<see cref="AreaStage"/>) và bật tắt các nhóm vật (cỏ hoa, cây, thác nước...).
     /// </summary>
     public class AreaLook : MonoBehaviour
     {
-        [SerializeField] Renderer[] terrain;
-        [SerializeField] Material barren;
-        [SerializeField] Material restored;
-        [SerializeField] Color barrenTint = Color.white;
-        [SerializeField] Color restoredTint = Color.white;
-        [SerializeField] GameObject[] barrenOnly;
-        [SerializeField] GameObject[] restoredOnly;
+        [Serializable] public struct Swap { public Renderer renderer; public Material barren, restored; }
 
-        static readonly int TintId = Shader.PropertyToID("_BaseColor");
-        MaterialPropertyBlock _block;
+        [SerializeField] Swap[] swaps = Array.Empty<Swap>();
+        [SerializeField] GameObject[] barrenOnly = Array.Empty<GameObject>();
+        [SerializeField] GameObject[] restoredOnly = Array.Empty<GameObject>();
+        [SerializeField] AreaStage stage;
+        bool _applied;
         public bool IsRestored { get; private set; }
 
-        public void Configure(Renderer[] t, Material a, Material b, Color ca, Color cb, GameObject[] off, GameObject[] on)
-        {
-            terrain = t; barren = a; restored = b; barrenTint = ca; restoredTint = cb; barrenOnly = off; restoredOnly = on;
-        }
+        public void Configure(Swap[] s, GameObject[] off, GameObject[] on, AreaStage st) { swaps = s; barrenOnly = off; restoredOnly = on; stage = st; }
 
         void OnEnable()
         {
@@ -31,24 +26,17 @@ namespace SON.Chapter
             Apply(WorldState.Has(WorldState.Restored));
         }
 
-        void OnDisable() => WorldState.FlagSet -= OnFlag;
+        void OnDisable() { WorldState.FlagSet -= OnFlag; _applied = false; }
         void OnFlag(string f) { if (f == WorldState.Restored) Apply(true); }
 
         public void Apply(bool on)
         {
             IsRestored = on;
-            _block ??= new MaterialPropertyBlock();
-            Material m = on && restored != null ? restored : barren;
-            _block.SetColor(TintId, on ? restoredTint : barrenTint);
-            if (terrain != null)
-                foreach (Renderer r in terrain)
-                {
-                    if (r == null) continue;
-                    r.sharedMaterial = m;
-                    r.SetPropertyBlock(_block);
-                }
-            if (barrenOnly != null) foreach (var g in barrenOnly) if (g != null) g.SetActive(!on);
-            if (restoredOnly != null) foreach (var g in restoredOnly) if (g != null) g.SetActive(on);
+            if (stage != null) stage.SetRestored(on, !_applied);
+            _applied = true;
+            foreach (Swap s in swaps) if (s.renderer != null) s.renderer.sharedMaterial = on && s.restored != null ? s.restored : s.barren;
+            foreach (GameObject g in barrenOnly) if (g != null) g.SetActive(!on);
+            foreach (GameObject g in restoredOnly) if (g != null) g.SetActive(on);
         }
     }
 }

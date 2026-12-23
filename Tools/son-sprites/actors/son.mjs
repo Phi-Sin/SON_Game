@@ -95,10 +95,7 @@ function drawHead(c, h, p) {
     const A = r(...a), B = r(...b), T = r(t[0] - w * 0.8, t[1] + up * 1.5), id = c.poly([A, T, B], HAIR, { round: 2.4, noEdge: true, bias });
     if (!ember) return;
     const L = Math.hypot(T[0] - (A[0] + B[0]) / 2, T[1] - (A[1] + B[1]) / 2);
-    for (let py = 0; py < c.h; py++) for (let px = 0; px < c.w; px++) if (c.id[py * c.w + px] === id) {
-      const d = Math.hypot(px - c.ox - T[0], c.oy - py - T[1]) / L;
-      if (d < 0.42) c.put(px, py, EMB[d < 0.24 ? 2 : 1], 255, id, 1);
-    }
+    c.recolor(id, (x, y) => { const d = Math.hypot(x - T[0], y - T[1]) / L; return d < 0.42 ? EMB[d < 0.24 ? 2 : 1] : null; }, 1);
   };
   lock([-2.5, -0.5], [-6.4, -3.6], [-4.8, 3], -0.05, false);
   lock([-3, 1], [-8.2, -0.4], [-4.4, 5], 0.05, true);

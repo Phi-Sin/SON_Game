@@ -5,87 +5,88 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 56,
-    "h": 64
+    "w": 112,
+    "h": 128
    }
   },
   {
    "filename": "prop_core_kim_1",
    "frame": {
-    "x": 56,
+    "x": 112,
     "y": 0,
-    "w": 56,
-    "h": 64
+    "w": 112,
+    "h": 128
    }
   },
   {
    "filename": "prop_core_kim_2",
    "frame": {
-    "x": 112,
+    "x": 224,
     "y": 0,
-    "w": 56,
-    "h": 64
+    "w": 112,
+    "h": 128
    }
   },
   {
    "filename": "prop_core_kim_3",
    "frame": {
-    "x": 168,
+    "x": 336,
     "y": 0,
-    "w": 56,
-    "h": 64
+    "w": 112,
+    "h": 128
    }
   },
   {
    "filename": "prop_core_kim_4",
    "frame": {
-    "x": 224,
+    "x": 448,
     "y": 0,
-    "w": 56,
-    "h": 64
+    "w": 112,
+    "h": 128
    }
   },
   {
    "filename": "prop_core_kim_5",
    "frame": {
-    "x": 280,
+    "x": 560,
     "y": 0,
-    "w": 56,
-    "h": 64
+    "w": 112,
+    "h": 128
    }
   },
   {
    "filename": "prop_core_kim_6",
    "frame": {
-    "x": 336,
+    "x": 672,
     "y": 0,
-    "w": 56,
-    "h": 64
+    "w": 112,
+    "h": 128
    }
   },
   {
    "filename": "prop_core_kim_7",
    "frame": {
-    "x": 392,
+    "x": 784,
     "y": 0,
-    "w": 56,
-    "h": 64
+    "w": 112,
+    "h": 128
    }
   }
  ],
  "meta": {
   "image": "prop_core_kim.png",
   "size": {
-   "w": 448,
-   "h": 64
+   "w": 896,
+   "h": 128
   },
   "pixelfx": {
    "id": "son-sprites/prop_core_kim",
    "fps": 9,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    28.5,
-    61
+    57,
+    122
    ]
   }
  }

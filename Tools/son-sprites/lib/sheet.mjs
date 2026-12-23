@@ -4,7 +4,7 @@ const PC = process.env.PIXELCORE_DIR || path.join(os.homedir(), '.claude/skills/
 const { encodePNG } = await import(pathToFileURL(path.join(PC, 'scripts/lib/png.mjs')).href);
 export { encodePNG };
 export function saveSheet(dir, name, cels, { fps, loop, pivot, id }) {
-  const { w, h } = cels[0], cols = Math.min(cels.length, Math.floor(4096 / w)), rows = Math.ceil(cels.length / cols);
+  const { w, h, k = 1 } = cels[0], cols = Math.min(cels.length, Math.floor(4096 / w)), rows = Math.ceil(cels.length / cols);
   const W = w * cols, H = h * rows, data = new Uint8Array(W * H * 4), frames = [];
   cels.forEach((c, i) => {
     const X = (i % cols) * w, Y = Math.floor(i / cols) * h;
@@ -13,7 +13,7 @@ export function saveSheet(dir, name, cels, { fps, loop, pivot, id }) {
   });
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, `${name}.png`), encodePNG({ width: W, height: H, data }));
-  fs.writeFileSync(path.join(dir, `${name}.json`), JSON.stringify({ frames, meta: { image: `${name}.png`, size: { w: W, h: H }, pixelfx: { id: id || `son-sprites/${name}`, fps, loop, pivot } } }, null, 1));
+  fs.writeFileSync(path.join(dir, `${name}.json`), JSON.stringify({ frames, meta: { image: `${name}.png`, size: { w: W, h: H }, pixelfx: { id: id || `son-sprites/${name}`, fps, loop, ppu: 16 * k, pivot: pivot.map((v) => v * k) } } }, null, 1));
 }
 /** Ảnh xem thử: nhiều hàng khung phóng to trên nền màu. */
 export function contact(file, rows, scale = 3, bg = [58, 54, 70]) {

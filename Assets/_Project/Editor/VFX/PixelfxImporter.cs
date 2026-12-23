@@ -27,7 +27,7 @@ namespace SON.EditorTools.VFX
         [Serializable] class Box { public int x, y, w, h; }
         [Serializable] class Meta { public string image; public Size size; public Pfx pixelfx; }
         [Serializable] class Size { public int w, h; }
-        [Serializable] class Pfx { public string id; public float fps; public bool loop; public float[] pivot; public bool font; public string chars; }
+        [Serializable] class Pfx { public string id; public float fps; public bool loop; public float ppu; public float[] pivot; public bool font; public string chars; }
 
         [MenuItem("SON/VFX/Import Pixelfx Sheets")]
         public static void ImportAllMenu()
@@ -73,7 +73,7 @@ namespace SON.EditorTools.VFX
             string pngPath = $"{sheetDir}/{sheet.meta.image}";
             if (!File.Exists(pngPath)) throw new FileNotFoundException("Thiếu ảnh của sheet", pngPath);
 
-            ConfigureTexture(pngPath);
+            ConfigureTexture(pngPath, sheet.meta.pixelfx.ppu > 0f ? sheet.meta.pixelfx.ppu : PixelsPerUnit);
             SliceFrames(pngPath, name, sheet);
             Sprite[] sprites = LoadFrames(pngPath, name, sheet.frames.Length);
 
@@ -81,17 +81,19 @@ namespace SON.EditorTools.VFX
             else SaveClip(name, sprites, sheet.meta.pixelfx, clipDir);
         }
 
-        static void ConfigureTexture(string pngPath)
+        /// <summary>16 px/u: pixel to, lọc Point. Dày hơn: lọc mượt, shader SON/Sprite giữ mép sắc.</summary>
+        static void ConfigureTexture(string pngPath, float ppu)
         {
             var ti = (TextureImporter)AssetImporter.GetAtPath(pngPath);
+            FilterMode filter = ppu > PixelsPerUnit ? FilterMode.Bilinear : FilterMode.Point;
             bool dirty = ti.textureType != TextureImporterType.Sprite || ti.spriteImportMode != SpriteImportMode.Multiple
-                || !Mathf.Approximately(ti.spritePixelsPerUnit, PixelsPerUnit) || ti.filterMode != FilterMode.Point
+                || !Mathf.Approximately(ti.spritePixelsPerUnit, ppu) || ti.filterMode != filter
                 || ti.textureCompression != TextureImporterCompression.Uncompressed || ti.mipmapEnabled || ti.maxTextureSize < 4096;
             if (!dirty) return;
             ti.textureType = TextureImporterType.Sprite;
             ti.spriteImportMode = SpriteImportMode.Multiple;
-            ti.spritePixelsPerUnit = PixelsPerUnit;
-            ti.filterMode = FilterMode.Point;
+            ti.spritePixelsPerUnit = ppu;
+            ti.filterMode = filter;
             ti.textureCompression = TextureImporterCompression.Uncompressed;
             ti.mipmapEnabled = false;
             ti.alphaIsTransparency = true;

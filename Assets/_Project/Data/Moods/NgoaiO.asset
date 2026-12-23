@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 448eff8061fb4fd489d53d0efe25598f, type: 3}
+  m_Name: NgoaiO
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.AreaMoodSO
+  ambient: {r: 0.54, g: 0.64, b: 0.64, a: 1}
+  sun: {r: 1.05, g: 0.86, b: 0.58, a: 1}
+  sunDirection: {x: -0.5, y: 0.8, z: 0.4}
+  rim: {r: 0.95, g: 0.8, b: 0.5, a: 1}
+  self: {r: 0.5, g: 0.38, b: 0.28, a: 1}
+  selfRadius: 7
+  fog: {r: 0.5, g: 0.52, b: 0.42, a: 1}
+  mist: 0.42
+  ray: {r: 1, g: 0.88, b: 0.6, a: 1}
+  rays: 0.32
+  backdrop: {r: 1, g: 1, b: 1, a: 1}
+  wind: 0.9
+  windDirection: -1
+  gust: 0.6
+  leafA: {r: 0.54901963, g: 0.5411765, b: 0.28235295, a: 1}
+  leafB: {r: 0.69803923, g: 0.4862745, b: 0.26666668, a: 1}
+  exposure: 0
+  contrast: 6
+  saturation: 6
+  vignette: 0.3
+  bloom: 0.75
+  bloomThreshold: 0.92

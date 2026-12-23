@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 176,
-    "h": 200
+    "w": 352,
+    "h": 400
    }
   },
   {
    "filename": "prop_core_bud_1",
    "frame": {
-    "x": 176,
+    "x": 352,
     "y": 0,
-    "w": 176,
-    "h": 200
+    "w": 352,
+    "h": 400
    }
   },
   {
    "filename": "prop_core_bud_2",
    "frame": {
-    "x": 352,
+    "x": 704,
     "y": 0,
-    "w": 176,
-    "h": 200
+    "w": 352,
+    "h": 400
    }
   },
   {
    "filename": "prop_core_bud_3",
    "frame": {
-    "x": 528,
+    "x": 1056,
     "y": 0,
-    "w": 176,
-    "h": 200
+    "w": 352,
+    "h": 400
    }
   },
   {
    "filename": "prop_core_bud_4",
    "frame": {
-    "x": 704,
+    "x": 1408,
     "y": 0,
-    "w": 176,
-    "h": 200
+    "w": 352,
+    "h": 400
    }
   },
   {
    "filename": "prop_core_bud_5",
    "frame": {
-    "x": 880,
+    "x": 1760,
     "y": 0,
-    "w": 176,
-    "h": 200
+    "w": 352,
+    "h": 400
    }
   }
  ],
  "meta": {
   "image": "prop_core_bud.png",
   "size": {
-   "w": 1056,
-   "h": 200
+   "w": 2112,
+   "h": 400
   },
   "pixelfx": {
    "id": "son-sprites/prop_core_bud",
    "fps": 6,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    88.5,
-    197
+    177,
+    394
    ]
   }
  }

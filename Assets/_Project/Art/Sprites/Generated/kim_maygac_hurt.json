@@ -5,42 +5,43 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 88,
-    "h": 88
+    "w": 176,
+    "h": 176
    }
   },
   {
    "filename": "kim_maygac_hurt_1",
    "frame": {
-    "x": 88,
+    "x": 176,
     "y": 0,
-    "w": 88,
-    "h": 88
+    "w": 176,
+    "h": 176
    }
   },
   {
    "filename": "kim_maygac_hurt_2",
    "frame": {
-    "x": 176,
+    "x": 352,
     "y": 0,
-    "w": 88,
-    "h": 88
+    "w": 176,
+    "h": 176
    }
   }
  ],
  "meta": {
   "image": "kim_maygac_hurt.png",
   "size": {
-   "w": 264,
-   "h": 88
+   "w": 528,
+   "h": 176
   },
   "pixelfx": {
    "id": "son-sprites/kim_maygac_hurt",
    "fps": 12,
    "loop": false,
+   "ppu": 32,
    "pivot": [
-    42.5,
-    81
+    85,
+    162
    ]
   }
  }

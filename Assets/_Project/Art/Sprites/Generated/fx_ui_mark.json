@@ -5,51 +5,52 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 16,
-    "h": 16
+    "w": 32,
+    "h": 32
    }
   },
   {
    "filename": "fx_ui_mark_1",
    "frame": {
-    "x": 16,
+    "x": 32,
     "y": 0,
-    "w": 16,
-    "h": 16
+    "w": 32,
+    "h": 32
    }
   },
   {
    "filename": "fx_ui_mark_2",
    "frame": {
-    "x": 32,
+    "x": 64,
     "y": 0,
-    "w": 16,
-    "h": 16
+    "w": 32,
+    "h": 32
    }
   },
   {
    "filename": "fx_ui_mark_3",
    "frame": {
-    "x": 48,
+    "x": 96,
     "y": 0,
-    "w": 16,
-    "h": 16
+    "w": 32,
+    "h": 32
    }
   }
  ],
  "meta": {
   "image": "fx_ui_mark.png",
   "size": {
-   "w": 64,
-   "h": 16
+   "w": 128,
+   "h": 32
   },
   "pixelfx": {
    "id": "son-sprites/fx_ui_mark",
    "fps": 6,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    8.5,
-    9
+    17,
+    18
    ]
   }
  }

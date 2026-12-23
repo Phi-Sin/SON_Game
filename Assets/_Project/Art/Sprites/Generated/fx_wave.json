@@ -5,69 +5,70 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 56,
-    "h": 60
+    "w": 112,
+    "h": 120
    }
   },
   {
    "filename": "fx_wave_1",
    "frame": {
-    "x": 56,
+    "x": 112,
     "y": 0,
-    "w": 56,
-    "h": 60
+    "w": 112,
+    "h": 120
    }
   },
   {
    "filename": "fx_wave_2",
    "frame": {
-    "x": 112,
+    "x": 224,
     "y": 0,
-    "w": 56,
-    "h": 60
+    "w": 112,
+    "h": 120
    }
   },
   {
    "filename": "fx_wave_3",
    "frame": {
-    "x": 168,
+    "x": 336,
     "y": 0,
-    "w": 56,
-    "h": 60
+    "w": 112,
+    "h": 120
    }
   },
   {
    "filename": "fx_wave_4",
    "frame": {
-    "x": 224,
+    "x": 448,
     "y": 0,
-    "w": 56,
-    "h": 60
+    "w": 112,
+    "h": 120
    }
   },
   {
    "filename": "fx_wave_5",
    "frame": {
-    "x": 280,
+    "x": 560,
     "y": 0,
-    "w": 56,
-    "h": 60
+    "w": 112,
+    "h": 120
    }
   }
  ],
  "meta": {
   "image": "fx_wave.png",
   "size": {
-   "w": 336,
-   "h": 60
+   "w": 672,
+   "h": 120
   },
   "pixelfx": {
    "id": "son-sprites/fx_wave",
    "fps": 14,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    28.5,
-    58
+    57,
+    116
    ]
   }
  }

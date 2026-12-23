@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -106,9 +106,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 580
-        height: 440
+        y: 880
+        width: 1160
+        height: 880
       alignment: 9
       pivot: {x: 0.44913793, y: 0.070454545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -127,10 +127,10 @@ TextureImporter:
       name: goblin_sweep_wind_001
       rect:
         serializedVersion: 2
-        x: 580
-        y: 0
-        width: 580
-        height: 440
+        x: 1160
+        y: 880
+        width: 1160
+        height: 880
       alignment: 9
       pivot: {x: 0.44913793, y: 0.070454545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -149,10 +149,10 @@ TextureImporter:
       name: goblin_sweep_wind_002
       rect:
         serializedVersion: 2
-        x: 1160
-        y: 0
-        width: 580
-        height: 440
+        x: 2320
+        y: 880
+        width: 1160
+        height: 880
       alignment: 9
       pivot: {x: 0.44913793, y: 0.070454545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -171,10 +171,10 @@ TextureImporter:
       name: goblin_sweep_wind_003
       rect:
         serializedVersion: 2
-        x: 1740
+        x: 0
         y: 0
-        width: 580
-        height: 440
+        width: 1160
+        height: 880
       alignment: 9
       pivot: {x: 0.44913793, y: 0.070454545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -193,10 +193,10 @@ TextureImporter:
       name: goblin_sweep_wind_004
       rect:
         serializedVersion: 2
-        x: 2320
+        x: 1160
         y: 0
-        width: 580
-        height: 440
+        width: 1160
+        height: 880
       alignment: 9
       pivot: {x: 0.44913793, y: 0.070454545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -232,7 +232,7 @@ TextureImporter:
       goblin_sweep_wind_004: 577365421
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 656c661e57fd7c718c934c88c29dcb37
+  userData: 0a4647d336fbbf166c6cc21ad2627997
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

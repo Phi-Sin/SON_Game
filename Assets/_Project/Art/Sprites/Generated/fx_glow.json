@@ -20,6 +20,7 @@
    "id": "son-sprites/fx_glow",
    "fps": 1,
    "loop": true,
+   "ppu": 16,
    "pivot": [
     64.5,
     65

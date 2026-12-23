@@ -1,4 +1,5 @@
 // Bộ vẽ sprite pixel theo xương: mỗi bộ phận là một hình (SDF) có ramp màu, tô theo pháp tuyến, viền chọn lọc 1 px.
+// Tọa độ vẽ tính theo pixel gốc (16 px = 1 u); ảnh xuất ra mịn gấp k lần nên khối tròn hơn, viền mảnh hơn.
 // Hệ tọa độ: x sang phải (hướng nhìn), y LÊN, gốc = giữa hai bàn chân.
 export const hex = (h) => [(h >> 16) & 255, (h >> 8) & 255, h & 255];
 export const ramp = (...cs) => cs.map(hex);
@@ -8,40 +9,58 @@ export const DEG = Math.PI / 180;
 
 const L = (() => { const v = [0.42, 0.78, 0.46]; const n = Math.hypot(...v); return v.map((c) => c / n); })();
 
+const fine = new Map();
+/** Chèn sắc trung gian vào ramp để chuyển sáng tối mượt hơn ở độ phân giải cao. */
+function refine(cs, k) {
+  if (k < 2 || cs.length < 2) return cs;
+  let r = fine.get(cs); if (r) return r;
+  r = []; cs.forEach((c, i) => { r.push(c); if (i + 1 < cs.length) for (let q = 1; q < 4; q++) r.push(c.map((v, j) => Math.round(v + (cs[i + 1][j] - v) * q / 4))); });
+  fine.set(cs, r); return r;
+}
+
 export class Cel {
-  constructor(w, h, ox, oy) {
-    this.w = w; this.h = h; this.ox = ox; this.oy = oy; // ox, oy: ô pixel của gốc (y từ trên xuống)
+  constructor(w, h, ox, oy, k = 2) {
+    this.k = k; this.w = w * k; this.h = h * k; this.ox = (ox + 0.5) * k - 0.5; this.oy = (oy + 0.5) * k - 0.5; // ox, oy: ô pixel của gốc (y từ trên xuống)
+    w = this.w; h = this.h;
     this.data = new Uint8Array(w * h * 4);
     this.id = new Int16Array(w * h).fill(-1);
     this.glow = new Uint8Array(w * h);
     this.next = 0;
   }
-  put(px, py, c, a = 255, id = -2, glow = 0) {
+  /** Tô lại các điểm của một hình: fn(x, y) trả về màu hoặc null. */
+  recolor(id, fn, glow = 0) {
+    for (let py = 0; py < this.h; py++) for (let px = 0; px < this.w; px++) if (this.id[py * this.w + px] === id) {
+      const c = fn((px - this.ox) / this.k, (this.oy - py) / this.k); if (c) this.set(px, py, c, 255, id, glow);
+    }
+  }
+  /** Một ô pixel gốc = khối k×k điểm ảnh thật. */
+  put(X, Y, c, a = 255, id = -2, glow = 0) { const k = this.k; for (let j = 0; j < k; j++) for (let i = 0; i < k; i++) this.set(X * k + i, Y * k + j, c, a, id, glow); }
+  set(px, py, c, a = 255, id = -2, glow = 0) {
     if (px < 0 || py < 0 || px >= this.w || py >= this.h) return;
     const i = py * this.w + px;
     this.data.set([c[0], c[1], c[2], a], i * 4);
     if (id !== -2) this.id[i] = id;
     this.glow[i] = glow;
   }
-  dot(x, y, c, glow = 0) { this.put(Math.round(this.ox + x), Math.round(this.oy - y), c, 255, this.next, glow); }
+  dot(x, y, c, glow = 0) { const k = this.k, h = (k - 1) / 2, X = Math.round(this.ox + x * k - h), Y = Math.round(this.oy - y * k - h); for (let j = 0; j < k; j++) for (let i = 0; i < k; i++) this.set(X + i, Y + j, c, 255, this.next, glow); }
 
   /** Vẽ một hình: sdf(x,y) < 0 ở trong; tone(x,y,nx,ny,d) → 0..1; edge: viền tối của chính bộ phận. */
   shape(sdf, box, colors, o = {}) {
-    const id = ++this.next, n = colors.length;
-    const x0 = Math.max(0, Math.floor(this.ox + box[0] - 2)), x1 = Math.min(this.w - 1, Math.ceil(this.ox + box[2] + 2));
-    const y0 = Math.max(0, Math.floor(this.oy - box[3] - 2)), y1 = Math.min(this.h - 1, Math.ceil(this.oy - box[1] + 2));
-    const round = o.round ?? 3, bias = o.bias ?? 0, edge = o.edge ?? 0.9;
+    const id = ++this.next, K = this.k, base = colors.length; colors = refine(colors, K); const n = colors.length, e = 0.6 / K;
+    const x0 = Math.max(0, Math.floor(this.ox + (box[0] - 2) * K)), x1 = Math.min(this.w - 1, Math.ceil(this.ox + (box[2] + 2) * K));
+    const y0 = Math.max(0, Math.floor(this.oy - (box[3] + 2) * K)), y1 = Math.min(this.h - 1, Math.ceil(this.oy - (box[1] - 2) * K));
+    const round = o.round ?? 3, bias = o.bias ?? 0, edge = (o.edge ?? 0.9) * (K > 1 ? 0.62 : 1);
     for (let py = y0; py <= y1; py++) for (let px = x0; px <= x1; px++) {
-      const x = px - this.ox, y = this.oy - py, d = sdf(x, y);
+      const x = (px - this.ox) / K, y = (this.oy - py) / K, d = sdf(x, y);
       if (d > 0) continue;
-      let gx = sdf(x + 0.6, y) - sdf(x - 0.6, y), gy = sdf(x, y + 0.6) - sdf(x, y - 0.6);
+      let gx = sdf(x + e, y) - sdf(x - e, y), gy = sdf(x, y + e) - sdf(x, y - e);
       const gl = Math.hypot(gx, gy) || 1; gx /= gl; gy /= gl;
       const k = clamp(1 + d / round, 0, 1), nz = Math.sqrt(Math.max(0, 1 - k * k));
       let t = (gx * k * L[0] + gy * k * L[1] + nz * L[2]) * 0.62 + 0.36 + bias;
       if (o.tone) t += o.tone(x, y, d);
-      let c = clamp(Math.floor(t * n), 0, n - 1);
+      let c = K > 1 ? clamp(Math.round((t * base - 0.5) * 4), 0, n - 1) : clamp(Math.floor(t * n), 0, n - 1);
       if (d > -edge && !o.noEdge) { if (gy < 0.35 || gx < -0.2) c = 0; else c = Math.min(c, n - 1); }
-      this.put(px, py, colors[c], 255, id, o.glow ?? 0);
+      this.set(px, py, colors[c], 255, id, o.glow ?? 0);
     }
     return id;
   }
@@ -62,12 +81,12 @@ export class Cel {
     return this.shape(sdf, b, colors, o);
   }
   line(a, b, c, only = -2) {
-    const n = Math.ceil(Math.max(Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1]))) || 1;
+    const K = this.k, n = Math.ceil(Math.max(Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1])) * K) || 1;
     for (let i = 0; i <= n; i++) {
-      const px = Math.round(this.ox + lerp(a[0], b[0], i / n)), py = Math.round(this.oy - lerp(a[1], b[1], i / n));
+      const px = Math.round(this.ox + lerp(a[0], b[0], i / n) * K), py = Math.round(this.oy - lerp(a[1], b[1], i / n) * K);
       if (px < 0 || py < 0 || px >= this.w || py >= this.h) continue;
       if (only !== -2 && this.id[py * this.w + px] !== only) continue;
-      this.put(px, py, c);
+      this.set(px, py, c);
     }
   }
   /** Viền ngoài 1 px quanh cả nhân vật, giúp đọc rõ trên nền tối lẫn sáng. */

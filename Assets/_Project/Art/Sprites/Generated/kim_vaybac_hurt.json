@@ -5,42 +5,43 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 104,
-    "h": 72
+    "w": 208,
+    "h": 144
    }
   },
   {
    "filename": "kim_vaybac_hurt_1",
    "frame": {
-    "x": 104,
+    "x": 208,
     "y": 0,
-    "w": 104,
-    "h": 72
+    "w": 208,
+    "h": 144
    }
   },
   {
    "filename": "kim_vaybac_hurt_2",
    "frame": {
-    "x": 208,
+    "x": 416,
     "y": 0,
-    "w": 104,
-    "h": 72
+    "w": 208,
+    "h": 144
    }
   }
  ],
  "meta": {
   "image": "kim_vaybac_hurt.png",
   "size": {
-   "w": 312,
-   "h": 72
+   "w": 624,
+   "h": 144
   },
   "pixelfx": {
    "id": "son-sprites/kim_vaybac_hurt",
    "fps": 12,
    "loop": false,
+   "ppu": 32,
    "pivot": [
-    50.5,
-    65
+    101,
+    130
    ]
   }
  }

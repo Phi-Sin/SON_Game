@@ -5,33 +5,34 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 96,
-    "h": 80
+    "w": 192,
+    "h": 160
    }
   },
   {
    "filename": "kim_chim_attack_1",
    "frame": {
-    "x": 96,
+    "x": 192,
     "y": 0,
-    "w": 96,
-    "h": 80
+    "w": 192,
+    "h": 160
    }
   }
  ],
  "meta": {
   "image": "kim_chim_attack.png",
   "size": {
-   "w": 192,
-   "h": 80
+   "w": 384,
+   "h": 160
   },
   "pixelfx": {
    "id": "son-sprites/kim_chim_attack",
    "fps": 14,
    "loop": true,
+   "ppu": 32,
    "pivot": [
-    48.5,
-    45
+    97,
+    90
    ]
   }
  }
