@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_emblem_wall
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -2015264847, guid: cba8900ef2daa7544b28d8c2c96ef7ca, type: 3}
+  - {fileID: 226747665, guid: cba8900ef2daa7544b28d8c2c96ef7ca, type: 3}
+  - {fileID: -607177682, guid: cba8900ef2daa7544b28d8c2c96ef7ca, type: 3}
+  - {fileID: 93738392, guid: cba8900ef2daa7544b28d8c2c96ef7ca, type: 3}
+  - {fileID: 125002338, guid: cba8900ef2daa7544b28d8c2c96ef7ca, type: 3}
+  - {fileID: 1569382698, guid: cba8900ef2daa7544b28d8c2c96ef7ca, type: 3}
+  - {fileID: -1694746105, guid: cba8900ef2daa7544b28d8c2c96ef7ca, type: 3}
+  - {fileID: 586651630, guid: cba8900ef2daa7544b28d8c2c96ef7ca, type: 3}
+  fps: 9
+  loop: 1
+  source: son-sprites/prop_emblem_wall

@@ -5,6 +5,7 @@
         "SON.Core",
         "SON.Gameplay",
         "Unity.InputSystem",
+        "Unity.Cinemachine",
         "Unity.2D.Sprite.Editor"
     ],
     "includePlatforms": [

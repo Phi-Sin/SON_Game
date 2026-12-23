@@ -1,12 +1,15 @@
 fileFormatVersion: 2
 guid: 1af9126208758924f8a44d801261b14e
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: -4004981323987347463
+    second: goblin_idle_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 1
+    enableMipMap: 0
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -34,29 +37,29 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
-    wrapU: 0
-    wrapV: 0
-    wrapW: 0
-  nPOTScale: 1
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 0
+  spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
-  spriteGenerateFallbackPhysicsShape: 1
+  spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
-  alphaIsTransparency: 0
+  alphaIsTransparency: 1
   spriteTessellationMethod: 0
   spriteTessellationDetail: -1
   spriteGeometrySubdivision: -1
-  textureType: 0
+  textureType: 8
   textureShape: 1
   singleChannelComponent: 0
   flipbookRows: 1
@@ -71,10 +74,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -97,12 +100,188 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: goblin_idle_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 580
+        height: 440
+      alignment: 9
+      pivot: {x: 0.44913793, y: 0.070454545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e90ece34d0b8fa4ba39b1a974a44cb4
+      internalID: 416438065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_idle_001
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 440
+        width: 580
+        height: 440
+      alignment: 9
+      pivot: {x: 0.44913793, y: 0.070454545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46ca0f133ebe92347832621b302a6782
+      internalID: 1185235743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_idle_002
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 440
+        width: 580
+        height: 440
+      alignment: 9
+      pivot: {x: 0.44913793, y: 0.070454545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cec7cd6866ff9ef4685365091a87c779
+      internalID: -33501211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_idle_003
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 440
+        width: 580
+        height: 440
+      alignment: 9
+      pivot: {x: 0.44913793, y: 0.070454545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e77d4585fbacfa408995097dc39b683
+      internalID: 1543351850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_idle_004
+      rect:
+        serializedVersion: 2
+        x: 2320
+        y: 440
+        width: 580
+        height: 440
+      alignment: 9
+      pivot: {x: 0.44913793, y: 0.070454545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ca7e907913b7884fa0f9b3562ca59be
+      internalID: -183436018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_idle_005
+      rect:
+        serializedVersion: 2
+        x: 2900
+        y: 440
+        width: 580
+        height: 440
+      alignment: 9
+      pivot: {x: 0.44913793, y: 0.070454545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1151bd19fcdbb9542b14c0642ed1ddd9
+      internalID: 108529178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_idle_006
+      rect:
+        serializedVersion: 2
+        x: 3480
+        y: 440
+        width: 580
+        height: 440
+      alignment: 9
+      pivot: {x: 0.44913793, y: 0.070454545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 273906f4a5402ee41aac309b56a8f3a9
+      internalID: -1840284712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: goblin_idle_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 580
+        height: 440
+      alignment: 9
+      pivot: {x: 0.44913793, y: 0.070454545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b71d44103ad4b540a856e73c63e5462
+      internalID: 695425606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a240d17ff07b41c45abe4f9ccad473d4
     internalID: 0
     vertices: []
     indices: 
@@ -111,10 +290,18 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      goblin_idle_000: 416438065
+      goblin_idle_001: 1185235743
+      goblin_idle_002: -33501211
+      goblin_idle_003: 1543351850
+      goblin_idle_004: -183436018
+      goblin_idle_005: 108529178
+      goblin_idle_006: -1840284712
+      goblin_idle_007: 695425606
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 
+  userData: 62a2df076c610af14b0e66a0048e27fd
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

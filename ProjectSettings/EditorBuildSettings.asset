@@ -32,5 +32,29 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/World_Showcase.unity
     guid: dc9975ce651301c48875fa3dc1dab04f
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter1/Ch1_DatHoang.unity
+    guid: 623abf64fb6189248bac5e2b374f7142
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter1/Ch1_LongThan.unity
+    guid: a80a344932c512548897f14e548fc7be
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter1/Ch1_NgoaiO.unity
+    guid: f835811a3310fe2478ffc590589af826
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter1/Ch1_XuongGiaKim.unity
+    guid: f4eb51b36599de44299c538a222da613
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter1/Ch1_ThuVien.unity
+    guid: a6e07416b05d0fa49bb66e33dd481cb1
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter1/Ch1_KhoVuKhi.unity
+    guid: c3f515f5ba65b4f4e8dce73b0aa014c6
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter1/Ch1_DaiTanTich.unity
+    guid: bb9f8bb169937bc4e8d9c78e297b1b26
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter1/Ch1_LoPhanUng.unity
+    guid: 9aa444605abcfd042ba8fb69b20b1590
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_run
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1671115000, guid: 5829fe65401236a47bf3a59e41d2f680, type: 3}
+  - {fileID: -926327475, guid: 5829fe65401236a47bf3a59e41d2f680, type: 3}
+  - {fileID: 1643815949, guid: 5829fe65401236a47bf3a59e41d2f680, type: 3}
+  - {fileID: -2058355807, guid: 5829fe65401236a47bf3a59e41d2f680, type: 3}
+  - {fileID: -1514144691, guid: 5829fe65401236a47bf3a59e41d2f680, type: 3}
+  - {fileID: 703628327, guid: 5829fe65401236a47bf3a59e41d2f680, type: 3}
+  - {fileID: -1733790782, guid: 5829fe65401236a47bf3a59e41d2f680, type: 3}
+  - {fileID: -1863888085, guid: 5829fe65401236a47bf3a59e41d2f680, type: 3}
+  - {fileID: -2082140051, guid: 5829fe65401236a47bf3a59e41d2f680, type: 3}
+  - {fileID: -1216361180, guid: 5829fe65401236a47bf3a59e41d2f680, type: 3}
+  fps: 16
+  loop: 1
+  source: son-sprites/son_run

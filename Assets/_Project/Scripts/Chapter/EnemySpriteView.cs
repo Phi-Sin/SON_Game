@@ -23,6 +23,7 @@ namespace SON.Chapter
         MaterialPropertyBlock _block;
         float _fade = 1f;
         float _appear = 1f;
+        EnemyState _heard;
         Color _lastFlash = new Color(-1f, 0f, 0f, 0f);
 
         public void Configure(SpriteActor a, VfxClipSO idleClip, VfxClipSO walkClip, VfxClipSO windClip, VfxClipSO attackClip, VfxClipSO hurtClip)
@@ -38,13 +39,36 @@ namespace SON.Chapter
             _block = new MaterialPropertyBlock();
         }
 
-        void OnEnable() => _appear = 0f;
+        void OnEnable()
+        {
+            _appear = 0f;
+            _t.Hit += OnHit;
+            _t.Shattered += OnShatter;
+        }
+
+        void OnDisable()
+        {
+            _t.Hit -= OnHit;
+            _t.Shattered -= OnShatter;
+        }
+
+        void OnHit(CombatTarget t, HitReport r) => AudioDirector.PlayAt(r.Blocked ? "enemy_block" : r.Killed ? "enemy_death" : t.Armor.IsBroken ? "enemy_hit" : "enemy_hit_armor", t.Center);
+        void OnShatter(CombatTarget t) => AudioDirector.PlayAt("enemy_shatter", t.Center);
+
+        void Hear(EnemyState now)
+        {
+            if (now == _heard) return;
+            _heard = now;
+            if (now == EnemyState.Telegraph) AudioDirector.PlayAt("enemy_warn", _t.Center, 0.7f);
+            else if (now == EnemyState.Attack) AudioDirector.PlayAt(_c.CurrentAttack.kind == EnemyAttackKind.Shoot ? "enemy_shoot" : "enemy_attack", _t.Center, 0.8f);
+        }
 
         void LateUpdate()
         {
             if (actor == null || _t.Armor == null) return;
             float dt = Time.deltaTime;
             bool alive = _t.IsAlive;
+            Hear(_c.State);
             _fade = Mathf.MoveTowards(_fade, alive ? 1f : 0f, dt * (alive ? 8f : 5f));
             _appear = Mathf.MoveTowards(_appear, 1f, dt * 3f);
             SpriteRenderer r = actor.Renderer;

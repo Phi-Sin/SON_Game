@@ -43,7 +43,7 @@ namespace SON.EditorTools.VFX
             int count = 0;
             foreach (string json in Directory.GetFiles(SheetDir, "*.json").OrderBy(p => p, StringComparer.Ordinal))
             {
-                Import(json.Replace('\\', '/'));
+                Import(json.Replace('\\', '/'), SheetDir, ClipDir);
                 count++;
             }
             AssetDatabase.SaveAssets();
@@ -52,11 +52,25 @@ namespace SON.EditorTools.VFX
 
         public static VfxClipSO LoadClip(string name) => AssetDatabase.LoadAssetAtPath<VfxClipSO>($"{ClipDir}/{name}.asset");
 
-        static void Import(string jsonPath)
+        /// <summary>Nạp một sheet ở folder khác; bỏ qua nếu ảnh và JSON chưa đổi từ lần nạp trước (dấu vân tay lưu ở userData của ảnh).</summary>
+        public static bool ImportIfChanged(string jsonPath, string sheetDir, string clipDir)
+        {
+            string name = Path.GetFileNameWithoutExtension(jsonPath), png = $"{sheetDir}/{name}.png";
+            string print = Hash128.Compute(File.ReadAllText(jsonPath) + Convert.ToBase64String(File.ReadAllBytes(png))).ToString();
+            var ti = AssetImporter.GetAtPath(png);
+            if (ti != null && ti.userData == print && AssetDatabase.LoadAssetAtPath<VfxClipSO>($"{clipDir}/{name}.asset") != null) return false;
+            Import(jsonPath, sheetDir, clipDir);
+            ti = AssetImporter.GetAtPath(png);
+            ti.userData = print;
+            ti.SaveAndReimport();
+            return true;
+        }
+
+        static void Import(string jsonPath, string sheetDir, string clipDir)
         {
             var sheet = JsonUtility.FromJson<Sheet>(File.ReadAllText(jsonPath));
             string name = Path.GetFileNameWithoutExtension(jsonPath);
-            string pngPath = $"{SheetDir}/{sheet.meta.image}";
+            string pngPath = $"{sheetDir}/{sheet.meta.image}";
             if (!File.Exists(pngPath)) throw new FileNotFoundException("Thiếu ảnh của sheet", pngPath);
 
             ConfigureTexture(pngPath);
@@ -64,7 +78,7 @@ namespace SON.EditorTools.VFX
             Sprite[] sprites = LoadFrames(pngPath, name, sheet.frames.Length);
 
             if (sheet.meta.pixelfx.font) SaveDigits(sprites, sheet.meta.pixelfx.chars);
-            else SaveClip(name, sprites, sheet.meta.pixelfx);
+            else SaveClip(name, sprites, sheet.meta.pixelfx, clipDir);
         }
 
         static void ConfigureTexture(string pngPath)
@@ -145,9 +159,9 @@ namespace SON.EditorTools.VFX
             return frames;
         }
 
-        static void SaveClip(string name, Sprite[] frames, Pfx meta)
+        static void SaveClip(string name, Sprite[] frames, Pfx meta, string clipDir)
         {
-            string path = $"{ClipDir}/{name}.asset";
+            string path = $"{clipDir}/{name}.asset";
             var clip = AssetDatabase.LoadAssetAtPath<VfxClipSO>(path);
             if (clip == null)
             {

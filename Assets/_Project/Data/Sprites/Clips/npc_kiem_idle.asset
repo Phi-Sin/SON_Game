@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_kiem_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1568477065, guid: 81c7195a948ba7d46aaf91d55cd539b9, type: 3}
+  - {fileID: -888334017, guid: 81c7195a948ba7d46aaf91d55cd539b9, type: 3}
+  - {fileID: 1493107646, guid: 81c7195a948ba7d46aaf91d55cd539b9, type: 3}
+  - {fileID: -339492284, guid: 81c7195a948ba7d46aaf91d55cd539b9, type: 3}
+  - {fileID: 755725228, guid: 81c7195a948ba7d46aaf91d55cd539b9, type: 3}
+  - {fileID: -923025918, guid: 81c7195a948ba7d46aaf91d55cd539b9, type: 3}
+  - {fileID: -2135766755, guid: 81c7195a948ba7d46aaf91d55cd539b9, type: 3}
+  - {fileID: 192953614, guid: 81c7195a948ba7d46aaf91d55cd539b9, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/npc_kiem_idle

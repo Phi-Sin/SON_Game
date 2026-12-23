@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b07fdce1d3bb90a41bea5e4c4c205d5b, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.AudioLibrarySO
+  entries:
+  - key: amb_cave
+    clips:
+    - {fileID: 8300000, guid: 5e78530a5953a614b989eba89abdc8f0, type: 3}
+  - key: amb_city
+    clips:
+    - {fileID: 8300000, guid: bcec436b0259d294bb7256afde43e99a, type: 3}
+  - key: amb_city_alive
+    clips:
+    - {fileID: 8300000, guid: f9ef739c3a338f1478659e0d9b51ced5, type: 3}
+  - key: amb_wasteland
+    clips:
+    - {fileID: 8300000, guid: 5cc0b1862f98cbf4fabdbc64cea1bea2, type: 3}
+  - key: amb_wasteland_alive
+    clips:
+    - {fileID: 8300000, guid: 04339819a25ee7d4f8e2e853cfb8b67e, type: 3}

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_kiem_forge
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1919455735, guid: 57179c8db8a26b74ea931a9e4d733710, type: 3}
+  - {fileID: -1687062170, guid: 57179c8db8a26b74ea931a9e4d733710, type: 3}
+  - {fileID: 792955972, guid: 57179c8db8a26b74ea931a9e4d733710, type: 3}
+  - {fileID: 1883324231, guid: 57179c8db8a26b74ea931a9e4d733710, type: 3}
+  - {fileID: 1473370575, guid: 57179c8db8a26b74ea931a9e4d733710, type: 3}
+  - {fileID: -715539486, guid: 57179c8db8a26b74ea931a9e4d733710, type: 3}
+  - {fileID: 871544063, guid: 57179c8db8a26b74ea931a9e4d733710, type: 3}
+  - {fileID: -1013589667, guid: 57179c8db8a26b74ea931a9e4d733710, type: 3}
+  - {fileID: -466858979, guid: 57179c8db8a26b74ea931a9e4d733710, type: 3}
+  - {fileID: 296747933, guid: 57179c8db8a26b74ea931a9e4d733710, type: 3}
+  fps: 12
+  loop: 1
+  source: son-sprites/npc_kiem_forge

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_gear_l
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 365679338, guid: aaa441b3c5508114384ceaf7df1022fd, type: 3}
+  - {fileID: 1457127740, guid: aaa441b3c5508114384ceaf7df1022fd, type: 3}
+  - {fileID: 1415140886, guid: aaa441b3c5508114384ceaf7df1022fd, type: 3}
+  - {fileID: 1660934167, guid: aaa441b3c5508114384ceaf7df1022fd, type: 3}
+  - {fileID: -330706308, guid: aaa441b3c5508114384ceaf7df1022fd, type: 3}
+  - {fileID: 2141035567, guid: aaa441b3c5508114384ceaf7df1022fd, type: 3}
+  - {fileID: 1160565284, guid: aaa441b3c5508114384ceaf7df1022fd, type: 3}
+  - {fileID: 732531314, guid: aaa441b3c5508114384ceaf7df1022fd, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/prop_gear_l

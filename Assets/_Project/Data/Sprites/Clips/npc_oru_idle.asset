@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_oru_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -101367092, guid: 9cb07418b0cc99448b32f943d0fc27ef, type: 3}
+  - {fileID: 868616986, guid: 9cb07418b0cc99448b32f943d0fc27ef, type: 3}
+  - {fileID: -2147279631, guid: 9cb07418b0cc99448b32f943d0fc27ef, type: 3}
+  - {fileID: 880462901, guid: 9cb07418b0cc99448b32f943d0fc27ef, type: 3}
+  - {fileID: 950906215, guid: 9cb07418b0cc99448b32f943d0fc27ef, type: 3}
+  - {fileID: 1106795935, guid: 9cb07418b0cc99448b32f943d0fc27ef, type: 3}
+  - {fileID: -311534307, guid: 9cb07418b0cc99448b32f943d0fc27ef, type: 3}
+  - {fileID: 2046817714, guid: 9cb07418b0cc99448b32f943d0fc27ef, type: 3}
+  - {fileID: -385806616, guid: 9cb07418b0cc99448b32f943d0fc27ef, type: 3}
+  - {fileID: 1834684830, guid: 9cb07418b0cc99448b32f943d0fc27ef, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/npc_oru_idle

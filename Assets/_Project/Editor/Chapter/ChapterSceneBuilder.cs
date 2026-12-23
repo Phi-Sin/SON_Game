@@ -1,0 +1,718 @@
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using SON.Chapter;
+using SON.Combat;
+using SON.Core;
+using SON.EditorTools.VFX;
+using SON.EditorTools.World;
+using SON.Player;
+using SON.Traversal;
+using SON.VFX;
+using SON.World;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+namespace SON.EditorTools.Chapter
+{
+    /// <summary>
+    /// Dựng scene từng khu của chương 1 từ <c>Data/Levels/ch1/*.json</c> (vẽ bằng Tools/son-levels). Mỗi lần chạy dựng lại từ đầu,
+    /// nên muốn sửa bản đồ thì sửa file nguồn rồi chạy lại, không sửa tay trong scene.
+    /// </summary>
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup] // chỉ dùng trong một lần dựng
+    public static class ChapterSceneBuilder
+    {
+        public const string LevelDir = "Assets/_Project/Data/Levels/ch1";
+        public const string SceneDir = "Assets/_Project/Scenes/Chapter1";
+        public static readonly string[] Areas = { "LongThan", "DatHoang", "NgoaiO", "XuongGiaKim", "ThuVien", "KhoVuKhi", "DaiTanTich", "LoPhanUng" };
+        const float T = LevelFile.Tile;
+
+        [MenuItem("SON/Chapter 1/4. Build All Areas")]
+        public static void BuildAreas()
+        {
+            foreach (string a in Areas) Debug.Log("[SON] " + BuildArea(a));
+        }
+
+        [MenuItem("SON/Chapter 1/Build All (1-4)")]
+        public static void BuildAll()
+        {
+            Debug.Log("[SON] " + SpriteSheets.Import());
+            ChapterContentBuilder.Build(false);
+            ChapterCoreBuilder.Build();
+            BuildAreas();
+            EditorSceneManager.OpenScene(GreyboxRoomsBuilder.CorePath, OpenSceneMode.Single);
+        }
+
+        // ---------- ngữ cảnh của khu đang dựng ----------
+        static LevelFile s_l;
+        static Transform s_root, s_props, s_actors, s_hazards, s_barren, s_alive;
+        static readonly List<AreaTerrain.Lamp> s_lamps = new List<AreaTerrain.Lamp>();
+        static readonly List<Area.Entry> s_entries = new List<Area.Entry>();
+        static ChapterContentSO s_content;
+
+        static float Hash(float x, float y, int s) => Mathf.Repeat(Mathf.Sin(x * 12.9898f + y * 78.233f + s * 37.719f) * 43758.547f, 1f);
+
+        static Transform Node(string n, Transform p)
+        {
+            var g = new GameObject(n);
+            g.transform.SetParent(p, false);
+            return g.transform;
+        }
+
+        static GameObject Obj(string n, Transform p, float x, float y, float z = 0f)
+        {
+            var g = new GameObject(n);
+            g.transform.SetParent(p, false);
+            g.transform.position = new Vector3(x, y, z);
+            return g;
+        }
+
+        static SpriteActor Actor(Transform p, string name, string clip, float x, float y, float z, int order, bool additive = false, float phase = 0f)
+        {
+            VfxClipSO c = SpriteSheets.Clip(clip);
+            SpriteRenderer r = ChapterContentBuilder.Sprite(p, name, c.frames[0], Vector3.zero, order, additive);
+            r.transform.position = new Vector3(x, y, z);
+            var a = r.gameObject.AddComponent<SpriteActor>();
+            a.Configure(c, phase);
+            return a;
+        }
+
+        static SpriteRenderer Still(Transform p, string name, string clip, float x, float y, float z, int order, bool additive = false)
+        {
+            VfxClipSO c = SpriteSheets.Clip(clip);
+            if (c.frames.Length > 1 && !additive) return Actor(p, name, clip, x, y, z, order, false, Hash(x, y, 3) * c.Duration).Renderer;
+            SpriteRenderer r = ChapterContentBuilder.Sprite(p, name, c.frames[0], Vector3.zero, order, additive);
+            r.transform.position = new Vector3(x, y, z);
+            return r;
+        }
+
+        static SpriteRenderer Glow(Transform p, float x, float y, float size, Color c, float flicker = 0.12f, int order = SortOrder.Glow)
+        {
+            SpriteRenderer r = Still(p, "Glow", "fx_glow", x, y, 0.5f, order, true);
+            r.transform.localScale = Vector3.one * (size / 8f);
+            r.color = c;
+            if (flicker > 0f) r.gameObject.AddComponent<Flicker>().Configure(flicker, 2.6f + Hash(x, y, 7));
+            return r;
+        }
+
+        static void Light(float x, float y, float radius, Color c, float power) => s_lamps.Add(new AreaTerrain.Lamp { position = new Vector2(x, y), radius = radius, color = c * power });
+
+        static BoxCollider Box(GameObject g, Vector2 size, Vector2 center, int layer)
+        {
+            g.layer = layer;
+            var b = g.AddComponent<BoxCollider>();
+            b.size = new Vector3(size.x, size.y, 4f);
+            b.center = new Vector3(center.x, center.y, 0f);
+            return b;
+        }
+
+        static readonly Color Warm = new Color(1f, 0.66f, 0.34f), Blue = new Color(0.55f, 0.75f, 1f), Rose = new Color(1f, 0.55f, 0.72f), Green = new Color(0.5f, 1f, 0.45f), Fire = new Color(1f, 0.45f, 0.16f);
+
+        public static string BuildArea(string name)
+        {
+            string json = $"{LevelDir}/{name}.json", path = $"{SceneDir}/{GameFlow.ScenePrefix}{name}.unity";
+            var asset = AssetDatabase.LoadAssetAtPath<TextAsset>(json);
+            s_l = JsonUtility.FromJson<LevelFile>(asset.text);
+            s_content = AssetDatabase.LoadAssetAtPath<ChapterContentSO>(ChapterContentBuilder.ContentPath);
+            WorldManifestImporter.EnsureFolder(SceneDir);
+            Scene scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+            s_lamps.Clear();
+            s_entries.Clear();
+            var rootGo = new GameObject("Area_" + name);
+            s_root = rootGo.transform;
+            var area = rootGo.AddComponent<Area>();
+            Transform terrain = Node("Terrain", s_root);
+            s_props = Node("Props", s_root);
+            s_hazards = Node("Hazards", s_root);
+            s_actors = Node("Actors", s_root);
+            s_barren = Node("Barren_Only", s_root);
+            s_alive = Node("Restored_Only", s_root);
+
+            Transform rooms = Node("Rooms", s_root);
+            foreach (LevelRoom r in s_l.rooms) Node("Room_" + r.name, rooms).gameObject.AddComponent<CameraRoom>().SetBounds(new Rect(r.x, r.y, r.w, r.h));
+            foreach (LevelEnt e in s_l.ents) Ent(e);
+            HazardTiles();
+            Life();
+            int boxes = Colliders(terrain);
+            Renderer[] terrainRenderers = Terrain(terrain, asset);
+            GameObject back = Backdrop(s_l.backdrop, "Backdrop");
+            string alive = s_l.backdrop == "DatHoang" ? "DatHoang1" : s_l.backdrop == "ThanhPho" ? "ThanhPho_R" : null;
+            var off = new List<GameObject> { s_barren.gameObject };
+            var on = new List<GameObject> { s_alive.gameObject };
+            if (alive != null) { off.Add(back); on.Add(Backdrop(alive, "Backdrop_Restored")); }
+            Motes(s_l.theme);
+
+            bool valley = s_l.theme == "HoangMac", still = s_l.theme == "Than";
+            rootGo.AddComponent<AreaLook>().Configure(terrainRenderers, SpriteSheets.TileMat(s_l.theme), valley ? SpriteSheets.TileMat("HoangMac_R") : null,
+                Color.white, still ? Color.white : valley ? new Color(1.12f, 1.12f, 1.08f) : new Color(1.3f, 1.27f, 1.18f), off.ToArray(), on.ToArray());
+
+            area.areaName = name;
+            area.title = s_l.title;
+            area.music = s_l.music;
+            area.restoredMusic = valley ? "music_wasteland_alive" : "";
+            area.ambience = still ? "amb_cave" : valley ? "amb_wasteland" : "amb_city";
+            area.restoredAmbience = still ? "amb_cave" : valley ? "amb_wasteland_alive" : "amb_city_alive";
+            area.entries = s_entries.ToArray();
+            area.size = new Vector2(s_l.w * T, s_l.h * T);
+            s_alive.gameObject.SetActive(false);
+
+            EditorSceneManager.MarkSceneDirty(scene);
+            EditorSceneManager.SaveScene(scene, path);
+            GreyboxRoomsBuilder.AddToBuildSettings(path);
+            return $"{name}: {boxes} khối va chạm, {s_l.ents.Length} vật thể, {s_lamps.Count} đèn, {terrainRenderers.Length} mảng địa hình";
+        }
+
+        // ---------- địa hình ----------
+
+        static Renderer[] Terrain(Transform parent, TextAsset asset)
+        {
+            var chunks = new List<AreaTerrain.Chunk>();
+            var rs = new List<Renderer>();
+            Material m = SpriteSheets.TileMat(s_l.theme);
+            MeshFilter Part(string n, int order)
+            {
+                Transform t = Node(n, parent);
+                var f = t.gameObject.AddComponent<MeshFilter>();
+                var r = t.gameObject.AddComponent<MeshRenderer>();
+                r.sharedMaterial = m;
+                r.sortingOrder = order;
+                r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+                r.receiveShadows = false;
+                r.lightProbeUsage = UnityEngine.Rendering.LightProbeUsage.Off;
+                rs.Add(r);
+                return f;
+            }
+            for (int y = 0; y < s_l.h; y += AreaTerrain.Size)
+                for (int x = 0; x < s_l.w; x += AreaTerrain.Size)
+                    chunks.Add(new AreaTerrain.Chunk { x = x, y = y, back = Part($"Back_{x}_{y}", SortOrder.BackWall), front = Part($"Front_{x}_{y}", SortOrder.Terrain) });
+            var at = parent.gameObject.AddComponent<AreaTerrain>();
+            at.Configure(asset, chunks.ToArray(), s_lamps.ToArray());
+            at.Build();
+            return rs.ToArray();
+        }
+
+        static int Colliders(Transform parent)
+        {
+            var solid = Node("Colliders", parent).gameObject;
+            solid.layer = WorldLayers.World;
+            var thin = Node("OneWay", parent).gameObject;
+            thin.layer = WorldLayers.OneWay;
+            int w = s_l.w, h = s_l.h, n = 0;
+            var used = new bool[w * h];
+            // gom tham lam: chạy ngang dài nhất rồi kéo lên; chỉ cần lớp đất ngoài (sâu quá 3 ô thì bỏ)
+            bool Need(int x, int y)
+            {
+                if (!s_l.Solid(x, y) || used[y * w + x]) return false;
+                return true;
+            }
+            for (int y = 0; y < h; y++)
+                for (int x = 0; x < w; x++)
+                {
+                    if (!Need(x, y)) continue;
+                    int len = 0;
+                    while (x + len < w && Need(x + len, y)) len++;
+                    int up = 1;
+                    for (; y + up < h; up++)
+                    {
+                        bool ok = true;
+                        for (int i = 0; i < len && ok; i++) ok = Need(x + i, y + up);
+                        // không kéo lên nếu hàng trên còn rộng hơn: giữ mặt sàn liền mạch
+                        if (!ok || (x > 0 && Need(x - 1, y + up)) || (x + len < w && Need(x + len, y + up))) break;
+                    }
+                    for (int j = 0; j < up; j++) for (int i = 0; i < len; i++) used[(y + j) * w + x + i] = true;
+                    var b = solid.AddComponent<BoxCollider>();
+                    b.center = new Vector3((x + len * 0.5f) * T, (y + up * 0.5f) * T, 0f);
+                    b.size = new Vector3(len * T, up * T, 4f);
+                    n++;
+                }
+            for (int y = 0; y < h; y++)
+                for (int x = 0; x < w; x++)
+                {
+                    if (s_l.At(x, y) != '-') continue;
+                    int len = 1;
+                    while (s_l.At(x + len, y) == '-') len++;
+                    var b = thin.AddComponent<BoxCollider>();
+                    b.center = new Vector3((x + len * 0.5f) * T, (y + 1) * T - 0.2f, 0f);
+                    b.size = new Vector3(len * T, 0.4f, 4f);
+                    n++;
+                    x += len;
+                }
+            return n;
+        }
+
+        static void HazardTiles()
+        {
+            for (int y = 0; y < s_l.h; y++)
+                for (int x = 0; x < s_l.w; x++)
+                {
+                    char c = s_l.At(x, y);
+                    if (c == '^' || c == 'v')
+                    {
+                        int n = 1;
+                        while (s_l.At(x + n, y) == c) n++;
+                        var g = Obj(c == '^' ? "Spikes" : "Spikes_Ceiling", s_hazards, x * T, y * T);
+                        g.AddComponent<HazardZone>().Configure(new Rect(x * T + 0.3f, y * T + (c == '^' ? 0f : 0.9f), n * T - 0.6f, 1.1f), false);
+                        x += n;
+                    }
+                    else if (c == '~' && s_l.At(x, y + 1) != '~')
+                    {
+                        int n = 1, d = 1;
+                        while (s_l.At(x + n, y) == '~') n++;
+                        while (s_l.At(x, y - d) == '~') d++;
+                        var g = Obj("Toxic", s_hazards, x * T, y * T);
+                        float top = (y + 1) * T;
+                        g.AddComponent<HazardZone>().Configure(new Rect(x * T + 0.2f, (y - d + 1) * T, n * T - 0.4f, d * T - 0.9f), true);
+                        for (int i = 0; i < n; i++)
+                        {
+                            Actor(g.transform, "Top", "prop_toxic_top", (x + i) * T, y * T, -0.1f, SortOrder.Hazard);
+                            for (int j = 1; j < d; j++) Still(g.transform, "Body", "prop_toxic_body", (x + i) * T, (y - j) * T, -0.1f, SortOrder.Hazard);
+                        }
+                        Glow(g.transform, (x + n * 0.5f) * T, top, 12f + n * 1.5f, new Color(0.35f, 0.9f, 0.3f, 0.32f));
+                        Light((x + n * 0.5f) * T, top, 9f + n, Green, 0.34f);
+                        x += n;
+                    }
+                }
+        }
+
+        // ---------- sức sống sau khi khôi phục, và nét tàn tạ trước đó ----------
+
+        static void Life()
+        {
+            bool valley = s_l.theme == "HoangMac";
+            if (s_l.theme == "Than") return;
+            for (int y = 1; y < s_l.h; y++)
+                for (int x = 1; x < s_l.w - 1; x++)
+                {
+                    if (!s_l.Solid(x, y - 1) || (s_l.At(x, y) != '.' && s_l.At(x, y) != ' ')) continue;
+                    bool open = s_l.At(x, y) == ' ' || s_l.At(x, Mathf.Min(s_l.h - 1, y + 4)) == ' ';
+                    float k = Hash(x, y, 1), px = (x + 0.5f) * T;
+                    if (k < (valley ? 0.95f : open ? 0.55f : 0.22f))
+                        Actor(s_alive, "Grass", "fx_grass_" + (int)(Hash(x, y, 2) * 2.99f), px + Hash(x, y, 4) - 0.5f, y * T, 0.2f, Hash(x, y, 5) < 0.3f ? SortOrder.Player + 6 : SortOrder.Props + 2, false, Hash(x, y, 6));
+                    if (Hash(x, y, 8) < (valley ? 0.12f : open ? 0.05f : 0.015f))
+                        Actor(s_alive, "Flower", "fx_flower_big", px, y * T, 1f, SortOrder.Props + 1, false, Hash(x, y, 9));
+                }
+            if (valley)
+                foreach (LevelEnt e in s_l.ents)
+                    if (e.t == "shrine")
+                    {
+                        Still(s_alive, "SilverArch", "prop_silver_arch", e.x - 16f, e.y, 1.6f, SortOrder.BackProps);
+                        Still(s_alive, "SilverArch", "prop_silver_arch", e.x + 26f, e.y, 1.6f, SortOrder.BackProps);
+                    }
+        }
+
+        // ---------- nền xa, bụi ----------
+
+        static GameObject Backdrop(string theme, string n)
+        {
+            Transform b = Node(n, s_root);
+            var rs = new Renderer[4];
+            for (int i = 0; i < 4; i++)
+            {
+                var q = GameObject.CreatePrimitive(PrimitiveType.Quad);
+                Object.DestroyImmediate(q.GetComponent<Collider>());
+                q.name = SpriteSheets.Layers[i];
+                q.transform.SetParent(b, false);
+                q.transform.localPosition = new Vector3(0f, 0f, 40f);
+                rs[i] = q.GetComponent<Renderer>();
+                rs[i].sharedMaterial = SpriteSheets.BackdropMat(theme, SpriteSheets.Layers[i]);
+                rs[i].sortingOrder = i == 0 ? SortOrder.Sky : SortOrder.Backdrop + i;
+                rs[i].shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+            }
+            LevelEnt mark = s_l.ents.FirstOrDefault(e => e.t == "shrine") ?? s_l.ents.First(e => e.t == "entry");
+            b.gameObject.AddComponent<AreaBackdrop>().Configure(rs, mark.y + 14f);
+            return b.gameObject;
+        }
+
+        static void Motes(string theme)
+        {
+            switch (theme)
+            {
+                case "Than": Mote(s_root, "Embers", new Color(1f, 0.55f, 0.2f, 0.9f), 26f, new Vector2(0.2f, 1.6f), 0.13f, true); break;
+                case "HoangMac":
+                    Mote(s_barren, "Dust", new Color(0.8f, 0.76f, 0.78f, 0.4f), 30f, new Vector2(-2.4f, 0.1f), 0.13f, false);
+                    Mote(s_alive, "Pollen", new Color(1f, 0.93f, 0.6f, 0.9f), 26f, new Vector2(0.7f, 0.5f), 0.13f, true);
+                    Mote(s_alive, "Petals", new Color(1f, 0.66f, 0.82f, 0.95f), 12f, new Vector2(1.8f, -1.1f), 0.32f, false);
+                    break;
+                case "Xuong": Mote(s_root, "Sparks", new Color(1f, 0.7f, 0.3f, 0.8f), 18f, new Vector2(0.4f, 1f), 0.13f, true); break;
+                case "ThuVien": Mote(s_root, "PaperDust", new Color(0.9f, 0.85f, 1f, 0.55f), 20f, new Vector2(0.3f, 0.35f), 0.13f, true); break;
+                case "KhoVuKhi": Mote(s_root, "Ash", new Color(1f, 0.6f, 0.45f, 0.6f), 20f, new Vector2(-0.6f, 0.5f), 0.13f, true); break;
+                case "DaiTanTich": Mote(s_root, "Glint", new Color(0.55f, 1f, 0.85f, 0.75f), 22f, new Vector2(0.2f, 0.7f), 0.13f, true); break;
+                default: Mote(s_root, "Rust", new Color(0.75f, 0.85f, 0.6f, 0.45f), 24f, new Vector2(-1.1f, 0.25f), 0.13f, false); break;
+            }
+            if (theme != "HoangMac" && theme != "Than") Mote(s_alive, "Petals", new Color(1f, 0.75f, 0.86f, 0.9f), 7f, new Vector2(1.4f, -0.9f), 0.28f, false);
+        }
+
+        static void Mote(Transform parent, string n, Color c, float rate, Vector2 drift, float size, bool glow)
+        {
+            var g = Obj("Motes_" + n, parent, 0f, 0f, -1f);
+            var ps = g.AddComponent<ParticleSystem>();
+            ps.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+            var main = ps.main;
+            main.loop = true; main.prewarm = true; main.duration = 8f;
+            main.startLifetime = new ParticleSystem.MinMaxCurve(5f, 9f);
+            main.startSpeed = 0f;
+            main.startSize = new ParticleSystem.MinMaxCurve(size, size * 1.9f);
+            main.startColor = c;
+            main.simulationSpace = ParticleSystemSimulationSpace.World;
+            main.maxParticles = 320;
+            main.scalingMode = ParticleSystemScalingMode.Shape;
+            var em = ps.emission; em.rateOverTime = rate;
+            var sh = ps.shape; sh.shapeType = ParticleSystemShapeType.Box; sh.scale = new Vector3(80f, 46f, 3f);
+            var v = ps.velocityOverLifetime; v.enabled = true; v.space = ParticleSystemSimulationSpace.World;
+            v.x = new ParticleSystem.MinMaxCurve(drift.x * 0.5f, drift.x * 1.5f); v.y = new ParticleSystem.MinMaxCurve(drift.y * 0.5f, drift.y * 1.5f); v.z = new ParticleSystem.MinMaxCurve(0f, 0f);
+            var no = ps.noise; no.enabled = true; no.strength = 0.5f; no.frequency = 0.25f; no.scrollSpeed = 0.2f;
+            var col = ps.colorOverLifetime; col.enabled = true;
+            var gr = new Gradient();
+            gr.SetKeys(new[] { new GradientColorKey(Color.white, 0f), new GradientColorKey(Color.white, 1f) }, new[] { new GradientAlphaKey(0f, 0f), new GradientAlphaKey(1f, 0.2f), new GradientAlphaKey(1f, 0.7f), new GradientAlphaKey(0f, 1f) });
+            col.color = gr;
+            var r = g.GetComponent<ParticleSystemRenderer>();
+            r.sharedMaterial = SpriteSheets.Mat(glow ? "MoteGlow" : "Mote", "SON/World", null, glow);
+            r.sortingOrder = SortOrder.Foreground;
+            r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+            g.AddComponent<CameraFollower>().Configure(new Vector3(0f, 0f, -1f));
+        }
+
+        // ---------- vật thể ----------
+
+        static void Ent(LevelEnt e)
+        {
+            string id = $"{s_l.name}_{e.id}";
+            switch (e.t)
+            {
+                case "entry": s_entries.Add(new Area.Entry { id = e.id, position = new Vector2(e.x, e.y) }); break;
+                case "exit":
+                {
+                    var g = Obj("Exit_" + e.to, s_actors, e.x, e.y);
+                    g.AddComponent<ExitZone>().Configure(e.to, e.entry, e.kind, e.kind == "heal" ? "core_kim" : e.need, new Vector2(Mathf.Max(3f, e.w), Mathf.Max(8f, e.h)));
+                    bool heal = e.kind == "heal", rise = e.kind == "rise";
+                    Color c = heal ? Rose : rise ? new Color(1f, 0.95f, 0.8f) : s_l.theme == "HoangMac" ? Blue : new Color(1f, 0.86f, 0.62f);
+                    Glow(g.transform, e.x + 1f, e.y + 4f, rise ? 30f : 17f, new Color(c.r, c.g, c.b, 0.5f), 0.06f);
+                    Light(e.x, e.y + 5f, 18f, c, 0.45f);
+                    if (rise) for (int i = 0; i < 3; i++) { SpriteRenderer b = Still(g.transform, "Beam", "fx_beam", e.x - 3f + i * 3f, e.y + 2f, 1f, SortOrder.Glow, true); b.transform.localScale = new Vector3(1f, 2f, 1f); b.color = new Color(1f, 0.95f, 0.8f, 0.4f); }
+                    break;
+                }
+                case "hint": Obj("Hint_" + e.text, s_actors, e.x, e.y).AddComponent<HintZone>().Configure("hint." + e.text, new Vector2(18f, 12f)); break;
+                case "sign":
+                {
+                    var g = Obj("Sign", s_actors, e.x, e.y);
+                    Still(g.transform, "Sprite", "prop_sign_post", e.x, e.y, 0.6f, SortOrder.Props + 3);
+                    g.AddComponent<SignPost>().Configure(e.text, "", null);
+                    break;
+                }
+                case "stele":
+                {
+                    var g = Obj("Stele", s_actors, e.x, e.y);
+                    Still(g.transform, "Sprite", "prop_stele", e.x, e.y, 0.6f, SortOrder.Props + 3);
+                    SpriteRenderer gl = Glow(g.transform, e.x, e.y + 2.6f, 12f, new Color(0.75f, 0.65f, 1f, 0.6f));
+                    g.AddComponent<SignPost>().Configure(e.text, "stele_" + e.text.Substring(5), gl);
+                    Light(e.x, e.y + 3f, 11f, new Color(0.7f, 0.6f, 1f), 0.35f);
+                    break;
+                }
+                case "shrine": Shrine(e); break;
+                case "npc": Npc(e); break;
+                case "forge":
+                {
+                    var g = Obj("Forge", s_actors, e.x, e.y);
+                    Still(g.transform, "Sprite", "prop_anvil_forge", e.x, e.y, 0.8f, SortOrder.Props + 3);
+                    Glow(g.transform, e.x - 1f, e.y + 2.6f, 17f, new Color(1f, 0.5f, 0.2f, 0.55f), 0.2f);
+                    Light(e.x, e.y + 3f, 20f, Fire, 0.7f);
+                    var f = g.AddComponent<ForgeStation>();
+                    f.SetRange(new Vector2(7f, 6f), 7.2f);
+                    break;
+                }
+                case "enemy":
+                {
+                    GameObject prefab = s_content.EnemyPrefab(e.kind, e.weak);
+                    if (prefab == null) throw new System.InvalidOperationException($"{s_l.name}: quái lạ '{e.kind}'");
+                    var g = (GameObject)PrefabUtility.InstantiatePrefab(prefab, s_actors);
+                    g.name = $"Enemy_{e.kind}_{e.id}";
+                    g.transform.position = new Vector3(e.x, e.y, 0f);
+                    break;
+                }
+                case "zone": Zone(e); break;
+                case "gate": GateObj(e); break;
+                case "ability": Altar(e); break;
+                case "ore":
+                {
+                    var g = Obj("Ore", s_actors, e.x, e.y);
+                    Ore(g.transform, e.x, e.y + 1f, 0f, SortOrder.Actors, Hash(e.x, e.y, 2));
+                    if (e.n > 1) Ore(g.transform, e.x + 0.9f, e.y + 1.7f, 0.1f, SortOrder.Actors - 1, Hash(e.x, e.y, 5));
+                    Glow(g.transform, e.x, e.y + 1.1f, 6f, new Color(0.7f, 0.85f, 1f, 0.45f));
+                    g.AddComponent<OrePickup>().Configure(Mathf.Max(1, e.n), "ore_" + id);
+                    break;
+                }
+                case "crate":
+                {
+                    var g = Obj("Crate", s_actors, e.x, e.y);
+                    Still(g.transform, "Sprite", "prop_crate", e.x, e.y, 0f, SortOrder.Actors);
+                    Box(g, new Vector2(2.5f, 2.5f), new Vector2(0f, 1.25f), WorldLayers.World);
+                    g.AddComponent<Breakable>().Configure(new Vector2(3f, 2.7f), 2, 0, "");
+                    break;
+                }
+                case "dew":
+                case "hammer":
+                case "core":
+                {
+                    var g = Obj(e.t, s_actors, e.x, e.y);
+                    Transform v = Node("View", g.transform);
+                    bool core = e.t == "core", ham = e.t == "hammer";
+                    Color c = core ? new Color(0.85f, 0.95f, 1f) : ham ? Warm : Rose;
+                    SpriteActor a = Actor(v, "Sprite", core ? "prop_core_kim" : ham ? "prop_hammer_item" : "prop_dew", e.x, e.y + (core ? 1f : 0f), 0f, SortOrder.Actors);
+                    if (core) a.transform.localScale = Vector3.one * 1.5f;
+                    Glow(v, e.x, e.y + 2f, core ? 26f : 11f, new Color(c.r, c.g, c.b, 0.65f), 0.15f);
+                    Light(e.x, e.y + 2f, core ? 26f : 12f, c, core ? 0.7f : 0.4f);
+                    string flag = core ? "core_kim" : ham ? "hammer" : e.id;
+                    g.AddComponent<KeyItem>().Configure(flag, core ? "item.core" : ham ? "item.hammer" : "item.dew", core ? GoblinBoss.DefeatFlag : "", core ? "core_kim" : ham ? "hammer_item" : "dew", e.t == "dew" ? 1 : 0, v.gameObject);
+                    break;
+                }
+                case "boss": Boss(e); break;
+                case "saw":
+                {
+                    float cy = e.y + 1.2f;
+                    var rail = Still(s_hazards, "Rail", "fx_dot", e.x + e.dx * 0.5f, cy + e.dy * 0.5f, 1.2f, SortOrder.Props);
+                    float len = Mathf.Sqrt(e.dx * e.dx + e.dy * e.dy);
+                    rail.transform.localScale = new Vector3((len + 1f) / 0.125f, 0.3f / 0.125f, 1f);
+                    rail.transform.rotation = Quaternion.Euler(0f, 0f, Mathf.Atan2(e.dy, e.dx) * Mathf.Rad2Deg);
+                    rail.color = new Color(0.16f, 0.16f, 0.22f);
+                    Actor(s_hazards, "Saw", "prop_saw", e.x, cy, -0.2f, SortOrder.Hazard).gameObject.AddComponent<SawBlade>().Configure(new Vector2(e.dx, e.dy), e.time, e.phase);
+                    break;
+                }
+                case "press":
+                {
+                    var g = Obj("Press", s_hazards, e.x, e.y);
+                    Transform head = Node("Head", g.transform);
+                    head.localPosition = new Vector3(0f, PressHammer.Lift, 0f);
+                    var r = Still(head, "Sprite", "prop_press", e.x, e.y, 0.1f, SortOrder.Hazard);
+                    r.transform.localPosition = new Vector3(0f, 11.6f, 0.1f);
+                    var shaft = Still(head, "Shaft", "prop_press", e.x, e.y, 0.2f, SortOrder.Hazard - 1);
+                    shaft.transform.localPosition = new Vector3(0f, 18.4f, 0.2f); // nối cán búa lên khuất trần
+                    g.AddComponent<PressHammer>().Configure(head, e.period > 0f ? e.period : 2.4f, e.phase);
+                    break;
+                }
+                case "magnet":
+                {
+                    float len = Mathf.Max(4, e.len) * T;
+                    var g = Obj("Magnet", s_hazards, e.x, e.y);
+                    Actor(g.transform, "Coil", "prop_magnet", e.x + (e.dir > 0 ? -0.5f : len + 0.5f), e.y + 2.4f, 0.4f, SortOrder.Props + 3);
+                    var arcs = new SpriteRenderer[10];
+                    for (int i = 0; i < arcs.Length; i++)
+                    {
+                        arcs[i] = Still(g.transform, "Arc", "fx_dot", e.x, e.y + 1f, -0.3f, SortOrder.Player + 3, true);
+                        arcs[i].transform.localScale = new Vector3(18f + i % 3 * 7f, 1.2f, 1f);
+                        arcs[i].color = new Color(0.55f, 0.7f, 1f, 0f);
+                    }
+                    g.AddComponent<MagnetField>().Configure(new Rect(e.x, e.y - 1f, len, 9f), e.dir >= 0 ? 1 : -1, arcs);
+                    Light(e.x, e.y + 2.4f, 10f, Blue, 0.4f);
+                    break;
+                }
+                case "vent":
+                {
+                    var g = Obj("Vent", s_hazards, e.x, e.y);
+                    Still(g.transform, "Base", "prop_vent", e.x, e.y, 0.1f, SortOrder.Hazard);
+                    SpriteActor jet = Actor(g.transform, "Jet", "fx_jet", e.x, e.y + 0.6f, -0.2f, SortOrder.Player + 2);
+                    jet.Renderer.color = new Color(1f, 1f, 1f, 0.85f);
+                    g.AddComponent<SteamVent>().Configure(jet, e.h > 0f ? e.h : 5f, e.phase);
+                    break;
+                }
+                case "gearplat":
+                case "crumble":
+                {
+                    bool gear = e.t == "gearplat";
+                    var g = Obj(gear ? "GearPlatform" : "CrumblePlatform", s_hazards, e.x, e.y);
+                    Box(g, new Vector2(6.2f, 0.4f), new Vector2(0f, -0.2f), WorldLayers.OneWay);
+                    SpriteRenderer r = Still(g.transform, "Sprite", gear ? "fx_plat_gear" : "fx_plat_crumble", e.x, e.y, 0f, SortOrder.Hazard);
+                    if (gear) g.AddComponent<MovingPlatform>().Configure(new Vector2(e.dx, e.dy), e.time);
+                    else g.AddComponent<CrumblePlatform>().Configure(r);
+                    break;
+                }
+                case "trial":
+                {
+                    var g = Obj("ToxicTrial", s_hazards, e.x, e.y);
+                    Transform s = Node("Surface", g.transform);
+                    float w = e.w * T;
+                    for (int i = 0; i < (int)e.w; i++) Actor(s, "Top", "prop_toxic_top", 0f, 0f, 0f, SortOrder.Player + 3).transform.localPosition = new Vector3(-w * 0.5f + i * T, -1.4f, -0.4f);
+                    SpriteRenderer body = Still(s, "Body", "fx_dot", 0f, 0f, 0f, SortOrder.Player + 3);
+                    body.transform.localPosition = new Vector3(0f, -1.4f - 20f, -0.4f);
+                    body.transform.localScale = new Vector3(w / 0.125f, 40f / 0.125f, 1f);
+                    body.color = new Color(0.12f, 0.3f, 0.14f, 0.96f);
+                    Glow(s, 0f, 0f, 34f, new Color(0.35f, 1f, 0.35f, 0.5f), 0.1f, SortOrder.Player + 4).transform.localPosition = Vector3.zero;
+                    s.gameObject.SetActive(false);
+                    g.AddComponent<ToxicTrial>().Configure(new Rect(e.x - w * 0.5f, e.y, w, e.h * T), e.speed > 0f ? e.speed : 3.1f, s, "dew_trial", new Vector2(e.x, e.y - 16f + 0.1f));
+                    break;
+                }
+                case "tree":
+                    Still(s_barren, "DeadTree", "prop_dead_tree", e.x, e.y, 1.4f, SortOrder.Props);
+                    Actor(s_alive, "Tree", "fx_tree_alive", e.x, e.y, 1.4f, SortOrder.Props);
+                    break;
+                case "vista": Obj("Vista", s_actors, e.x, e.y).AddComponent<VistaZoneTrigger>().Configure(new Rect(e.x - e.w * 0.5f, e.y, e.w, e.h), Mathf.Max(0.25f, e.zoom)); break;
+                case "prop":
+                {
+                    bool dead = e.name.StartsWith("dead_");
+                    SpriteRenderer r = Still(dead && s_l.theme == "HoangMac" ? s_barren : s_props, e.name, "prop_" + e.name, e.x, e.y, e.z != 0f ? e.z : 1f, e.order != 0 ? e.order : SortOrder.Props);
+                    r.flipX = e.flip;
+                    if (r.sortingOrder < 0) { float k = Mathf.Lerp(1f, 0.82f, Hash(e.x, e.y, 12)); r.color = new Color(k, k, k); }
+                    else r.color = new Color(0.12f, 0.1f, 0.15f);
+                    break;
+                }
+                case "lamp":
+                    Still(s_props, "Lamp", "prop_lamp", e.x, e.y, 0.8f, SortOrder.Props + 1);
+                    Glow(s_props, e.x + 0.6f, e.y + 4.4f, 15f, new Color(1f, 0.68f, 0.36f, 0.5f));
+                    Light(e.x + 0.6f, e.y + 4f, 16f, Warm, 0.62f);
+                    break;
+                case "hang":
+                    Still(s_props, "Lantern", "prop_lantern_hang", e.x, e.y + T, 0.6f, SortOrder.Props + 1);
+                    Glow(s_props, e.x, e.y + T - 3.8f, 13f, new Color(1f, 0.68f, 0.36f, 0.46f));
+                    Light(e.x, e.y + T - 4f, 15f, Warm, 0.56f);
+                    break;
+                default: throw new System.InvalidOperationException($"{s_l.name}: vật thể lạ '{e.t}'");
+            }
+        }
+
+        static void Ore(Transform p, float x, float y, float z, int order, float phase)
+        {
+            VfxClipSO c = PixelfxImporter.LoadClip("ore_kim");
+            SpriteRenderer r = ChapterContentBuilder.Sprite(p, "Ore", c.frames[0], Vector3.zero, order);
+            r.transform.position = new Vector3(x, y, z);
+            r.gameObject.AddComponent<SpriteActor>().Configure(c, phase);
+        }
+
+        static void Shrine(LevelEnt e)
+        {
+            var g = Obj("BloomShrine_" + e.id, s_actors, e.x, e.y);
+            if (e.big)
+            {
+                Still(s_barren, "GreatBud", "prop_core_bud", e.x, e.y, 2.2f, SortOrder.BackProps);
+                Still(s_alive, "GreatBud_Silver", "prop_core_bud_silver", e.x, e.y, 2.2f, SortOrder.BackProps);
+                Glow(s_barren, e.x, e.y + 6f, 30f, new Color(1f, 0.5f, 0.3f, 0.3f), 0.1f, SortOrder.BackProps - 1);
+                Glow(s_alive, e.x, e.y + 6f, 40f, new Color(1f, 0.85f, 0.95f, 0.5f), 0.1f, SortOrder.BackProps - 1);
+                Light(e.x, e.y + 5f, 30f, Rose, 0.4f);
+            }
+            SpriteActor a = Actor(g.transform, "Sprite", "prop_shrine_closed", e.x, e.y, 0.6f, SortOrder.Props + 4);
+            SpriteRenderer gl = Glow(g.transform, e.x, e.y + 2.2f, 15f, new Color(1f, 0.55f, 0.75f, 0.6f));
+            g.AddComponent<BloomShrine>().Configure(e.id, new Vector2(3f, 4f), PixelfxImporter.LoadClip("shrine_bloom"), null);
+            var v = g.AddComponent<ShrineView>();
+            v.Configure(a, gl, SpriteSheets.Clip("prop_shrine_closed"), SpriteSheets.Clip("prop_shrine_bloom"), SpriteSheets.Clip("prop_shrine_open"), e.id);
+            v.SetRange(new Vector2(4f, 5f), 4.6f);
+            Light(e.x, e.y + 3f, 15f, Rose, 0.45f);
+        }
+
+        static void Npc(LevelEnt e)
+        {
+            var g = Obj("NPC_" + e.id, s_actors, e.x, e.y);
+            bool kiem = e.id == "kiem";
+            SpriteActor a = Actor(g.transform, "Sprite", kiem ? "npc_kiem_idle" : "npc_oru_idle", e.x, e.y, 0.3f, SortOrder.Actors - 1);
+            GameObject cage = null;
+            if (kiem) cage = Still(g.transform, "Cage", "prop_kiem_cage", e.x, e.y, 0.2f, SortOrder.Actors).gameObject;
+            var n = g.AddComponent<NpcTalker>();
+            n.Configure(e.id, a, SpriteSheets.Clip(kiem ? "npc_kiem_idle" : "npc_oru_idle"), kiem ? null : SpriteSheets.Clip("npc_oru_talk"), kiem ? SpriteSheets.Clip("npc_kiem_bound") : null,
+                kiem ? SpriteSheets.Clip("npc_kiem_forge") : null, cage, kiem ? "kiem_free" : "", kiem ? "sq01_done" : "");
+            n.SetRange(new Vector2(6f, 5f), 5.4f);
+        }
+
+        static Transform ArenaGate(Transform p, float x, float y)
+        {
+            var g = Obj("ArenaGate", p, x, y);
+            Box(g, new Vector2(1.6f, 14f), new Vector2(0f, 7f), WorldLayers.World);
+            Still(g.transform, "Sprite", "prop_gate_arena", x, y, -0.1f, SortOrder.Hazard);
+            Still(g.transform, "Sprite2", "prop_gate_arena", x, y + 8.6f, 0.05f, SortOrder.Hazard - 1);
+            return g.transform;
+        }
+
+        static float FloorAt(float x, float y)
+        {
+            int tx = Mathf.FloorToInt(x / T), ty = Mathf.FloorToInt(y / T);
+            while (ty > 0 && !s_l.Solid(tx, ty - 1)) ty--;
+            while (ty < s_l.h - 1 && s_l.Solid(tx, ty)) ty++;
+            return ty * T;
+        }
+
+        static void Zone(LevelEnt e)
+        {
+            var g = Obj("Encounter_" + e.id, s_actors, e.x, e.y);
+            float w = e.w * T, h = e.h * T, x0 = e.x - w * 0.5f, x1 = e.x + w * 0.5f;
+            string[] parts = e.waves.Split('|');
+            var waves = new EncounterZone.Wave[parts.Length];
+            for (int i = 0; i < parts.Length; i++)
+            {
+                string[] kinds = parts[i].Split('+');
+                waves[i].spawns = new EncounterZone.Spawn[kinds.Length];
+                for (int k = 0; k < kinds.Length; k++)
+                {
+                    // xen kẽ hai bên phòng để SON không bị vây ngay lúc quái hiện ra
+                    float f = kinds.Length == 1 ? 0.72f : Mathf.Lerp(0.2f, 0.82f, k / (float)(kinds.Length - 1));
+                    float sx = x0 + w * f;
+                    waves[i].spawns[k] = new EncounterZone.Spawn { kind = kinds[k], position = new Vector2(sx, FloorAt(sx, e.y + 1f) + (kinds[k] == "chim" ? 7f : 0f)) };
+                }
+            }
+            var gates = new[] { ArenaGate(g.transform, x0 + 1f, FloorAt(x0 + 1f, e.y + 1f)), ArenaGate(g.transform, x1 - 1f, FloorAt(x1 - 1f, e.y + 1f)) };
+            bool elite = e.waves.Contains("khien");
+            g.AddComponent<EncounterZone>().Configure(new Rect(x0, e.y - 1f, w, h), waves, string.IsNullOrEmpty(e.done) ? $"zone_{s_l.name}_{e.id}" : e.done, gates, elite ? "Kẻ canh kho đã tỉnh giấc" : "Phục kích!");
+        }
+
+        static void GateObj(LevelEnt e)
+        {
+            if (e.kind == "arena") return; // cửa sau của boss: Boss() dựng
+            bool steel = e.kind == "steel";
+            var wrap = Obj("Gate_" + e.id, s_actors, e.x, e.y);
+            var g = Obj("Lock", wrap.transform, e.x, e.y);
+            Box(g, new Vector2(2.6f, 24f), new Vector2(0f, 12f), WorldLayers.World);
+            SpriteActor v = Actor(wrap.transform, "Sprite", steel ? "prop_gate_steel" : "prop_gate_chain", e.x, e.y, 0f, SortOrder.Hazard);
+            // phần cửa kéo lên tới trần
+            float ceil = e.y + 8.4f;
+            int tx = Mathf.FloorToInt(e.x / T), ty = Mathf.FloorToInt((e.y + 1f) / T);
+            while (ty < s_l.h && !s_l.Solid(tx, ty)) ty++;
+            for (float y = ceil; y < ty * T && y < e.y + 30f; y += 8.4f) Still(v.transform, "Upper", steel ? "prop_gate_steel" : "prop_gate_chain", e.x, y, 0.05f, SortOrder.Hazard - 1);
+            g.AddComponent<ElementGate>().Configure(GateKey.ElementStrike, steel ? ElementType.Hoa : ElementType.Kim, steel ? "Nung chảy chốt thép!" : "Cắt đứt dây xích!", PixelfxImporter.LoadClip(steel ? "hoa_impact" : "shatter_kim"), PixelfxImporter.LoadClip("guard_block"));
+            wrap.AddComponent<Gate>().Configure(e.id, v, steel ? SpriteSheets.Clip("prop_gate_melt") : null);
+            Light(e.x, e.y + 4f, 13f, steel ? Fire : Blue, 0.4f);
+            Glow(wrap.transform, e.x, e.y + 4f, 12f, steel ? new Color(1f, 0.45f, 0.2f, 0.3f) : new Color(0.6f, 0.8f, 1f, 0.3f));
+        }
+
+        static void Altar(LevelEnt e)
+        {
+            var g = Obj("Ability_" + e.id, s_actors, e.x, e.y);
+            bool kim = e.kind == "Kim";
+            Still(g.transform, "Base", "prop_emblem_wall", e.x, e.y, 1.6f, SortOrder.Props + 1);
+            Transform v = Node("View", g.transform);
+            Color c = kim ? new Color(0.85f, 0.94f, 1f) : new Color(0.65f, 0.75f, 1f);
+            Actor(v, "Sprite", kim ? "prop_core_kim" : "prop_magnet", e.x, e.y + (kim ? 0.4f : 2.2f), 0f, SortOrder.Actors);
+            Glow(v, e.x, e.y + 2.2f, 18f, new Color(c.r, c.g, c.b, 0.6f), 0.18f);
+            Light(e.x, e.y + 3f, 18f, c, 0.5f);
+            var a = g.AddComponent<AbilityAltar>();
+            a.Configure(kim ? Ability.None : Ability.WallCling, kim ? ElementType.Kim : ElementType.None, e.id, e.need, "ability." + e.kind, v.gameObject, kim ? "ui_petal_kim" : "magnet");
+            a.SetRange(new Vector2(5f, 6f), 5f);
+        }
+
+        static void Boss(LevelEnt e)
+        {
+            var g = Obj("Boss_Goblin", s_actors, e.x, e.y);
+            VfxClipSO idle = SpriteSheets.Clip("goblin_stunned");
+            SpriteRenderer r = g.AddComponent<SpriteRenderer>();
+            r.sprite = idle.frames[0];
+            r.sharedMaterial = SpriteSheets.Mat("Sprite", "SON/Sprite", null, false);
+            r.sortingOrder = SortOrder.Actors - 5;
+            g.AddComponent<SpriteActor>().Configure(idle);
+            g.transform.localScale = new Vector3(-1f, 1f, 1f);
+            // lõi trước ngực lúc quỵ xuống: đứng dưới đất cũng đánh tới
+            var core = new GameObject("Core");
+            core.transform.SetParent(g.transform, false);
+            core.transform.localPosition = new Vector3(5f, 1.8f, 0f);
+            var t = core.AddComponent<CombatTarget>();
+            t.SetSize(new Vector2(5f, 6.2f));
+            core.AddComponent<CombatTargetFx>();
+            var glow = new GameObject("CoreGlow");
+            glow.transform.SetParent(g.transform, false);
+            SpriteRenderer gr = Glow(glow.transform, 0f, 0f, 20f, new Color(1f, 0.6f, 0.25f, 0.85f), 0.3f, SortOrder.Actors - 4);
+            gr.transform.localPosition = new Vector3(5f, 6f, -0.1f);
+            Transform gates = Node("BossGates", s_actors);
+            var list = new List<Transform> { ArenaGate(gates, e.x0 + 1f, FloorAt(e.x0 + 1f, e.y + 1f)) };
+            LevelEnt after = s_l.ents.FirstOrDefault(q => q.t == "gate" && q.kind == "arena");
+            list.Add(ArenaGate(gates, after != null ? after.x : e.x1 - 1f, e.y));
+            var b = g.AddComponent<GoblinBoss>();
+            b.Configure(t, list.ToArray(), e.x0, e.x1, glow);
+            Light(e.x, e.y + 8f, 26f, Fire, 0.35f);
+        }
+    }
+}

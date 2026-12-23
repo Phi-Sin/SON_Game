@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: kim_khien_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 931502596, guid: 6d054407598696947a4550ef1a3f7c4d, type: 3}
+  - {fileID: -119432229, guid: 6d054407598696947a4550ef1a3f7c4d, type: 3}
+  - {fileID: -1509870355, guid: 6d054407598696947a4550ef1a3f7c4d, type: 3}
+  - {fileID: -146793260, guid: 6d054407598696947a4550ef1a3f7c4d, type: 3}
+  - {fileID: -713390682, guid: 6d054407598696947a4550ef1a3f7c4d, type: 3}
+  - {fileID: 55855169, guid: 6d054407598696947a4550ef1a3f7c4d, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/kim_khien_idle

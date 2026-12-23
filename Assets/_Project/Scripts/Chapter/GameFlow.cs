@@ -64,6 +64,7 @@ namespace SON.Chapter
         public static bool SkipCutscenes { get; set; }
 
         [SerializeField] CutscenePlayer cutscene;
+        [SerializeField] GameObject ui;
         [SerializeField] Behaviour[] debugViews = Array.Empty<Behaviour>();
 
         Mode _mode = Mode.Boot;
@@ -74,7 +75,7 @@ namespace SON.Chapter
         float _fellFade;
         bool _saveQueued;
 
-        public void Configure(CutscenePlayer c, Behaviour[] debug) { cutscene = c; debugViews = debug; }
+        public void Configure(CutscenePlayer c, GameObject chapterUi, Behaviour[] debug) { cutscene = c; ui = chapterUi; debugViews = debug; }
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void ResetStatics() => SkipCutscenes = false;
@@ -84,7 +85,13 @@ namespace SON.Chapter
             bool other = false;
             Area area = FindAnyObjectByType<Area>();
             for (int i = 0; i < SceneManager.sceneCount; i++) if (SceneManager.GetSceneAt(i) != gameObject.scene) other = true;
-            if (other && area == null) { _mode = Mode.Sandbox; enabled = false; return; }
+            if (other && area == null) 
+            {
+                _mode = Mode.Sandbox;
+                if (ui != null) ui.SetActive(false);
+                enabled = false;
+                return;
+            }
             s_flow = this;
             foreach (Behaviour b in debugViews) if (b != null) b.enabled = false;
         }
@@ -388,6 +395,7 @@ namespace SON.Chapter
         IEnumerator NewGameRoutine()
         {
             Leave();
+            ChapterUI.HideTitle();
             yield return Fade(1f, 0.7f, Color.black);
             WorldState.NewGame();
             ApplyData();
@@ -419,6 +427,7 @@ namespace SON.Chapter
         IEnumerator StartAtRoutine(TestStart t)
         {
             Leave();
+            ChapterUI.HideTitle();
             yield return Fade(1f, 0.6f, Color.black);
             ApplyStart(t);
             yield return Enter(t.Area, t.Entry, Color.black);

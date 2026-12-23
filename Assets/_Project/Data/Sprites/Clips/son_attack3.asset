@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_attack3
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 650421240, guid: 66eb69ada84634c4c85888aff892aef4, type: 3}
+  - {fileID: -1859794874, guid: 66eb69ada84634c4c85888aff892aef4, type: 3}
+  - {fileID: -211676018, guid: 66eb69ada84634c4c85888aff892aef4, type: 3}
+  - {fileID: 1319422420, guid: 66eb69ada84634c4c85888aff892aef4, type: 3}
+  - {fileID: -843031449, guid: 66eb69ada84634c4c85888aff892aef4, type: 3}
+  - {fileID: 370580933, guid: 66eb69ada84634c4c85888aff892aef4, type: 3}
+  - {fileID: 1020598749, guid: 66eb69ada84634c4c85888aff892aef4, type: 3}
+  - {fileID: -618991626, guid: 66eb69ada84634c4c85888aff892aef4, type: 3}
+  - {fileID: -1061539961, guid: 66eb69ada84634c4c85888aff892aef4, type: 3}
+  - {fileID: -481840454, guid: 66eb69ada84634c4c85888aff892aef4, type: 3}
+  fps: 22
+  loop: 0
+  source: son-sprites/son_attack3

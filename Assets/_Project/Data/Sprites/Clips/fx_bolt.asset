@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: fx_bolt
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 602974722, guid: 1d36546add6ea614ba48c93b282def90, type: 3}
+  - {fileID: 1904773626, guid: 1d36546add6ea614ba48c93b282def90, type: 3}
+  - {fileID: -1887346842, guid: 1d36546add6ea614ba48c93b282def90, type: 3}
+  - {fileID: 1359461067, guid: 1d36546add6ea614ba48c93b282def90, type: 3}
+  fps: 16
+  loop: 1
+  source: son-sprites/fx_bolt

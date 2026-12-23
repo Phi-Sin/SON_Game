@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_attack2_kim
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1408546424, guid: 246a53147af450f44bd76a6d128c79ac, type: 3}
+  - {fileID: -1922150516, guid: 246a53147af450f44bd76a6d128c79ac, type: 3}
+  - {fileID: -1272942054, guid: 246a53147af450f44bd76a6d128c79ac, type: 3}
+  - {fileID: 1480292485, guid: 246a53147af450f44bd76a6d128c79ac, type: 3}
+  - {fileID: -616699370, guid: 246a53147af450f44bd76a6d128c79ac, type: 3}
+  - {fileID: -679594906, guid: 246a53147af450f44bd76a6d128c79ac, type: 3}
+  - {fileID: 591467628, guid: 246a53147af450f44bd76a6d128c79ac, type: 3}
+  - {fileID: 1142189561, guid: 246a53147af450f44bd76a6d128c79ac, type: 3}
+  fps: 24
+  loop: 0
+  source: son-sprites/son_attack2_kim

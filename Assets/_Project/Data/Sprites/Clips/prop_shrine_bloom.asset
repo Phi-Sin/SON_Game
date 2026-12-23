@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_shrine_bloom
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1690949057, guid: d35d05282de23224c906ad233810ef41, type: 3}
+  - {fileID: -1941567457, guid: d35d05282de23224c906ad233810ef41, type: 3}
+  - {fileID: 1149159554, guid: d35d05282de23224c906ad233810ef41, type: 3}
+  - {fileID: -1037785277, guid: d35d05282de23224c906ad233810ef41, type: 3}
+  - {fileID: 1073735919, guid: d35d05282de23224c906ad233810ef41, type: 3}
+  - {fileID: 217533431, guid: d35d05282de23224c906ad233810ef41, type: 3}
+  - {fileID: -361652782, guid: d35d05282de23224c906ad233810ef41, type: 3}
+  - {fileID: 2098092693, guid: d35d05282de23224c906ad233810ef41, type: 3}
+  fps: 14
+  loop: 0
+  source: son-sprites/prop_shrine_bloom

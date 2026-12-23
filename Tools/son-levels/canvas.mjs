@@ -12,7 +12,32 @@ export class Canvas {
   hole(x, y, w, h, c = this.air) { return this.fill(x, y, w, h, c); }
   sol(x, y, w, h) { return this.fill(x, y, w, h, '#'); }
   /** Cửa sổ: chỗ trống có tường nền thành chỗ nhìn ra ngoài. */
-  win(x, y, w, h) { for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) if (this.at(x + i, y + j) === '.') this.set(x + i, y + j, ' '); return this; }
+  win(x, y, w, h) {
+    if (h < 6 || w > 90) { for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) if (this.at(x + i, y + j) === '.') this.set(x + i, y + j, ' '); return this; }
+    const n = Math.max(1, Math.round((w + 1) / 9)), bw = Math.floor((w - (n - 1)) / n); // chia thành các ô vòm, trụ dày 1 ô
+    for (let k = 0; k < n; k++) for (let v = 0; v < h; v += 15) { const hh = h - v < 20 ? h - v : 14; this.arch(x + k * (bw + 1), y + v, k === n - 1 ? w - k * (bw + 1) : bw, hh); if (hh === h - v) break; }
+    return this;
+  }
+  /** Tường nền đổ nát: khoét mảng lớn nham nhở theo nhiễu, càng cao càng thủng nhiều, chân tường còn lại lởm chởm. */
+  ruin({ seed = 1, cell = 8, bias = 0.02 } = {}) {
+    const n2 = (x, y) => { const X = x / cell, Y = y / (cell * 0.8), i = Math.floor(X), j = Math.floor(Y), f = (t) => t * t * (3 - 2 * t), a = f(X - i), b = f(Y - j), h = (p, q) => hash(p, q, seed); return (h(i, j) * (1 - a) + h(i + 1, j) * a) * (1 - b) + (h(i, j + 1) * (1 - a) + h(i + 1, j + 1) * a) * b; };
+    const cut = [];
+    for (let x = -PAD; x < this.w - PAD; x++) for (let y = -PADY + 1, up = 0; y < this.h - PADY; y++) {
+      const ch = this.at(x, y); if (ch === '#') { up = 0; continue; } up++;
+      if (ch === '.' && n2(x, y) + bias * Math.min(up, 14) + (hash(x, y, seed + 7) - 0.5) * 0.06 > 0.56 && up > 1 + Math.floor(hash(Math.floor(x / 2), 0, seed + 3) * 3)) cut.push([x, y]);
+    }
+    for (const [x, y] of cut) this.set(x, y, ' '); return this;
+  }
+  /** Hàng cửa sổ vòm trên các mảng tường rộng. */
+  arches({ every = 15, w = 7, h = 9, lift = 4, seed = 1 } = {}) {
+    for (const [x0, y, n] of this.floorRuns()) for (let x = Math.ceil(x0 / every) * every + 2; x + w < x0 + n; x += every) {
+      const H = h + Math.floor(hash(x, y, seed) * 3); let ok = true;
+      for (let j = -1; j <= H && ok; j++) for (let i = -1; i <= w; i++) if (!'.-'.includes(this.at(x + i, y + lift + j))) { ok = false; break; }
+      if (ok) this.arch(x, y + lift, w, H);
+    }
+    return this;
+  }
+  arch(x, y, w, h) { for (let j = 0; j < h; j++) { const t = h - 1 - j, cut = t === 0 ? Math.min(2, (w - 1) >> 1) : t === 1 ? 1 : 0; for (let i = cut; i < w - cut; i++) if (this.at(x + i, y + j) === '.') this.set(x + i, y + j, ' '); } return this; }
   wall(x, y, w, h) { for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) if (this.at(x + i, y + j) === ' ') this.set(x + i, y + j, '.'); return this; }
   plat(x, y, w) { for (let i = 0; i < w; i++) if (this.at(x + i, y) !== '#') this.set(x + i, y, '-'); return this; }
   spike(x, y, w) { for (let i = 0; i < w; i++) if ('. '.includes(this.at(x + i, y))) this.set(x + i, y, '^'); return this; }

@@ -42,7 +42,7 @@ export function NgoaiO() {
   c.e('ore', tx + 22, y, { n: 3 });
   c.hole(tx + 20, 77, 7, 9); [x, y] = c.run(tx + 20, 77, 'f8 @enemy:kind=chim>3^5 f8 g5./6 f8 @enemy:kind=vaybac f8 @entry:id=from_xuong f3 @exit:to=XuongGiaKim,entry=start,w=4,h=12 f5', { clear: 12 }); c.win(tx + 27, 74, 60, 18);
   c.room('Phố sụp', -60, 50, 169, 42).room('Cống độc trên', -60, 24, 169, 26).room('Cống độc dưới', -60, -10, tx - 3 + 60, 34).room('Tháp cẩu', tx - 3, -10, 30, 112).room('Cầu treo', tx + 27, 66, 200, 36);
-  c.ledges({ seed: c.w }); c.lights(); c.deco([['barrel', 2], ['crate', 2], ['rock', 2], ['dead_bush', 2], ['robot_head', 5], ['sign_post', 3], ['statue', 7]], { every: 6, seed: 12 }); return c;
+  c.ledges({ seed: c.w }); c.lights(); c.deco([['barrel', 2], ['crate', 2], ['rock', 2], ['dead_bush', 2], ['robot_head', 5], ['sign_post', 3], ['statue', 7]], { every: 6, seed: 12 }); c.ruin({ seed: 5 }); return c;
 }
 export function XuongGiaKim() {
   const c = new Canvas('XuongGiaKim', 236, 96, { theme: 'Xuong', backdrop: 'ThanhPho', title: 'Xưởng Giả Kim', music: 'music_factory', tint: '#f2dfc4', ambient: 0.68 });
@@ -65,7 +65,7 @@ export function XuongGiaKim() {
   c.e('npc', ax + 7, 16, { id: 'kiem' }); c.e('forge', ax + 12, 16, {}); c.e('shrine', ax + 19, 16, { id: 'loren' });
   [x, y] = c.run(ax - 1, 16, '@gate:kind=steel,key=Hoa,id=gate_xuong f8 @enemy:kind=vaybac f8 u2 f6 @enemy:kind=chim>1^5 f6 g4^ f5 d2 f6 @entry:id=from_thuvien f3 @exit:to=ThuVien,entry=start,w=4,h=10 f4', { dir: -1, clear: 9 });
   c.room('Đại sảnh bánh răng', -80, 40, 162, 56).room('Hành lang cưa', 82, 38, wx - 82, 30).room('Giếng máy', wx - 14, 28, 40, 40).room('Dây chuyền dập', ax + 40, 0, wx + 40 - ax - 40, 34).room('Lò của Kiem', ax - 1, 4, 41, 34).room('Lối thoát', -90, 4, ax - 1 + 90, 28);
-  c.ledges({ seed: c.w }); c.lights(); c.deco([['barrel', 2], ['crate', 2], ['flask_broken', 3], ['robot_head', 5], ['flask_giant', 6]], { every: 7, seed: 31 }); c.bg = 'gear'; return c;
+  c.ledges({ seed: c.w }); c.lights(); c.deco([['barrel', 2], ['crate', 2], ['flask_broken', 3], ['robot_head', 5], ['flask_giant', 6]], { every: 7, seed: 31 }); c.bg = 'gear'; c.arches({ every: 16, w: 8, h: 8, lift: 6, seed: 3 }); return c;
 }
 export function ThuVien() {
   const c = new Canvas('ThuVien', 156, 150, { theme: 'ThuVien', backdrop: 'ThanhPho', title: 'Thư Viện Công Thức', music: 'music_library', tint: '#e2d8f6', ambient: 0.68 });
@@ -85,7 +85,7 @@ export function ThuVien() {
   c.plat(12, 104, 5); c.e('enemy', 20, 106, { kind: 'chim' }); c.sol(18, 108, 6, 6); c.sol(12, 112, 3, 12); c.sol(21, 118, 3, 10); c.plat(15, 116, 3); c.e('enemy', 17, 122, { kind: 'chim' }); c.plat(15, 124, 6); c.plat(12, 129, 6);
   c.hole(24, 130, 4, 9); let [x] = c.run(24, 131, 'f6 @enemy:kind=maygac f9 u2 f6 g6^ f6 @enemy:kind=ret f8 @shrine:id=gacmai f8 g4^ f4 u2 f5 @enemy:kind=vaybac f7 @entry:id=from_kho f3 @exit:to=KhoVuKhi,entry=start,w=4,h=10 f4', { clear: 10 }); c.win(28, 136, 70, 8);
   c.room('Đại sảnh sách', 62, 0, 120, 58).room('Buồng khắc ấn', 26, 32, 36, 26).room('Giếng sách', -10, 32, 36, 118).room('Gác mái', 26, 122, 180, 28);
-  c.ledges({ seed: c.w }); c.lights(); c.deco([['crate', 2], ['statue', 7], ['flask_giant', 6], ['flask_broken', 3]], { every: 8, seed: 41 }); return c;
+  c.ledges({ seed: c.w }); c.lights(); c.deco([['crate', 2], ['statue', 7], ['flask_giant', 6], ['flask_broken', 3]], { every: 8, seed: 41 }); c.arches({ every: 14, w: 6, h: 10, lift: 5, seed: 4 }); return c;
 }
 export function KhoVuKhi() {
   const c = new Canvas('KhoVuKhi', 226, 104, { theme: 'KhoVuKhi', backdrop: 'ThanhPho', title: 'Kho Vũ Khí', music: 'music_armory', tint: '#f0d0cc', ambient: 0.66 });
@@ -100,7 +100,7 @@ export function KhoVuKhi() {
   let k = 0; for (let yy = y - 2; yy > 20; yy -= 6, k++) { const left = k % 2 === 0; c.sol(left ? wx : wx + 7, yy - 1, 23, 1); c.e('enemy', left ? wx + 12 : wx + 16, yy, { kind: ['maygac', 'vaybac', 'ret', 'maygac', 'khien', 'vaybac', 'ret', 'chim', 'vaybac'][k % 9] }); if (k % 3 === 1) c.spike(wx + 12, yy, 2); if (k % 3 === 2) c.e('saw', wx + 8, yy, { dx: 10, dy: 0, time: 2.4 }); if (k === 3) c.e('ore', wx + 27, yy, { n: 3 }); }
   [x, y] = c.run(wx + 4, 12, 'f8 @enemy:kind=maygac f8 @shrine:id=khoduoi f8 @enemy:kind=vaybac f6 @gate:kind=chain,key=Kim,id=gate_kho2 f8 @entry:id=from_tantich f3 @exit:to=DaiTanTich,entry=start,w=4,h=10 f4', { clear: 9 });
   c.room('Hành lang kiếm', -60, 64, ax + 60, 44).room('Võ đài', ax, 66, 34, 34).room('Kho dưới', ax + 34, 0, 160, 100);
-  c.ledges({ seed: c.w }); c.lights(); c.deco([['sword_stuck', 5], ['crate', 2], ['barrel', 2], ['sword_stuck', 5], ['statue', 7]], { every: 6, seed: 51 }); return c;
+  c.ledges({ seed: c.w }); c.lights(); c.deco([['sword_stuck', 5], ['crate', 2], ['barrel', 2], ['sword_stuck', 5], ['statue', 7]], { every: 6, seed: 51 }); c.arches({ every: 17, w: 5, h: 7, lift: 6, seed: 6 }); return c;
 }
 export function DaiTanTich() {
   const c = new Canvas('DaiTanTich', 216, 150, { theme: 'DaiTanTich', backdrop: 'ThanhPho', title: 'Đại Tàn Tích', music: 'music_ruins', tint: '#d2f0e8', ambient: 0.72 });
@@ -113,7 +113,7 @@ export function DaiTanTich() {
   [x, y] = c.run(tx + 20, ty, 'f4 @enemy:kind=vaybac f8 @enemy:kind=khien f8 g5~ f5 u2 f6 @magnet:dir=-1,len=10 f6 @enemy:kind=maygac f8 g4~ f4 g4~ f6 @enemy:kind=vaybac f7 @enemy:kind=chim>-3^6 f6 d2 f6 @shrine:id=truocboss f10 @gate:kind=chain,key=Kim,id=gate_boss f9 @entry:id=from_boss f4 @exit:to=LoPhanUng,entry=start,w=4,h=12 f5', { clear: 16 });
   c.win(-20, 28, 330, 12);
   c.room('Đại tàn tích', -60, 8, 420, 38).room('Giếng rượt đuổi', tx - 4, 46, 30, 110);
-  c.ledges({ seed: c.w }); c.lights(); c.deco([['statue', 7], ['statue', 7], ['flask_giant', 6], ['robot_head', 5], ['rock', 2]], { every: 8, seed: 61 }); return c;
+  c.ledges({ seed: c.w }); c.lights(); c.deco([['statue', 7], ['statue', 7], ['flask_giant', 6], ['robot_head', 5], ['rock', 2]], { every: 8, seed: 61 }); c.ruin({ seed: 9, cell: 10, bias: 0.012 }); return c;
 }
 export function LoPhanUng() {
   const c = new Canvas('LoPhanUng', 116, 48, { theme: 'Xuong', backdrop: 'ThanhPho', title: 'Lò Phản Ứng', music: 'music_boss', tint: '#ffd0b0', ambient: 0.62 });

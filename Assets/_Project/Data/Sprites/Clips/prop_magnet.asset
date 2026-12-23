@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_magnet
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1376632693, guid: 5e1ab3c35af62ed49ad4620880c1ac9d, type: 3}
+  - {fileID: 980776344, guid: 5e1ab3c35af62ed49ad4620880c1ac9d, type: 3}
+  - {fileID: -613624708, guid: 5e1ab3c35af62ed49ad4620880c1ac9d, type: 3}
+  - {fileID: 448036050, guid: 5e1ab3c35af62ed49ad4620880c1ac9d, type: 3}
+  - {fileID: 641735966, guid: 5e1ab3c35af62ed49ad4620880c1ac9d, type: 3}
+  - {fileID: -748323824, guid: 5e1ab3c35af62ed49ad4620880c1ac9d, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/prop_magnet

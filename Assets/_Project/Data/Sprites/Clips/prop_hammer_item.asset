@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_hammer_item
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1134896067, guid: 47d1096b03349fd4fafe98ae3aeaacae, type: 3}
+  - {fileID: 634753434, guid: 47d1096b03349fd4fafe98ae3aeaacae, type: 3}
+  - {fileID: -1675319398, guid: 47d1096b03349fd4fafe98ae3aeaacae, type: 3}
+  - {fileID: 258016021, guid: 47d1096b03349fd4fafe98ae3aeaacae, type: 3}
+  - {fileID: -1945857858, guid: 47d1096b03349fd4fafe98ae3aeaacae, type: 3}
+  - {fileID: 591938954, guid: 47d1096b03349fd4fafe98ae3aeaacae, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/prop_hammer_item

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: fx_grass_2
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -878824264, guid: 1426ec9b7413ace4cb08ab641792b2b1, type: 3}
+  - {fileID: 1709043640, guid: 1426ec9b7413ace4cb08ab641792b2b1, type: 3}
+  - {fileID: -853116369, guid: 1426ec9b7413ace4cb08ab641792b2b1, type: 3}
+  - {fileID: 894563467, guid: 1426ec9b7413ace4cb08ab641792b2b1, type: 3}
+  fps: 5
+  loop: 1
+  source: son-sprites/fx_grass_2

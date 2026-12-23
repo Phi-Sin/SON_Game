@@ -42,6 +42,13 @@ namespace SON.Chapter
             _mark = Img(_menuGroup.transform, "Mark", SpriteBankSO.Frame("fx_ui_mark"), Color.white);
 
             _titleLogo = Group(_modalLayer, "Logo");
+            // dải tối bên trái để chữ luôn dễ đọc trên mọi khung cảnh
+            var shade = new Texture2D(64, 1, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, hideFlags = HideFlags.HideAndDontSave };
+            for (int x = 0; x < 64; x++) { float k = 1f - x / 63f; shade.SetPixel(x, 0, new Color(0.03f, 0.025f, 0.06f, 0.86f * k * k * (3f - 2f * k))); }
+            shade.Apply();
+            Image veil = Img(_titleLogo.transform, "Veil", Sprite.Create(shade, new Rect(0, 0, 64, 1), new Vector2(0.5f, 0.5f)), Color.white);
+            veil.rectTransform.anchorMin = Vector2.zero; veil.rectTransform.anchorMax = new Vector2(0.62f, 1f);
+            veil.rectTransform.offsetMin = veil.rectTransform.offsetMax = Vector2.zero;
             Text logo = Txt(_titleLogo.transform, "SON", _serif, 250, TextAnchor.MiddleLeft, Paper);
             Place(logo, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(150f, -90f), new Vector2(1000f, 280f));
             logo.text = "SON";
@@ -182,7 +189,8 @@ namespace SON.Chapter
             }, null, null, true);
         }
 
-        static void HideTitle() { s_ui.Close(); s_ui._titleLogo.alpha = 0f; }
+        /// <summary>Đóng menu chờ (gọi thừa cũng không sao).</summary>
+        public static void HideTitle() { if (s_ui == null) return; if (s_ui._menuOpen) s_ui.Close(); s_ui._titleLogo.alpha = 0f; }
 
         void AreaPick(Action back)
         {
