@@ -23,6 +23,8 @@ MonoBehaviour:
   aggroRange: 10
   aggroHeight: 4
   leashRange: 18
+  flying: 0
+  hoverHeight: 4.5
   attacks:
   - displayName: "\u0110\u1EADp Khi\xEAn"
     kind: 0
@@ -38,6 +40,12 @@ MonoBehaviour:
     vfxOffset: {x: 0.5, y: 0.6}
     minPhase: 1
     leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
   - displayName: "H\xFAc Thi\u1EBFt L\xE2n"
     kind: 1
     triggerRange: 5
@@ -52,6 +60,12 @@ MonoBehaviour:
     vfxOffset: {x: 0, y: 0.6}
     minPhase: 1
     leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
   attackCooldown: 1.1
   contactDamage: 8
   flinchTime: 0.12

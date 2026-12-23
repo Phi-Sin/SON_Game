@@ -23,6 +23,8 @@ MonoBehaviour:
   aggroRange: 26
   aggroHeight: 10
   leashRange: 90
+  flying: 0
+  hoverHeight: 4.5
   attacks:
   - displayName: "Vu\u1ED1t Thi\u1EBFt L\xE2n"
     kind: 0
@@ -38,6 +40,12 @@ MonoBehaviour:
     vfxOffset: {x: 0.8, y: 1}
     minPhase: 1
     leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
   - displayName: "Lao Thi\u1EBFt L\xE2n"
     kind: 1
     triggerRange: 8
@@ -52,6 +60,12 @@ MonoBehaviour:
     vfxOffset: {x: 0, y: 0.6}
     minPhase: 1
     leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
   - displayName: "\u0110\u1EADp Gi\xE1p Tr\u1EDDi"
     kind: 2
     triggerRange: 16
@@ -66,6 +80,12 @@ MonoBehaviour:
     vfxOffset: {x: 0, y: 0}
     minPhase: 2
     leapHeight: 6
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
   attackCooldown: 0.85
   contactDamage: 8
   flinchTime: 0

@@ -140,6 +140,13 @@ namespace SON.Chapter
             return t;
         }
 
+        /// <summary>Viền tối quanh chữ HUD, đọc được trên cả mây trắng của vùng đất đã hồi sinh.</summary>
+        static void Rim(Text t)
+        {
+            var o = t.gameObject.AddComponent<Outline>();
+            o.effectColor = new Color(0.05f, 0.04f, 0.1f, 0.9f); o.effectDistance = new Vector2(2f, 2f);
+        }
+
         Image Bar(Transform parent, Vector2 pos, Vector2 size, Color c, out Image lag)
         {
             Image back = Img(parent, "BarBack", _white, new Color(0.05f, 0.04f, 0.08f, 0.9f));
@@ -195,15 +202,17 @@ namespace SON.Chapter
             Place(Img(_hud, "OreIcon", SpriteBankSO.Frame("prop_ui_ore"), Color.white), tl, new Vector2(0f, 1f), new Vector2(86f, -196f), new Vector2(36f, 36f));
             _ore = Txt(_hud, "Ore", _sans, 28, TextAnchor.MiddleLeft, Paper);
             Place(_ore, tl, new Vector2(0f, 1f), new Vector2(130f, -194f), new Vector2(120f, 40f));
+            Rim(_ore);
             // nền mờ sau dòng nhiệm vụ: đọc được cả khi trời sáng
             var fade = new Texture2D(32, 16, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, hideFlags = HideFlags.HideAndDontSave };
             for (int y = 0; y < 16; y++) for (int x = 0; x < 32; x++) fade.SetPixel(x, y, new Color(0.04f, 0.03f, 0.08f, 0.62f * Mathf.SmoothStep(0f, 1f, x / 20f) * Mathf.SmoothStep(0f, 1f, y / 9f)));
             fade.Apply();
             Image veil = Img(_hud, "QuestVeil", Sprite.Create(fade, new Rect(0, 0, 32, 16), new Vector2(0.5f, 0.5f)), Color.white);
             veil.rectTransform.anchorMin = veil.rectTransform.anchorMax = veil.rectTransform.pivot = Vector2.one;
-            veil.rectTransform.anchoredPosition = Vector2.zero; veil.rectTransform.sizeDelta = new Vector2(620f, 150f);
+            veil.rectTransform.anchoredPosition = Vector2.zero; veil.rectTransform.sizeDelta = new Vector2(860f, 210f);
             _quest = Txt(_hud, "Quest", _sans, 25, TextAnchor.UpperRight, Paper);
             Place(_quest, new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(-48f, -44f), new Vector2(560f, 120f));
+            Rim(_quest);
 
             var mid = new Vector2(0.5f, 0f);
             _bossGroup = Group(_hud, "Boss");

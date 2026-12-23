@@ -38,7 +38,7 @@ namespace SON.Chapter
             _menuBody.lineSpacing = 1.15f;
             _menuFoot = Txt(_menuGroup.transform, "Foot", _sans, 23, TextAnchor.MiddleCenter, Dim);
             Place(_menuFoot, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(0f, 36f), new Vector2(1600f, 34f));
-            for (int i = 0; i < MaxItems; i++) _items[i] = Txt(_menuGroup.transform, "Item" + i, _serif, 38, TextAnchor.MiddleLeft, Paper);
+            for (int i = 0; i < MaxItems; i++) { _items[i] = Txt(_menuGroup.transform, "Item" + i, _serif, 38, TextAnchor.MiddleLeft, Paper); Rim(_items[i]); }
             _mark = Img(_menuGroup.transform, "Mark", SpriteBankSO.Frame("fx_ui_mark"), Color.white);
 
             _titleLogo = Group(_modalLayer, "Logo");
@@ -57,6 +57,7 @@ namespace SON.Chapter
             Text sub = Txt(_titleLogo.transform, "Sub", _sans, 32, TextAnchor.MiddleLeft, Gold);
             Place(sub, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(166f, -366f), new Vector2(1000f, 44f));
             sub.text = "Chương 1 · Tiếng Vang Kim Loại";
+            _titleLogo.transform.SetAsFirstSibling(); // dải tối nằm dưới các dòng menu, không đè lên chữ
         }
 
         void Open(string title, string body, int count, Func<int, string> label, Action<int> pick, Action cancel, Action<int, int> adjust = null, bool left = false, int start = 0, float width = 900f)

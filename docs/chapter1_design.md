@@ -20,6 +20,8 @@ Menu chờ → cutscene mở đầu → đoạn chơi ngắn "Lòng Than" → SO
 | 6 | Đại tàn tích | 2 | 7 phút | Màn rượt đuổi, Đài Hoa trước boss |
 | 7 | Lò phản ứng: Goblin Thép | 1 | 5 phút | Boss 3 phase, lấy lại Lõi Kim |
 
+**Đo được (23/12/2026):** người chơi máy đi hết đường chính một mạch trong 1149 giây game (19 phút): Lòng Than 54 s, Đất Hoang 44 s, Ngoại Ô 198 s, Xưởng 174 s, Thư Viện 331 s, Kho Vũ Khí 124 s, Đại Tàn Tích 96 s, Lò Phản Ứng 119 s. Máy biết sẵn đường, được hồi máu liên tục, không đọc chữ, bỏ cutscene. **Ước tính** cho người chơi lần đầu: 55–70 phút (di chuyển ×2–2,5, đánh ×3, thêm đọc, cutscene, thử lại boss và việc phụ). Con số thật xem ở màn "Hết Chương 1".
+
 Tổng 61 phút là **ước tính lúc thiết kế**. Khi báo cáo phải nói rõ phần nào đo được (bot chạy hết đường chính) và phần nào ước tính.
 
 ## 3. Khóa và chìa

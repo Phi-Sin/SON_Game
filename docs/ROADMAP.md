@@ -218,7 +218,7 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 - [ ] P7-02 Modular 3D Terrain Kit (15–20 khối dùng chung) + atlas từng vùng, thay khối greybox
 - [ ] P7-03 (**đang làm**) Nền parallax từng vùng qua `WorldManifestImporter` (bản đầu 5 vùng + Hub 6 giai đoạn trong `Art/World`, prefab ở `Prefabs/World`; còn chỉnh theo góp ý)
 - [ ] P7-04 Hồi Sinh Màu Sắc: đã có hai bộ nền u ám / đã giải phóng cho mỗi vùng + hiện dần (`WorldArtFade`); còn nối vào tiến trình (hạ boss → đổi bộ nền + âm nền, Hub đổi giai đoạn theo số vùng), RestorationLUT cho địa hình 3D, ánh sáng, nước phản chiếu
-- [ ] P7-05 Thung Lũng Lõi + Vùng Kim 12–15 phòng, 3–4 Đài Hoa Nhụy; 4 loại quái Kim + Boss **Goblin Thép Khổng Lồ** (spec §2.3; bản thử Ký Sinh Thiết Lân chuyển sang làm khung cho Cự Rết Lòng Núi của Thổ); NPC Oru + Kiem; MQ-01, MQ-02 + 2 nhiệm vụ phụ
+- [ ] P7-05 (**chờ Phi chơi thử**, 23/12/2026) Chương 1 chơi được từ menu tới hết chương trên nhánh `feat/P7-05-chapter1`: 8 khu, boss Goblin Thép, lưu game, menu chờ, cutscene. Thời lượng đo bằng máy (thuộc đường, không chết) 19 phút; người chơi lần đầu ước 55–70 phút, chưa đo trên người. Mục tiêu gốc: Thung Lũng Lõi + Vùng Kim 12–15 phòng, 3–4 Đài Hoa Nhụy; 4 loại quái Kim + Boss **Goblin Thép Khổng Lồ** (spec §2.3; bản thử Ký Sinh Thiết Lân chuyển sang làm khung cho Cự Rết Lòng Núi của Thổ); NPC Oru + Kiem; MQ-01, MQ-02 + 2 nhiệm vụ phụ
 - [ ] P7-06 Nhạc nền động 3 lớp cho Hub + Kim; SFX Phá Giáp / Trung tính / Hấp thụ (âm nền môi trường từng vùng đã có bản đầu: `Audio/Ambience`)
 - [ ] P7-07 Hiệu năng: 60 FPS GTX 1060, < 150 batches, VRAM < 512 MB
 - [ ] P7-08 Vùng Mộc (Rừng Nguyên Sinh Cổ Thụ) + quái Mộc (cây ăn thịt, côn trùng, bò sát) + Boss **Cự Viên Cổ Thụ**; NPC Mien + Vườn Giả Kim; Đột Kích #1 (MQ-04)

@@ -110,7 +110,7 @@ namespace SON.EditorTools.Chapter
             if (!Application.isPlaying || Time.frameCount == s_frame) return;
             s_frame = Time.frameCount;
             PlayerHealth p = PlayerHealth.Current;
-            if (p == null) return;
+            if (p == null || p.Vitals == null) return;
             if (!p.IsDead) p.Vitals.RestoreAll();
             if (!s_fighting || !InFight) s_shield.SetValue(p, 0.2f); // ngoài phòng khóa thì không để quái hất rơi khỏi bệ: máy không biết né
             if (ChapterUI.Talking || ChapterUI.MenuOpen) { s_talk += Time.unscaledDeltaTime; if (s_frame % 3 == 0) Press(Key.Enter); return; }
