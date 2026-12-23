@@ -15,6 +15,8 @@ namespace SON.Player
         public Vector2 Current;
         /// <summary>Gia tốc đẩy lên của luồng khí nóng (u/s²), chỉ tác dụng khi đang lướt.</summary>
         public float Updraft;
+        /// <summary>Lực đẩy ngang/dọc cộng thẳng vào vận tốc (u/s): xung từ trường. Va tường vẫn dừng.</summary>
+        public Vector2 Push;
 
         public static EnvironmentSample None => new EnvironmentSample { WaterSurfaceY = float.NegativeInfinity };
     }

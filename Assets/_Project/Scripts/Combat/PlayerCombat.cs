@@ -75,6 +75,14 @@ namespace SON.Combat
         public Rect LastAttackArea { get; private set; }
         public int Facing => _controller != null && _controller.Motor != null ? _controller.Motor.Facing : 1;
 
+        /// <summary>Vừa ra một nhịp combo: (nhịp 0..2, hệ).</summary>
+        public event Action<int, ElementType> Attacked;
+        /// <summary>Vừa dùng Kỹ năng (false) hoặc Tuyệt kỹ (true).</summary>
+        public event Action<bool> Casted;
+        /// <summary>Bậc vũ khí (lò rèn): nhân sát thương và tốc độ đánh.</summary>
+        public float WeaponPower { get; set; } = 1f;
+        public float AttackSpeed { get; set; } = 1f;
+
         /// <summary>Phản ứng Tương Sinh vừa kích (phản ứng, vị trí mục tiêu).</summary>
         public event Action<SynergyReaction, Vector3> ReactionTriggered;
 
@@ -148,6 +156,7 @@ namespace SON.Combat
             UpdateSlash(dt);
             UpdateAbilities(dt);
 
+            if (PlayerControl.Blocked) { _attackBuffer = 0f; if (WheelOpen) CloseWheel(false); return; }
             ReadElementInput();
             UpdateWheel();
 
@@ -157,9 +166,9 @@ namespace SON.Combat
                 _attackBuffer = 0f;
                 Attack();
             }
-            if (Pressed(skill) && CanCast) CastSkill();
+            if (Pressed(skill) && CanCast && CastSkill()) Casted?.Invoke(false);
             // RT dùng chung với bám tường: sát tường thì nhường cho bám
-            if (Pressed(ultimate) && CanCast && !UltimateButtonIsGrab()) CastUltimate();
+            if (Pressed(ultimate) && CanCast && !UltimateButtonIsGrab() && CastUltimate()) Casted?.Invoke(true);
         }
 
         bool BashBusy => _controller.Bash != null && _controller.Bash.IsAiming;
@@ -231,6 +240,7 @@ namespace SON.Combat
             int dir = Facing;
             ElementMovesetSO set = Moveset(e);
 
+            int beat = ComboIndex;
             ComboStep step;
             if (set != null && set.combo != null && set.combo.Length > 0)
             {
@@ -242,7 +252,8 @@ namespace SON.Combat
                 step = new ComboStep { damage = 1f, reach = tuning.basicReach, lockout = tuning.basicCooldown };
                 ComboIndex = 0;
             }
-            AttackCooldown = step.lockout;
+            AttackCooldown = step.lockout / Mathf.Max(0.1f, AttackSpeed);
+            Attacked?.Invoke(beat, e);
             _comboResetTimer = step.lockout + tuning.comboWindow;
 
             if (step.projectile)
@@ -282,6 +293,7 @@ namespace SON.Combat
             shatters = 0;
             // P3-01: cổng nguyên tố trong vùng đánh (đúng hệ thì mở, sai hệ hiện "Cần hệ ...")
             SON.Traversal.ElementGate.Strike(area, e);
+            SON.World.StrikeReceivers.Strike(area, e);
             int n = CombatTarget.Overlap(area, _hits);
             for (int i = 0; i < n; i++)
             {
@@ -322,7 +334,7 @@ namespace SON.Combat
         bool HitTarget(CombatTarget t, ElementType e, float damageScale, float armorScale, float critBonus, float knockback, int dir)
         {
             bool crit = UnityEngine.Random.value < tuning.baseCritChance + critBonus;
-            float dmg = tuning.basicDamage * damageScale * (crit ? tuning.critMultiplier : 1f);
+            float dmg = tuning.basicDamage * WeaponPower * damageScale * (crit ? tuning.critMultiplier : 1f);
             // SON đứng bên nào của mục tiêu (khiên Tinh Anh chỉ chặn đòn từ phía trước nó)
             int side = _groundWave ? 0 : transform.position.x < t.Center.x ? -1 : 1;
             HitReport r = t.TakeHit(e, dmg, crit, armorScale, side);

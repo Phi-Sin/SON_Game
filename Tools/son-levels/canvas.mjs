@@ -25,7 +25,7 @@ export class Canvas {
    * Chạy dọc: vẽ nền theo chuỗi lệnh. x,y = ô đầu và cao độ sàn (ô trống đầu tiên trên sàn).
    * fN phẳng · uN/dN lên/xuống bậc · gN^ gN~ gN. hố N ô (gai, độc, sâu; thêm /k = sâu k) · cN đổi chiều cao thông thủy
    * pN+H bệ mỏng dài N cao H trên sàn, bắt đầu ở con trỏ · bN+H khối đặc dày 1 · tN khối đặc cao N tại chỗ (1 ô)
-   * @kind[:k=v,k=v] vật thể tại con trỏ (cộng dx bằng @kind>3, cao h bằng @kind^2)
+   * @kind[:k=v,k=v] vật thể tại con trỏ (cộng dx bằng @kind>3, cao h bằng @kind^2; >3 và ^2 cũng đặt được ở cuối lệnh)
    */
   run(x, y, s, { dir = 1, clear = 8, deep = 4 } = {}) {
     let c = clear; const y0 = y;
@@ -38,7 +38,7 @@ export class Canvas {
       else if (k === 'g') { const [, n, ch, dp] = m.match(/^(\d+)([\^~.])(?:\/(\d+))?$/), N = +n, D = +(dp ?? deep); this.hole(X(0, N), y - D, N, c + D); { const b = Math.max(0, y - D - 3); this.sol(X(0, N), b, N, y - D - b); } if (ch === '^') this.spike(X(0, N), y - D, N); if (ch === '~') this.tox(X(0, N), y - D, N, Math.max(1, D - 1)); x += N * dir; }
       else if (k === 'p' || k === 'b') { const [n, h] = m.split('+').map(Number); this.later ??= []; this.later.push([k, X(0, n), y + h - 1, n]); }
       else if (k === 't') this.later = [...(this.later ?? []), ['t', X(0), y, +m]];
-      else if (k === '@') { const [head, args] = m.split(':'), mm = head.match(/^([a-z_0-9]+)(?:>(-?[\d.]+))?(?:\^(-?[\d.]+))?$/i), o = {}; if (!mm) throw new Error('lệnh sai ' + tk); for (const kv of (args ?? '').split(',').filter(Boolean)) { const [a, b] = kv.split('='); o[a] = b === undefined ? true : isNaN(+b) ? b : +b; } this.e(mm[1], x + dir * +(mm[2] ?? 0), y + +(mm[3] ?? 0), o); }
+      else if (k === '@') { const [head, args] = m.split(':'), mm = head.match(/^([a-z_0-9]+)(?:>(-?[\d.]+))?(?:\^(-?[\d.]+))?$/i), o = {}; if (!mm) throw new Error('lệnh sai ' + tk); for (const kv of (args ?? '').split(',').filter(Boolean)) { let [a, b] = kv.split('='); const q = b?.match(/^(.*?)(?:>(-?[\d.]+))?(?:\^(-?[\d.]+))?$/); if (q) { b = q[1]; if (q[2]) mm[2] = q[2]; if (q[3]) mm[3] = q[3]; } o[a] = b === undefined ? true : isNaN(+b) ? b : +b; } this.e(mm[1], x + dir * +(mm[2] ?? 0), y + +(mm[3] ?? 0), o); }
       else throw new Error('lệnh lạ ' + tk);
     }
     for (const [k, a, b, n] of this.later ?? []) { if (k === 'p') this.plat(a, b, n); else if (k === 'b') this.sol(a, b, n, 1); else this.sol(a, b, 1, n); }

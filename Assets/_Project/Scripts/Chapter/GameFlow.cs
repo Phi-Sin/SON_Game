@@ -1,0 +1,484 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using SON.Combat;
+using SON.Core;
+using SON.Enemies;
+using SON.Player;
+using SON.Progression;
+using SON.Traversal;
+using SON.VFX;
+using SON.World;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+namespace SON.Chapter
+{
+    /// <summary>
+    /// Nhạc trưởng của game: menu chờ → cutscene mở đầu → Lòng Than → Vùng Đất Hoang → các khu thành phố hoang → boss → kết chương.
+    /// Nằm trong PersistentCore; nạp / bỏ từng scene khu chồng lên. Mở kèm một phòng test cũ thì tự tắt (chế độ sandbox);
+    /// mở kèm một scene khu thì vào thẳng khu đó với bộ kỹ năng của đoạn ấy.
+    /// </summary>
+    [DefaultExecutionOrder(-500)]
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup] // s_flow tự dọn qua OnDestroy
+    public class GameFlow : MonoBehaviour
+    {
+        public enum Mode { Boot, Title, Playing, Busy, Sandbox }
+
+        /// <summary>Điểm vào thử nghiệm: khu và tiến trình tương ứng.</summary>
+        public readonly struct TestStart
+        {
+            public readonly string Label, Area, Entry;
+            public readonly Ability Abilities;
+            public readonly int Elements, Flask, Ore;
+            public readonly string Flags;
+            public TestStart(string label, string area, string entry, Ability a, int e, string flags, int flask = 3, int ore = 0)
+            { Label = label; Area = area; Entry = entry; Abilities = a; Elements = e; Flags = flags; Flask = flask; Ore = ore; }
+        }
+
+        const int Hoa = 1 << (int)ElementType.Hoa, HoaKim = Hoa | 1 << (int)ElementType.Kim;
+        const string City = "visit_LongThan|visit_DatHoang|oru_met|gate_city|";
+        const string Factory = City + "visit_NgoaiO|visit_XuongGiaKim|kiem_free|kiem_talk|gate_xuong|";
+        const string Library = Factory + "visit_ThuVien|ab_wall|";
+        const string Armory = Library + "visit_KhoVuKhi|elite_down|ab_kim|gate_kho1|gate_kho2|hammer|";
+        const string Ruins = Armory + "visit_DaiTanTich|gate_boss|";
+
+        public static readonly TestStart[] TestStarts =
+        {
+            new TestStart("Lòng Than (mở đầu)", "LongThan", "start", Ability.Dash, Hoa, ""),
+            new TestStart("Vùng Đất Hoang", "DatHoang", "start", Ability.Dash, Hoa, "visit_LongThan"),
+            new TestStart("Ngoại Ô Đổ Nát", "NgoaiO", "start", Ability.Dash, Hoa, City),
+            new TestStart("Xưởng Giả Kim", "XuongGiaKim", "start", Ability.Dash, Hoa, City + "visit_NgoaiO", 3, 6),
+            new TestStart("Thư Viện Công Thức", "ThuVien", "start", Ability.Dash, Hoa, Factory, 3, 9),
+            new TestStart("Kho Vũ Khí", "KhoVuKhi", "start", Ability.Dash | Ability.WallCling, Hoa, Library, 3, 12),
+            new TestStart("Đại Tàn Tích", "DaiTanTich", "start", Ability.Dash | Ability.WallCling, HoaKim, Armory, 4, 14),
+            new TestStart("Boss Goblin Thép", "LoPhanUng", "start", Ability.Dash | Ability.WallCling, HoaKim, Ruins, 4, 16),
+            new TestStart("Đất Hoang đã hồi sinh", "DatHoang", "from_boss", Ability.Dash | Ability.WallCling, HoaKim, Ruins + "visit_LoPhanUng|boss_goblin|core_kim|kim_restored", 4, 20),
+        };
+
+        public const string ScenePrefix = "Ch1_";
+
+        static GameFlow s_flow;
+        public static Mode State => s_flow != null ? s_flow._mode : Mode.Sandbox;
+        /// <summary>Test tự động: bỏ qua menu và cutscene.</summary>
+        public static bool SkipCutscenes { get; set; }
+
+        [SerializeField] CutscenePlayer cutscene;
+        [SerializeField] Behaviour[] debugViews = Array.Empty<Behaviour>();
+
+        Mode _mode = Mode.Boot;
+        PlayerHealth _player;
+        SonAnimator _son;
+        string _point = "start";
+        string _scene;
+        float _fellFade;
+        bool _saveQueued;
+
+        public void Configure(CutscenePlayer c, Behaviour[] debug) { cutscene = c; debugViews = debug; }
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics() => SkipCutscenes = false;
+
+        void Awake()
+        {
+            bool other = false;
+            Area area = FindAnyObjectByType<Area>();
+            for (int i = 0; i < SceneManager.sceneCount; i++) if (SceneManager.GetSceneAt(i) != gameObject.scene) other = true;
+            if (other && area == null) { _mode = Mode.Sandbox; enabled = false; return; }
+            s_flow = this;
+            foreach (Behaviour b in debugViews) if (b != null) b.enabled = false;
+        }
+
+        void OnDestroy() { if (s_flow == this) s_flow = null; }
+
+        IEnumerator Start()
+        {
+            _player = PlayerHealth.Current != null ? PlayerHealth.Current : FindAnyObjectByType<PlayerHealth>();
+            _son = _player.GetComponentInChildren<SonAnimator>();
+            _player.CacheRenderers();
+            foreach (var d in FindObjectsByType<CombatDebugView>(FindObjectsInactive.Include)) d.enabled = false;
+            foreach (var d in FindObjectsByType<TraversalDebugHud>(FindObjectsInactive.Include)) d.enabled = false;
+            _player.RespawnHandler = () => StartCoroutine(RespawnRoutine());
+            _player.Died += OnDied;
+            _player.Fell += OnFell;
+            BloomShrine.Activated += OnShrine;
+            WorldState.FlagSet += OnFlag;
+            SceneManager.SetActiveScene(gameObject.scene);
+            yield return null;
+
+            Area open = Area.Current;
+            if (open != null)
+            {
+                _scene = open.gameObject.scene.name;
+                foreach (TestStart t in TestStarts)
+                    if (t.Area == open.areaName) { ApplyStart(t); break; }
+                Place(open, "start");
+                Begin(open);
+                yield break;
+            }
+            yield return TitleRoutine();
+        }
+
+        void OnDisable()
+        {
+            if (_player != null) { _player.Died -= OnDied; _player.Fell -= OnFell; }
+            BloomShrine.Activated -= OnShrine;
+            WorldState.FlagSet -= OnFlag;
+        }
+
+        void OnDied() { WorldState.Data.deaths++; AudioDirector.Play("son_death"); }
+        void OnFell() { _fellFade = 1f; AudioDirector.Play("son_fall"); }
+
+        void OnShrine(BloomShrine s)
+        {
+            if (_mode != Mode.Playing) return;
+            FlaskBelt.Refill();
+            _point = s.Id;
+            _saveQueued = true;
+            AudioDirector.Play("shrine_bloom");
+        }
+
+        void OnFlag(string f)
+        {
+            if (_mode == Mode.Playing || _mode == Mode.Busy) RefreshQuest();
+        }
+
+        static void RefreshQuest()
+        {
+            StoryQuest pick = null;
+            StoryQuest[] qs = Story.File.quests;
+            if (qs != null)
+                foreach (StoryQuest q in qs)
+                    if (q.id.StartsWith("MQ") && Story.Started(q) && Story.CurrentStep(q) >= 0) pick = q;
+            ChapterUI.SetQuest(pick == null ? "" : "<color=#ffd36a>" + pick.title + "</color>\n<size=23>" + pick.steps[Story.CurrentStep(pick)].text + "</size>");
+        }
+
+        void Update()
+        {
+            if (_fellFade > 0f && _mode == Mode.Playing)
+            {
+                _fellFade = Mathf.Max(0f, _fellFade - Time.unscaledDeltaTime * 3f);
+                ChapterUI.SetFade(_fellFade, Color.black);
+            }
+            if (_mode != Mode.Playing) return;
+            if (!TimeScaleService.Paused) WorldState.Data.playTime += Time.unscaledDeltaTime;
+            if (_saveQueued && !_player.IsDead) { _saveQueued = false; SaveHere(); }
+            if (GameInput.Pause && !PlayerControl.Blocked && !_player.IsDead) { ChapterUI.Pause(); return; }
+            Interactable.Tick();
+        }
+
+        // ---------- lệnh từ giao diện và vật trong khu ----------
+
+        public static void NewGame() { if (s_flow != null) s_flow.StartCoroutine(s_flow.NewGameRoutine()); }
+        public static void Continue() { if (s_flow != null) s_flow.StartCoroutine(s_flow.ContinueRoutine()); }
+        public static void StartAt(TestStart t) { if (s_flow != null) s_flow.StartCoroutine(s_flow.StartAtRoutine(t)); }
+        public static void ToTitle() { if (s_flow != null) s_flow.StartCoroutine(s_flow.TitleRoutine()); }
+        public static void Travel(string area, string entry, string kind) { if (s_flow != null && s_flow._mode == Mode.Playing) s_flow.StartCoroutine(s_flow.TravelRoutine(area, entry, kind)); }
+        public static void ReturnToSave() { if (s_flow != null && s_flow._mode == Mode.Playing) s_flow.StartCoroutine(s_flow.RespawnRoutine()); }
+
+        public static void SaveHere()
+        {
+            if (s_flow == null || s_flow._mode != Mode.Playing || Area.Current == null) return;
+            if (WorldState.Save(Area.Current.areaName, s_flow._point)) ChapterUI.ShowSaved();
+        }
+
+        public static void ApplyWeapon()
+        {
+            PlayerCombat c = PlayerHealth.Current != null ? PlayerHealth.Current.GetComponent<PlayerCombat>() : null;
+            if (c == null) return;
+            ChapterContentSO d = ChapterContentSO.Current;
+            bool t2 = WorldState.Data.weaponTier >= 2;
+            c.WeaponPower = t2 ? d.tier2Power : 1f;
+            c.AttackSpeed = t2 ? d.tier2Speed : 1f;
+        }
+
+        public static void Quit()
+        {
+            PlayerPrefs.Save();
+#if UNITY_EDITOR
+            UnityEditor.EditorApplication.isPlaying = false;
+#else
+            Application.Quit();
+#endif
+        }
+
+        public static int ShrineCount
+        {
+            get { int n = 0; foreach (string f in WorldState.Flags) if (f.StartsWith("shrine_")) n++; return n; }
+        }
+
+        public static void OpenShrineTravel(string here)
+        {
+            var ids = new List<string>();
+            foreach (string f in WorldState.Flags) if (f.StartsWith("shrine_") && f != here) ids.Add(f);
+            ids.Sort((a, b) => Order(a).CompareTo(Order(b)));
+            var labels = new string[ids.Count];
+            for (int i = 0; i < labels.Length; i++) labels[i] = Story.Text("shrine." + ids[i].Substring(ids[i].IndexOf('|') + 1));
+            ChapterUI.ShrineTravel(labels, i =>
+            {
+                string id = ids[i].Substring(7);
+                int cut = id.IndexOf('|');
+                Travel(id.Substring(0, cut), id.Substring(cut + 1), "warp");
+            });
+        }
+
+        static int Order(string flag)
+        {
+            for (int i = 0; i < TestStarts.Length; i++) if (flag.StartsWith("shrine_" + TestStarts[i].Area + "|")) return i;
+            return 99;
+        }
+
+        public static void OnTalkEnded(string npc, string dialog)
+        {
+            if (s_flow == null) return;
+            if (dialog == "oru_5") s_flow.StartCoroutine(s_flow.ChapterEndRoutine());
+            else SaveHere();
+        }
+
+        public static void BossIntro()
+        {
+            if (s_flow != null) s_flow.StartCoroutine(s_flow.BossIntroRoutine());
+        }
+
+        IEnumerator BossIntroRoutine()
+        {
+            PlayerControl.Set(ControlLock.Cutscene, true);
+            yield return new WaitForSeconds(SkipCutscenes ? 0.1f : 2.4f);
+            PlayerControl.Set(ControlLock.Cutscene, false);
+            if (!SkipCutscenes) ChapterUI.Talk(Story.Dialog("boss_intro"), null);
+        }
+
+        public static void BossDefeated() { if (s_flow != null) s_flow.StartCoroutine(s_flow.BossDefeatedRoutine()); }
+
+        IEnumerator BossDefeatedRoutine()
+        {
+            TimeScaleService.SetSlowMotion(0.25f);
+            yield return new WaitForSecondsRealtime(1.6f);
+            TimeScaleService.ClearSlowMotion();
+            yield return new WaitForSeconds(3.4f);
+            AudioDirector.PlayMusic("music_ruins");
+            ChapterUI.AreaTitle("Goblin Thép đã ngã", "Nhận Tim Goblin Thép");
+            SaveHere();
+        }
+
+        // ---------- các luồng ----------
+
+        IEnumerator Fade(float to, float seconds, Color c)
+        {
+            float from = 1f - to, t = 0f;
+            while (t < seconds)
+            {
+                t += Mathf.Min(0.05f, Time.unscaledDeltaTime);
+                ChapterUI.SetFade(Mathf.Lerp(from, to, Mathf.SmoothStep(0f, 1f, t / seconds)), c);
+                yield return null;
+            }
+            ChapterUI.SetFade(to, c);
+        }
+
+        void Leave()
+        {
+            _mode = Mode.Busy;
+            _fellFade = 0f;
+            _saveQueued = false;
+            PlayerControl.Set(ControlLock.Transition, true);
+            ChapterUI.HidePrompt();
+            ChapterUI.HideBoss();
+        }
+
+        IEnumerator LoadArea(string area)
+        {
+            string scene = ScenePrefix + area;
+            EnemyProjectile.ClearAll();
+            ResourcePickup.ClearAll();
+            BloomShrine.SetCurrent(null);
+            if (_scene != null)
+            {
+                Scene old = SceneManager.GetSceneByName(_scene);
+                if (old.IsValid() && old.isLoaded) yield return SceneManager.UnloadSceneAsync(old);
+            }
+            AsyncOperation op = SceneManager.LoadSceneAsync(scene, LoadSceneMode.Additive);
+            if (op == null) { Debug.LogError($"[SON] Không nạp được khu {scene}. Chạy menu SON/Chapter 1/Build All."); yield break; }
+            yield return op;
+            _scene = scene;
+            yield return null;
+        }
+
+        /// <summary>Đưa SON tới điểm vào / đài hoa của khu, đứng đúng mặt sàn.</summary>
+        void Place(Area area, string point)
+        {
+            _point = point;
+            Vector2 at = area.EntryPoint(point) + Vector2.up * 0.05f;
+            if (_player.IsDead) _player.RespawnAt(at);
+            else _player.GetComponent<OriMovementController>().Teleport(at);
+            _player.GetComponent<PlayerFallRespawn>().SetSafe(at);
+            BloomShrine s = area.Shrine(point);
+            if (s != null) BloomShrine.SetCurrent(s);
+        }
+
+        void Begin(Area area, bool title = true)
+        {
+            bool restored = WorldState.Has(WorldState.Restored);
+            AudioDirector.PlayMusic(restored && !string.IsNullOrEmpty(area.restoredMusic) ? area.restoredMusic : area.music);
+            AudioDirector.PlayAmbience(restored && !string.IsNullOrEmpty(area.restoredAmbience) ? area.restoredAmbience : area.ambience);
+            _mode = Mode.Playing;
+            PlayerControl.Set(ControlLock.Transition, false);
+            PlayerControl.Set(ControlLock.Cutscene, false);
+            ChapterUI.HudVisible(true);
+            WorldState.Set("visit_" + area.areaName);
+            RefreshQuest();
+            if (title) ChapterUI.AreaTitle(area.title, area.areaName == "LongThan" ? "Mở đầu" : "Chương 1");
+        }
+
+        /// <summary>Đưa bộ kỹ năng, túi đồ, vũ khí của <see cref="WorldState.Data"/> vào nhân vật.</summary>
+        void ApplyData()
+        {
+            SaveData d = WorldState.Data;
+            PlayerAbilities a = _player.GetComponent<PlayerAbilities>();
+            a.Set.Set((Ability)d.abilities, d.elements);
+            a.Apply();
+            PlayerInventory inv = PlayerInventory.Current;
+            if (inv != null)
+            {
+                for (int i = 0; i < inv.KindCount; i++) if (inv.CountAt(i) > 0) inv.Spend(inv.KindAt(i), inv.CountAt(i));
+                for (int i = 0; i < d.itemIds.Count && i < d.itemCounts.Count; i++) inv.Add(ChapterContentSO.Current.Resource(d.itemIds[i]), d.itemCounts[i]);
+            }
+            ApplyWeapon();
+            FlaskBelt.Refill();
+            _player.Vitals.RestoreAll();
+        }
+
+        void ApplyStart(TestStart t)
+        {
+            WorldState.NewGame();
+            SaveData d = WorldState.Data;
+            d.abilities = (int)t.Abilities;
+            d.elements = t.Elements;
+            d.flaskMax = t.Flask;
+            if (t.Ore > 0) { d.itemIds.Add(ChapterContentSO.Current.ore.id); d.itemCounts.Add(t.Ore); }
+            foreach (string f in t.Flags.Split('|')) WorldState.Set(f);
+            ApplyData();
+        }
+
+        IEnumerator TitleRoutine()
+        {
+            Leave();
+            TimeScaleService.Paused = false;
+            ChapterUI.HudVisible(false, true);
+            if (_scene != null) yield return Fade(1f, 0.5f, Color.black);
+            else ChapterUI.SetFade(1f, Color.black);
+            if (!WorldState.Load()) WorldState.NewGame();
+            yield return LoadArea("DatHoang");
+            Area area = Area.Current;
+            if (area == null) yield break;
+            // khung cảnh sau menu: SON ngồi nghỉ bên đài hoa, không có quái
+            foreach (EnemyController e in FindObjectsByType<EnemyController>(FindObjectsInactive.Exclude)) e.gameObject.SetActive(false);
+            BloomShrine hub = area.Shrine("hub");
+            Vector2 at = hub != null ? (Vector2)hub.RespawnPosition : area.EntryPoint("start");
+            Place(area, "start");
+            _player.GetComponent<OriMovementController>().Teleport(at + new Vector2(5f, 0.05f));
+            if (_son != null) _son.Override = _son.RestClip;
+            AudioDirector.PlayMusic("music_title");
+            AudioDirector.PlayAmbience(area.ambience);
+            _mode = Mode.Title;
+            yield return new WaitForSecondsRealtime(0.4f);
+            ChapterUI.ShowTitle();
+            yield return Fade(0f, 1.2f, Color.black);
+        }
+
+        IEnumerator NewGameRoutine()
+        {
+            Leave();
+            yield return Fade(1f, 0.7f, Color.black);
+            WorldState.NewGame();
+            ApplyData();
+            ChapterUI.HudVisible(false, true);
+            if (cutscene != null && !SkipCutscenes)
+            {
+                AudioDirector.PlayMusic("music_intro");
+                yield return cutscene.Play(Story.File.intro);
+            }
+            yield return LoadArea("LongThan");
+            Place(Area.Current, "start");
+            // SON thức dậy trong Lòng Than
+            if (_son != null) _son.Override = _son.RestClip;
+            yield return Fade(0f, SkipCutscenes ? 0.05f : 1.6f, Color.black);
+            if (!SkipCutscenes) yield return new WaitForSecondsRealtime(1.1f);
+            if (_son != null) _son.Override = null;
+            Begin(Area.Current);
+        }
+
+        IEnumerator ContinueRoutine()
+        {
+            Leave();
+            yield return Fade(1f, 0.6f, Color.black);
+            if (!WorldState.Load()) { yield return NewGameRoutine(); yield break; }
+            ApplyData();
+            yield return Enter(WorldState.Data.area, WorldState.Data.point, Color.black);
+        }
+
+        IEnumerator StartAtRoutine(TestStart t)
+        {
+            Leave();
+            yield return Fade(1f, 0.6f, Color.black);
+            ApplyStart(t);
+            yield return Enter(t.Area, t.Entry, Color.black);
+        }
+
+        IEnumerator Enter(string area, string point, Color c)
+        {
+            yield return LoadArea(area);
+            if (Area.Current == null) yield break;
+            if (_son != null) _son.Override = null;
+            Place(Area.Current, point);
+            Begin(Area.Current);
+            yield return Fade(0f, 0.6f, c);
+        }
+
+        IEnumerator TravelRoutine(string area, string entry, string kind)
+        {
+            Leave();
+            bool heal = kind == "heal" && !WorldState.Has(WorldState.Restored);
+            bool bright = kind == "rise" || heal;
+            Color c = bright ? new Color(1f, 0.96f, 0.88f) : Color.black;
+            if (kind == "warp") VfxPool.Play(SpriteBankSO.Fx("shrine_bloom"), _player.transform.position);
+            AudioDirector.Play(kind == "rise" ? "area_rise" : kind == "warp" ? "shrine_warp" : "area_exit");
+            yield return Fade(1f, bright ? 1.1f : 0.4f, c);
+            if (heal)
+            {
+                WorldState.Set(WorldState.Restored);
+                ChapterUI.HudVisible(false, true);
+                if (cutscene != null && !SkipCutscenes)
+                {
+                    AudioDirector.PlayMusic("music_ending");
+                    yield return cutscene.Play(Story.File.ending);
+                }
+            }
+            yield return Enter(area, entry, c);
+            SaveHere();
+        }
+
+        IEnumerator RespawnRoutine()
+        {
+            Leave();
+            yield return Fade(1f, 0.5f, Color.black);
+            string area = Area.Current != null ? Area.Current.areaName : WorldState.Data.area;
+            FlaskBelt.Refill();
+            string point = _point;
+            yield return LoadArea(area);
+            if (Area.Current == null) yield break;
+            Place(Area.Current, point);
+            _player.Vitals.RestoreAll();
+            Begin(Area.Current, false);
+            yield return Fade(0f, 0.5f, Color.black);
+        }
+
+        IEnumerator ChapterEndRoutine()
+        {
+            SaveHere();
+            yield return new WaitForSeconds(1.2f);
+            WorldState.Set("chapter1_done");
+            AudioDirector.Play("chapter_end");
+            ChapterUI.ChapterEnd();
+        }
+    }
+}

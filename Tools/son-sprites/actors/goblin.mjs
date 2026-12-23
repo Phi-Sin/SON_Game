@@ -74,7 +74,8 @@ export const CLIPS = {
   slam: { fps: 14, loop: false, make: K(6, [[0, UP], [2, DOWN], [5, { ...DOWN, hip: [14, 86], open: 0.4 }]]) },
   sweep_wind: { fps: 8, loop: false, make: K(5, [[0, {}], [4, { hip: [-14, 98], lean: 10, aN: [-150, 0], aF: [-10, 50], jaw: 6, heat: 0.3, fN: [-56, 0], fF: [52, 0] }]]) },
   sweep: { fps: 14, loop: false, make: K(6, [[0, { hip: [-14, 98], lean: 10, aN: [-150, 0], aF: [-10, 50], heat: 0.3 }], [3, { hip: [22, 92], lean: 36, aN: [2, 4], aF: [-120, 30], jaw: 12, heat: 0.3, fN: [-60, 0], fF: [64, 0] }], [5, { hip: [14, 96], lean: 30, aN: [24, 30], aF: [-90, 30] }]]) },
-  stunned: { fps: 7, loop: true, make: L(6, (t) => ({ hip: [0, 82 + S(t * TAU) * 2], lean: 16 + S(t * TAU) * 2, head: -22, jaw: 12, aN: [-96, 10], aF: [-84, 10], open: 1, eyeOn: 0, ears: -18, fN: [-52, 0], fF: [50, 0] })) },
+  // quỵ gối, chúi ngực xuống thấp để SON đánh tới lõi (lõi ở khoảng 5,7 u trên sàn)
+  stunned: { fps: 7, loop: true, make: L(6, (t) => ({ hip: [-6, 60 + S(t * TAU) * 2], lean: 52 + S(t * TAU) * 1.5, head: -34 + S(t * TAU) * 3, jaw: 14 + S(t * TAU) * 2, aN: [-118, 6], aF: [-10, -30], open: 1, eyeOn: 0, ears: 26, heat: 1, fN: [-70, 0], fF: [34, 0] })) },
   roar: { fps: 10, loop: true, make: L(6, (t) => ({ hip: [-6, 108], lean: 2, head: 24, jaw: 24 + S(t * TAU * 2) * 3, aN: [-130, 40], aF: [-20, 50], heat: 1, ears: 16 + S(t * TAU * 3) * 5, open: 0.5 })) },
   hurt: { fps: 12, loop: false, make: K(3, [[0, { hip: [-14, 100], lean: 8, head: 16, jaw: 12, open: 0.6 }], [2, {}]]) },
   death: { fps: 8, loop: false, make: K(10, [[0, { hip: [-10, 106], lean: 0, head: 26, jaw: 24, open: 1, heat: 1 }], [4, { hip: [0, 82], lean: 22, head: 0, jaw: 14, open: 1, aN: [-92, 6], aF: [-80, 10], eyeOn: 0 }], [9, { hip: [-4, 62], lean: 58, head: -22, jaw: 8, open: 1, heat: 0, aN: [-52, -20], aF: [-40, -16], fN: [-60, 0], fF: [48, 0], eyeOn: 0, ears: -30 }]]) },

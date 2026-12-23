@@ -1,0 +1,564 @@
+{
+ "intro": [
+  {
+   "shot": "petals",
+   "text": "Thuở đầu, năm dòng khí Kim, Mộc, Thổ, Thủy, Hỏa xoay quanh một đóa hoa ở giữa lòng Địa Cầu."
+  },
+  {
+   "shot": "fall",
+   "text": "Rồi Bacterian rơi xuống. Chúng không giết muôn loài. Chúng ăn mòn, ký sinh, và khoác lên thân mình thứ chúng đã nuốt."
+  },
+  {
+   "shot": "ash",
+   "text": "Năm cánh hoa bị xé rời. Màu sắc rút khỏi thế giới, để lại một vùng đất hoang câm lặng."
+  },
+  {
+   "shot": "ember",
+   "text": "Dưới đáy sâu, nơi than còn nóng, nụ hoa cuối cùng vẫn giữ một tàn lửa."
+  },
+  {
+   "shot": "wake",
+   "text": "Nó đã ngủ rất lâu. Hôm nay, nó mở mắt."
+  }
+ ],
+ "ending": [
+  {
+   "shot": "light",
+   "text": "Lõi Kim tan vào mạch đất. Ánh bạc chạy dọc những đường ống đã chết, soi qua từng ô cửa vỡ."
+  },
+  {
+   "shot": "valley",
+   "text": "Và lần đầu tiên sau rất lâu, vùng đất hoang có tiếng lá."
+  }
+ ],
+ "texts": [
+  {
+   "id": "hint.move",
+   "text": "{A}{D} hoặc cần trái để di chuyển"
+  },
+  {
+   "id": "hint.jump",
+   "text": "{SPACE} để nhảy. Giữ lâu thì nhảy cao hơn"
+  },
+  {
+   "id": "hint.dash",
+   "text": "{SHIFT} để lướt. Lướt được cả khi đang ở trên không"
+  },
+  {
+   "id": "hint.attack",
+   "text": "{J} hoặc chuột trái để đánh bằng Tàn Hỏa. Đánh liền ba nhịp"
+  },
+  {
+   "id": "hint.rise",
+   "text": "Ánh sáng ở phía trên. Đi về phía đó"
+  },
+  {
+   "id": "hint.look",
+   "text": "Đi về bên phải. {S}{SPACE} để tụt qua bệ mỏng"
+  },
+  {
+   "id": "hint.gate",
+   "text": "Chốt thép này rất dày. Tàn Hỏa có thể nung chảy nó: đánh vào cổng"
+  },
+  {
+   "id": "hint.saw",
+   "text": "Lưỡi cưa chạy theo nhịp. Chờ nó qua rồi lướt"
+  },
+  {
+   "id": "hint.wall",
+   "text": "Giữ {CTRL} khi sát tường để bám. {W}{S} để leo, {SPACE} để bật sang vách đối diện"
+  },
+  {
+   "id": "hint.kim",
+   "text": "{4} hệ Kim, {2} hệ Hỏa, hoặc {Q}{E} để đổi. Kim cắt được dây xích"
+  },
+  {
+   "id": "sign_ngoaio",
+   "text": "NGOẠI Ô PHÍA TÂY. Ai còn tay chân thì xuống cống mà đi, phố trên không còn an toàn. Kho nước đã nhiễm độc."
+  },
+  {
+   "id": "sign_xuong",
+   "text": "XƯỞNG GIẢ KIM SỐ 3. Ca đêm: đừng đứng dưới máy dập. Nếu bánh răng dừng, đừng cho tay vào."
+  },
+  {
+   "id": "sign_thuvien",
+   "text": "THƯ VIỆN CÔNG THỨC. Xin giữ im lặng. Phòng Từ Tính ở tầng trên chỉ dành cho học giả đã khắc ấn."
+  },
+  {
+   "id": "sign_kho",
+   "text": "KHO VŨ KHÍ. Mọi thanh thép ở đây đều đã nếm máu của chính người rèn ra nó."
+  },
+  {
+   "id": "sign_tantich",
+   "text": "ĐẠI TÀN TÍCH. Nơi đây từng có một mặt trời bằng đồng, và một ngàn người giữ cho nó cháy."
+  },
+  {
+   "id": "stele0",
+   "text": "Mảnh khắc trong Lòng Than: \"Nếu ngươi đọc được dòng này, tức là hạt giống đã nảy mầm. Đừng vội giận thế giới. Hãy đi lên, và nhìn nó trước đã.\""
+  },
+  {
+   "id": "stele1",
+   "text": "Mảnh Hồi Ức I: \"Bacterian không đến để hủy diệt. Chúng đến vì đói. Thứ đầu tiên chúng ăn là bức tường thành của chúng tôi, và chúng tôi đã mỉm cười vì nghĩ đó chỉ là gỉ sét.\""
+  },
+  {
+   "id": "stele2",
+   "text": "Mảnh Hồi Ức II: \"Chúng tôi rèn một người khổng lồ để giữ Lõi Kim. Chúng tôi dạy nó một mệnh lệnh duy nhất: không để ai lấy lõi đi. Nó chưa từng quên.\""
+  },
+  {
+   "id": "stele3",
+   "text": "Mảnh Hồi Ức III: \"Đóa hoa giữa lòng đất không phải vũ khí. Nó là lời xin lỗi. Ai mang nó đi tới cùng sẽ hiểu chúng tôi đã xin lỗi ai.\""
+  },
+  {
+   "id": "ability.WallCling",
+   "text": "Bám Tường Từ Tính|Giữ {CTRL} khi sát tường để bám. {W}{S} để leo lên xuống, {SPACE} để bật khỏi tường."
+  },
+  {
+   "id": "ability.Kim",
+   "text": "Nguyên tố Kim|Bấm {4} để cầm Kim, {2} để về Hỏa. Kim cắt được dây xích. Đánh Hỏa rồi Kim (hoặc ngược lại) xen kẽ để giữ áp lực lên giáp."
+  },
+  {
+   "id": "item.dew",
+   "text": "Hạt Sương Lõi|Thêm một Bình Nhựa Hoa. Bấm {R} để uống, hồi 40 máu."
+  },
+  {
+   "id": "item.hammer",
+   "text": "Búa Của Kiem|Cây búa thợ rèn khắc chữ K. Mang về lò cho Kiem ở Xưởng Giả Kim."
+  },
+  {
+   "id": "item.core",
+   "text": "Lõi Kim|Trái tim của vùng Kim đã trở lại. Hãy mang nó về vùng đất hoang."
+  },
+  {
+   "id": "forge.title",
+   "text": "Lò Rèn Tuyến Tính"
+  },
+  {
+   "id": "forge.need",
+   "text": "Nhánh Hoa Bạc (Bậc II): cần 8 Quặng Bạc Rèn và 1 Tim Goblin Thép. Sát thương +80%, đánh nhanh hơn 15%."
+  },
+  {
+   "id": "forge.done",
+   "text": "Nhánh Hoa Bạc đã rèn xong. Bậc III cần vật liệu của vùng đất tiếp theo."
+  },
+  {
+   "id": "shrine.saved",
+   "text": "Đã lưu"
+  },
+  {
+   "id": "shrine.hub",
+   "text": "Vùng Đất Hoang, Đài Hoa Gốc"
+  },
+  {
+   "id": "shrine.cong",
+   "text": "Ngoại Ô, cửa cống"
+  },
+  {
+   "id": "shrine.xuong",
+   "text": "Xưởng Giả Kim, sân đúc"
+  },
+  {
+   "id": "shrine.loren",
+   "text": "Xưởng Giả Kim, lò rèn của Kiem"
+  },
+  {
+   "id": "shrine.thuvien",
+   "text": "Thư Viện, phòng đọc"
+  },
+  {
+   "id": "shrine.gacmai",
+   "text": "Thư Viện, gác mái"
+  },
+  {
+   "id": "shrine.kho",
+   "text": "Kho Vũ Khí, cửa trên"
+  },
+  {
+   "id": "shrine.khoduoi",
+   "text": "Kho Vũ Khí, tầng đáy"
+  },
+  {
+   "id": "shrine.tantich",
+   "text": "Đại Tàn Tích, sảnh gãy"
+  },
+  {
+   "id": "shrine.truocboss",
+   "text": "Đại Tàn Tích, trước Lò Phản Ứng"
+  }
+ ],
+ "dialogs": [
+  {
+   "id": "oru_1",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Khoan. Đứng yên đã. Để lão nhìn cho rõ."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Tóc còn cháy ở ngọn. Lồng ngực có tàn lửa. Vậy ra cái nụ ấy nở thật rồi."
+    },
+    {
+     "who": "SON",
+     "text": "...Đây là đâu?"
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Trước kia gọi là Thung Lũng Lõi. Bây giờ thì chẳng ai còn ở lại để gọi nữa. Lão là Oru, giữ cái đài hoa này cho khỏi tắt."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Bacterian đã giật năm cánh hoa đi, mỗi cánh ghim vào một vùng đất. Cánh gần nhất là Kim, nằm giữa thành phố hoang ở phía đông."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Cổng thành bị chốt thép đóng kín. Thép thì sợ lửa, mà lửa thì cháu có sẵn trong ngực đấy."
+    },
+    {
+     "who": "SON",
+     "text": "Tôi sẽ đi."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Ừ. Mệt thì tìm mấy đài hoa nhỏ dọc đường mà nghỉ. Chúng nhớ cháu, dù cháu chưa nhớ chúng."
+    }
+   ]
+  },
+  {
+   "id": "oru_2",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Cổng ở phía đông. Cứ đánh vào chốt thép cho tới khi nó chảy ra."
+    }
+   ]
+  },
+  {
+   "id": "oru_3",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Vẫn còn sống. Tốt. Trong xưởng giả kim có một thợ rèn tên Kiem. Nếu hắn còn thở thì hắn biết đường tới Lõi Kim."
+    }
+   ]
+  },
+  {
+   "id": "oru_4",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Kiem nhắn là cháu đã phá lồng cho hắn. Thằng đó chưa từng khen ai bao giờ, nên lão đoán hắn quý cháu lắm."
+    }
+   ]
+  },
+  {
+   "id": "oru_5",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "...Lão nghe thấy tiếng lá. Cháu có nghe không?"
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Đã lâu lắm rồi, lão tưởng tai mình hỏng."
+    },
+    {
+     "who": "SON",
+     "text": "Nơi này sáng quá."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Đây mới là một cánh. Còn bốn vùng đất nữa đang chờ. Nhưng hôm nay thì cứ ngồi xuống đây một lát đã."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Cảm ơn cháu, SON."
+    }
+   ]
+  },
+  {
+   "id": "oru_6",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Khi nào cháu sẵn sàng, rừng ở phía tây vẫn đang khóc. Nhưng không phải hôm nay."
+    }
+   ]
+  },
+  {
+   "id": "kiem_cage",
+   "lines": [
+    {
+     "who": "Kiem",
+     "text": "Ê! Bên này! Đừng đứng giữa phòng, bọn nó nghe thấy bây giờ!"
+    }
+   ]
+  },
+  {
+   "id": "kiem_1",
+   "lines": [
+    {
+     "who": "Kiem",
+     "text": "Ba tuần. Ba tuần tôi ngồi trong cái lồng do chính tay tôi rèn. Đừng cười."
+    },
+    {
+     "who": "SON",
+     "text": "Tôi không cười."
+    },
+    {
+     "who": "Kiem",
+     "text": "Mắt cậu cười. Thôi, tôi là Kiem, thợ rèn. Cậu cầm lửa bằng tay không thì chắc là người mà Oru cứ lải nhải."
+    },
+    {
+     "who": "Kiem",
+     "text": "Lõi Kim nằm trong lò phản ứng, dưới Đại Tàn Tích. Canh nó là con goblin thép to bằng tòa tháp. Chúng tôi rèn ra nó, bọn Bacterian chui vào nó."
+    },
+    {
+     "who": "Kiem",
+     "text": "Giáp nó đánh không thủng. Nhưng lần nào nó nện xuống, lò trên ngực nó cũng phải mở ra để xả nhiệt. Đánh vào đó, bằng lửa."
+    },
+    {
+     "who": "Kiem",
+     "text": "Đường xuống Đại Tàn Tích bị xích. Muốn cắt xích thì cần hệ Kim, trong Kho Vũ Khí. Muốn vào kho thì phải leo tường, mà ấn từ tính ở Thư Viện. Cậu ghi lại chưa?"
+    },
+    {
+     "who": "SON",
+     "text": "Thư viện. Kho vũ khí. Tàn tích."
+    },
+    {
+     "who": "Kiem",
+     "text": "Được. À, nếu thấy cây búa của tôi trong kho thì nhặt giùm. Không có nó tôi thấy hai tay mình thừa thãi."
+    }
+   ]
+  },
+  {
+   "id": "kiem_2",
+   "lines": [
+    {
+     "who": "Kiem",
+     "text": "Cửa Thư Viện ở phía tây xưởng, nung chốt mà đi. Mang quặng bạc về đây thì tôi rèn cho."
+    }
+   ]
+  },
+  {
+   "id": "kiem_3",
+   "lines": [
+    {
+     "who": "Kiem",
+     "text": "Tường leo được rồi thì tới Kho Vũ Khí đi. Coi chừng bọn cầm khiên: chờ nó vung tay rồi hãy đánh."
+    }
+   ]
+  },
+  {
+   "id": "kiem_hammer",
+   "lines": [
+    {
+     "who": "Kiem",
+     "text": "Búa của tôi! Trời ơi, nó còn nguyên. Cậu không biết đâu, cán này là gỗ của cây cuối cùng trong thành phố."
+    },
+    {
+     "who": "Kiem",
+     "text": "Cầm lấy sáu viên quặng bạc này. Đừng cãi, tôi cất chúng trong giày suốt ba tuần đấy."
+    }
+   ]
+  },
+  {
+   "id": "kiem_4",
+   "lines": [
+    {
+     "who": "Kiem",
+     "text": "Mọi thứ cậu cần đều có rồi. Đi hạ con goblin đó đi, rồi mang tim nó về đây cho tôi."
+    }
+   ]
+  },
+  {
+   "id": "kiem_5",
+   "lines": [
+    {
+     "who": "Kiem",
+     "text": "Cậu hạ được nó thật. Đưa cái tim đây, lò còn đang nóng."
+    },
+    {
+     "who": "Kiem",
+     "text": "Tôi sẽ dọn dẹp thành phố này. Từ từ thôi, nhưng tôi sẽ làm."
+    }
+   ]
+  },
+  {
+   "id": "boss_intro",
+   "lines": [
+    {
+     "who": "Goblin Thép",
+     "text": "LÕI... Ở... LẠI. KHÔNG... AI... ĐƯỢC... LẤY."
+    }
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "oru",
+   "name": "Lão Oru",
+   "talks": [
+    {
+     "need": "kim_restored",
+     "unless": "oru_end",
+     "dialog": "oru_5",
+     "set": "oru_end"
+    },
+    {
+     "need": "oru_end",
+     "dialog": "oru_6"
+    },
+    {
+     "need": "kiem_talk",
+     "dialog": "oru_4"
+    },
+    {
+     "need": "gate_city",
+     "dialog": "oru_3"
+    },
+    {
+     "need": "oru_met",
+     "dialog": "oru_2"
+    },
+    {
+     "dialog": "oru_1",
+     "set": "oru_met"
+    }
+   ]
+  },
+  {
+   "id": "kiem",
+   "name": "Kiem",
+   "talks": [
+    {
+     "unless": "kiem_free",
+     "dialog": "kiem_cage"
+    },
+    {
+     "unless": "kiem_talk",
+     "dialog": "kiem_1",
+     "set": "kiem_talk"
+    },
+    {
+     "need": "hammer",
+     "unless": "sq01_done",
+     "dialog": "kiem_hammer",
+     "set": "sq01_done"
+    },
+    {
+     "need": "boss_goblin",
+     "dialog": "kiem_5"
+    },
+    {
+     "need": "ab_kim",
+     "dialog": "kiem_4"
+    },
+    {
+     "need": "ab_wall",
+     "dialog": "kiem_3"
+    },
+    {
+     "dialog": "kiem_2"
+    }
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "id": "MQ-01",
+   "title": "Đóa Hoa Trong Tro Tàn",
+   "start": "",
+   "steps": [
+    {
+     "text": "Tìm đường lên mặt đất",
+     "done": "visit_DatHoang"
+    },
+    {
+     "text": "Nói chuyện với người canh đài hoa",
+     "done": "oru_met"
+    },
+    {
+     "text": "Nung chảy cổng thép phía đông",
+     "done": "gate_city"
+    }
+   ]
+  },
+  {
+   "id": "MQ-02",
+   "title": "Bạc Lạnh Tầng Mây",
+   "start": "gate_city",
+   "steps": [
+    {
+     "text": "Băng qua ngoại ô, tìm xưởng giả kim",
+     "done": "visit_XuongGiaKim"
+    },
+    {
+     "text": "Tìm người thợ rèn trong xưởng",
+     "done": "kiem_free"
+    },
+    {
+     "text": "Nói chuyện với Kiem",
+     "done": "kiem_talk"
+    },
+    {
+     "text": "Lấy ấn Bám Tường ở Thư Viện",
+     "done": "ab_wall"
+    },
+    {
+     "text": "Lấy nguyên tố Kim ở Kho Vũ Khí",
+     "done": "ab_kim"
+    },
+    {
+     "text": "Cắt xích, xuống Đại Tàn Tích",
+     "done": "visit_DaiTanTich"
+    },
+    {
+     "text": "Hạ Goblin Thép Khổng Lồ",
+     "done": "boss_goblin"
+    },
+    {
+     "text": "Lấy lại Lõi Kim",
+     "done": "core_kim"
+    },
+    {
+     "text": "Trở về vùng đất hoang, gặp Oru",
+     "done": "oru_end"
+    }
+   ]
+  },
+  {
+   "id": "SQ-01",
+   "title": "Búa Của Kiem",
+   "start": "kiem_talk",
+   "steps": [
+    {
+     "text": "Tìm cây búa trong Kho Vũ Khí (gác trên)",
+     "done": "hammer"
+    },
+    {
+     "text": "Mang búa về cho Kiem",
+     "done": "sq01_done"
+    }
+   ]
+  },
+  {
+   "id": "SQ-02",
+   "title": "Mảnh Hồi Ức",
+   "start": "stele_1|stele_2|stele_3",
+   "steps": [
+    {
+     "text": "Đọc bia ở Ngoại Ô",
+     "done": "stele_1"
+    },
+    {
+     "text": "Đọc bia ở Xưởng Giả Kim",
+     "done": "stele_2"
+    },
+    {
+     "text": "Đọc bia ở Kho Vũ Khí",
+     "done": "stele_3"
+    }
+   ]
+  }
+ ]
+}

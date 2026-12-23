@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "fx_dot_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 2,
+    "h": 2
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_dot.png",
+  "size": {
+   "w": 2,
+   "h": 2
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_dot",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    1.5,
+    2
+   ]
+  }
+ }
+}

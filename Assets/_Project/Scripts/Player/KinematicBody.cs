@@ -18,6 +18,9 @@ namespace SON.Player
 
         readonly Transform _transform;
         readonly LayerMask _mask;
+        /// <summary>Bệ mỏng một chiều (layer OneWay): chỉ chặn khi rơi xuống từ phía trên. Vật lý tự bỏ qua bệ đang chồng lấn sẵn.</summary>
+        readonly LayerMask _downMask;
+        float _dropTimer;
         readonly float _ledgeCorrection;
         readonly float _stepHeight;
         Vector2 _size;
@@ -26,7 +29,8 @@ namespace SON.Player
         {
             _transform = transform;
             _size = size;
-            _mask = mask;
+            _mask = mask & ~WorldLayers.OneWayMask;
+            _downMask = (mask & (1 << WorldLayers.World)) != 0 ? mask | WorldLayers.OneWayMask : (int)mask;
             _ledgeCorrection = ledgeCorrection;
             _stepHeight = Mathf.Clamp(stepHeight, 0f, size.y * 0.25f);
         }
@@ -38,9 +42,18 @@ namespace SON.Player
 
         Vector3 Center(Vector2 feet) => new Vector3(feet.x, feet.y + _size.y * 0.5f, _transform.position.z);
 
+        /// <summary>Đang đứng trên va chạm nào (null khi trên không). Dùng cho bệ di động, bệ rơi.</summary>
+        public Collider Ground { get; private set; }
+        public bool OnOneWay => Ground != null && Ground.gameObject.layer == WorldLayers.OneWay;
+
+        /// <summary>Tụt xuống qua bệ mỏng đang đứng trong <paramref name="seconds"/> giây.</summary>
+        public void DropThrough(float seconds) => _dropTimer = seconds;
+
+        public void Tick(float dt) { if (_dropTimer > 0f) _dropTimer -= dt; }
+
         bool Cast(Vector2 feet, Vector2 dir, float distance, out RaycastHit hit) =>
-            Physics.BoxCast(Center(feet), HalfExtents, dir, out hit, Quaternion.identity, distance, _mask,
-                QueryTriggerInteraction.Ignore);
+            Physics.BoxCast(Center(feet), HalfExtents, dir, out hit, Quaternion.identity, distance,
+                dir.y < 0f && _dropTimer <= 0f ? _downMask : _mask, QueryTriggerInteraction.Ignore);
 
         bool Overlaps(Vector2 feet) =>
             Physics.CheckBox(Center(feet), HalfExtents, Quaternion.identity, _mask, QueryTriggerInteraction.Ignore);
@@ -129,7 +142,9 @@ namespace SON.Player
             {
                 pos.y -= Mathf.Max(0f, ground.distance - Skin);
                 result.Grounded = true;
+                Ground = ground.collider;
             }
+            else Ground = null;
 
             result.WallContact = ProbeWall(pos);
             _transform.position = new Vector3(pos.x, pos.y, _transform.position.z);

@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "fx_flower_big_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 72
+   }
+  },
+  {
+   "filename": "fx_flower_big_1",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 48,
+    "h": 72
+   }
+  },
+  {
+   "filename": "fx_flower_big_2",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 48,
+    "h": 72
+   }
+  },
+  {
+   "filename": "fx_flower_big_3",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 48,
+    "h": 72
+   }
+  },
+  {
+   "filename": "fx_flower_big_4",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 48,
+    "h": 72
+   }
+  },
+  {
+   "filename": "fx_flower_big_5",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 48,
+    "h": 72
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_flower_big.png",
+  "size": {
+   "w": 288,
+   "h": 72
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_flower_big",
+   "fps": 6,
+   "loop": true,
+   "pivot": [
+    24.5,
+    70
+   ]
+  }
+ }
+}

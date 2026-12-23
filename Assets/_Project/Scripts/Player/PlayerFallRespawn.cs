@@ -20,6 +20,8 @@ namespace SON.Player
         float _groundedTime;
 
         public Vector2 SafePosition => _safePosition;
+        /// <summary>Đặt chỗ đứng vững (vừa sang khu mới).</summary>
+        public void SetSafe(Vector2 p) { _safePosition = p; _groundedTime = 0f; }
 
         void Awake()
         {
@@ -33,7 +35,7 @@ namespace SON.Player
             var motor = _controller.Motor;
             if (motor == null) return;
 
-            if (motor.Grounded)
+            if (motor.Grounded && !UnstableGround.Contains(_controller.Body.Ground))
             {
                 _groundedTime += Time.fixedDeltaTime;
                 if (_groundedTime >= safeGroundTime) _safePosition = transform.position;

@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "fx_ui_panel_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 24
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_ui_panel.png",
+  "size": {
+   "w": 24,
+   "h": 24
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_ui_panel",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    0.5,
+    25
+   ]
+  }
+ }
+}

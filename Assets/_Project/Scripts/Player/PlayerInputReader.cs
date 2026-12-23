@@ -56,6 +56,11 @@ namespace SON.Player
 
         public MotorInput ConsumeFixedInput()
         {
+            if (PlayerControl.Blocked)
+            {
+                _jumpPressedLatched = _dashPressedLatched = _bashPressedLatched = false;
+                return MotorInput.None;
+            }
             if (MovementLocked)
             {
                 _jumpPressedLatched = _dashPressedLatched = _bashPressedLatched = false;

@@ -15,7 +15,9 @@ namespace SON.Core
         static float _hitstopRemaining;
 
         /// <summary>Tỉ lệ thời gian nên dùng lúc này.</summary>
-        public static float Current => _hitstopRemaining > 0f ? 0f : _slowMotion;
+        public static float Current => Paused || _hitstopRemaining > 0f ? 0f : _slowMotion;
+        /// <summary>Tạm dừng game (menu, màn chuyển khu). Không đụng tới slow-motion đang chạy.</summary>
+        public static bool Paused { get; set; }
         public static float SlowMotion => _slowMotion;
         public static bool InHitstop => _hitstopRemaining > 0f;
         public static float HitstopRemaining => _hitstopRemaining;
@@ -34,7 +36,7 @@ namespace SON.Core
         /// <summary>Gọi mỗi khung hình với thời gian thực đã trôi qua; trả về tỉ lệ thời gian mới.</summary>
         public static float Tick(float unscaledDeltaTime)
         {
-            if (_hitstopRemaining > 0f) _hitstopRemaining = Mathf.Max(0f, _hitstopRemaining - unscaledDeltaTime);
+            if (!Paused && _hitstopRemaining > 0f) _hitstopRemaining = Mathf.Max(0f, _hitstopRemaining - unscaledDeltaTime);
             return Current;
         }
 
@@ -43,6 +45,7 @@ namespace SON.Core
         {
             _slowMotion = 1f;
             _hitstopRemaining = 0f;
+            Paused = false;
         }
     }
 }

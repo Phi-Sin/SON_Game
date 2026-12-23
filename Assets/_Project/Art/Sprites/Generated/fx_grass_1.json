@@ -1,0 +1,56 @@
+{
+ "frames": [
+  {
+   "filename": "fx_grass_1_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 28
+   }
+  },
+  {
+   "filename": "fx_grass_1_1",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 48,
+    "h": 28
+   }
+  },
+  {
+   "filename": "fx_grass_1_2",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 48,
+    "h": 28
+   }
+  },
+  {
+   "filename": "fx_grass_1_3",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 48,
+    "h": 28
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_grass_1.png",
+  "size": {
+   "w": 192,
+   "h": 28
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_grass_1",
+   "fps": 5,
+   "loop": true,
+   "pivot": [
+    24.5,
+    27
+   ]
+  }
+ }
+}

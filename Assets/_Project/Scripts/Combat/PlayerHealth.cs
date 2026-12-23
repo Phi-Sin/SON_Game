@@ -56,6 +56,12 @@ namespace SON.Combat
         public event Action<float> Damaged;
         public event Action Died;
         public event Action Respawned;
+        /// <summary>Vừa rơi vực / trúng gai và được đưa về chỗ đứng vững.</summary>
+        public event Action Fell;
+        /// <summary>Có hoạt ảnh ngã riêng thì không ẩn hình lúc ngã xuống.</summary>
+        public bool HideOnDeath { get; set; } = true;
+        /// <summary>Chương chơi thật: GameFlow lo hồi sinh (có thể phải nạp lại khu có Đài Hoa đã lưu).</summary>
+        public Action RespawnHandler { get; set; }
 
         void Awake()
         {
@@ -65,7 +71,9 @@ namespace SON.Combat
             _startPosition = transform.position;
         }
 
-        void Start()
+        void Start() => CacheRenderers();
+
+        public void CacheRenderers()
         {
             if (_controller.Visual != null) _renderers = _controller.Visual.GetComponentsInChildren<Renderer>(true);
         }
@@ -105,6 +113,7 @@ namespace SON.Combat
             _controller.Teleport(safePosition);
             _combat.Interrupt();
             if (Vitals.IsDead) { Die(); return; }
+            Fell?.Invoke();
             _invulnerable = Mathf.Max(_invulnerable, Tuning.hurtInvulnerability);
             DamageNumbers.Spawn(Center + Vector2.up * 1.2f, Vitals.MaxHp * Tuning.fallDamagePercent, HurtColor, false, '-');
         }
@@ -127,15 +136,16 @@ namespace SON.Combat
             if (_reader != null) _reader.MovementLocked = true;
             _controller.Motor?.ApplyKnockback(Vector2.zero, Tuning.deathDelay);
             CombatFx.Play(CombatFx.Library != null ? CombatFx.Library.playerDeath : null, Center);
-            SetVisible(false);
+            SetVisible(!HideOnDeath);
             CombatFeed.Push(new FeedEntry { Position = Center + Vector2.up * 2f, Kind = FeedKind.Notice, Label = "SON ngã xuống…", Time = Time.time });
             Died?.Invoke();
         }
 
         /// <summary>Hồi sinh ngay ở Đài Hoa Nhụy gần nhất (hoặc điểm xuất phát).</summary>
-        public void Respawn()
+        public void Respawn() => RespawnAt(RespawnPosition());
+
+        public void RespawnAt(Vector3 at)
         {
-            Vector3 at = RespawnPosition();
             _controller.Teleport(at);
             Vitals.RestoreAll();
             IsDead = false;
@@ -162,7 +172,11 @@ namespace SON.Combat
             float dt = Time.deltaTime;
             if (IsDead)
             {
-                if ((_deathTimer -= dt) <= 0f) Respawn();
+                if (_deathTimer > 0f && (_deathTimer -= dt) <= 0f)
+                {
+                    if (RespawnHandler != null) RespawnHandler();
+                    else Respawn();
+                }
                 return;
             }
             if (_invulnerable > 0f)

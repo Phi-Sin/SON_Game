@@ -30,7 +30,13 @@ namespace SON.World
         public static BloomShrine Current { get; private set; }
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void ResetStatics() => Current = null;
+        static void ResetStatics() { Current = null; Activated = null; }
+
+        /// <summary>Đặt lại điểm hồi sinh (nạp save, về menu).</summary>
+        public static void SetCurrent(BloomShrine s) => Current = s;
+
+        /// <summary>SON vừa chạm một đài (hồi đầy, thành điểm hồi sinh).</summary>
+        public static event System.Action<BloomShrine> Activated;
 
         public string Id => shrineId;
         public Vector3 RespawnPosition => transform.position;
@@ -62,6 +68,7 @@ namespace SON.World
             Current = this;
             p.Vitals.RestoreAll();
             if (bloomVfx != null) VfxPool.Play(bloomVfx, transform.position);
+            Activated?.Invoke(this);
             CombatFeed.Push(new FeedEntry
             {
                 Position = transform.position + Vector3.up * 4.5f, Kind = FeedKind.Notice,

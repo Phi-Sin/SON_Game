@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "fx_jet_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 40,
+    "h": 92
+   }
+  },
+  {
+   "filename": "fx_jet_1",
+   "frame": {
+    "x": 40,
+    "y": 0,
+    "w": 40,
+    "h": 92
+   }
+  },
+  {
+   "filename": "fx_jet_2",
+   "frame": {
+    "x": 80,
+    "y": 0,
+    "w": 40,
+    "h": 92
+   }
+  },
+  {
+   "filename": "fx_jet_3",
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 40,
+    "h": 92
+   }
+  },
+  {
+   "filename": "fx_jet_4",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 40,
+    "h": 92
+   }
+  },
+  {
+   "filename": "fx_jet_5",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 40,
+    "h": 92
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_jet.png",
+  "size": {
+   "w": 240,
+   "h": 92
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_jet",
+   "fps": 14,
+   "loop": true,
+   "pivot": [
+    20.5,
+    91
+   ]
+  }
+ }
+}

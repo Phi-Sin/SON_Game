@@ -1,0 +1,318 @@
+using System;
+using System.Text;
+using SON.Core;
+using SON.Player;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace SON.Chapter
+{
+    public partial class ChapterUI
+    {
+        const int MaxItems = 14;
+        CanvasGroup _menuGroup, _titleLogo;
+        Image _menuShade, _menuPanel, _mark;
+        Text _menuTitle, _menuBody, _menuFoot;
+        readonly Text[] _items = new Text[MaxItems];
+        int _count, _sel;
+        bool _menuOpen;
+        float _mouseX, _mouseY;
+        Func<int, string> _label;
+        Action<int> _pick;
+        Action<int, int> _adjust;
+        Action _cancel;
+        int _menuFrame;
+        float _markTime;
+        bool _left;
+
+        public static bool MenuOpen => s_ui != null && s_ui._menuOpen;
+
+        void BuildMenu()
+        {
+            _menuGroup = Group(_modalLayer, "Menu");
+            _menuShade = Img(_menuGroup.transform, "Shade", _white, new Color(0.03f, 0.02f, 0.06f, 0.66f));
+            Stretch(_menuShade.rectTransform);
+            _menuPanel = Panel(_menuGroup.transform, "Panel");
+            _menuTitle = Txt(_menuGroup.transform, "Title", _serif, 58, TextAnchor.MiddleCenter, Gold);
+            _menuBody = Txt(_menuGroup.transform, "Body", _sans, 27, TextAnchor.UpperLeft, Paper);
+            _menuBody.lineSpacing = 1.15f;
+            _menuFoot = Txt(_menuGroup.transform, "Foot", _sans, 23, TextAnchor.MiddleCenter, Dim);
+            Place(_menuFoot, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(0f, 36f), new Vector2(1600f, 34f));
+            for (int i = 0; i < MaxItems; i++) _items[i] = Txt(_menuGroup.transform, "Item" + i, _serif, 38, TextAnchor.MiddleLeft, Paper);
+            _mark = Img(_menuGroup.transform, "Mark", SpriteBankSO.Frame("fx_ui_mark"), Color.white);
+
+            _titleLogo = Group(_modalLayer, "Logo");
+            Text logo = Txt(_titleLogo.transform, "SON", _serif, 250, TextAnchor.MiddleLeft, Paper);
+            Place(logo, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(150f, -90f), new Vector2(1000f, 280f));
+            logo.text = "SON";
+            var glow = logo.gameObject.AddComponent<Outline>();
+            glow.effectColor = new Color(0.96f, 0.5f, 0.2f, 0.55f); glow.effectDistance = new Vector2(4f, 4f);
+            Text sub = Txt(_titleLogo.transform, "Sub", _sans, 32, TextAnchor.MiddleLeft, Gold);
+            Place(sub, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(166f, -366f), new Vector2(1000f, 44f));
+            sub.text = "Chương 1 · Tiếng Vang Kim Loại";
+        }
+
+        void Open(string title, string body, int count, Func<int, string> label, Action<int> pick, Action cancel, Action<int, int> adjust = null, bool left = false, int start = 0, float width = 900f)
+        {
+            _menuOpen = true;
+            _left = left;
+            _count = Mathf.Min(count, MaxItems);
+            _label = label; _pick = pick; _cancel = cancel; _adjust = adjust;
+            _sel = Mathf.Clamp(start, 0, _count - 1);
+            _menuFrame = Time.frameCount;
+            _menuTitle.text = title;
+            _menuBody.text = body ?? "";
+            _menuPanel.enabled = !left;
+            _menuShade.enabled = !left;
+            float lineH = _count > 9 ? 50f : 62f;
+            var c = new Vector2(0.5f, 0.5f);
+            if (left)
+            {
+                var a = new Vector2(0f, 1f);
+                for (int i = 0; i < _count; i++) Place(_items[i], a, new Vector2(0f, 0.5f), new Vector2(210f, -500f - i * 70f), new Vector2(820f, 60f));
+                _menuFoot.text = "";
+            }
+            else
+            {
+                Place(_menuBody, c, new Vector2(0.5f, 1f), Vector2.zero, new Vector2(width - 140f, 10f));
+                float bodyH = string.IsNullOrEmpty(body) ? 0f : _menuBody.preferredHeight + 26f;
+                float h = 170f + bodyH + _count * lineH + 20f, top = h * 0.5f;
+                Place(_menuPanel, c, c, Vector2.zero, new Vector2(width, h));
+                Place(_menuTitle, c, new Vector2(0.5f, 1f), new Vector2(0f, top - 34f), new Vector2(width - 80f, 74f));
+                Place(_menuBody, c, new Vector2(0.5f, 1f), new Vector2(0f, top - 124f), new Vector2(width - 140f, bodyH));
+                for (int i = 0; i < _count; i++) Place(_items[i], c, new Vector2(0.5f, 0.5f), new Vector2(40f, top - 150f - bodyH - i * lineH), new Vector2(width - 220f, lineH));
+                _menuFoot.text = "W S hoặc chuột để chọn   ·   F / Enter để xác nhận   ·   Esc để quay lại";
+            }
+            _menuTitle.enabled = !left;
+            _menuBody.enabled = !left && !string.IsNullOrEmpty(body);
+            for (int i = 0; i < MaxItems; i++) { _items[i].enabled = i < _count; _items[i].fontSize = _count > 9 ? 31 : 38; }
+            RefreshItems();
+        }
+
+        void Close() { _menuOpen = false; _menuFrame = Time.frameCount; }
+
+        void RefreshItems()
+        {
+            for (int i = 0; i < _count; i++)
+            {
+                _items[i].text = _label(i);
+                _items[i].color = i == _sel ? Gold : Paper;
+            }
+            RectTransform r = _items[_sel].rectTransform;
+            _mark.rectTransform.anchorMin = r.anchorMin; _mark.rectTransform.anchorMax = r.anchorMax; _mark.rectTransform.pivot = new Vector2(0.5f, 0.5f);
+            float x = _left ? r.anchoredPosition.x - 36f : r.anchoredPosition.x - r.sizeDelta.x * 0.5f - 34f;
+            _mark.rectTransform.anchoredPosition = new Vector2(x, r.anchoredPosition.y);
+            _mark.rectTransform.sizeDelta = new Vector2(44f, 44f);
+        }
+
+        void UpdateMenu()
+        {
+            float dt = Time.unscaledDeltaTime;
+            _menuGroup.alpha = Mathf.MoveTowards(_menuGroup.alpha, _menuOpen ? 1f : 0f, dt * 7f);
+            if (!_menuOpen) return;
+            _markTime += dt;
+            Sprite m = SpriteBankSO.Frame("fx_ui_mark", (int)(_markTime * 6f) % 4);
+            if (m != null) _mark.sprite = m;
+            if (Time.frameCount <= _menuFrame + 1) return;
+
+            int s = _sel;
+            if (GameInput.Up) s = (s + _count - 1) % _count;
+            if (GameInput.Down) s = (s + 1) % _count;
+            bool click = false;
+            var mouse = UnityEngine.InputSystem.Mouse.current;
+            if (mouse != null)
+            {
+                Vector2 mp = mouse.position.ReadValue();
+                bool moved = Mathf.Abs(mp.x - _mouseX) + Mathf.Abs(mp.y - _mouseY) > 1f;
+                _mouseX = mp.x; _mouseY = mp.y;
+                for (int i = 0; i < _count; i++)
+                    if (RectTransformUtility.RectangleContainsScreenPoint(_items[i].rectTransform, mp)) { if (moved) s = i; click = GameInput.Click && s == i; }
+            }
+            if (s != _sel) { _sel = s; AudioDirector.Play("ui_move", 0.7f); RefreshItems(); }
+            if (_adjust != null)
+            {
+                int d = (GameInput.Right ? 1 : 0) - (GameInput.Left ? 1 : 0);
+                if (d != 0) { _adjust(_sel, d); AudioDirector.Play("ui_move", 0.7f); RefreshItems(); }
+            }
+            if (GameInput.MenuSubmit || click)
+            {
+                AudioDirector.Play("ui_confirm");
+                Action<int> pick = _pick;
+                pick?.Invoke(_sel);
+                if (_menuOpen) RefreshItems();
+            }
+            else if (GameInput.Cancel && _cancel != null) { AudioDirector.Play("ui_close"); _cancel(); }
+        }
+
+        /// <summary>Hộp chọn chung (lò rèn, xác nhận). Hủy = lựa chọn cuối.</summary>
+        public static void Choose(string title, string body, string[] options, Action<int> done, int start = 0)
+        {
+            ChapterUI u = s_ui;
+            if (u == null) return;
+            PlayerControl.Set(ControlLock.Menu, true);
+            void End(int i) { u.Close(); PlayerControl.Set(ControlLock.Menu, false); done?.Invoke(i); }
+            u.Open(title, body, options.Length, i => options[i], End, () => End(options.Length - 1), null, false, start);
+        }
+
+        // ---------- menu chờ ----------
+
+        public static void ShowTitle()
+        {
+            ChapterUI u = s_ui;
+            if (u == null) return;
+            u._titleLogo.alpha = 1f;
+            HudVisible(false, true);
+            bool save = WorldState.HasSave;
+            string[] o = save ? new[] { "Tiếp tục", "Chơi mới", "Chọn khu (bản thử)", "Cài đặt", "Thoát" } : new[] { "Chơi mới", "Chọn khu (bản thử)", "Cài đặt", "Thoát" };
+            u.Open("", null, o.Length, i => o[i], i =>
+            {
+                int k = save ? i : i + 1;
+                switch (k)
+                {
+                    case 0: HideTitle(); GameFlow.Continue(); break;
+                    case 1:
+                        if (!save) { HideTitle(); GameFlow.NewGame(); break; }
+                        u._titleLogo.alpha = 0f;
+                        u.Open("Chơi mới?", "Bản lưu hiện tại sẽ bị thay thế khi SON chạm Đài Hoa Nhụy đầu tiên.", 2, q => q == 0 ? "Bắt đầu lại từ đầu" : "Quay lại", q => { if (q == 0) { HideTitle(); GameFlow.NewGame(); } else ShowTitle(); }, ShowTitle, null, false, 1);
+                        break;
+                    case 2: u._titleLogo.alpha = 0f; u.AreaPick(ShowTitle); break;
+                    case 3: u._titleLogo.alpha = 0f; u.Settings(ShowTitle); break;
+                    case 4: GameFlow.Quit(); break;
+                }
+            }, null, null, true);
+        }
+
+        static void HideTitle() { s_ui.Close(); s_ui._titleLogo.alpha = 0f; }
+
+        void AreaPick(Action back)
+        {
+            GameFlow.TestStart[] list = GameFlow.TestStarts;
+            Open("Chọn khu", "Dành cho lúc thử game: vào thẳng một khu với đủ kỹ năng của đoạn đó. Không đụng tới bản lưu cho tới khi chạm đài hoa.", list.Length + 1,
+                i => i < list.Length ? list[i].Label : "Quay lại", i => { if (i < list.Length) { HideTitle(); GameFlow.StartAt(list[i]); } else back(); }, back);
+        }
+
+        // ---------- cài đặt ----------
+
+        static string Meter(float v)
+        {
+            int n = Mathf.RoundToInt(v * 10f);
+            var b = new StringBuilder(24);
+            for (int i = 0; i < 10; i++) b.Append(i < n ? '■' : '□');
+            return b.ToString();
+        }
+
+        void Settings(Action back, int start = 0)
+        {
+            Open("Cài đặt", null, 7, i => i switch
+            {
+                0 => "Âm lượng chung      " + Meter(AudioDirector.Master),
+                1 => "Nhạc nền                 " + Meter(AudioDirector.MusicVolume),
+                2 => "Hiệu ứng                 " + Meter(AudioDirector.SfxVolume),
+                3 => "Rung màn hình       " + (ScreenShake.Enabled ? "Bật" : "Tắt"),
+                4 => "Toàn màn hình       " + (Screen.fullScreen ? "Bật" : "Tắt"),
+                5 => "Xem phím điều khiển",
+                _ => "Quay lại",
+            }, i =>
+            {
+                if (i == 3) ScreenShake.Enabled = !ScreenShake.Enabled;
+                else if (i == 4) Screen.fullScreen = !Screen.fullScreen;
+                else if (i == 5) Controls(() => Settings(back, 5));
+                else if (i == 6) { PlayerPrefs.Save(); back(); }
+            }, () => { PlayerPrefs.Save(); back(); }, (i, d) =>
+            {
+                if (i == 0) AudioDirector.Master += d * 0.1f;
+                else if (i == 1) AudioDirector.MusicVolume += d * 0.1f;
+                else if (i == 2) AudioDirector.SfxVolume += d * 0.1f;
+                else if (i == 3) ScreenShake.Enabled = d > 0;
+                AudioDirector.RefreshVolumes();
+            }, false, start, 1040f);
+        }
+
+        void Controls(Action back) => Open("Phím điều khiển",
+            "<color=#ffd36a>A D</color>  di chuyển          <color=#ffd36a>Space</color>  nhảy          <color=#ffd36a>Shift</color>  lướt\n" +
+            "<color=#ffd36a>J</color> / chuột trái  đánh          <color=#ffd36a>K</color>  kỹ năng nguyên tố          <color=#ffd36a>U</color>  tuyệt kỹ (đầy Nộ Hoa)\n" +
+            "<color=#ffd36a>1–5</color>, <color=#ffd36a>Q E</color>  đổi nguyên tố          <color=#ffd36a>R</color>  uống Bình Nhựa Hoa\n" +
+            "<color=#ffd36a>Ctrl</color>  bám tường (khi đã học)          <color=#ffd36a>S + Space</color>  tụt qua bệ mỏng\n" +
+            "<color=#ffd36a>F</color>  tương tác, nói chuyện          <color=#ffd36a>Esc</color>  tạm dừng\n\n" +
+            "Tay cầm: cần trái, A nhảy, B lướt, X đánh, Y kỹ năng, RT tuyệt kỹ / bám tường, LB RB đổi hệ, D-pad lên tương tác, D-pad xuống uống bình.",
+            1, _ => "Quay lại", _ => back(), back, null, false, 0, 1240f);
+
+        // ---------- tạm dừng ----------
+
+        public static void Pause()
+        {
+            ChapterUI u = s_ui;
+            if (u == null || u._menuOpen) return;
+            TimeScaleService.Paused = true;
+            PlayerControl.Set(ControlLock.Menu, true);
+            AudioDirector.Duck(true);
+            AudioDirector.Play("ui_open");
+            u.PauseMenu();
+        }
+
+        void PauseMenu()
+        {
+            string[] o = { "Tiếp tục", "Sổ tay", "Cài đặt", "Về Đài Hoa gần nhất", "Về menu chờ" };
+            Open("Tạm dừng", QuestLog(false), o.Length, i => o[i], i =>
+            {
+                switch (i)
+                {
+                    case 0: Unpause(); break;
+                    case 1: Open("Sổ tay", QuestLog(true), 1, _ => "Quay lại", _ => PauseMenu(), PauseMenu, null, false, 0, 1240f); break;
+                    case 2: Settings(PauseMenu); break;
+                    case 3: Unpause(); GameFlow.ReturnToSave(); break;
+                    case 4: Unpause(); GameFlow.ToTitle(); break;
+                }
+            }, Unpause);
+        }
+
+        void Unpause()
+        {
+            Close();
+            TimeScaleService.Paused = false;
+            PlayerControl.Set(ControlLock.Menu, false);
+            AudioDirector.Duck(false);
+        }
+
+        static string QuestLog(bool full)
+        {
+            var b = new StringBuilder(512);
+            StoryQuest[] qs = Story.File.quests;
+            if (qs == null) return "";
+            foreach (StoryQuest q in qs)
+            {
+                if (!Story.Started(q)) continue;
+                int cur = Story.CurrentStep(q);
+                if (!full && cur < 0) continue;
+                b.Append(cur < 0 ? "<color=#8fce7a>✓ " : "<color=#ffd36a>◆ ").Append(q.title).Append("</color>");
+                if (cur >= 0) b.Append("   ").Append(q.steps[cur].text);
+                b.Append('\n');
+            }
+            if (!full) return b.ToString();
+            b.Append('\n');
+            for (int i = 0; i <= 3; i++) if (WorldState.Has("stele_" + i)) b.Append("<color=#c8b8f0>").Append(Story.Text("stele" + i)).Append("</color>\n");
+            int t = Mathf.RoundToInt(WorldState.Data.playTime);
+            b.Append("\nThời gian chơi: ").Append(t / 60).Append(" phút ").Append(t % 60).Append(" giây   ·   Ngã xuống: ").Append(WorldState.Data.deaths).Append(" lần   ·   Vũ khí: Bậc ").Append(WorldState.Data.weaponTier == 2 ? "II" : "I");
+            return b.ToString();
+        }
+
+        // ---------- dịch chuyển giữa các đài, kết chương ----------
+
+        public static void ShrineTravel(string[] labels, Action<int> go)
+        {
+            ChapterUI u = s_ui;
+            PlayerControl.Set(ControlLock.Menu, true);
+            void End() { u.Close(); PlayerControl.Set(ControlLock.Menu, false); }
+            u.Open("Dịch chuyển", null, labels.Length + 1, i => i < labels.Length ? labels[i] : "Ở lại", i => { End(); if (i < labels.Length) go(i); }, End);
+        }
+
+        public static void ChapterEnd()
+        {
+            SaveData d = WorldState.Data;
+            int t = Mathf.RoundToInt(d.playTime), steles = 0;
+            for (int i = 1; i <= 3; i++) if (WorldState.Has("stele_" + i)) steles++;
+            string body = $"Lõi Kim đã trở về. Cánh hoa đầu tiên lại sáng.\n\nThời gian: {t / 60} phút {t % 60} giây\nNgã xuống: {d.deaths} lần\nMảnh Hồi Ức: {steles}/3\nBình Nhựa Hoa: {d.flaskMax}\nVũ khí: Bậc {(d.weaponTier == 2 ? "II" : "I")}";
+            Choose("Hết Chương 1", body, new[] { "Ở lại vùng đất hoang", "Về menu chờ" }, i => { if (i == 1) GameFlow.ToTitle(); });
+        }
+    }
+}

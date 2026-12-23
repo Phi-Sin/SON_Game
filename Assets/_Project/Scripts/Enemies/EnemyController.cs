@@ -68,6 +68,8 @@ namespace SON.Enemies
         float _holdTime;
         float _slamFromX, _slamToX;
         Vector3 _visualBase;
+        Vector2 _dive;
+        float _bob;
 
         /// <summary>Boss: phase hiện tại (đòn có minPhase lớn hơn thì chưa dùng).</summary>
         public int Phase { get; set; } = 1;
@@ -154,11 +156,15 @@ namespace SON.Enemies
         void OnDisable() => s_all.Remove(this);
         void OnDestroy() { if (_target != null) _target.Hit -= OnHit; }
 
+        /// <summary>Đặt chỗ gốc mới (quái ra theo đợt).</summary>
+        public void SetHome(Vector3 p) { _home = p; }
+
         public void ResetToHome()
         {
             _alert.Stop(true);
             if (_target.Armor != null) _target.Revive();
             _target.SetHome(_home);
+            _dive = Vector2.zero;
             _vy = 0f;
             _cooldown = 0f;
             _nextAttack = 0;
@@ -251,6 +257,8 @@ namespace SON.Enemies
                         Enter(EnemyState.Telegraph);
                         return 0f;
                     }
+                    // quái bay / bắn xa giữ khoảng cách
+                    if (d.flying) return gap > 3.5f ? Facing * d.moveSpeed * SpeedScale : gap < 1.5f ? -Facing * d.moveSpeed * 0.7f : 0f;
                     return gap > 0.25f ? Facing * d.moveSpeed * SpeedScale : 0f;
                 }
 
@@ -262,11 +270,17 @@ namespace SON.Enemies
                 {
                     EnemyAttackSpec a = CurrentAttack;
                     if (a.kind == EnemyAttackKind.Slam) return SlamStep(a, player, hasPlayer);
+                    if (a.kind == EnemyAttackKind.Shoot)
+                    {
+                        if (StateTime >= a.active) Enter(EnemyState.Recover);
+                        return 0f;
+                    }
                     Rect box = AttackBox(a);
                     LastAttackBox = box;
                     if (!_attackLanded && hasPlayer && box.Overlaps(player.Hurtbox))
                         _attackLanded = player.TakeHit(a.damage, _target.Element, _target.Center, a.knockback);
                     if (StateTime >= a.active) { Enter(EnemyState.Recover); return 0f; }
+                    if (d.flying) return 0f; // bổ nhào: MoveFlying lo
                     return a.kind == EnemyAttackKind.Lunge && a.active > 0f ? Facing * a.lungeDistance / a.active : 0f;
                 }
 
@@ -370,6 +384,7 @@ namespace SON.Enemies
         Rect AttackBox(in EnemyAttackSpec a)
         {
             Vector2 feet = transform.position;
+            if (definition.flying) return new Rect(feet.x - a.reach.x * 0.5f, feet.y + _target.Size.y * 0.5f - a.reach.y * 0.5f, a.reach.x, a.reach.y);
             float half = _target.Size.x * 0.5f;
             float x0 = Facing > 0 ? feet.x + half - 0.2f : feet.x - half + 0.2f - a.reach.x;
             return new Rect(x0, feet.y + _target.Size.y * 0.5f - a.reach.y * 0.5f, a.reach.x, a.reach.y);
@@ -399,6 +414,12 @@ namespace SON.Enemies
                         _slamToX = _slamFromX + Mathf.Clamp(aim - _slamFromX, -a.lungeDistance, a.lungeDistance);
                         break; // hiệu ứng phát lúc chạm đất
                     }
+                    if (definition.flying)
+                    {
+                        Vector2 to = player != null ? player.Center - _target.Center : new Vector2(Facing, -1f);
+                        _dive = (to.sqrMagnitude > 0.01f ? to.normalized : Vector2.down) * (a.active > 0f ? a.lungeDistance / a.active : 0f);
+                    }
+                    if (a.kind == EnemyAttackKind.Shoot) Shoot(a, player);
                     if (a.vfx != null)
                         VfxPool.Play(a.vfx, transform.position + new Vector3(a.vfxOffset.x * Facing, a.vfxOffset.y, 0f), Facing < 0, 0f,
                             a.kind == EnemyAttackKind.Lunge ? transform : null);
@@ -418,6 +439,17 @@ namespace SON.Enemies
                     AttackIndex = -1;
                     break;
             }
+        }
+
+        void Shoot(in EnemyAttackSpec a, PlayerHealth player)
+        {
+            Vector2 from = (Vector2)transform.position + new Vector2(a.muzzle.x * Facing, a.muzzle.y);
+            Vector2 dir = player != null ? player.Center - from : new Vector2(Facing, 0f);
+            if (dir.x * Facing < 0.3f) dir = new Vector2(Facing, Mathf.Clamp(dir.y, -1f, 1f));
+            float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
+            int n = Mathf.Max(1, a.shots);
+            for (int i = 0; i < n; i++)
+                EnemyProjectile.Fire(from, angle + (i - (n - 1) * 0.5f) * a.shotSpread, a.shotSpeed, a.damage, _target.Element, a.knockback, a.shotVfx, a.shotImpact, worldMask);
         }
 
         void OnHit(CombatTarget t, HitReport r)
@@ -447,8 +479,48 @@ namespace SON.Enemies
 
         // ---------- Di chuyển trên đất ----------
 
+        /// <summary>Quái bay: lượn tới độ cao trên đầu SON, bổ nhào lúc ra đòn, choáng thì rơi xuống đất.</summary>
+        void MoveFlying(float selfVx, float knockVx, float dt)
+        {
+            Vector3 p = transform.position;
+            Vector2 v = new Vector2(selfVx + knockVx, 0f);
+            PlayerHealth player = PlayerHealth.Current;
+            _bob += dt;
+            if (State == EnemyState.Stunned) { _vy = Mathf.Max(_vy - Gravity * dt, -MaxFall); v = new Vector2(knockVx, _vy); }
+            else
+            {
+                _vy = 0f;
+                if (State == EnemyState.Attack) v += _dive;
+                else
+                {
+                    float goal = _home.y;
+                    if ((State == EnemyState.Chase || State == EnemyState.Recover || State == EnemyState.Flinch) && player != null)
+                        goal = player.transform.position.y + definition.hoverHeight;
+                    goal += Mathf.Sin(_bob * 2.4f) * 0.35f;
+                    if (State != EnemyState.Telegraph) v.y = Mathf.Clamp((goal - p.y) * 3f, -definition.moveSpeed * 1.4f, definition.moveSpeed * 1.4f);
+                }
+            }
+            Vector2 half = _target.Size * 0.5f;
+            Vector3 c = p + Vector3.up * half.y;
+            float dx = v.x * dt, dy = v.y * dt;
+            if (dx != 0f && Physics.Raycast(c, new Vector3(Mathf.Sign(dx), 0f, 0f), out RaycastHit hx, half.x + Mathf.Abs(dx) + Skin, worldMask, QueryTriggerInteraction.Ignore))
+            {
+                dx = Mathf.Sign(dx) * Mathf.Max(0f, hx.distance - half.x - Skin);
+                if (State == EnemyState.Patrol) _patrolDir = -_patrolDir;
+            }
+            if (dy != 0f && Physics.Raycast(c + new Vector3(dx, 0f, 0f), new Vector3(0f, Mathf.Sign(dy), 0f), out RaycastHit hy, half.y + Mathf.Abs(dy) + Skin, worldMask, QueryTriggerInteraction.Ignore))
+            {
+                dy = Mathf.Sign(dy) * Mathf.Max(0f, hy.distance - half.y - Skin);
+                _vy = 0f;
+            }
+            transform.position = new Vector3(p.x + dx, p.y + dy, p.z);
+            Grounded = false;
+        }
+
         void Move(float selfVx, float knockVx, float dt)
         {
+            if (definition.flying) { MoveFlying(selfVx, knockVx, dt); return; }
+            int groundMask = worldMask | SON.Player.WorldLayers.OneWayMask; // đứng được cả trên bệ mỏng
             Vector3 p = transform.position;
             float half = _target.Size.x * 0.5f;
             float midY = p.y + _target.Size.y * 0.5f;
@@ -458,7 +530,7 @@ namespace SON.Enemies
             {
                 float dir = Mathf.Sign(selfVx);
                 Vector3 probe = new Vector3(p.x + dir * (half + 0.1f) + selfVx * dt, p.y + 0.5f, 0f);
-                if (!Physics.Raycast(probe, Vector3.down, 1.2f, worldMask, QueryTriggerInteraction.Ignore))
+                if (!Physics.Raycast(probe, Vector3.down, 1.2f, groundMask, QueryTriggerInteraction.Ignore))
                 {
                     selfVx = 0f;
                     if (State == EnemyState.Patrol) _patrolDir = -_patrolDir;
@@ -481,7 +553,7 @@ namespace SON.Enemies
             // trọng lực, bám đất
             float fall = Mathf.Max(0f, -_vy * dt);
             if (_vy <= 0f && Physics.Raycast(new Vector3(p.x, p.y + 0.5f, 0f), Vector3.down, out RaycastHit ground,
-                    0.5f + fall + 0.05f, worldMask, QueryTriggerInteraction.Ignore))
+                    0.5f + fall + 0.05f, groundMask, QueryTriggerInteraction.Ignore))
             {
                 p.y = ground.point.y;
                 _vy = 0f;

@@ -1,0 +1,56 @@
+{
+ "frames": [
+  {
+   "filename": "fx_bolt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 20
+   }
+  },
+  {
+   "filename": "fx_bolt_1",
+   "frame": {
+    "x": 32,
+    "y": 0,
+    "w": 32,
+    "h": 20
+   }
+  },
+  {
+   "filename": "fx_bolt_2",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 32,
+    "h": 20
+   }
+  },
+  {
+   "filename": "fx_bolt_3",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 32,
+    "h": 20
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_bolt.png",
+  "size": {
+   "w": 128,
+   "h": 20
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_bolt",
+   "fps": 16,
+   "loop": true,
+   "pivot": [
+    18.5,
+    11
+   ]
+  }
+ }
+}

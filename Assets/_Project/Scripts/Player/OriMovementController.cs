@@ -98,6 +98,14 @@ namespace SON.Player
             Teleported?.Invoke(transform.position - old);
         }
 
+        /// <summary>Bệ di động chở SON đi thêm <paramref name="delta"/> (gọi trong FixedUpdate, trước bước của SON).</summary>
+        public void Carry(Vector2 delta)
+        {
+            if (_body == null || delta == Vector2.zero) return;
+            transform.position += (Vector3)delta;
+            Physics.SyncTransforms();
+        }
+
         /// <summary>Phát sau khi dịch chuyển tức thời, kèm độ dời (để camera nhảy theo, không lướt qua cả map).</summary>
         public event System.Action<Vector3> Teleported;
 
@@ -109,13 +117,22 @@ namespace SON.Player
 
             float realDt = Time.timeScale > 0f ? dt / Time.timeScale : dt;
             Vector2 center = (Vector2)transform.position + Vector2.up * (tuning.colliderSize.y * 0.5f);
-            _motor.SetEnvironment(EnvironmentVolume.Sample(center));
+            EnvironmentSample env = EnvironmentVolume.Sample(center);
+            _motor.SetEnvironment(env);
             _bash.Tick(input, _motor, center, realDt);
             bool bashFirst = _bash.Enabled && (_bash.IsAiming || _bash.LaunchedThisStep || _bash.Candidate != null);
             _grapple.Tick(input, _motor, center, dt, bashFirst);
 
+            // Xuống + Nhảy khi đứng trên bệ mỏng: tụt xuống dưới
+            _body.Tick(dt);
+            if (input.JumpPressed && input.MoveY < -0.5f && _motor.Grounded && _body.OnOneWay)
+            {
+                input.JumpPressed = false;
+                _body.DropThrough(0.22f);
+            }
+
             Vector2 delta = _motor.Step(input, dt);
-            MoveResult result = _body.Move(delta);
+            MoveResult result = _body.Move(_motor.IsDashing ? delta : delta + env.Push * dt);
             _motor.ApplyResult(result);
             StateMachine.Tick(PlayerStateContext.From(_motor, input.MoveX), dt);
 

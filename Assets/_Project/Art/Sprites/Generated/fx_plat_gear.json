@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "fx_plat_gear_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 104,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_plat_gear_1",
+   "frame": {
+    "x": 104,
+    "y": 0,
+    "w": 104,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_plat_gear_2",
+   "frame": {
+    "x": 208,
+    "y": 0,
+    "w": 104,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_plat_gear_3",
+   "frame": {
+    "x": 312,
+    "y": 0,
+    "w": 104,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_plat_gear_4",
+   "frame": {
+    "x": 416,
+    "y": 0,
+    "w": 104,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_plat_gear_5",
+   "frame": {
+    "x": 520,
+    "y": 0,
+    "w": 104,
+    "h": 40
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_plat_gear.png",
+  "size": {
+   "w": 624,
+   "h": 40
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_plat_gear",
+   "fps": 8,
+   "loop": true,
+   "pivot": [
+    52.5,
+    12
+   ]
+  }
+ }
+}

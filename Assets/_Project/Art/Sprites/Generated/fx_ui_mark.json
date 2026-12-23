@@ -1,0 +1,56 @@
+{
+ "frames": [
+  {
+   "filename": "fx_ui_mark_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   }
+  },
+  {
+   "filename": "fx_ui_mark_1",
+   "frame": {
+    "x": 16,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   }
+  },
+  {
+   "filename": "fx_ui_mark_2",
+   "frame": {
+    "x": 32,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   }
+  },
+  {
+   "filename": "fx_ui_mark_3",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_ui_mark.png",
+  "size": {
+   "w": 64,
+   "h": 16
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_ui_mark",
+   "fps": 6,
+   "loop": true,
+   "pivot": [
+    8.5,
+    9
+   ]
+  }
+ }
+}

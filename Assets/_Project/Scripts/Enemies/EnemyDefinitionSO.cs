@@ -14,6 +14,8 @@ namespace SON.Enemies
         Lunge,
         /// <summary>Nhảy tới chỗ SON rồi đập xuống: vùng đánh hai bên thân lúc chạm đất (Boss).</summary>
         Slam,
+        /// <summary>Đứng xa bắn đạn về phía SON.</summary>
+        Shoot,
     }
 
     /// <summary>Một đòn của quái (spec §5.5: quái thường 2–3 đòn, báo trước rõ 0.4–0.6 s).</summary>
@@ -44,6 +46,13 @@ namespace SON.Enemies
         [Range(1, 3)] public int minPhase;
         [Tooltip("Đập (Slam): độ cao cú nhảy (u).")]
         public float leapHeight;
+        [Tooltip("Bắn (Shoot): đạn bay (u/s), số viên, độ xòe (độ), họng súng tính từ chân (x theo hướng mặt).")]
+        public float shotSpeed;
+        [Min(0)] public int shots;
+        public float shotSpread;
+        public Vector2 muzzle;
+        public VfxClipSO shotVfx;
+        public VfxClipSO shotImpact;
     }
 
     /// <summary>Tài nguyên rơi cố định khi quái bị hạ (spec §6.1: không RNG).</summary>
@@ -78,6 +87,11 @@ namespace SON.Enemies
         public float aggroHeight = 4f;
         [Tooltip("SON đi xa quá khoảng này (u, tính từ chỗ gốc) thì bỏ đuổi, quay về.")]
         public float leashRange = 16f;
+
+        [Header("Bay")]
+        [Tooltip("Quái bay: lượn trên đầu SON, đòn Lao thành cú bổ nhào.")]
+        public bool flying;
+        public float hoverHeight = 4.5f;
 
         [Header("Đánh")]
         public EnemyAttackSpec[] attacks = Array.Empty<EnemyAttackSpec>();
