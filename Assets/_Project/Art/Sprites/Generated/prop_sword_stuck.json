@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_sword_stuck_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 128
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_sword_stuck.png",
+  "size": {
+   "w": 56,
+   "h": 128
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_sword_stuck",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    28.5,
+    125
+   ]
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "frames": [
+  {
+   "filename": "kim_ret_walk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_walk_1",
+   "frame": {
+    "x": 136,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_walk_2",
+   "frame": {
+    "x": 272,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_walk_3",
+   "frame": {
+    "x": 408,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_walk_4",
+   "frame": {
+    "x": 544,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_walk_5",
+   "frame": {
+    "x": 680,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_walk_6",
+   "frame": {
+    "x": 816,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_walk_7",
+   "frame": {
+    "x": 952,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_ret_walk.png",
+  "size": {
+   "w": 1088,
+   "h": 64
+  },
+  "pixelfx": {
+   "id": "son-sprites/kim_ret_walk",
+   "fps": 14,
+   "loop": true,
+   "pivot": [
+    68.5,
+    57
+   ]
+  }
+ }
+}

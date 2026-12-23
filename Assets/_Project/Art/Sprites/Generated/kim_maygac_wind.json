@@ -1,0 +1,65 @@
+{
+ "frames": [
+  {
+   "filename": "kim_maygac_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "kim_maygac_wind_1",
+   "frame": {
+    "x": 88,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "kim_maygac_wind_2",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "kim_maygac_wind_3",
+   "frame": {
+    "x": 264,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "kim_maygac_wind_4",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_maygac_wind.png",
+  "size": {
+   "w": 440,
+   "h": 88
+  },
+  "pixelfx": {
+   "id": "son-sprites/kim_maygac_wind",
+   "fps": 10,
+   "loop": false,
+   "pivot": [
+    42.5,
+    81
+   ]
+  }
+ }
+}

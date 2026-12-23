@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "goblin_slam_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_slam_1",
+   "frame": {
+    "x": 580,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_slam_2",
+   "frame": {
+    "x": 1160,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_slam_3",
+   "frame": {
+    "x": 1740,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_slam_4",
+   "frame": {
+    "x": 2320,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_slam_5",
+   "frame": {
+    "x": 2900,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  }
+ ],
+ "meta": {
+  "image": "goblin_slam.png",
+  "size": {
+   "w": 3480,
+   "h": 440
+  },
+  "pixelfx": {
+   "id": "son-sprites/goblin_slam",
+   "fps": 14,
+   "loop": false,
+   "pivot": [
+    260.5,
+    409
+   ]
+  }
+ }
+}

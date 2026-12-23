@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_flask_broken_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 104,
+    "h": 80
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_flask_broken.png",
+  "size": {
+   "w": 104,
+   "h": 80
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_flask_broken",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    52.5,
+    77
+   ]
+  }
+ }
+}

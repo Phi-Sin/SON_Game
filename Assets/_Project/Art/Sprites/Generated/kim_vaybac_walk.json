@@ -1,0 +1,92 @@
+{
+ "frames": [
+  {
+   "filename": "kim_vaybac_walk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  },
+  {
+   "filename": "kim_vaybac_walk_1",
+   "frame": {
+    "x": 104,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  },
+  {
+   "filename": "kim_vaybac_walk_2",
+   "frame": {
+    "x": 208,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  },
+  {
+   "filename": "kim_vaybac_walk_3",
+   "frame": {
+    "x": 312,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  },
+  {
+   "filename": "kim_vaybac_walk_4",
+   "frame": {
+    "x": 416,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  },
+  {
+   "filename": "kim_vaybac_walk_5",
+   "frame": {
+    "x": 520,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  },
+  {
+   "filename": "kim_vaybac_walk_6",
+   "frame": {
+    "x": 624,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  },
+  {
+   "filename": "kim_vaybac_walk_7",
+   "frame": {
+    "x": 728,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_vaybac_walk.png",
+  "size": {
+   "w": 832,
+   "h": 72
+  },
+  "pixelfx": {
+   "id": "son-sprites/kim_vaybac_walk",
+   "fps": 12,
+   "loop": true,
+   "pivot": [
+    50.5,
+    65
+   ]
+  }
+ }
+}

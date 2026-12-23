@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "prop_shrine_open_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 72
+   }
+  },
+  {
+   "filename": "prop_shrine_open_1",
+   "frame": {
+    "x": 72,
+    "y": 0,
+    "w": 72,
+    "h": 72
+   }
+  },
+  {
+   "filename": "prop_shrine_open_2",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 72,
+    "h": 72
+   }
+  },
+  {
+   "filename": "prop_shrine_open_3",
+   "frame": {
+    "x": 216,
+    "y": 0,
+    "w": 72,
+    "h": 72
+   }
+  },
+  {
+   "filename": "prop_shrine_open_4",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 72,
+    "h": 72
+   }
+  },
+  {
+   "filename": "prop_shrine_open_5",
+   "frame": {
+    "x": 360,
+    "y": 0,
+    "w": 72,
+    "h": 72
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_shrine_open.png",
+  "size": {
+   "w": 432,
+   "h": 72
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_shrine_open",
+   "fps": 7,
+   "loop": true,
+   "pivot": [
+    36.5,
+    69
+   ]
+  }
+ }
+}

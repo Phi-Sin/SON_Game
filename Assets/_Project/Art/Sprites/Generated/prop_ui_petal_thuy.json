@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_ui_petal_thuy_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 28,
+    "h": 38
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_ui_petal_thuy.png",
+  "size": {
+   "w": 28,
+   "h": 38
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_ui_petal_thuy",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    14.5,
+    35
+   ]
+  }
+ }
+}

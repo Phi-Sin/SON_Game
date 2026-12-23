@@ -1,0 +1,92 @@
+{
+ "frames": [
+  {
+   "filename": "prop_gear_l_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 132,
+    "h": 132
+   }
+  },
+  {
+   "filename": "prop_gear_l_1",
+   "frame": {
+    "x": 132,
+    "y": 0,
+    "w": 132,
+    "h": 132
+   }
+  },
+  {
+   "filename": "prop_gear_l_2",
+   "frame": {
+    "x": 264,
+    "y": 0,
+    "w": 132,
+    "h": 132
+   }
+  },
+  {
+   "filename": "prop_gear_l_3",
+   "frame": {
+    "x": 396,
+    "y": 0,
+    "w": 132,
+    "h": 132
+   }
+  },
+  {
+   "filename": "prop_gear_l_4",
+   "frame": {
+    "x": 528,
+    "y": 0,
+    "w": 132,
+    "h": 132
+   }
+  },
+  {
+   "filename": "prop_gear_l_5",
+   "frame": {
+    "x": 660,
+    "y": 0,
+    "w": 132,
+    "h": 132
+   }
+  },
+  {
+   "filename": "prop_gear_l_6",
+   "frame": {
+    "x": 792,
+    "y": 0,
+    "w": 132,
+    "h": 132
+   }
+  },
+  {
+   "filename": "prop_gear_l_7",
+   "frame": {
+    "x": 924,
+    "y": 0,
+    "w": 132,
+    "h": 132
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_gear_l.png",
+  "size": {
+   "w": 1056,
+   "h": 132
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_gear_l",
+   "fps": 10,
+   "loop": true,
+   "pivot": [
+    66.5,
+    67
+   ]
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_gate_arena_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 144
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_gate_arena.png",
+  "size": {
+   "w": 48,
+   "h": 144
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_gate_arena",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    24.5,
+    141
+   ]
+  }
+ }
+}

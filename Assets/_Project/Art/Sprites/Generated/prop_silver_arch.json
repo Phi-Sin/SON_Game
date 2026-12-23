@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_silver_arch_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 144,
+    "h": 176
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_silver_arch.png",
+  "size": {
+   "w": 144,
+   "h": 176
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_silver_arch",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    72.5,
+    173
+   ]
+  }
+ }
+}

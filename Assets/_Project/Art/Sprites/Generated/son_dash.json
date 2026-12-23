@@ -1,0 +1,47 @@
+{
+ "frames": [
+  {
+   "filename": "son_dash_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   }
+  },
+  {
+   "filename": "son_dash_1",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   }
+  },
+  {
+   "filename": "son_dash_2",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   }
+  }
+ ],
+ "meta": {
+  "image": "son_dash.png",
+  "size": {
+   "w": 288,
+   "h": 88
+  },
+  "pixelfx": {
+   "id": "son-sprites/son_dash",
+   "fps": 18,
+   "loop": true,
+   "pivot": [
+    44.5,
+    79
+   ]
+  }
+ }
+}

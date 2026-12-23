@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "prop_dew_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 40
+   }
+  },
+  {
+   "filename": "prop_dew_1",
+   "frame": {
+    "x": 32,
+    "y": 0,
+    "w": 32,
+    "h": 40
+   }
+  },
+  {
+   "filename": "prop_dew_2",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 32,
+    "h": 40
+   }
+  },
+  {
+   "filename": "prop_dew_3",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 32,
+    "h": 40
+   }
+  },
+  {
+   "filename": "prop_dew_4",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 32,
+    "h": 40
+   }
+  },
+  {
+   "filename": "prop_dew_5",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 32,
+    "h": 40
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_dew.png",
+  "size": {
+   "w": 192,
+   "h": 40
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_dew",
+   "fps": 8,
+   "loop": true,
+   "pivot": [
+    16.5,
+    37
+   ]
+  }
+ }
+}

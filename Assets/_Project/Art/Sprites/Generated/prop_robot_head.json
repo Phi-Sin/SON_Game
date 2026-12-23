@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_robot_head_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 152,
+    "h": 112
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_robot_head.png",
+  "size": {
+   "w": 152,
+   "h": 112
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_robot_head",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    76.5,
+    109
+   ]
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "prop_hammer_item_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 40,
+    "h": 48
+   }
+  },
+  {
+   "filename": "prop_hammer_item_1",
+   "frame": {
+    "x": 40,
+    "y": 0,
+    "w": 40,
+    "h": 48
+   }
+  },
+  {
+   "filename": "prop_hammer_item_2",
+   "frame": {
+    "x": 80,
+    "y": 0,
+    "w": 40,
+    "h": 48
+   }
+  },
+  {
+   "filename": "prop_hammer_item_3",
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 40,
+    "h": 48
+   }
+  },
+  {
+   "filename": "prop_hammer_item_4",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 40,
+    "h": 48
+   }
+  },
+  {
+   "filename": "prop_hammer_item_5",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 40,
+    "h": 48
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_hammer_item.png",
+  "size": {
+   "w": 240,
+   "h": 48
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_hammer_item",
+   "fps": 7,
+   "loop": true,
+   "pivot": [
+    20.5,
+    45
+   ]
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_dead_tree_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 232
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_dead_tree.png",
+  "size": {
+   "w": 200,
+   "h": 232
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_dead_tree",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    100.5,
+    229
+   ]
+  }
+ }
+}

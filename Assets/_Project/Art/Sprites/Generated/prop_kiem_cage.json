@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_kiem_cage_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 104
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_kiem_cage.png",
+  "size": {
+   "w": 88,
+   "h": 104
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_kiem_cage",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    44.5,
+    101
+   ]
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "frames": [
+  {
+   "filename": "goblin_sweep_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_sweep_wind_1",
+   "frame": {
+    "x": 580,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_sweep_wind_2",
+   "frame": {
+    "x": 1160,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_sweep_wind_3",
+   "frame": {
+    "x": 1740,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_sweep_wind_4",
+   "frame": {
+    "x": 2320,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  }
+ ],
+ "meta": {
+  "image": "goblin_sweep_wind.png",
+  "size": {
+   "w": 2900,
+   "h": 440
+  },
+  "pixelfx": {
+   "id": "son-sprites/goblin_sweep_wind",
+   "fps": 8,
+   "loop": false,
+   "pivot": [
+    260.5,
+    409
+   ]
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "frames": [
+  {
+   "filename": "prop_saw_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 76
+   }
+  },
+  {
+   "filename": "prop_saw_1",
+   "frame": {
+    "x": 76,
+    "y": 0,
+    "w": 76,
+    "h": 76
+   }
+  },
+  {
+   "filename": "prop_saw_2",
+   "frame": {
+    "x": 152,
+    "y": 0,
+    "w": 76,
+    "h": 76
+   }
+  },
+  {
+   "filename": "prop_saw_3",
+   "frame": {
+    "x": 228,
+    "y": 0,
+    "w": 76,
+    "h": 76
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_saw.png",
+  "size": {
+   "w": 304,
+   "h": 76
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_saw",
+   "fps": 24,
+   "loop": true,
+   "pivot": [
+    38.5,
+    39
+   ]
+  }
+ }
+}

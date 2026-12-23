@@ -1,0 +1,65 @@
+{
+ "frames": [
+  {
+   "filename": "kim_ret_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_attack_1",
+   "frame": {
+    "x": 136,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_attack_2",
+   "frame": {
+    "x": 272,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_attack_3",
+   "frame": {
+    "x": 408,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  },
+  {
+   "filename": "kim_ret_attack_4",
+   "frame": {
+    "x": 544,
+    "y": 0,
+    "w": 136,
+    "h": 64
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_ret_attack.png",
+  "size": {
+   "w": 680,
+   "h": 64
+  },
+  "pixelfx": {
+   "id": "son-sprites/kim_ret_attack",
+   "fps": 16,
+   "loop": false,
+   "pivot": [
+    68.5,
+    57
+   ]
+  }
+ }
+}

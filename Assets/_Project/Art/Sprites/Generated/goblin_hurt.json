@@ -1,0 +1,47 @@
+{
+ "frames": [
+  {
+   "filename": "goblin_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_hurt_1",
+   "frame": {
+    "x": 580,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_hurt_2",
+   "frame": {
+    "x": 1160,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  }
+ ],
+ "meta": {
+  "image": "goblin_hurt.png",
+  "size": {
+   "w": 1740,
+   "h": 440
+  },
+  "pixelfx": {
+   "id": "son-sprites/goblin_hurt",
+   "fps": 12,
+   "loop": false,
+   "pivot": [
+    260.5,
+    409
+   ]
+  }
+ }
+}

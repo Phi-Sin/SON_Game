@@ -1,0 +1,92 @@
+{
+ "frames": [
+  {
+   "filename": "prop_toxic_top_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   }
+  },
+  {
+   "filename": "prop_toxic_top_1",
+   "frame": {
+    "x": 32,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   }
+  },
+  {
+   "filename": "prop_toxic_top_2",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   }
+  },
+  {
+   "filename": "prop_toxic_top_3",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   }
+  },
+  {
+   "filename": "prop_toxic_top_4",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   }
+  },
+  {
+   "filename": "prop_toxic_top_5",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   }
+  },
+  {
+   "filename": "prop_toxic_top_6",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   }
+  },
+  {
+   "filename": "prop_toxic_top_7",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_toxic_top.png",
+  "size": {
+   "w": 256,
+   "h": 32
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_toxic_top",
+   "fps": 9,
+   "loop": true,
+   "pivot": [
+    0.5,
+    32
+   ]
+  }
+ }
+}

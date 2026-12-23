@@ -1,0 +1,92 @@
+{
+ "frames": [
+  {
+   "filename": "goblin_walk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_walk_1",
+   "frame": {
+    "x": 580,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_walk_2",
+   "frame": {
+    "x": 1160,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_walk_3",
+   "frame": {
+    "x": 1740,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_walk_4",
+   "frame": {
+    "x": 2320,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_walk_5",
+   "frame": {
+    "x": 2900,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_walk_6",
+   "frame": {
+    "x": 3480,
+    "y": 0,
+    "w": 580,
+    "h": 440
+   }
+  },
+  {
+   "filename": "goblin_walk_7",
+   "frame": {
+    "x": 0,
+    "y": 440,
+    "w": 580,
+    "h": 440
+   }
+  }
+ ],
+ "meta": {
+  "image": "goblin_walk.png",
+  "size": {
+   "w": 4060,
+   "h": 880
+  },
+  "pixelfx": {
+   "id": "son-sprites/goblin_walk",
+   "fps": 9,
+   "loop": true,
+   "pivot": [
+    260.5,
+    409
+   ]
+  }
+ }
+}

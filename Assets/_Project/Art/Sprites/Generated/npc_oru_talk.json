@@ -1,0 +1,92 @@
+{
+ "frames": [
+  {
+   "filename": "npc_oru_talk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_oru_talk_1",
+   "frame": {
+    "x": 88,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_oru_talk_2",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_oru_talk_3",
+   "frame": {
+    "x": 264,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_oru_talk_4",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_oru_talk_5",
+   "frame": {
+    "x": 440,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_oru_talk_6",
+   "frame": {
+    "x": 528,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_oru_talk_7",
+   "frame": {
+    "x": 616,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  }
+ ],
+ "meta": {
+  "image": "npc_oru_talk.png",
+  "size": {
+   "w": 704,
+   "h": 96
+  },
+  "pixelfx": {
+   "id": "son-sprites/npc_oru_talk",
+   "fps": 10,
+   "loop": true,
+   "pivot": [
+    44.5,
+    89
+   ]
+  }
+ }
+}

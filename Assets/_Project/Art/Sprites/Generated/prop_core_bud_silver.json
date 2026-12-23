@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "prop_core_bud_silver_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 200
+   }
+  },
+  {
+   "filename": "prop_core_bud_silver_1",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 176,
+    "h": 200
+   }
+  },
+  {
+   "filename": "prop_core_bud_silver_2",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 176,
+    "h": 200
+   }
+  },
+  {
+   "filename": "prop_core_bud_silver_3",
+   "frame": {
+    "x": 528,
+    "y": 0,
+    "w": 176,
+    "h": 200
+   }
+  },
+  {
+   "filename": "prop_core_bud_silver_4",
+   "frame": {
+    "x": 704,
+    "y": 0,
+    "w": 176,
+    "h": 200
+   }
+  },
+  {
+   "filename": "prop_core_bud_silver_5",
+   "frame": {
+    "x": 880,
+    "y": 0,
+    "w": 176,
+    "h": 200
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_core_bud_silver.png",
+  "size": {
+   "w": 1056,
+   "h": 200
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_core_bud_silver",
+   "fps": 6,
+   "loop": true,
+   "pivot": [
+    88.5,
+    197
+   ]
+  }
+ }
+}

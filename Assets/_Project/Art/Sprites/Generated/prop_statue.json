@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_statue_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 168
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_statue.png",
+  "size": {
+   "w": 88,
+   "h": 168
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_statue",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    44.5,
+    165
+   ]
+  }
+ }
+}

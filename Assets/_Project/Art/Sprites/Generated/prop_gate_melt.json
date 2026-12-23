@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "prop_gate_melt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_gate_melt_1",
+   "frame": {
+    "x": 80,
+    "y": 0,
+    "w": 80,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_gate_melt_2",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 80,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_gate_melt_3",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 80,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_gate_melt_4",
+   "frame": {
+    "x": 320,
+    "y": 0,
+    "w": 80,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_gate_melt_5",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 80,
+    "h": 144
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_gate_melt.png",
+  "size": {
+   "w": 480,
+   "h": 144
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_gate_melt",
+   "fps": 12,
+   "loop": false,
+   "pivot": [
+    40.5,
+    141
+   ]
+  }
+ }
+}

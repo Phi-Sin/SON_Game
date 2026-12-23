@@ -1,0 +1,110 @@
+{
+ "frames": [
+  {
+   "filename": "npc_kiem_forge_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_forge_1",
+   "frame": {
+    "x": 88,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_forge_2",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_forge_3",
+   "frame": {
+    "x": 264,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_forge_4",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_forge_5",
+   "frame": {
+    "x": 440,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_forge_6",
+   "frame": {
+    "x": 528,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_forge_7",
+   "frame": {
+    "x": 616,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_forge_8",
+   "frame": {
+    "x": 704,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_forge_9",
+   "frame": {
+    "x": 792,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  }
+ ],
+ "meta": {
+  "image": "npc_kiem_forge.png",
+  "size": {
+   "w": 880,
+   "h": 96
+  },
+  "pixelfx": {
+   "id": "son-sprites/npc_kiem_forge",
+   "fps": 12,
+   "loop": true,
+   "pivot": [
+    44.5,
+    89
+   ]
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "npc_kiem_bound_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_bound_1",
+   "frame": {
+    "x": 88,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_bound_2",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_bound_3",
+   "frame": {
+    "x": 264,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_bound_4",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "npc_kiem_bound_5",
+   "frame": {
+    "x": 440,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  }
+ ],
+ "meta": {
+  "image": "npc_kiem_bound.png",
+  "size": {
+   "w": 528,
+   "h": 96
+  },
+  "pixelfx": {
+   "id": "son-sprites/npc_kiem_bound",
+   "fps": 6,
+   "loop": true,
+   "pivot": [
+    44.5,
+    89
+   ]
+  }
+ }
+}

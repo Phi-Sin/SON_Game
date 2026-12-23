@@ -1,0 +1,56 @@
+{
+ "frames": [
+  {
+   "filename": "son_fall_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   }
+  },
+  {
+   "filename": "son_fall_1",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   }
+  },
+  {
+   "filename": "son_fall_2",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   }
+  },
+  {
+   "filename": "son_fall_3",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 88
+   }
+  }
+ ],
+ "meta": {
+  "image": "son_fall.png",
+  "size": {
+   "w": 384,
+   "h": 88
+  },
+  "pixelfx": {
+   "id": "son-sprites/son_fall",
+   "fps": 10,
+   "loop": true,
+   "pivot": [
+    44.5,
+    79
+   ]
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_sign_post_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 64
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_sign_post.png",
+  "size": {
+   "w": 56,
+   "h": 64
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_sign_post",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    28.5,
+    61
+   ]
+  }
+ }
+}

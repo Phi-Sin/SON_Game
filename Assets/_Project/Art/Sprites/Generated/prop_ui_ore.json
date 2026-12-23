@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_ui_ore_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 24
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_ui_ore.png",
+  "size": {
+   "w": 24,
+   "h": 24
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_ui_ore",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    12.5,
+    21
+   ]
+  }
+ }
+}

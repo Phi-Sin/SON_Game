@@ -1,0 +1,74 @@
+{
+ "frames": [
+  {
+   "filename": "prop_magnet_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "prop_magnet_1",
+   "frame": {
+    "x": 56,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "prop_magnet_2",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "prop_magnet_3",
+   "frame": {
+    "x": 168,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "prop_magnet_4",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "prop_magnet_5",
+   "frame": {
+    "x": 280,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_magnet.png",
+  "size": {
+   "w": 336,
+   "h": 56
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_magnet",
+   "fps": 10,
+   "loop": true,
+   "pivot": [
+    28.5,
+    29
+   ]
+  }
+ }
+}

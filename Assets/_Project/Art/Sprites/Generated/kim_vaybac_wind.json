@@ -1,0 +1,56 @@
+{
+ "frames": [
+  {
+   "filename": "kim_vaybac_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  },
+  {
+   "filename": "kim_vaybac_wind_1",
+   "frame": {
+    "x": 104,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  },
+  {
+   "filename": "kim_vaybac_wind_2",
+   "frame": {
+    "x": 208,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  },
+  {
+   "filename": "kim_vaybac_wind_3",
+   "frame": {
+    "x": 312,
+    "y": 0,
+    "w": 104,
+    "h": 72
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_vaybac_wind.png",
+  "size": {
+   "w": 416,
+   "h": 72
+  },
+  "pixelfx": {
+   "id": "son-sprites/kim_vaybac_wind",
+   "fps": 10,
+   "loop": false,
+   "pivot": [
+    50.5,
+    65
+   ]
+  }
+ }
+}

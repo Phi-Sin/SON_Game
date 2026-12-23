@@ -1,0 +1,29 @@
+{
+ "frames": [
+  {
+   "filename": "prop_gate_chain_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 144
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_gate_chain.png",
+  "size": {
+   "w": 80,
+   "h": 144
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_gate_chain",
+   "fps": 1,
+   "loop": true,
+   "pivot": [
+    40.5,
+    141
+   ]
+  }
+ }
+}

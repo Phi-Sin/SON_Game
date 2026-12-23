@@ -1,0 +1,56 @@
+{
+ "frames": [
+  {
+   "filename": "kim_chim_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 96,
+    "h": 80
+   }
+  },
+  {
+   "filename": "kim_chim_wind_1",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 96,
+    "h": 80
+   }
+  },
+  {
+   "filename": "kim_chim_wind_2",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 96,
+    "h": 80
+   }
+  },
+  {
+   "filename": "kim_chim_wind_3",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 96,
+    "h": 80
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_chim_wind.png",
+  "size": {
+   "w": 384,
+   "h": 80
+  },
+  "pixelfx": {
+   "id": "son-sprites/kim_chim_wind",
+   "fps": 10,
+   "loop": false,
+   "pivot": [
+    48.5,
+    45
+   ]
+  }
+ }
+}

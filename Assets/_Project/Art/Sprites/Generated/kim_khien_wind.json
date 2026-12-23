@@ -1,0 +1,65 @@
+{
+ "frames": [
+  {
+   "filename": "kim_khien_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 136,
+    "h": 120
+   }
+  },
+  {
+   "filename": "kim_khien_wind_1",
+   "frame": {
+    "x": 136,
+    "y": 0,
+    "w": 136,
+    "h": 120
+   }
+  },
+  {
+   "filename": "kim_khien_wind_2",
+   "frame": {
+    "x": 272,
+    "y": 0,
+    "w": 136,
+    "h": 120
+   }
+  },
+  {
+   "filename": "kim_khien_wind_3",
+   "frame": {
+    "x": 408,
+    "y": 0,
+    "w": 136,
+    "h": 120
+   }
+  },
+  {
+   "filename": "kim_khien_wind_4",
+   "frame": {
+    "x": 544,
+    "y": 0,
+    "w": 136,
+    "h": 120
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_khien_wind.png",
+  "size": {
+   "w": 680,
+   "h": 120
+  },
+  "pixelfx": {
+   "id": "son-sprites/kim_khien_wind",
+   "fps": 9,
+   "loop": false,
+   "pivot": [
+    62.5,
+    111
+   ]
+  }
+ }
+}
