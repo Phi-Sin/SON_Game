@@ -242,6 +242,17 @@ namespace SON.EditorTools.Chapter
             if (s_turn != 0) { int d = s_turn; s_turn = 0; return new MotorInput { MoveX = d }; }
             if (s_swing > 0) { s_swing--; s_fighting = true; return MotorInput.None; }
 
+            // lặp mãi một chỗ (bám trúng điểm ngoài lưới dò đường): bỏ ra xa một đoạn rồi tìm đường lại
+            if (s_roam > 0) { s_roam--; s_busy = false; return new MotorInput { MoveX = s_roamDir }; }
+            if (s_fighting || s_goal.Fight || Vector2.Distance(at, s_spot) > 2f) { s_spot = at; s_spotTime = Time.time; }
+            else if (Time.time - s_spotTime > 14f && !s_goal.Box.Contains(at))
+            {
+                s_roamDir = motor.WallSide != 0 ? -motor.WallSide : -s_roamDir;
+                s_roam = 70;
+                s_spotTime = Time.time;
+                Say($"  lặp một chỗ ở {at}, đi ra tìm đường lại");
+            }
+
             if (s_busy)
             {
                 bool cling = motor.IsWallClinging;
@@ -295,7 +306,9 @@ namespace SON.EditorTools.Chapter
         static CombatTarget s_last;
         static float s_rest, s_progress;
         static Vector2 s_ground;
-        static int s_wait;
+        static int s_wait, s_roam, s_roamDir = 1;
+        static Vector2 s_spot;
+        static float s_spotTime;
 
         static List<Rect> Moving()
         {

@@ -12,6 +12,7 @@ namespace SON.Chapter
     /// </summary>
     [ExecuteAlways]
     [DefaultExecutionOrder(590)] // sau CinemachineBrain, trước các tấm bám camera
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public class AreaStage : MonoBehaviour
     {
         [SerializeField] Texture2D field, lightMap, noise;

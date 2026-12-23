@@ -165,7 +165,7 @@ namespace SON.Chapter
             i.sprite = s;
             i.color = c;
             RectTransform r = i.rectTransform;
-            r.sizeDelta = s.rect.size * z;
+            r.sizeDelta = s.rect.size * (z * 16f / s.pixelsPerUnit); // cỡ tính theo hình 16 px mỗi đơn vị, hình vẽ dày pixel hơn không được phình ra
             r.pivot = new Vector2(s.pivot.x / s.rect.width, s.pivot.y / s.rect.height);
             r.anchoredPosition = new Vector2(Mathf.Round(x), Mathf.Round(y));
             r.localRotation = Quaternion.Euler(0f, 0f, rot);

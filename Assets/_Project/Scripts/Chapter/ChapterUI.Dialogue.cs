@@ -110,9 +110,9 @@ namespace SON.Chapter
             _talkFace.sprite = s;
             if (s == null) return;
             bool boss = clip == "goblin_roar";
-            float z = boss ? 1f : 5f;
+            float d = s.pixelsPerUnit / 16f, z = (boss ? 1f : 5f) / d; // mốc dưới đây tính theo hình 16 px mỗi đơn vị
             // đưa phần đầu nhân vật vào giữa khung
-            Vector2 head = boss ? new Vector2(330f, 270f) : who == "SON" ? new Vector2(s.pivot.x, s.pivot.y + 44f) : new Vector2(s.pivot.x, s.pivot.y + (who == "Kiem" ? 44f : 34f));
+            Vector2 head = boss ? new Vector2(330f, 270f) * d : who == "SON" ? new Vector2(s.pivot.x, s.pivot.y + 44f * d) : new Vector2(s.pivot.x, s.pivot.y + (who == "Kiem" ? 44f : 42f) * d);
             _talkFaceRt.sizeDelta = s.rect.size * z;
             _talkFaceRt.pivot = new Vector2(head.x / s.rect.width, head.y / s.rect.height);
             _talkFaceRt.anchorMin = _talkFaceRt.anchorMax = new Vector2(0.5f, 0.5f);

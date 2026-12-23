@@ -103,16 +103,16 @@ Shader "SON/Ground"
 
                 if (wall)
                 {
-                    float near = saturate(f.r / 2.6);
-                    c *= lerp(0.42, 1.0, near) * lerp(1.0, 0.72, saturate(depth * 0.12));
+                    float near = saturate(f.r / 3.4);
+                    c *= lerp(0.24, 1.0, near) * lerp(1.0, 0.72, saturate(depth * 0.12));
                     c += _SonRim.rgb * smoothstep(-0.28, -0.02, d) * (0.25 + 0.4 * sky);
                 }
                 else
                 {
                     float fade = exp(-max(0, depth - 0.35) * _Fall);
                     c = lerp(_Deep.rgb * (0.7 + 0.6 * t.a), c, fade);
-                    float rim = smoothstep(-0.2, -0.02, d) * saturate(0.12 + dot(g, L.xy) * 0.95);
-                    c += _SonRim.rgb * rim * (0.2 + 0.8 * sky) * (_Kind > 1.5 ? 0.16 : 0.85);
+                    float rim = smoothstep(-0.2, -0.02, d) * saturate(max(0.12 + dot(g, L.xy) * 0.95, _Kind < 0.5 ? 0.7 * saturate(abs(g.x) * 1.5 - 0.4) : 0)); // vách đứng luôn có viền để thấy chỗ bám
+                    c += _SonRim.rgb * rim * (0.32 + 0.68 * sky) * (_Kind > 1.5 ? 0.16 : 0.85);
                 }
                 c = lerp(c, _SonFog.rgb, _Haze);
                 return half4(c, alpha);

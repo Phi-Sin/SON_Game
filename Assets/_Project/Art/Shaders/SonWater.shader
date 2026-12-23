@@ -56,7 +56,7 @@ Shader "SON/Water"
                     return c;
                 }
                 float u = i.uv.x, W = i.k.x, H = i.k.y, y = i.uv.y * H; // y: từ đỉnh xuống
-                float v = y - t * (9 + y * 0.12);
+                float v = log(1 + y * 0.0133) * 75 - t * 9; // nước rơi nhanh dần; thời gian không được nhân với y, kẻo chơi lâu vân nước bị xé ngang
                 half s = SonNoise(float2(i.w.x * 0.075 + 0.13, v * 0.0052)).r * 0.55 + SonNoise(float2(i.w.x * 0.17 + 0.6, v * 0.011 + 0.4)).r * 0.45;
                 float e = (abs(u - 0.5) * 2 - 1) * W * 0.5 + (SonNoise(float2(u * 0.12, v * 0.012)).g - 0.35) * 0.9;
                 half a = smoothstep(0.05, -0.35, e) * smoothstep(0, 0.6, y);
