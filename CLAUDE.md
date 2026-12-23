@@ -19,7 +19,8 @@ Game Metroidvania 2.5D (pixel 32-bit + 3D), Unity 6 LTS, URP 3D. Solo dev: Phi. 
 - Điều khiển Editor: `unity status`, `unity command test run --mode editor --filter SON --filter-type Assembly`, `unity command script eval --file <file.cs>`.
 - **Không hardcode thông số**: dùng ScriptableObject trong `Assets/_Project/Data/`.
 - Vật lý di chuyển chạy trong `FixedUpdate` 60 Hz. Thông số Game Feel theo spec §4.1.
-- Pixel art: 16 PPU, Filter Point, Compression None. Nhân vật SON 40×56 px.
+- Pixel art chương 1: 32 PPU, Bilinear, shader `SON/Sprite` tự giữ pixel nét; Compression None. VFX pixelfx vẫn 16 PPU, Filter Point. UI vẽ sprite theo pixel phải chia theo `pixelsPerUnit`.
+- Nền, đất, cây cỏ chương 1: `node Tools/son-art/build-backdrops.mjs|build-grounds.mjs|build-decor.mjs [chủ đề]`, rồi dựng lại khu. Màu và mật độ từng khu ở bảng `Styles` trong `Editor/Chapter/AreaArtBuilder.cs`.
 - Gameplay không cấp phát GC: dùng object pool cho đạn, VFX, số sát thương.
 - Tên enum nguyên tố: `ElementType { None, Kim, Moc, Tho, Thuy, Hoa }` (không dấu).
 - Luôn để `.meta` đi kèm file; không sửa tay file `.unity`/`.prefab` khi có Editor mở — điều khiển Editor qua Unity CLI (`unity command ...`, skill `using-unity` → `unity-cli`) hoặc MCP for Unity.
