@@ -16,7 +16,7 @@ namespace SON.Chapter
         [SerializeField] Vector2 closing = new Vector2(1.5f, 0.85f);
         [Tooltip("Lệch tối đa mà vẫn tính là đúng nhịp (giây).")]
         [SerializeField] float window = 0.15f;
-        [SerializeField] float ringRadius = 1.7f, startRadius = 6.5f, height = 2.2f;
+        [SerializeField] float ringRadius = 1.7f, startRadius = 6.5f, height = 1.9f;
         [SerializeField] float rest = 0.35f;
         const int Points = 49;
 

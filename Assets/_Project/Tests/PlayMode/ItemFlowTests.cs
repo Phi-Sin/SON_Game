@@ -201,6 +201,19 @@ namespace SON.Tests
             yield return Wait(() => s.Available, "các khối đá về chỗ", 6f);
         }
 
+        /// <summary>Quái đứng chồng lên người SON vẫn phải trúng tên (trước đây tên sinh ra ở sau lưng nó).</summary>
+        [UnityTest]
+        public IEnumerator ShotsHitEnemiesStandingRightOnTopOfSon()
+        {
+            if (Combat.HeldIndex == 0) Combat.Swap();
+            yield return new WaitForSeconds(0.6f);
+            CombatTarget t = Dummy(Combat.Facing * 0.1f);
+            float hp = t.Armor.Hp;
+            Combat.Attack();
+            yield return new WaitForSeconds(0.8f);
+            Assert.Less(t.Armor.Hp, hp);
+        }
+
         /// <summary>Kim chỉ được trao khi nện đúng nhịp đủ số nhát; bỏ giữa chừng thì không mất gì và làm lại được.</summary>
         [UnityTest]
         public IEnumerator KimIsConqueredByForgingNotByTouching()

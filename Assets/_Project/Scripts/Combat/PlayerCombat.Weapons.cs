@@ -216,9 +216,10 @@ namespace SON.Combat
         void Fire(in ProjectileSpec shot, float angle, float damage, float armor, bool fromSkill)
         {
             int dir = Facing;
-            Vector2 muzzle = (Vector2)transform.position + new Vector2(dir * (BodySize.x * 0.5f + 0.4f), shot.muzzleHeight);
+            float ahead = BodySize.x * 0.5f + 0.4f;
+            Vector2 muzzle = (Vector2)transform.position + new Vector2(dir * ahead, shot.muzzleHeight);
             float a = angle * Mathf.Deg2Rad;
-            ProjectilePool.Fire(shot, muzzle, new Vector2(Mathf.Cos(a) * dir, Mathf.Sin(a)), Held.element, tuning.basicDamage * damage, armor, fromSkill, WorldMask, _onProjectileHit);
+            ProjectilePool.Fire(shot, muzzle, new Vector2(Mathf.Cos(a) * dir, Mathf.Sin(a)), Held.element, tuning.basicDamage * damage, armor, fromSkill, WorldMask, _onProjectileHit).SweepFromBody(ahead);
             LastAttackArea = new Rect(muzzle, Vector2.zero);
             Fired?.Invoke(muzzle);
         }

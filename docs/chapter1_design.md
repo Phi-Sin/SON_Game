@@ -24,6 +24,8 @@ Menu chờ → cutscene mở đầu → đoạn chơi ngắn "Lòng Than" → SO
 
 **Đo lại (24/12/2026, sau khi thêm quái, mini boss và boss mới):** máy đi hết đường chính trong 1519 giây game (25 phút), riêng Lò Phản Ứng 411 s. Máy không né đòn và được hồi máu liên tục, nên số này không nói gì về độ khó.
 
+**Đo lại (24/12/2026, sau khi thêm vũ khí, giáp, đền phép):** máy đi hết đường chính, chia ba chặng, chỉ dùng kiếm và cung bậc 1, không mặc giáp nâng cấp: Lòng Than 54 s, Ngoại Ô 144 s, Xưởng 102 s, Thư Viện 318 s, Đại Tàn Tích 116 s, Lò Phản Ứng 373 s (boss 355 s). Nhịp chương ngang lần trước nên giữ nguyên máu quái.
+
 Tổng 61 phút là **ước tính lúc thiết kế**. Khi báo cáo phải nói rõ phần nào đo được (bot chạy hết đường chính) và phần nào ước tính.
 
 ## 3. Khóa và chìa

@@ -13,6 +13,8 @@ namespace SON.Player
         [SerializeField] float killY = -40f;
         [Tooltip("Phải đứng trên nền liên tục bao lâu mới ghi nhớ làm điểm hồi sinh.")]
         [SerializeField] float safeGroundTime = 0.25f;
+        [Tooltip("Hai bên chân phải còn nền rộng chừng này (u) mới ghi nhớ, để hồi sinh xong không trượt ngay xuống lại.")]
+        [SerializeField] float edgeMargin = 1f;
 
         OriMovementController _controller;
         SON.Combat.PlayerHealth _health;
@@ -30,6 +32,10 @@ namespace SON.Player
             _safePosition = transform.position;
         }
 
+        bool Firm(Vector3 p) => Floor(p.x - edgeMargin, p.y) && Floor(p.x + edgeMargin, p.y);
+        static bool Floor(float x, float y) =>
+            Physics.Raycast(new Vector3(x, y + 0.6f, 0f), Vector3.down, 1.6f, WorldLayers.WorldMask | 1 << WorldLayers.OneWay, QueryTriggerInteraction.Ignore);
+
         void FixedUpdate()
         {
             var motor = _controller.Motor;
@@ -38,7 +44,7 @@ namespace SON.Player
             if (motor.Grounded && !UnstableGround.Contains(_controller.Body.Ground))
             {
                 _groundedTime += Time.fixedDeltaTime;
-                if (_groundedTime >= safeGroundTime) _safePosition = transform.position;
+                if (_groundedTime >= safeGroundTime && Firm(transform.position)) _safePosition = transform.position;
             }
             else
             {

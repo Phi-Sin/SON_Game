@@ -46,7 +46,7 @@
   },
   {
    "id": "hint.attack",
-   "text": "{J} hoặc chuột trái để đánh bằng Tàn Hỏa. Đánh liền ba nhịp"
+   "text": "{J} hoặc chuột trái để đánh, bấm liền tay để nối combo. {Q} đổi vũ khí gần và xa"
   },
   {
    "id": "hint.rise",
@@ -70,7 +70,7 @@
   },
   {
    "id": "hint.kim",
-   "text": "{4} hệ Kim, {2} hệ Hỏa, hoặc {Q}{E} để đổi. Kim cắt được dây xích"
+   "text": "{Q} đổi vũ khí: món xa mang Kim, món gần mang Hỏa. Kim cắt được dây xích"
   },
   {
    "id": "sign_ngoaio",
@@ -114,7 +114,7 @@
   },
   {
    "id": "ability.Kim",
-   "text": "Nguyên tố Kim|Bấm {4} để cầm Kim, {2} để về Hỏa. Kim cắt được dây xích. Nhưng giáp thép hút đòn Kim: gặp quái giáp thép thì về Hỏa để nung vỡ."
+   "text": "Nguyên tố Kim|Vũ khí xa của SON giờ mang Kim, vũ khí gần vẫn mang Hỏa. Bấm {Q} để đổi. Kim cắt được dây xích, nhưng giáp thép hút đòn Kim: gặp quái giáp thép thì đổi về Hỏa để nung vỡ."
   },
   {
    "id": "item.dew",
@@ -127,18 +127,6 @@
   {
    "id": "item.core",
    "text": "Lõi Kim|Trái tim của vùng Kim đã trở lại. Hãy mang nó về vùng đất hoang."
-  },
-  {
-   "id": "forge.title",
-   "text": "Lò Rèn Tuyến Tính"
-  },
-  {
-   "id": "forge.need",
-   "text": "Nhánh Hoa Bạc (Bậc II): cần 8 Quặng Bạc Rèn và 1 Tim Goblin Thép. Sát thương +80%, đánh nhanh hơn 15%."
-  },
-  {
-   "id": "forge.done",
-   "text": "Nhánh Hoa Bạc đã rèn xong. Bậc III cần vật liệu của vùng đất tiếp theo."
   },
   {
    "id": "shrine.saved",

@@ -172,7 +172,7 @@ namespace SON.EditorTools.Chapter
                 s_goals.Enqueue(new Goal { Name = id, Box = new Rect(e.x - 5f, e.y - 0.6f, 10f, 3f), Done = () => WorldState.Has(id), Act = () =>
                 {
                     PlayerCombat c = PlayerHealth.Current.GetComponent<PlayerCombat>();
-                    c.Stance.Select(el);
+                    if (c.Held.element != el && c.Slot(1 - c.HeldIndex).element == el) { c.Swap(); return; }
                     side = e.x - c.transform.position.x;
                     if (c.Facing != (int)Mathf.Sign(side)) s_turn = (int)Mathf.Sign(side); else s_swing = 8;
                 } });
@@ -316,7 +316,8 @@ namespace SON.EditorTools.Chapter
             {
                 s_fight += dt;
                 if (motor.Grounded) s_ground = at;
-                p.GetComponent<PlayerCombat>().Stance.Select(ElementType.Hoa); // Hỏa khắc Kim
+                var hands = p.GetComponent<PlayerCombat>();
+                if (hands.HeldIndex == 1) hands.Swap(); // vũ khí gần mang Hỏa, Hỏa khắc Kim
                 s_spent.TryGetValue(s_enemy, out float spent);
                 s_spent[s_enemy] = spent + dt;
                 if (spent > (InFight ? 200f : 12f)) { s_skip[s_enemy] = Time.time + 6f; s_spent[s_enemy] = 6f; Say($"  bỏ qua {s_enemy.name} ở {s_enemy.Center}, SON {at}"); }

@@ -58,7 +58,7 @@ namespace SON.Combat
             _spec = spec;
             FromSkill = fromSkill;
             _dir = direction;
-            _travelled = 0f;
+            _travelled = _back = 0f;
             _piercedCount = 0;
             _worldMask = worldMask;
             _onHit = onHit;
@@ -80,14 +80,20 @@ namespace SON.Combat
             _body.transform.localRotation = _glow.transform.localRotation = Quaternion.Euler(0f, 0f, Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg);
         }
 
+        float _back;
+        /// <summary>Khoảng từ người bắn tới đầu nòng (u): khung đầu tiên quét cả đoạn này, để quái hay cửa đứng sát người không bị bắn lọt qua.</summary>
+        public void SweepFromBody(float distance) => _back = distance;
+
         void Update()
         {
             if (!Active) return;
             float step = _spec.speed * Time.deltaTime;
             Vector2 pos = transform.position;
+            float back = _back;
+            _back = 0f;
             if (_spec.spin != 0f) { var q = Quaternion.Euler(0f, 0f, _spec.spin * Time.deltaTime * -Mathf.Sign(_dir.x)); _body.transform.localRotation *= q; _glow.transform.localRotation *= q; }
 
-            if (_worldMask != 0 && Physics.Raycast(pos, _dir, out RaycastHit wall, step + _spec.radius, _worldMask, QueryTriggerInteraction.Ignore))
+            if (_worldMask != 0 && Physics.Raycast(pos - _dir * back, _dir, out RaycastHit wall, back + step + _spec.radius, _worldMask, QueryTriggerInteraction.Ignore))
             {
                 SON.Traversal.ElementGate.StrikeCollider(wall.collider, Element); // P3-01: đạn đúng hệ cũng mở cổng
                 Vector2 at = (Vector2)wall.point - _dir * _spec.radius;
@@ -97,7 +103,8 @@ namespace SON.Combat
             }
 
             Vector2 next = pos + _dir * step;
-            Vector2 lo = Vector2.Min(pos, next) - Vector2.one * _spec.radius, hi = Vector2.Max(pos, next) + Vector2.one * _spec.radius;
+            Vector2 from = pos - _dir * back;
+            Vector2 lo = Vector2.Min(from, next) - Vector2.one * _spec.radius, hi = Vector2.Max(from, next) + Vector2.one * _spec.radius;
             var swept = new Rect(lo, hi - lo);
             int n = CombatTarget.Overlap(swept, _blast);
             if (n > 0 && _spec.pierce)
