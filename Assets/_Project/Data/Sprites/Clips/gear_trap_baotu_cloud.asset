@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: gear_trap_baotu_cloud
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1869434892, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: 1795967335, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: -954148885, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: -1998898376, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: 1692517048, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: 1863231276, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: -111185880, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: -2009151059, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: 1585235353, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: 1883877641, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: 1088558686, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  - {fileID: 1508465282, guid: f78aa289ed59dd943bca02e955b4dc89, type: 3}
+  fps: 9
+  loop: 1
+  source: son-sprites/gear_trap_baotu_cloud
+  hands: []

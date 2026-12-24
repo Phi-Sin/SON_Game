@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: gear_body
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -367077170, guid: f07639a9db94f644799b3f4aaa7a8a58, type: 3}
+  - {fileID: 592626685, guid: f07639a9db94f644799b3f4aaa7a8a58, type: 3}
+  - {fileID: 129630573, guid: f07639a9db94f644799b3f4aaa7a8a58, type: 3}
+  - {fileID: -390027217, guid: f07639a9db94f644799b3f4aaa7a8a58, type: 3}
+  - {fileID: -703111863, guid: f07639a9db94f644799b3f4aaa7a8a58, type: 3}
+  - {fileID: -212999123, guid: f07639a9db94f644799b3f4aaa7a8a58, type: 3}
+  - {fileID: 1709797539, guid: f07639a9db94f644799b3f4aaa7a8a58, type: 3}
+  fps: 1
+  loop: 1
+  source: son-sprites/gear_body
+  hands: []

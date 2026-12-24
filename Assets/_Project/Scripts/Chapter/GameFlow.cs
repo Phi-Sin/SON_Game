@@ -32,8 +32,10 @@ namespace SON.Chapter
             public readonly Ability Abilities;
             public readonly int Elements, Flask, Ore;
             public readonly string Flags;
-            public TestStart(string label, string area, string entry, Ability a, int e, string flags, int flask = 3, int ore = 0)
-            { Label = label; Area = area; Entry = entry; Abilities = a; Elements = e; Flags = flags; Flask = flask; Ore = ore; }
+            /// <summary>Có sẵn cả 12 vũ khí (mỗi món một bậc khác nhau), đủ nguyên liệu và đồ nghề để thử hết.</summary>
+            public readonly bool Arsenal;
+            public TestStart(string label, string area, string entry, Ability a, int e, string flags, int flask = 3, int ore = 0, bool arsenal = false)
+            { Label = label; Area = area; Entry = entry; Abilities = a; Elements = e; Flags = flags; Flask = flask; Ore = ore; Arsenal = arsenal; }
         }
 
         const int Hoa = 1 << (int)ElementType.Hoa, HoaKim = Hoa | 1 << (int)ElementType.Kim;
@@ -53,7 +55,8 @@ namespace SON.Chapter
             new TestStart("Kho Vũ Khí", "KhoVuKhi", "start", Ability.Dash | Ability.WallCling, Hoa, Library, 3, 12),
             new TestStart("Đại Tàn Tích", "DaiTanTich", "start", Ability.Dash | Ability.WallCling, HoaKim, Armory, 4, 14),
             new TestStart("Boss Goblin Thép", "LoPhanUng", "start", Ability.Dash | Ability.WallCling, HoaKim, Ruins, 4, 16),
-            new TestStart("Đất Hoang đã hồi sinh", "DatHoang", "from_boss", Ability.Dash | Ability.WallCling, HoaKim, Ruins + "visit_LoPhanUng|boss_goblin|core_kim|kim_restored", 4, 20),
+            new TestStart("Đất Hoang đã hồi sinh", "DatHoang", "from_boss", Ability.Dash | Ability.WallCling, HoaKim, Ruins + "visit_LoPhanUng|boss_goblin|core_kim|kim_restored|" + WorldState.Inlay, 4, 20),
+            new TestStart("Thử hết vũ khí và chế tạo", "DatHoang", "from_boss", Ability.Dash | Ability.WallCling, 0b111110, Ruins + "visit_LoPhanUng|boss_goblin|core_kim|kim_restored|own_goblin_heart|" + WorldState.Inlay, 4, 20, true),
         };
 
         public const string ScenePrefix = "Ch1_";
@@ -236,19 +239,19 @@ namespace SON.Chapter
 
         public static int ShrineCount
         {
-            get { int n = 0; foreach (string f in WorldState.Flags) if (f.StartsWith("shrine_")) n++; return n; }
+            get { int n = 0; foreach (string f in WorldState.Flags) if (f.StartsWith("rebuilt_")) n++; return n; }
         }
 
         public static void OpenShrineTravel(string here)
         {
             var ids = new List<string>();
-            foreach (string f in WorldState.Flags) if (f.StartsWith("shrine_") && f != here) ids.Add(f);
+            foreach (string f in WorldState.Flags) if (f.StartsWith("rebuilt_") && f != here) ids.Add(f);
             ids.Sort((a, b) => Order(a).CompareTo(Order(b)));
             var labels = new string[ids.Count];
             for (int i = 0; i < labels.Length; i++) labels[i] = Story.Text("shrine." + ids[i].Substring(ids[i].IndexOf('|') + 1));
             ChapterUI.ShrineTravel(labels, i =>
             {
-                string id = ids[i].Substring(7);
+                string id = ids[i].Substring(8);
                 int cut = id.IndexOf('|');
                 Travel(id.Substring(0, cut), id.Substring(cut + 1), "warp");
             });
@@ -256,7 +259,7 @@ namespace SON.Chapter
 
         static int Order(string flag)
         {
-            for (int i = 0; i < TestStarts.Length; i++) if (flag.StartsWith("shrine_" + TestStarts[i].Area + "|")) return i;
+            for (int i = 0; i < TestStarts.Length; i++) if (flag.StartsWith("rebuilt_" + TestStarts[i].Area + "|")) return i;
             return 99;
         }
 
@@ -290,6 +293,8 @@ namespace SON.Chapter
             yield return new WaitForSeconds(3.4f);
             AudioDirector.PlayMusic("music_ruins");
             ChapterUI.AreaTitle("Goblin Thép đã ngã", "Nhận Tim Goblin Thép");
+            WorldState.Set(WorldState.Inlay);
+            ChapterUI.Toast("Đã mở Khảm Nguyên Tố: tới đền phép đã dựng lại để chọn nguyên tố cho từng vũ khí");
             SaveHere();
         }
 
@@ -322,6 +327,7 @@ namespace SON.Chapter
             string scene = ScenePrefix + area;
             EnemyProjectile.ClearAll();
             ResourcePickup.ClearAll();
+            Trap.ClearAll();
             BloomShrine.SetCurrent(null);
             if (_scene != null)
             {
@@ -374,7 +380,8 @@ namespace SON.Chapter
                 for (int i = 0; i < inv.KindCount; i++) if (inv.CountAt(i) > 0) inv.Spend(inv.KindAt(i), inv.CountAt(i));
                 for (int i = 0; i < d.itemIds.Count && i < d.itemCounts.Count; i++) inv.Add(ChapterContentSO.Current.Resource(d.itemIds[i]), d.itemCounts[i]);
             }
-            ApplyWeapon();
+            Loadout.Apply();
+            if (ToolBelt.Current != null) ToolBelt.Current.Clear();
             FlaskBelt.Refill();
             _player.Vitals.RestoreAll();
         }
@@ -388,7 +395,21 @@ namespace SON.Chapter
             d.flaskMax = t.Flask;
             if (t.Ore > 0) { d.itemIds.Add(ChapterContentSO.Current.ore.id); d.itemCounts.Add(t.Ore); }
             foreach (string f in t.Flags.Split('|')) WorldState.Set(f);
+            if (t.Arsenal) FillArsenal(d);
             ApplyData();
+        }
+
+        /// <summary>Bản thử: 12 vũ khí ở các bậc khác nhau, mỗi nguyên liệu 60 cái, đầy đồ nghề, đền ở hub đã dựng.</summary>
+        static void FillArsenal(SaveData d)
+        {
+            CraftingSO c = CraftingSO.Current;
+            for (int i = 0; i < c.weapons.Length; i++) d.weapons.Add(new WeaponSave { id = c.weapons[i].id, tier = 1 + i % Tiers.Max, element = 1 + i % 5 });
+            for (int i = 0; i < d.gear.Length; i++) d.gear[i] = 1 + i;
+            for (int i = 0; i < d.tools.Length; i++) d.tools[i] = c.toolMax;
+            d.itemIds.Clear(); d.itemCounts.Clear();
+            foreach (ResourceSO r in ChapterContentSO.Current.resources) { d.itemIds.Add(r.id); d.itemCounts.Add(60); }
+            WorldState.Set("shrine_DatHoang|hub");
+            WorldState.Set("rebuilt_DatHoang|hub");
         }
 
         IEnumerator TitleRoutine()

@@ -43,6 +43,7 @@ Năm khóa này đang dùng tạm tiếng nền cũ trong project. Có file củ
 ## SFX/Combat
 
 `son_attack` chém thường · `son_attack_kim` chém hệ Kim · `son_skill` kỹ năng · `son_ultimate` tuyệt kỹ · `son_reaction` phản ứng nguyên tố
+`son_swap` đổi vũ khí · `son_guard` đỡ đòn bằng khiên · `son_shot_cung`, `son_shot_no`, `son_shot_sung`, `son_shot_phao` tiếng bắn từng vũ khí xa · `forge_upgrade` nâng cấp, dựng lại đền
 
 ## SFX/Enemies
 

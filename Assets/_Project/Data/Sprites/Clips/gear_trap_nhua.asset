@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: gear_trap_nhua
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 279885658, guid: 55f20d0052f1cf34392e8d5f06e0c1ae, type: 3}
+  - {fileID: 577749450, guid: 55f20d0052f1cf34392e8d5f06e0c1ae, type: 3}
+  - {fileID: -16215082, guid: 55f20d0052f1cf34392e8d5f06e0c1ae, type: 3}
+  - {fileID: -1220490195, guid: 55f20d0052f1cf34392e8d5f06e0c1ae, type: 3}
+  - {fileID: 837254381, guid: 55f20d0052f1cf34392e8d5f06e0c1ae, type: 3}
+  - {fileID: -1331473981, guid: 55f20d0052f1cf34392e8d5f06e0c1ae, type: 3}
+  fps: 6
+  loop: 1
+  source: son-sprites/gear_trap_nhua
+  hands: []

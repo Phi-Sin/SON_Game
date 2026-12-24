@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "gear_temple_open_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 288,
+    "h": 232
+   }
+  },
+  {
+   "filename": "gear_temple_open_1",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 288,
+    "h": 232
+   }
+  },
+  {
+   "filename": "gear_temple_open_2",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 288,
+    "h": 232
+   }
+  },
+  {
+   "filename": "gear_temple_open_3",
+   "frame": {
+    "x": 864,
+    "y": 0,
+    "w": 288,
+    "h": 232
+   }
+  },
+  {
+   "filename": "gear_temple_open_4",
+   "frame": {
+    "x": 1152,
+    "y": 0,
+    "w": 288,
+    "h": 232
+   }
+  },
+  {
+   "filename": "gear_temple_open_5",
+   "frame": {
+    "x": 1440,
+    "y": 0,
+    "w": 288,
+    "h": 232
+   }
+  }
+ ],
+ "meta": {
+  "image": "gear_temple_open.png",
+  "size": {
+   "w": 1728,
+   "h": 232
+  },
+  "pixelfx": {
+   "id": "son-sprites/gear_temple_open",
+   "fps": 7,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    145,
+    222
+   ]
+  }
+ }
+}

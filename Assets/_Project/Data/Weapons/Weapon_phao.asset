@@ -20,6 +20,35 @@ MonoBehaviour:
   restAngle: 4
   gripOffset: {x: 0, y: 0.15}
   scale: 1
+  iconRects:
+  - x: 56
+    y: 50
+    width: 88
+    height: 40
+  - x: 311
+    y: 50
+    width: 92
+    height: 41
+  - x: 567
+    y: 49
+    width: 95
+    height: 43
+  - x: 822
+    y: 48
+    width: 98
+    height: 52
+  - x: 1078
+    y: 48
+    width: 101
+    height: 54
+  - x: 1333
+    y: 47
+    width: 105
+    height: 57
+  - x: 1589
+    y: 46
+    width: 107
+    height: 60
   behind: 1
   beats:
   - clip: {fileID: 11400000, guid: 117cbe579750211478dfd9ab1e7a71f5, type: 2}

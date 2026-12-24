@@ -208,6 +208,30 @@ namespace SON.EditorTools.Chapter
             keep = keep != null ? Res(keep) : null,
         };
 
+        /// <summary>Khung ôm sát hình của từng bậc trong sheet (điểm ảnh, gốc dưới trái) để vẽ biểu tượng to vừa ô.</summary>
+        static RectInt[] IconRects(VfxClipSO clip)
+        {
+            var tex = new Texture2D(2, 2);
+            tex.LoadImage(System.IO.File.ReadAllBytes(AssetDatabase.GetAssetPath(clip.frames[0].texture)));
+            Color32[] px = tex.GetPixels32();
+            int w = tex.width;
+            RectInt[] all = clip.frames.Select(f =>
+            {
+                RectInt r = new RectInt((int)f.rect.x, (int)f.rect.y, (int)f.rect.width, (int)f.rect.height);
+                int x0 = r.xMax, x1 = r.xMin, y0 = r.yMax, y1 = r.yMin;
+                for (int y = r.yMin; y < r.yMax; y++) for (int x = r.xMin; x < r.xMax; x++) if (px[y * w + x].a > 20) { x0 = Mathf.Min(x0, x); x1 = Mathf.Max(x1, x); y0 = Mathf.Min(y0, y); y1 = Mathf.Max(y1, y); }
+                return new RectInt(x0, y0, x1 - x0 + 1, y1 - y0 + 1);
+            }).ToArray();
+            UnityEngine.Object.DestroyImmediate(tex);
+            return all;
+        }
+
+        static ToolItem Tool(string id, string name, string about, ToolKind kind, int rgb, float value, float duration, float life, string cost) => new ToolItem
+        {
+            id = id, displayName = name, description = about, kind = kind, value = value, duration = duration, lifetime = life, recipe = R(cost),
+            color = new Color32((byte)(rgb >> 16), (byte)(rgb >> 8), (byte)rgb, 255),
+        };
+
         static GearLine G(GearSlot slot, string name, string stat, float[] values, params string[] tiers) => new GearLine
         {
             slot = slot, displayName = name, stat = stat, values = values, recipes = new[] { default(Recipe) }.Concat(tiers.Select(t => R(t))).ToArray(),
@@ -229,6 +253,7 @@ namespace SON.EditorTools.Chapter
                 w.id = id; w.displayName = name;
                 w.gripOffset = Vector2.zero; w.scale = 1f; w.behind = id == "phao"; w.muzzleFlash = id is "no" or "sung" or "phao"; w.flail = false; w.trailFrom = 0.35f; w.stringNear = w.stringFar = Vector2.zero;
                 w.body = C("weapon_" + id); w.glow = C($"weapon_{id}_el"); w.myth = C($"weapon_{id}_myth");
+                w.iconRects = IconRects(w.body);
                 fill(w);
                 EditorUtility.SetDirty(w);
                 weapons[i] = w;
@@ -270,7 +295,18 @@ namespace SON.EditorTools.Chapter
                 new ShrineCost { area = "LongThan", recipe = R("da_den 3") }, new ShrineCost { area = "DatHoang", recipe = R("da_den 3") },
                 new ShrineCost { area = "NgoaiO", recipe = R("da_den 2, dong_thau 1") }, new ShrineCost { area = "XuongGiaKim", recipe = R("da_den 2, dong_thau 1") },
                 new ShrineCost { area = "ThuVien", recipe = R("da_den 2, kim_ore 1") }, new ShrineCost { area = "KhoVuKhi", recipe = R("da_den 2, thep_co 1") },
-                new ShrineCost { area = "DaiTanTich", recipe = R("da_den 2, thep_co 1") }, new ShrineCost { area = "LoPhanUng", recipe = R("da_den 2, kim_ore 1") },
+                new ShrineCost { area = "DaiTanTich", recipe = R("da_den 3") }, new ShrineCost { area = "LoPhanUng", recipe = R("da_den 2, kim_ore 1") },
+            };
+            c.toolMax = 3;
+            c.tools = new[]
+            {
+                Tool("cao", "Cao Hồi Máu", "Hồi ngay 45% máu tối đa.", ToolKind.Heal, 0xff8c80, 0.45f, 0f, 0f, "ca_mu_cong 1, co_tro 1"),
+                Tool("cuong", "Thuốc Cuồng Lực", "Sát thương +35% trong 25 giây.", ToolKind.Rage, 0xf88028, 0.35f, 25f, 0f, "nanh_than 1, hoa_gi 1"),
+                Tool("da", "Thuốc Da Đá", "Giảm 35% sát thương nhận trong 25 giây.", ToolKind.Skin, 0xb8a890, 0.35f, 25f, 0f, "sung_da 1, da_den 1"),
+                Tool("suong", "Thuốc Sương", "Hồi 6 Spirit mỗi giây trong 15 giây.", ToolKind.Mist, 0x6cb4cc, 6f, 15f, 0f, "tom_kinh 1, dia_y_bac 1"),
+                Tool("gai", "Bẫy Gai", "Đặt xuống đất. Quái giẫm vào thì bị gai đâm và choáng 1,2 giây.", ToolKind.Spikes, 0xe2eaf0, 5f, 1.2f, 60f, "dong_thau 1, kim_ore 1"),
+                Tool("nhua", "Bẫy Nhựa", "Đặt xuống đất. Quái giẫm vào thì dính chân 4 giây.", ToolKind.Resin, 0xffcc5c, 0f, 4f, 60f, "da_reu 1, co_tro 1"),
+                Tool("baotu", "Lọ Bào Tử", "Ném đi, vỡ thành vùng độc trong 5 giây, quái ở trong bị chậm.", ToolKind.Spores, 0xc4a0ec, 1.6f, 5f, 0f, "tui_bao_tu 1, hoa_gi 1"),
             };
             EditorUtility.SetDirty(c);
             AssetDatabase.SaveAssets();

@@ -58,6 +58,7 @@ namespace SON.EditorTools.Chapter
                 if (v.GetComponent<SonAnimator>() == null) v.gameObject.AddComponent<SonAnimator>();
                 if (v.GetComponent<WeaponView>() == null) v.gameObject.AddComponent<WeaponView>();
                 if (root.GetComponent<FlaskBelt>() == null) root.AddComponent<FlaskBelt>();
+                if (root.GetComponent<ToolBelt>() == null) root.AddComponent<ToolBelt>();
                 if (root.GetComponent<SonSfx>() == null) root.AddComponent<SonSfx>();
                 var so = new SerializedObject(root.GetComponent<OriMovementController>());
                 so.FindProperty("visual").objectReferenceValue = v;

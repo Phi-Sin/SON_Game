@@ -1,0 +1,84 @@
+{
+ "frames": [
+  {
+   "filename": "gear_gloves_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "gear_gloves_1",
+   "frame": {
+    "x": 56,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "gear_gloves_2",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "gear_gloves_3",
+   "frame": {
+    "x": 168,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "gear_gloves_4",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "gear_gloves_5",
+   "frame": {
+    "x": 280,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  },
+  {
+   "filename": "gear_gloves_6",
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 56,
+    "h": 56
+   }
+  }
+ ],
+ "meta": {
+  "image": "gear_gloves.png",
+  "size": {
+   "w": 392,
+   "h": 56
+  },
+  "pixelfx": {
+   "id": "son-sprites/gear_gloves",
+   "fps": 1,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    29,
+    50
+   ]
+  }
+ }
+}

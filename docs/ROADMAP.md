@@ -156,7 +156,7 @@ Spec: §6, §7, §9.1, §9.3, §10, §8.4.
 
 **Lưu & chế tạo**
 - [ ] P4-01 `SaveSystem` JSON theo schema §9.3 (có `saveVersion`, migrate)
-- [ ] P4-02 `LinearUpgradeTreeSO` + `LinearCraftingService` (Vũ Khí Lõi, Lá Chắn Nhụy, 5 Ấn Ngũ Hành)
+- [ ] P4-02 Vật phẩm, 12 vũ khí, 6 món giáp, chế tạo tuyến tính 7 bậc, thuốc và bẫy, đền phép khôi phục, khảm nguyên tố (thay cho Vũ Khí Lõi / Lá Chắn Nhụy; thiết kế: `item_design.md`). Còn chờ Phi chơi thử
 - [ ] P4-03 Inventory tài nguyên + Lò Rèn tuyến tính (UI tối thiểu)
 - [ ] P4-04 Giả Kim: Bình Nhựa Hoa + lọ thuốc
 - [ ] P4-05 Đài Hoa Nhụy: lưu game, hồi đầy, nạp bình, dịch chuyển nhanh

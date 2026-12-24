@@ -80,9 +80,11 @@ namespace SON.Chapter
             _modalLayer = Layer("Modal");
             _topLayer = Layer("Top");
             BuildHud();
+            BuildArms();
             BuildFloaters();
             BuildDialogue();
             BuildMenu();
+            BuildCraft();
             _fade = Img(_topLayer, "Fade", _white, new Color(0f, 0f, 0f, 0f));
             Stretch(_fade.rectTransform);
             _fade.enabled = false;
@@ -382,6 +384,7 @@ namespace SON.Chapter
         {
             UpdateDialogue();
             UpdateMenu();
+            UpdateCraft();
         }
 
         void LateUpdate()
@@ -450,6 +453,7 @@ namespace SON.Chapter
         void Hud(PlayerHealth p, float dt)
         {
             WatchBag();
+            Arms(dt);
             PlayerVitals v = p.Vitals;
             float k = v.MaxHp > 0f ? v.Hp / v.MaxHp : 0f;
             SetFill(_hp, k);

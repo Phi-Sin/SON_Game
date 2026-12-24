@@ -114,6 +114,7 @@ namespace SON.EditorTools.Chapter
             if (!p.IsDead) p.Vitals.RestoreAll();
             if (!s_fighting || !InFight) s_shield.SetValue(p, 0.2f); // ngoài phòng khóa thì không để quái hất rơi khỏi bệ: máy không biết né
             if (ChapterUI.Talking || ChapterUI.MenuOpen) { s_talk += Time.unscaledDeltaTime; if (s_frame % 3 == 0) Press(Key.Enter); return; }
+            if (ElementTrial.Current != null) { if (ElementTrial.Current.Perfect) Press(Key.J); return; }
             if (GameFlow.State != GameFlow.Mode.Playing || Area.Current == null) return;
             if (Area.Current.areaName != s_area) Enter(Area.Current.areaName);
             if (s_fighting) { if (s_frame % 4 == 0) Press(Key.J); }

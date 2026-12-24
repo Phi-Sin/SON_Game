@@ -36,6 +36,24 @@ namespace SON.Progression
         public Recipe[] recipes;
     }
 
+    public enum ToolKind { Heal, Rage, Skin, Mist, Spikes, Resin, Spores }
+
+    /// <summary>Một món đồ nghề: thuốc, bẫy hoặc lọ ném.</summary>
+    [Serializable]
+    public struct ToolItem
+    {
+        public string id, displayName, description;
+        public ToolKind kind;
+        public Color color;
+        [Tooltip("Hồi máu: phần máu tối đa. Cuồng Lực, Da Đá: phần cộng / trừ. Sương: Spirit mỗi giây. Bẫy: hệ số sát thương (lọ: mỗi giây).")]
+        public float value;
+        [Tooltip("Thời gian tác dụng (giây).")]
+        public float duration;
+        [Tooltip("Bẫy nằm chờ bao lâu (giây).")]
+        public float lifetime;
+        public Recipe recipe;
+    }
+
     [Serializable]
     public struct ShrineCost
     {
@@ -61,6 +79,9 @@ namespace SON.Progression
         public Recipe[] weaponRecipes;
         public GearLine[] gear;
         public ShrineCost[] shrines;
+        public ToolItem[] tools;
+        [Tooltip("Mang tối đa bao nhiêu mỗi loại.")]
+        public int toolMax = 3;
 
         static CraftingSO s_current;
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -74,6 +95,7 @@ namespace SON.Progression
         }
 
         public ResourceSO Trait(WeaponSO w) { int i = Array.IndexOf(weapons, w); return i >= 0 && i < weaponTraits.Length ? weaponTraits[i] : null; }
+        public Recipe Shrine(string area) { for (int i = 0; i < shrines.Length; i++) if (shrines[i].area == area) return shrines[i].recipe; return default; }
         public GearLine Gear(GearSlot s) { for (int i = 0; i < gear.Length; i++) if (gear[i].slot == s) return gear[i]; return default; }
         public float GearValue(GearSlot s, int tier) { GearLine g = Gear(s); return g.values == null ? 0f : g.values[Mathf.Clamp(tier, 1, Tiers.Max) - 1]; }
     }

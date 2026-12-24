@@ -429,7 +429,7 @@ namespace SON.EditorTools.Chapter
                     break;
                 }
                 case "plant": Gather(e.kind, "item_node_" + e.kind, 1, 0, id, e.x, e.y, new Color(1f, 0.85f, 0.6f, 0.3f)); break;
-                case "mineral": Gather(e.kind, "item_node_" + e.kind, 1, e.kind == "thep_co" ? 5 : 3, id, e.x, e.y, new Color(1f, 0.75f, 0.85f, 0.3f)); break;
+                case "mineral": Gather(e.kind, "item_node_" + e.kind, e.kind == "da_den" ? 2 : 1, e.kind == "thep_co" ? 5 : 3, id, e.x, e.y, new Color(1f, 0.75f, 0.85f, 0.3f)); break;
                 case "critter":
                 {
                     bool rabbit = e.kind == "tho", bird = e.kind == "co";
@@ -580,11 +580,11 @@ namespace SON.EditorTools.Chapter
                 Glow(s_alive, e.x, e.y + 6f, 40f, new Color(1f, 0.85f, 0.95f, 0.5f), 0.1f, SortOrder.BackProps - 1);
                 Light(e.x, e.y + 5f, 30f, Rose, 0.4f);
             }
-            SpriteActor a = Actor(g.transform, "Sprite", "prop_shrine_closed", e.x, e.y, 0.6f, SortOrder.Props + 4);
+            SpriteActor a = Actor(g.transform, "Sprite", "gear_temple_ruin", e.x, e.y, 0.6f, SortOrder.Props + 4);
             SpriteRenderer gl = Glow(g.transform, e.x, e.y + 2.2f, 15f, new Color(1f, 0.55f, 0.75f, 0.6f));
             g.AddComponent<BloomShrine>().Configure(e.id, new Vector2(3f, 4f), PixelfxImporter.LoadClip("shrine_bloom"), null);
             var v = g.AddComponent<ShrineView>();
-            v.Configure(a, gl, SpriteSheets.Clip("prop_shrine_closed"), SpriteSheets.Clip("prop_shrine_bloom"), SpriteSheets.Clip("prop_shrine_open"), e.id);
+            v.Configure(a, gl, SpriteSheets.Clip("gear_temple_ruin"), SpriteSheets.Clip("gear_temple_lit"), SpriteSheets.Clip("gear_temple_rise"), SpriteSheets.Clip("gear_temple_open"), e.id);
             v.SetRange(new Vector2(4f, 5f), 4.6f);
             Light(e.x, e.y + 3f, 15f, Rose, 0.45f);
         }
@@ -672,6 +672,7 @@ namespace SON.EditorTools.Chapter
             var a = g.AddComponent<AbilityAltar>();
             a.Configure(kim ? Ability.None : Ability.WallCling, kim ? ElementType.Kim : ElementType.None, e.id, e.need, "ability." + e.kind, v.gameObject, kim ? "ui_petal_kim" : "magnet");
             a.SetRange(new Vector2(5f, 6f), 5f);
+            if (kim) g.AddComponent<KimForgeTrial>();
         }
 
         /// <summary>Boss ghép từ các khúc của atlas Props_Colossus (Tools/son-art/build-colossus.mjs).</summary>

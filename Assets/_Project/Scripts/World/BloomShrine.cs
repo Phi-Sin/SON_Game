@@ -72,7 +72,7 @@ namespace SON.World
             CombatFeed.Push(new FeedEntry
             {
                 Position = transform.position + Vector3.up * 4.5f, Kind = FeedKind.Notice,
-                Label = fresh ? "Đài Hoa Nhụy — điểm hồi sinh" : "Đài Hoa Nhụy — hồi đầy", Time = Time.time,
+                Label = fresh ? "Đã lưu ở đền phép" : "Hồi đầy", Time = Time.time,
             });
         }
 

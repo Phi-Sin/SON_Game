@@ -106,8 +106,14 @@ namespace SON.Combat
         public Vector2 gripOffset;
         [Tooltip("Thu phóng hình vũ khí.")]
         public float scale = 1f;
+        [Tooltip("Khung ôm sát hình của từng bậc trong sheet, để vẽ biểu tượng.")]
+        public RectInt[] iconRects;
         [Tooltip("Vẽ sau thân (đại bác vác vai) để không che mặt.")]
         public bool behind;
+
+        string _shotSound;
+        /// <summary>Khóa âm thanh khi bắn.</summary>
+        public string ShotSound => _shotSound ??= "son_shot_" + id;
 
         [Header("Combo")]
         public WeaponBeat[] beats = Array.Empty<WeaponBeat>();

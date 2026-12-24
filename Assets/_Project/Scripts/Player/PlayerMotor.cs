@@ -89,6 +89,8 @@ namespace SON.Player
         public int DashDirection { get; private set; } = 1;
         public bool DashedThisStep { get; private set; }
         public float DashCooldownTimer => _dashCooldownTimer;
+        /// <summary>Giày đang mang: nhân thời gian hồi Dash.</summary>
+        public float DashCooldownScale { get; set; } = 1f;
         /// <summary>Dash được không: hết hồi, và nếu đang trên không thì còn lượt dash trên không.</summary>
         public bool CanDash => !IsDashing && !IsBashAiming && !IsSlamming && !IsGrappling && !IsSwimming && _dashCooldownTimer <= 0f && (Grounded || _airDashAvailable);
 
@@ -700,7 +702,7 @@ namespace SON.Player
             IsJumping = false;
             IsWallClinging = false;
             _dashTimer = _tuning.dashDuration;
-            _dashCooldownTimer = _tuning.dashCooldown;
+            _dashCooldownTimer = _tuning.dashCooldown * DashCooldownScale;
             _dashBufferTimer = 0f;
             if (!Grounded) _airDashAvailable = false;
             DashedThisStep = true;

@@ -20,7 +20,7 @@ namespace SON.Chapter
         { ability = a; element = e; flag = f; need = n; textId = text; view = v; icon = iconClip; }
 
         bool Ready => !WorldState.Has(flag) && (string.IsNullOrEmpty(need) || WorldState.Has(need));
-        public override string Prompt => "Nhận ấn";
+        public override string Prompt => element == ElementType.None ? "Nhận ấn" : "Chinh phục nguyên tố";
         public override bool Available => Ready;
 
         protected override void OnEnable() { base.OnEnable(); WorldState.FlagSet += OnFlag; view.SetActive(Ready); }
@@ -33,6 +33,12 @@ namespace SON.Chapter
         }
 
         public override void Interact()
+        {
+            var trial = GetComponent<ElementTrial>();
+            if (trial != null) trial.Begin(Grant); else Grant();
+        }
+
+        void Grant()
         {
             PlayerAbilities.Current.Grant(ability, element);
             GameFlow.ApplyWeapon();

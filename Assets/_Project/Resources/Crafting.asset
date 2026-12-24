@@ -469,9 +469,7 @@ MonoBehaviour:
     recipe:
       costs:
       - item: {fileID: 11400000, guid: 74e2a84ae69e01242bcf1f42681ded9b, type: 2}
-        count: 2
-      - item: {fileID: 11400000, guid: ea7e6892c315eb94fbb873604888ea65, type: 2}
-        count: 1
+        count: 3
       keep: {fileID: 0}
   - area: LoPhanUng
     recipe:
@@ -481,3 +479,110 @@ MonoBehaviour:
       - item: {fileID: 11400000, guid: 4aeeefda7594c05409f3a68b75e735ca, type: 2}
         count: 1
       keep: {fileID: 0}
+  tools:
+  - id: cao
+    displayName: "Cao H\u1ED3i M\xE1u"
+    description: "H\u1ED3i ngay 45% m\xE1u t\u1ED1i \u0111a."
+    kind: 0
+    color: {r: 1, g: 0.54901963, b: 0.5019608, a: 1}
+    value: 0.45
+    duration: 0
+    lifetime: 0
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 9028606cea3e12144afe52e8cddeabfe, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: c26baf786e7b70241badbc5d6d1b4f6e, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - id: cuong
+    displayName: "Thu\u1ED1c Cu\u1ED3ng L\u1EF1c"
+    description: "S\xE1t th\u01B0\u01A1ng +35% trong 25 gi\xE2y."
+    kind: 1
+    color: {r: 0.972549, g: 0.5019608, b: 0.15686275, a: 1}
+    value: 0.35
+    duration: 25
+    lifetime: 0
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 4982afd546524214e8c697a503b01030, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: cbde42a9beb1c684b81531f94b27c517, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - id: da
+    displayName: "Thu\u1ED1c Da \u0110\xE1"
+    description: "Gi\u1EA3m 35% s\xE1t th\u01B0\u01A1ng nh\u1EADn trong 25 gi\xE2y."
+    kind: 2
+    color: {r: 0.72156864, g: 0.65882355, b: 0.5647059, a: 1}
+    value: 0.35
+    duration: 25
+    lifetime: 0
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 6a4a478233b2fb346a9028790d0d36f1, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 74e2a84ae69e01242bcf1f42681ded9b, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - id: suong
+    displayName: "Thu\u1ED1c S\u01B0\u01A1ng"
+    description: "H\u1ED3i 6 Spirit m\u1ED7i gi\xE2y trong 15 gi\xE2y."
+    kind: 3
+    color: {r: 0.42352942, g: 0.7058824, b: 0.8, a: 1}
+    value: 6
+    duration: 15
+    lifetime: 0
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 6f2ae1477aaba684ba5a15a478ea2bb3, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 47fe52f694749074ea2f9e456c944ffc, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - id: gai
+    displayName: "B\u1EABy Gai"
+    description: "\u0110\u1EB7t xu\u1ED1ng \u0111\u1EA5t. Qu\xE1i gi\u1EABm v\xE0o th\xEC b\u1ECB gai \u0111\xE2m v\xE0 cho\xE1ng 1,2 gi\xE2y."
+    kind: 4
+    color: {r: 0.8862745, g: 0.91764706, b: 0.9411765, a: 1}
+    value: 5
+    duration: 1.2
+    lifetime: 60
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 055e1d72d19a7174bb9f516e6396ed8c, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 4aeeefda7594c05409f3a68b75e735ca, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - id: nhua
+    displayName: "B\u1EABy Nh\u1EF1a"
+    description: "\u0110\u1EB7t xu\u1ED1ng \u0111\u1EA5t. Qu\xE1i gi\u1EABm v\xE0o th\xEC d\xEDnh ch\xE2n 4 gi\xE2y."
+    kind: 5
+    color: {r: 1, g: 0.8, b: 0.36078432, a: 1}
+    value: 0
+    duration: 4
+    lifetime: 60
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: d2337b56d2580a245b80dc96f1d66720, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: c26baf786e7b70241badbc5d6d1b4f6e, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - id: baotu
+    displayName: "L\u1ECD B\xE0o T\u1EED"
+    description: "N\xE9m \u0111i, v\u1EE1 th\xE0nh v\xF9ng \u0111\u1ED9c trong 5 gi\xE2y, qu\xE1i \u1EDF trong b\u1ECB ch\u1EADm."
+    kind: 6
+    color: {r: 0.76862746, g: 0.627451, b: 0.9254902, a: 1}
+    value: 1.6
+    duration: 5
+    lifetime: 0
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 3be8198c0d443434bb79dec490c82539, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: cbde42a9beb1c684b81531f94b27c517, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  toolMax: 3

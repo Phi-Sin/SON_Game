@@ -1,0 +1,129 @@
+{
+ "frames": [
+  {
+   "filename": "gear_trap_baotu_cloud_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_1",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_2",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_3",
+   "frame": {
+    "x": 720,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_4",
+   "frame": {
+    "x": 960,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_5",
+   "frame": {
+    "x": 1200,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_6",
+   "frame": {
+    "x": 1440,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_7",
+   "frame": {
+    "x": 1680,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_8",
+   "frame": {
+    "x": 1920,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_9",
+   "frame": {
+    "x": 2160,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_10",
+   "frame": {
+    "x": 2400,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  },
+  {
+   "filename": "gear_trap_baotu_cloud_11",
+   "frame": {
+    "x": 2640,
+    "y": 0,
+    "w": 240,
+    "h": 144
+   }
+  }
+ ],
+ "meta": {
+  "image": "gear_trap_baotu_cloud.png",
+  "size": {
+   "w": 2880,
+   "h": 144
+  },
+  "pixelfx": {
+   "id": "son-sprites/gear_trap_baotu_cloud",
+   "fps": 9,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    121,
+    130
+   ]
+  }
+ }
+}

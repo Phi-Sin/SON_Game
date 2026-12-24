@@ -25,6 +25,17 @@ namespace SON.Chapter
         public static bool Right => (K != null && (K.rightArrowKey.wasPressedThisFrame || K.dKey.wasPressedThisFrame)) || (G != null && (G.dpad.right.wasPressedThisFrame || G.leftStick.right.wasPressedThisFrame));
         /// <summary>Giữ để bỏ qua cutscene.</summary>
         public static bool SkipHeld => (K != null && (K.escapeKey.isPressed || K.tabKey.isPressed)) || (G != null && G.buttonEast.isPressed);
+        /// <summary>Phím 1..4 (key 0..3): dùng đồ nghề, hoặc gán đồ nghề trong màn chế tạo.</summary>
+        public static bool Quick(int key) => K != null && K[Key.Digit1 + key].wasPressedThisFrame;
+        /// <summary>Nện búa trong thử thách rèn Kim: đúng phím đánh.</summary>
+        public static bool Strike => (K != null && K.jKey.wasPressedThisFrame) || Click || (G != null && G.buttonWest.wasPressedThisFrame);
+        public static bool PadNext => G != null && G.dpad.left.wasPressedThisFrame;
+        public static bool PadUse => G != null && G.dpad.right.wasPressedThisFrame;
+        // màn chế tạo
+        public static bool NextTab => (K != null && K.tabKey.wasPressedThisFrame) || (G != null && G.rightShoulder.wasPressedThisFrame);
+        public static bool PreviousTab => G != null && G.leftShoulder.wasPressedThisFrame;
+        public static bool EquipPick => (K != null && K.rKey.wasPressedThisFrame) || (G != null && G.buttonWest.wasPressedThisFrame);
+        public static bool InlayPick => (K != null && K.eKey.wasPressedThisFrame) || (G != null && G.buttonNorth.wasPressedThisFrame);
         public static bool UsingGamepad => G != null && G.wasUpdatedThisFrame;
     }
 }

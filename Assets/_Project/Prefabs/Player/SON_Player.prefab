@@ -267,6 +267,7 @@ GameObject:
   - component: {fileID: 8273682503613225631}
   - component: {fileID: 6118727619429883337}
   - component: {fileID: 2467118782707370712}
+  - component: {fileID: 7463347622576278393}
   m_Layer: 6
   m_Name: SON_Player
   m_TagString: Untagged
@@ -466,6 +467,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 60bf7b4feac93e246b49f344dbbb225a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.SonSfx
+--- !u!114 &7463347622576278393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061436114045160872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd52d35f883aee640bf0b03f1c90928f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.ToolBelt
 --- !u!1 &2390013792708434456
 GameObject:
   m_ObjectHideFlags: 0

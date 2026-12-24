@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: gear_temple_rise
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1146897747, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -1970815305, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -332434107, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -2134327939, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: 1152149201, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: 807912170, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -1114102824, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -269050905, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -52498408, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -706728211, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -1556191010, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -36245020, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -1622385318, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: 1293926002, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -1364602329, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: 1880273245, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -1652639960, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -2034137096, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -1023512768, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  - {fileID: -1531664011, guid: defc8258dc631d44eb987c8bda279194, type: 3}
+  fps: 12
+  loop: 0
+  source: son-sprites/gear_temple_rise
+  hands: []

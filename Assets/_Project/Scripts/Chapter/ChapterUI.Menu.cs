@@ -25,7 +25,7 @@ namespace SON.Chapter
         float _markTime;
         bool _left;
 
-        public static bool MenuOpen => s_ui != null && s_ui._menuOpen;
+        public static bool MenuOpen => s_ui != null && (s_ui._menuOpen || s_ui._craftOpen);
 
         void BuildMenu()
         {
@@ -239,11 +239,12 @@ namespace SON.Chapter
 
         void Controls(Action back) => Open("Phím điều khiển",
             "<color=#ffd36a>A D</color>  di chuyển          <color=#ffd36a>Space</color>  nhảy          <color=#ffd36a>Shift</color>  lướt\n" +
-            "<color=#ffd36a>J</color> / chuột trái  đánh          <color=#ffd36a>K</color>  kỹ năng nguyên tố          <color=#ffd36a>U</color>  tuyệt kỹ (đầy Nộ Hoa)\n" +
-            "<color=#ffd36a>1–5</color>, <color=#ffd36a>Q E</color>  đổi nguyên tố          <color=#ffd36a>R</color>  uống Bình Nhựa Hoa\n" +
+            "<color=#ffd36a>J</color> / chuột trái  đánh          <color=#ffd36a>Q</color>  đổi vũ khí gần, xa (đổi giữa combo vẫn nối đòn)\n" +
+            "<color=#ffd36a>K</color>  kỹ năng 1 của vũ khí (Spirit)          <color=#ffd36a>U</color>  kỹ năng 2 (Nộ Hoa)\n" +
+            "<color=#ffd36a>1 2 3 4</color>  thuốc và bẫy          <color=#ffd36a>R</color>  uống Bình Nhựa Hoa\n" +
             "<color=#ffd36a>Ctrl</color>  bám tường (khi đã học)          <color=#ffd36a>S + Space</color>  tụt qua bệ mỏng\n" +
             "<color=#ffd36a>F</color>  tương tác, nói chuyện          <color=#ffd36a>Esc</color>  tạm dừng\n\n" +
-            "Tay cầm: cần trái, A nhảy, B lướt, X đánh, Y kỹ năng, RT tuyệt kỹ / bám tường, LB RB đổi hệ, D-pad lên tương tác, D-pad xuống uống bình.",
+            "Tay cầm: cần trái, A nhảy, B lướt, X đánh, Y và RT hai kỹ năng, LB RB đổi vũ khí, D-pad lên tương tác, xuống uống bình, trái chọn đồ nghề, phải dùng.",
             1, _ => "Quay lại", _ => back(), back, null, false, 0, 1240f);
 
         // ---------- tạm dừng ----------
@@ -261,16 +262,17 @@ namespace SON.Chapter
 
         void PauseMenu()
         {
-            string[] o = { "Tiếp tục", "Sổ tay", "Cài đặt", "Về Đài Hoa gần nhất", "Về menu chờ" };
+            string[] o = { "Tiếp tục", "Trang bị và túi đồ", "Sổ tay", "Cài đặt", "Về đền gần nhất", "Về menu chờ" };
             Open("Tạm dừng", QuestLog(false), o.Length, i => o[i], i =>
             {
                 switch (i)
                 {
                     case 0: Unpause(); break;
-                    case 1: Open("Sổ tay", QuestLog(true), 1, _ => "Quay lại", _ => PauseMenu(), PauseMenu, null, false, 0, 1240f); break;
-                    case 2: Settings(PauseMenu); break;
-                    case 3: Unpause(); GameFlow.ReturnToSave(); break;
-                    case 4: Unpause(); GameFlow.ToTitle(); break;
+                    case 1: Close(); OpenCraft(CraftMode.View, () => { PlayerControl.Set(ControlLock.Menu, true); PauseMenu(); }); break;
+                    case 2: Open("Sổ tay", QuestLog(true), 1, _ => "Quay lại", _ => PauseMenu(), PauseMenu, null, false, 0, 1240f); break;
+                    case 3: Settings(PauseMenu); break;
+                    case 4: Unpause(); GameFlow.ReturnToSave(); break;
+                    case 5: Unpause(); GameFlow.ToTitle(); break;
                 }
             }, Unpause);
         }

@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "gear_trap_nhua_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_1",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_2",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_3",
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_4",
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_5",
+   "frame": {
+    "x": 560,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  }
+ ],
+ "meta": {
+  "image": "gear_trap_nhua.png",
+  "size": {
+   "w": 672,
+   "h": 64
+  },
+  "pixelfx": {
+   "id": "son-sprites/gear_trap_nhua",
+   "fps": 6,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    57,
+    58
+   ]
+  }
+ }
+}

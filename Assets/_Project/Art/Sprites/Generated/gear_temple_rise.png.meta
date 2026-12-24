@@ -1,0 +1,583 @@
+fileFormatVersion: 2
+guid: defc8258dc631d44eb987c8bda279194
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1880736123629058025
+    second: gear_temple_rise_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gear_temple_rise_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e78b593d74f817419773adff6c1a8c5
+      internalID: -1146897747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_001
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d2b2b94da042ba4b887608709d24771
+      internalID: -1970815305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_002
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a687fb4837bab644b97271c3b48d2298
+      internalID: -332434107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_003
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7638d21cc60ca348a36a0e0e0b55b42
+      internalID: -2134327939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78305643ba8838c45aea6e300cf0c2fd
+      internalID: 1152149201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_005
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b6fe8734251a1f4cb5afef1ad9ec9e5
+      internalID: 807912170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_006
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 653399a111a16ef498f1354fa59d3a4f
+      internalID: -1114102824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_007
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de9f42668396b7e48be92dc9669bedc5
+      internalID: -269050905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_008
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27e7ea990190fc243a46ded556f6b720
+      internalID: -52498408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_009
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e3ef53db9ccc8d4fb26e9e7bd19aaf5
+      internalID: -706728211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_010
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8bd94bfc3d777a4b8b7735eb239c0bb
+      internalID: -1556191010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_011
+      rect:
+        serializedVersion: 2
+        x: 3168
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b33eb066709e65c41a4f8973106c1d62
+      internalID: -36245020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_012
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ead3d131a620c844aa1c0d6d4b52dde8
+      internalID: -1622385318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_013
+      rect:
+        serializedVersion: 2
+        x: 3744
+        y: 232
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3946e868abcbaf840843a6ee72d02b46
+      internalID: 1293926002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f1831468c3b28a4c946c752d180404f
+      internalID: -1364602329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_015
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9504415f81d62e34e8ada4436d0ad215
+      internalID: 1880273245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_016
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd5308618d33ae741846ca0ce11f8b43
+      internalID: -1652639960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_017
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dc4e6a5e17f1954d94530aab3113658
+      internalID: -2034137096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_018
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10bdfbc28b5b0094cac96743939838d5
+      internalID: -1023512768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gear_temple_rise_019
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 288
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5034722, y: 0.04310345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6df665ddf05f32a41b0334289c8a3ee4
+      internalID: -1531664011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4042ad9e05693e24ebdf2ddea803d87a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gear_temple_rise_000: -1146897747
+      gear_temple_rise_001: -1970815305
+      gear_temple_rise_002: -332434107
+      gear_temple_rise_003: -2134327939
+      gear_temple_rise_004: 1152149201
+      gear_temple_rise_005: 807912170
+      gear_temple_rise_006: -1114102824
+      gear_temple_rise_007: -269050905
+      gear_temple_rise_008: -52498408
+      gear_temple_rise_009: -706728211
+      gear_temple_rise_010: -1556191010
+      gear_temple_rise_011: -36245020
+      gear_temple_rise_012: -1622385318
+      gear_temple_rise_013: 1293926002
+      gear_temple_rise_014: -1364602329
+      gear_temple_rise_015: 1880273245
+      gear_temple_rise_016: -1652639960
+      gear_temple_rise_017: -2034137096
+      gear_temple_rise_018: -1023512768
+      gear_temple_rise_019: -1531664011
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: b1b553d7eeb71be137f5cf249de612e4
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -28,6 +28,16 @@ namespace SON.Combat
             Hp = MaxHp;
         }
 
+        /// <summary>Đổi trần máu và Spirit (giáp). Trần tăng thì phần tăng thêm được cộng luôn.</summary>
+        public void SetCaps(float maxHp, float maxSpirit)
+        {
+            float hp = Mathf.Max(1f, maxHp), spirit = Mathf.Max(1f, maxSpirit);
+            if (Hp > 0f) Hp = Mathf.Clamp(Hp + Mathf.Max(0f, hp - MaxHp), 1f, hp);
+            Spirit = Mathf.Min(Spirit, spirit);
+            MaxHp = hp;
+            MaxSpirit = spirit;
+        }
+
         public void Heal(float amount) => Hp = Mathf.Min(MaxHp, Hp + Mathf.Max(0f, amount));
 
         public void GainSpirit(float amount) => Spirit = Mathf.Clamp(Spirit + amount, 0f, MaxSpirit);

@@ -40,6 +40,11 @@ namespace SON.Chapter
         public string ranged = "cung";
         /// <summary>Bậc sáu món giáp theo thứ tự GearSlot.</summary>
         public int[] gear = { 1, 1, 1, 1, 1, 1 };
+        /// <summary>Số thuốc và bẫy đang mang, theo thứ tự CraftingSO.tools.</summary>
+        public int[] tools = new int[ToolKinds];
+        /// <summary>Món nằm ở phím 1..4.</summary>
+        public int[] quick = { 0, 1, 4, 6 };
+        public const int ToolKinds = 7;
         public float playTime;
         public int deaths;
 
@@ -54,11 +59,17 @@ namespace SON.Chapter
         {
             if (weapons == null) weapons = new List<WeaponSave>();
             if (gear == null || gear.Length != 6) gear = new[] { 1, 1, 1, 1, 1, 1 };
+            if (tools == null || tools.Length != ToolKinds) tools = new int[ToolKinds];
+            if (quick == null || quick.Length != 4) quick = new[] { 0, 1, 4, 6 };
             if (Weapon("kiem") == null)
             {
+                // save cũ: đền đã mở thì dịch chuyển được rồi, giữ nguyên quyền đó
+                for (int i = flags.Count - 1; i >= 0; i--) if (flags[i].StartsWith("shrine_")) flags.Add("rebuilt_" + flags[i].Substring(7));
                 weapons.Add(new WeaponSave { id = "kiem", tier = Mathf.Max(1, weaponTier) });
                 if (weaponTier >= 2 && !flags.Contains("own_goblin_heart")) flags.Add("own_goblin_heart"); // tim đã dùng ở lò rèn cũ
             }
+            // save cũ đã hạ boss đầu tiên thì cũng được khảm nguyên tố
+            if (flags.Contains("boss_goblin") && !flags.Contains(WorldState.Inlay)) flags.Add(WorldState.Inlay);
             if (Weapon("cung") == null) weapons.Add(new WeaponSave { id = "cung" });
             if (Weapon(melee) == null) melee = "kiem";
             if (Weapon(ranged) == null) ranged = "cung";

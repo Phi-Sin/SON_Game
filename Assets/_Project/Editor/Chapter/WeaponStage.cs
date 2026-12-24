@@ -43,7 +43,7 @@ namespace SON.EditorTools.Chapter
             GameFlow.SkipCutscenes = true;
             EditorApplication.playModeStateChanged -= OnMode;
             EditorApplication.playModeStateChanged += OnMode;
-            foreach (var t in GameFlow.TestStarts) if (t.Area == area) { GameFlow.StartAt(t); return; }
+            foreach (var t in GameFlow.TestStarts) if (t.Area == area || t.Label == area) { GameFlow.StartAt(t); return; }
         }
 
         /// <summary>Rời play mode thì trả lại chỗ lưu thật cho người chơi.</summary>

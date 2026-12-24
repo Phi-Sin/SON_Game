@@ -35,13 +35,13 @@ namespace SON.Chapter
 
         void OnEnable()
         {
-            if (_combat != null) { _combat.Attacked += OnAttack; _combat.Casted += OnCast; _combat.ReactionTriggered += OnReaction; }
+            if (_combat != null) { _combat.Attacked += OnAttack; _combat.Casted += OnCast; _combat.ReactionTriggered += OnReaction; _combat.Swapped += OnSwap; _combat.Fired += OnFire; _combat.Guarded += OnGuard; }
             if (_health != null) _health.Damaged += OnHurt;
         }
 
         void OnDisable()
         {
-            if (_combat != null) { _combat.Attacked -= OnAttack; _combat.Casted -= OnCast; _combat.ReactionTriggered -= OnReaction; }
+            if (_combat != null) { _combat.Attacked -= OnAttack; _combat.Casted -= OnCast; _combat.ReactionTriggered -= OnReaction; _combat.Swapped -= OnSwap; _combat.Fired -= OnFire; _combat.Guarded -= OnGuard; }
             if (_health != null) _health.Damaged -= OnHurt;
         }
 
@@ -59,6 +59,10 @@ namespace SON.Chapter
         void OnAttack(int step, ElementType element) => AudioDirector.Play(element == ElementType.Kim ? "son_attack_kim" : "son_attack", 0.85f);
         void OnCast(bool ultimate) => AudioDirector.Play(ultimate ? "son_ultimate" : "son_skill");
         void OnReaction(SynergyReaction r, Vector3 at) => AudioDirector.Play("son_reaction");
+        void OnSwap(int slot) => AudioDirector.Play("son_swap", 0.7f);
+        void OnGuard() => AudioDirector.Play("son_guard", 0.8f);
+        // mỗi vũ khí xa một tiếng: son_shot_cung, son_shot_no, son_shot_sung, son_shot_phao
+        void OnFire(Vector2 at) { if (_combat.Held.weapon != null) AudioDirector.Play(_combat.Held.weapon.ShotSound, 0.8f); }
         void OnHurt(float damage) => AudioDirector.Play("son_hurt");
 
         void Update()

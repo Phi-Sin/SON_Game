@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "gear_trap_nhua_snap_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_snap_1",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_snap_2",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_snap_3",
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_snap_4",
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_snap_5",
+   "frame": {
+    "x": 560,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_snap_6",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  },
+  {
+   "filename": "gear_trap_nhua_snap_7",
+   "frame": {
+    "x": 784,
+    "y": 0,
+    "w": 112,
+    "h": 64
+   }
+  }
+ ],
+ "meta": {
+  "image": "gear_trap_nhua_snap.png",
+  "size": {
+   "w": 896,
+   "h": 64
+  },
+  "pixelfx": {
+   "id": "son-sprites/gear_trap_nhua_snap",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    57,
+    58
+   ]
+  }
+ }
+}
