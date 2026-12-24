@@ -716,6 +716,9 @@ namespace SON.Player
             return true;
         }
 
+        /// <summary>Quay mặt ngay (lách ra sau lưng mục tiêu).</summary>
+        public void Face(int dir) { if (dir != 0) Facing = dir > 0 ? 1 : -1; }
+
         void EndDash()
         {
             IsDashing = false;

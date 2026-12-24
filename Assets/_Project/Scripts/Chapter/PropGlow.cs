@@ -22,6 +22,7 @@ namespace SON.Chapter
         MaterialPropertyBlock _mpb;
         static readonly int FlashId = Shader.PropertyToID("_Flash");
 
+        public bool StopsShots => false;
         public Rect StrikeBounds => new Rect((Vector2)transform.position - new Vector2(size.x * 0.5f, 0f), size);
         /// <summary>0 = nghỉ, 1 = bừng sáng hẳn.</summary>
         public float Level => _k;

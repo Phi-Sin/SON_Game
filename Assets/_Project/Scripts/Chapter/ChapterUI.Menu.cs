@@ -301,7 +301,7 @@ namespace SON.Chapter
             b.Append('\n');
             for (int i = 0; i <= 3; i++) if (WorldState.Has("stele_" + i)) b.Append("<color=#c8b8f0>").Append(Story.Text("stele" + i)).Append("</color>\n");
             int t = Mathf.RoundToInt(WorldState.Data.playTime);
-            b.Append("\nThời gian chơi: ").Append(t / 60).Append(" phút ").Append(t % 60).Append(" giây   ·   Ngã xuống: ").Append(WorldState.Data.deaths).Append(" lần   ·   Vũ khí: Bậc ").Append(WorldState.Data.weaponTier == 2 ? "II" : "I");
+            b.Append("\nThời gian chơi: ").Append(t / 60).Append(" phút ").Append(t % 60).Append(" giây   ·   Ngã xuống: ").Append(WorldState.Data.deaths).Append(" lần   ·   Vũ khí: Bậc ").Append(WorldState.Data.Weapon(WorldState.Data.melee)?.tier ?? 1);
             return b.ToString();
         }
 
@@ -320,7 +320,7 @@ namespace SON.Chapter
             SaveData d = WorldState.Data;
             int t = Mathf.RoundToInt(d.playTime), steles = 0;
             for (int i = 1; i <= 3; i++) if (WorldState.Has("stele_" + i)) steles++;
-            string body = $"Lõi Kim đã trở về. Cánh hoa đầu tiên lại sáng.\n\nThời gian: {t / 60} phút {t % 60} giây\nNgã xuống: {d.deaths} lần\nMảnh Hồi Ức: {steles}/3\nBình Nhựa Hoa: {d.flaskMax}\nVũ khí: Bậc {(d.weaponTier == 2 ? "II" : "I")}";
+            string body = $"Lõi Kim đã trở về. Cánh hoa đầu tiên lại sáng.\n\nThời gian: {t / 60} phút {t % 60} giây\nNgã xuống: {d.deaths} lần\nMảnh Hồi Ức: {steles}/3\nBình Nhựa Hoa: {d.flaskMax}\nVũ khí: Bậc {d.Weapon(d.melee)?.tier ?? 1}";
             Choose("Hết Chương 1", body, new[] { "Ở lại vùng đất hoang", "Về menu chờ" }, i => { if (i == 1) GameFlow.ToTitle(); });
         }
     }

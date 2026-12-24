@@ -82,17 +82,19 @@ namespace SON.Tests
         {
             yield return Go("KhoVuKhi");
             PlayerAbilities.Current.Grant(Ability.None, ElementType.Kim);
+            GameFlow.ApplyWeapon();
             PlayerCombat c = PlayerHealth.Current.GetComponent<PlayerCombat>();
             Put(340f, 142.1f);
             yield return new WaitForSeconds(0.2f);
             Put(347f, 142.1f);
             yield return new WaitForSeconds(0.2f);
             if (c.Facing < 0) Assert.Inconclusive("SON phải quay mặt sang phải");
-            c.Stance.Select(ElementType.Hoa);
+            Assert.AreEqual(ElementType.Hoa, c.Held.element, "kiếm mang Tàn Hỏa");
             c.Attack();
-            yield return new WaitForSeconds(0.3f);
+            yield return new WaitForSeconds(0.9f);
             Assert.IsFalse(WorldState.Has("gate_kho1"), "Hỏa không được mở cổng xích");
-            c.Stance.Select(ElementType.Kim);
+            c.Swap();
+            Assert.AreEqual(ElementType.Kim, c.Held.element, "vũ khí xa tự nhận Kim");
             for (int i = 0; i < 4 && !WorldState.Has("gate_kho1"); i++) { c.Attack(); yield return new WaitForSeconds(0.4f); }
             Assert.IsTrue(WorldState.Has("gate_kho1"), "Kim phải mở được cổng xích");
         }

@@ -35,6 +35,7 @@ namespace SON.Chapter
         public override void Interact()
         {
             PlayerAbilities.Current.Grant(ability, element);
+            GameFlow.ApplyWeapon();
             VfxPool.Play(SpriteBankSO.Fx(element == ElementType.Kim ? "kim_ult" : "react_condense"), transform.position + Vector3.up * 2f);
             AudioDirector.Play("ability_get");
             ScreenShake.Kick(0.3f);

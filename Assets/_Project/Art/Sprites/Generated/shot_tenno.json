@@ -1,0 +1,39 @@
+{
+ "frames": [
+  {
+   "filename": "shot_tenno_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 48
+   }
+  },
+  {
+   "filename": "shot_tenno_1",
+   "frame": {
+    "x": 80,
+    "y": 0,
+    "w": 80,
+    "h": 48
+   }
+  }
+ ],
+ "meta": {
+  "image": "shot_tenno.png",
+  "size": {
+   "w": 160,
+   "h": 48
+  },
+  "pixelfx": {
+   "id": "son-sprites/shot_tenno",
+   "fps": 1,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    41,
+    26
+   ]
+  }
+ }
+}

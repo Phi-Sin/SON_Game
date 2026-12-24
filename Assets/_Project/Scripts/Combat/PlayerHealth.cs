@@ -82,6 +82,10 @@ namespace SON.Combat
         void OnEnable() => Current = this;
         void OnDisable() { if (Current == this) Current = null; }
 
+        /// <summary>Giáp đang mặc và thuốc: nhân sát thương và lực hất phải chịu.</summary>
+        public float DamageTaken { get; set; } = 1f;
+        public float KnockbackTaken { get; set; } = 1f;
+
         /// <summary>
         /// Nhận một đòn từ <paramref name="source"/> (vị trí kẻ đánh, để hất ra xa). Bỏ qua nếu đang bất tử / đã ngã.
         /// <paramref name="knockback"/>: hệ số hất lùi của đòn. Trả về true nếu đòn có tác dụng.
@@ -90,6 +94,10 @@ namespace SON.Combat
         {
             if (Invulnerable || _combat.Vitals == null || damage <= 0f) return false;
             CombatTuningSO t = Tuning;
+            // thế đỡ của khiên / côn: không mất máu, có một thoáng bất tử để không bị đòn thứ hai của cùng cú đánh
+            if (_combat.TryGuard(source)) { _invulnerable = Mathf.Max(_invulnerable, t.hurtInvulnerability * 0.4f); return false; }
+            damage *= DamageTaken;
+            knockback *= KnockbackTaken;
             float toHp = Vitals.TakeDamage(damage);
             _combat.Interrupt();
 

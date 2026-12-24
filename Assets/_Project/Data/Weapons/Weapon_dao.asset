@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39d6f072363923244abaebbf7b205745, type: 3}
+  m_Name: Weapon_dao
+  m_EditorClassIdentifier: SON.Gameplay::SON.Combat.WeaponSO
+  id: dao
+  displayName: "\u0110ao"
+  description: "N\u1EB7ng v\xE0 ch\u1EADm, ph\xE1 gi\xE1p gi\u1ECFi nh\u1EA5t."
+  ranged: 0
+  hand: 0
+  restAngle: 70
+  gripOffset: {x: 0, y: 0}
+  scale: 1
+  behind: 0
+  beats:
+  - clip: {fileID: 11400000, guid: 8edb88680e124f74891bc9800c6b6831, type: 2}
+    damage: 1.4
+    hitAt: 0.126
+    next: 0.25500003
+    reach: {x: 3.2, y: 3}
+    knockback: 1
+    step: 4
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  - clip: {fileID: 11400000, guid: 12455d8c986205f46ad29758bdf31fce, type: 2}
+    damage: 1.4
+    hitAt: 0.126
+    next: 0.25500003
+    reach: {x: 3.2, y: 3}
+    knockback: 1
+    step: 4
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  - clip: {fileID: 11400000, guid: 8053b46205adbe34587d55fbe1a6827b, type: 2}
+    damage: 2.3
+    hitAt: 0.23571429
+    next: 0.36428574
+    reach: {x: 3.6, y: 3.6}
+    knockback: 1.8
+    step: 6
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  flow:
+    clip: {fileID: 11400000, guid: 7bd0b93a9fa162a4fa2d7e49f036b1e5, type: 2}
+    damage: 0.8
+    hitAt: 0.18461539
+    next: 0.3323077
+    reach: {x: 3.2, y: 3.2}
+    knockback: 0.4
+    step: 0
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  draw:
+    clip: {fileID: 11400000, guid: d7594038e49bdfe428d27b2f66b31eb2, type: 2}
+    damage: 1.2
+    hitAt: 0.2109375
+    next: 0.2390625
+    reach: {x: 3, y: 3}
+    knockback: 0.8
+    step: 6
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  shot:
+    speed: 0
+    range: 0
+    radius: 0
+    blastRadius: 0
+    muzzleHeight: 0
+    visualLift: 0
+    flight: {fileID: 0}
+    impact: {fileID: 0}
+    sprite: {fileID: 0}
+    spin: 0
+    pierce: 0
+    stun: 0
+    root: 0
+  muzzleFlash: 0
+  skill:
+    displayName: "B\u1ED5 Gi\xE1p"
+    description: "B\u1ED5 th\u1EB3ng xu\u1ED1ng, gi\xE1p v\u1EE1 nhanh g\u1EA5p ba."
+    kind: 3
+    clip: {fileID: 11400000, guid: 8053b46205adbe34587d55fbe1a6827b, type: 2}
+    cost: 30
+    cooldown: 2.8
+    damage: 2.4
+    armorScale: 3
+    hits: 1
+    interval: 0
+    delay: 0.23
+    reach: {x: 3.8, y: 4}
+    stun: 0
+    root: 0
+    knockback: 1
+    duration: 0
+    push: {x: 6, y: 0}
+    spread: 0
+    streak: {fileID: 0}
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      visualLift: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+      sprite: {fileID: 0}
+      spin: 0
+      pierce: 0
+      stun: 0
+      root: 0
+  burst:
+    displayName: "S\xF3ng \u0110\u1EA5t"
+    description: "Ch\xE9m xu\u1ED1ng \u0111\u1EA5t, s\xF3ng ch\u1EA1y d\xE0i v\u1EC1 ph\xEDa tr\u01B0\u1EDBc."
+    kind: 7
+    clip: {fileID: 11400000, guid: 8053b46205adbe34587d55fbe1a6827b, type: 2}
+    cost: 50
+    cooldown: 6
+    damage: 3.4
+    armorScale: 1.6
+    hits: 1
+    interval: 0
+    delay: 0.23
+    reach: {x: 0, y: 0}
+    stun: 0
+    root: 0
+    knockback: 0
+    duration: 0
+    push: {x: 0, y: 0}
+    spread: 0
+    streak: {fileID: 0}
+    shot:
+      speed: 20
+      range: 15
+      radius: 0.9
+      blastRadius: 0
+      muzzleHeight: 1
+      visualLift: 0
+      flight: {fileID: 11400000, guid: 6b610a9e42fdb4c4bb5fb916d8145b94, type: 2}
+      impact: {fileID: 11400000, guid: 364ad43658dff7d4f9dbfad7a73d1f99, type: 2}
+      sprite: {fileID: 0}
+      spin: 0
+      pierce: 1
+      stun: 0.8
+      root: 0
+  body: {fileID: 11400000, guid: b7f192c843c1aa84dac6ef1e6e647f00, type: 2}
+  glow: {fileID: 11400000, guid: 52ff0c9ccc2dc8b44b6e059e3b795a3a, type: 2}
+  myth: {fileID: 11400000, guid: 26233dbd792a15446bdc112ea66ca561, type: 2}
+  tip: {x: 1.91, y: 2.88}
+  trailFrom: 0.35
+  flail: 0
+  flailLink: 1.2
+  stringNear: {x: 0, y: 0}
+  stringFar: {x: 0, y: 0}

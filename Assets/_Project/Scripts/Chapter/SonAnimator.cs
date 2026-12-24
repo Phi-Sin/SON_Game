@@ -26,6 +26,8 @@ namespace SON.Chapter
         float _ghostTimer;
         int _nextGhost;
         VfxClipSO _action;
+        bool _move;
+        float _actionSpeed = 1f;
         float _actionTime;
         bool _wasGrounded = true;
         float _landTime;
@@ -35,6 +37,8 @@ namespace SON.Chapter
         /// <summary>Cutscene / nghỉ ở đài ép một clip (null = trả lại).</summary>
         public VfxClipSO Override { get; set; }
         public SpriteActor Actor => _actor;
+        /// <summary>Đang chạy một động tác vũ khí (đòn, thu thế, tráo, kỹ năng).</summary>
+        public bool InMove => _move && _action != null && _actor.Clip == _action;
 
         void Awake()
         {
@@ -68,18 +72,27 @@ namespace SON.Chapter
 
         void OnEnable()
         {
-            if (_combat != null) { _combat.Attacked += OnAttack; _combat.Casted += OnCast; }
+            if (_combat != null) { _combat.Attacked += OnAttack; _combat.Casted += OnCast; _combat.MovePlayed += OnMove; _combat.MoveCancelled += OnMoveCancelled; }
             if (_health != null) { _health.Damaged += OnHurt; _health.Respawned += OnRespawn; }
         }
 
         void OnDisable()
         {
-            if (_combat != null) { _combat.Attacked -= OnAttack; _combat.Casted -= OnCast; }
+            if (_combat != null) { _combat.Attacked -= OnAttack; _combat.Casted -= OnCast; _combat.MovePlayed -= OnMove; _combat.MoveCancelled -= OnMoveCancelled; }
             if (_health != null) { _health.Damaged -= OnHurt; _health.Respawned -= OnRespawn; }
         }
 
-        void OnAttack(int beat, ElementType e) => Act(e == ElementType.Kim ? _attackKim[beat % 3] : _attack[beat % 3]);
-        void OnCast(bool ultimate) => Act(_cast);
+        void OnMove(VfxClipSO c, float speed, bool trail)
+        {
+            if (c == null) return;
+            Act(c);
+            _move = true;
+            _actionSpeed = Mathf.Max(0.1f, speed);
+            _actionTime = c.Duration / _actionSpeed;
+        }
+        void OnMoveCancelled() { if (_move) { _action = null; _move = false; } }
+        void OnAttack(int beat, ElementType e) { if (!_combat.Armed) Act(e == ElementType.Kim ? _attackKim[beat % 3] : _attack[beat % 3]); }
+        void OnCast(bool ultimate) { if (!_combat.Armed) Act(_cast); }
         void OnHurt(float amount) => Act(_hurt);
         void OnRespawn() { _action = null; Override = null; _actor.Play(_idle, true); }
 
@@ -87,6 +100,8 @@ namespace SON.Chapter
         {
             if (c == null) return;
             _action = c;
+            _move = false;
+            _actionSpeed = 1f;
             _actionTime = c.Duration;
             _actor.Play(c, true);
         }
@@ -108,7 +123,7 @@ namespace SON.Chapter
 
             if (_health != null && _health.IsDead) _actor.Play(_death);
             else if (Override != null) _actor.Play(Override);
-            else if (_action != null && !(m.IsDashing && _action != _hurt)) { /* giữ clip đòn đang chạy */ }
+            else if (_action != null && !(m.IsDashing && _action != _hurt && !_combat.Casting)) { _actor.Speed = _actionSpeed; }
             else if (m.IsDashing) { _action = null; _actor.Play(_dash); }
             else if (m.IsWallClinging)
             {

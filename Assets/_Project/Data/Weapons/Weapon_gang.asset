@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39d6f072363923244abaebbf7b205745, type: 3}
+  m_Name: Weapon_gang
+  m_EditorClassIdentifier: SON.Gameplay::SON.Combat.WeaponSO
+  id: gang
+  displayName: "G\u0103ng \u0110\u1EA5m"
+  description: "R\u1EA5t nhanh, ph\u1EA3i \xE1p s\xE1t."
+  ranged: 0
+  hand: 2
+  restAngle: 25
+  gripOffset: {x: 0, y: 0}
+  scale: 0.78
+  behind: 0
+  beats:
+  - clip: {fileID: 11400000, guid: 70cbd6608d921eb469817df7d51efa71, type: 2}
+    damage: 0.7
+    hitAt: 0.1
+    next: 0.18
+    reach: {x: 1.9, y: 2.4}
+    knockback: 0.4
+    step: 4
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  - clip: {fileID: 11400000, guid: cb55c1d20e793d9478d35abd1c9dd6ee, type: 2}
+    damage: 0.7
+    hitAt: 0.1
+    next: 0.18
+    reach: {x: 1.9, y: 2.4}
+    knockback: 0.4
+    step: 4
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  - clip: {fileID: 11400000, guid: 69419b8fccf67594b8c2ac51f310bb8b, type: 2}
+    damage: 1.4
+    hitAt: 0.14666668
+    next: 0.26400003
+    reach: {x: 2.3, y: 3}
+    knockback: 1.6
+    step: 7
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  flow:
+    clip: {fileID: 11400000, guid: 6213ccd280280844ebc69ef6919802e9, type: 2}
+    damage: 0.5
+    hitAt: 0.16923077
+    next: 0.3046154
+    reach: {x: 2.4, y: 3}
+    knockback: 0.4
+    step: 0
+    around: 1
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  draw:
+    clip: {fileID: 11400000, guid: d7594038e49bdfe428d27b2f66b31eb2, type: 2}
+    damage: 1.2
+    hitAt: 0.2109375
+    next: 0.2390625
+    reach: {x: 3, y: 3}
+    knockback: 0.8
+    step: 6
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  shot:
+    speed: 0
+    range: 0
+    radius: 0
+    blastRadius: 0
+    muzzleHeight: 0
+    visualLift: 0
+    flight: {fileID: 0}
+    impact: {fileID: 0}
+    sprite: {fileID: 0}
+    spin: 0
+    pierce: 0
+    stun: 0
+    root: 0
+  muzzleFlash: 0
+  skill:
+    displayName: "Li\xEAn Ho\xE0n Quy\u1EC1n"
+    description: "T\xE1m c\xFA \u0111\u1EA5m li\u1EC1n tay."
+    kind: 5
+    clip: {fileID: 11400000, guid: 70cbd6608d921eb469817df7d51efa71, type: 2}
+    cost: 25
+    cooldown: 2.4
+    damage: 0.55
+    armorScale: 1
+    hits: 8
+    interval: 0.07
+    delay: 0.08
+    reach: {x: 2.6, y: 2.6}
+    stun: 0
+    root: 0
+    knockback: 0
+    duration: 0
+    push: {x: 0, y: 0}
+    spread: 0
+    streak: {fileID: 0}
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      visualLift: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+      sprite: {fileID: 0}
+      spin: 0
+      pierce: 0
+      stun: 0
+      root: 0
+  burst:
+    displayName: "M\xF3c H\u1EA5t Tr\u1EDDi"
+    description: "C\xFA m\xF3c h\u1EA5t tung m\u1EE5c ti\xEAu, \u0111\u1EC3 l\u1EA1i n\xF3 cho\xE1ng."
+    kind: 5
+    clip: {fileID: 11400000, guid: 69419b8fccf67594b8c2ac51f310bb8b, type: 2}
+    cost: 50
+    cooldown: 6
+    damage: 3.4
+    armorScale: 1
+    hits: 1
+    interval: 0
+    delay: 0.15
+    reach: {x: 2.8, y: 4}
+    stun: 1.6
+    root: 0
+    knockback: 2
+    duration: 0
+    push: {x: 4, y: 8}
+    spread: 0
+    streak: {fileID: 0}
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      visualLift: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+      sprite: {fileID: 0}
+      spin: 0
+      pierce: 0
+      stun: 0
+      root: 0
+  body: {fileID: 11400000, guid: 66b55f9a040948d4da6a8b170cec4016, type: 2}
+  glow: {fileID: 11400000, guid: 0cd0fde831936c64bb8c9120fc905109, type: 2}
+  myth: {fileID: 11400000, guid: 9511a58defd28234c96abc0e3e2f5c05, type: 2}
+  tip: {x: 0.5, y: 1.06}
+  trailFrom: 0
+  flail: 0
+  flailLink: 1.2
+  stringNear: {x: 0, y: 0}
+  stringFar: {x: 0, y: 0}

@@ -15,6 +15,7 @@ namespace SON.Chapter
         Renderer _r;
         float _boost, _next;
 
+        public bool StopsShots => false;
         public Rect StrikeBounds => new Rect((Vector2)transform.position - Vector2.one * radius, Vector2.one * (radius * 2f));
         public void Configure(float r, float degreesPerSecond, bool isValve, Color c) { radius = r; idle = degreesPerSecond; valve = isValve; spark = c; }
 

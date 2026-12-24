@@ -56,6 +56,7 @@ namespace SON.EditorTools.Chapter
                 if (a == null) a = v.gameObject.AddComponent<SpriteActor>();
                 a.Configure(idle);
                 if (v.GetComponent<SonAnimator>() == null) v.gameObject.AddComponent<SonAnimator>();
+                if (v.GetComponent<WeaponView>() == null) v.gameObject.AddComponent<WeaponView>();
                 if (root.GetComponent<FlaskBelt>() == null) root.AddComponent<FlaskBelt>();
                 if (root.GetComponent<SonSfx>() == null) root.AddComponent<SonSfx>();
                 var so = new SerializedObject(root.GetComponent<OriMovementController>());

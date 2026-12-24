@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39d6f072363923244abaebbf7b205745, type: 3}
+  m_Name: Weapon_songkiem
+  m_EditorClassIdentifier: SON.Gameplay::SON.Combat.WeaponSO
+  id: songkiem
+  displayName: "Song Ki\u1EBFm Ng\u1EAFn"
+  description: "Hai l\u01B0\u1EE1i thay nhau ch\xE9m kh\xF4ng ngh\u1EC9."
+  ranged: 0
+  hand: 2
+  restAngle: 45
+  gripOffset: {x: 0, y: 0}
+  scale: 1
+  behind: 0
+  beats:
+  - clip: {fileID: 11400000, guid: 70cbd6608d921eb469817df7d51efa71, type: 2}
+    damage: 0.8
+    hitAt: 0.1
+    next: 0.18
+    reach: {x: 2.5, y: 2.6}
+    knockback: 0.4
+    step: 4
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  - clip: {fileID: 11400000, guid: cb55c1d20e793d9478d35abd1c9dd6ee, type: 2}
+    damage: 0.8
+    hitAt: 0.1
+    next: 0.18
+    reach: {x: 2.5, y: 2.6}
+    knockback: 0.4
+    step: 4
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  - clip: {fileID: 11400000, guid: 69419b8fccf67594b8c2ac51f310bb8b, type: 2}
+    damage: 1.4
+    hitAt: 0.14666668
+    next: 0.26400003
+    reach: {x: 2.9, y: 3}
+    knockback: 0.8
+    step: 7
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  flow:
+    clip: {fileID: 11400000, guid: 6213ccd280280844ebc69ef6919802e9, type: 2}
+    damage: 0.6
+    hitAt: 0.16923077
+    next: 0.3046154
+    reach: {x: 4, y: 3}
+    knockback: 0.4
+    step: 0
+    around: 1
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  draw:
+    clip: {fileID: 11400000, guid: d7594038e49bdfe428d27b2f66b31eb2, type: 2}
+    damage: 1.2
+    hitAt: 0.2109375
+    next: 0.2390625
+    reach: {x: 3, y: 3}
+    knockback: 0.8
+    step: 6
+    around: 0
+    streak: {fileID: 0}
+    shots: 0
+    spread: 0
+  shot:
+    speed: 0
+    range: 0
+    radius: 0
+    blastRadius: 0
+    muzzleHeight: 0
+    visualLift: 0
+    flight: {fileID: 0}
+    impact: {fileID: 0}
+    sprite: {fileID: 0}
+    spin: 0
+    pierce: 0
+    stun: 0
+    root: 0
+  muzzleFlash: 0
+  skill:
+    displayName: "Xo\xE1y L\u01B0\u1EE1i"
+    description: "V\u1EEBa l\u01B0\u1EDBt v\u1EEBa xo\xE1y hai l\u01B0\u1EE1i."
+    kind: 0
+    clip: {fileID: 11400000, guid: bce23e8836c96d14f8ae29850b098ae5, type: 2}
+    cost: 30
+    cooldown: 2.4
+    damage: 0.7
+    armorScale: 1
+    hits: 4
+    interval: 0.06
+    delay: 0.04
+    reach: {x: 4.6, y: 3}
+    stun: 0
+    root: 0
+    knockback: 0
+    duration: 0
+    push: {x: 0, y: 0}
+    spread: 0
+    streak: {fileID: 0}
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      visualLift: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+      sprite: {fileID: 0}
+      spin: 0
+      pierce: 0
+      stun: 0
+      root: 0
+  burst:
+    displayName: "Th\u1EADp T\u1EF1 Li\xEAn Tr\u1EA3m"
+    description: "M\u01B0\u1EDDi nh\xE1t ch\xE9m ch\xE9o tr\u01B0\u1EDBc m\u1EB7t."
+    kind: 5
+    clip: {fileID: 11400000, guid: cb55c1d20e793d9478d35abd1c9dd6ee, type: 2}
+    cost: 50
+    cooldown: 6
+    damage: 0.62
+    armorScale: 1
+    hits: 10
+    interval: 0.06
+    delay: 0.06
+    reach: {x: 3.4, y: 3.2}
+    stun: 0
+    root: 0
+    knockback: 0
+    duration: 0
+    push: {x: 0, y: 0}
+    spread: 0
+    streak: {fileID: 0}
+    shot:
+      speed: 0
+      range: 0
+      radius: 0
+      blastRadius: 0
+      muzzleHeight: 0
+      visualLift: 0
+      flight: {fileID: 0}
+      impact: {fileID: 0}
+      sprite: {fileID: 0}
+      spin: 0
+      pierce: 0
+      stun: 0
+      root: 0
+  body: {fileID: 11400000, guid: 7ca0de71c7815b24b8de378f2b865d34, type: 2}
+  glow: {fileID: 11400000, guid: 18583885119b1b842b35673034936efb, type: 2}
+  myth: {fileID: 11400000, guid: e4b466c5a224d9f4c907afc564bf1a3a, type: 2}
+  tip: {x: 1.22, y: 1.88}
+  trailFrom: 0.35
+  flail: 0
+  flailLink: 1.2
+  stringNear: {x: 0, y: 0}
+  stringFar: {x: 0, y: 0}

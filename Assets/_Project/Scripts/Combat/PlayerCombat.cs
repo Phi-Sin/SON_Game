@@ -118,6 +118,7 @@ namespace SON.Combat
             Vitals = new PlayerVitals(tuning.playerMaxHp, tuning.playerMaxSpirit, tuning.playerMaxBloom);
             ComboIndex = 0;
             ResetAbilities();
+            ResetWeapon();
         }
 
         void OnEnable()
@@ -139,6 +140,7 @@ namespace SON.Combat
             if (WheelOpen) CloseWheel(false);
             EndChannels();
             _attackBuffer = 0f;
+            CancelMove();
         }
 
         static void Enable(InputActionReference r) => r?.action?.Enable();
@@ -155,8 +157,10 @@ namespace SON.Combat
             UpdateDews();
             UpdateSlash(dt);
             UpdateAbilities(dt);
+            if (Armed) UpdateWeapon(dt);
 
             if (PlayerControl.Blocked) { _attackBuffer = 0f; if (WheelOpen) CloseWheel(false); return; }
+            if (Armed) { ReadWeaponInput(); return; }
             ReadElementInput();
             UpdateWheel();
 
@@ -236,6 +240,7 @@ namespace SON.Combat
         public int Attack()
         {
             if (Stance == null) return 0;
+            if (Armed) { if (BeatOpen) AttackWithWeapon(); return 0; }
             ElementType e = Stance.Current;
             int dir = Facing;
             ElementMovesetSO set = Moveset(e);
@@ -334,7 +339,7 @@ namespace SON.Combat
         bool HitTarget(CombatTarget t, ElementType e, float damageScale, float armorScale, float critBonus, float knockback, int dir)
         {
             bool crit = UnityEngine.Random.value < tuning.baseCritChance + critBonus;
-            float dmg = tuning.basicDamage * WeaponPower * damageScale * (crit ? tuning.critMultiplier : 1f);
+            float dmg = tuning.basicDamage * WeaponPower * GearDamage * BuffDamage * damageScale * (crit ? tuning.critMultiplier : 1f);
             // SON đứng bên nào của mục tiêu (khiên Tinh Anh chỉ chặn đòn từ phía trước nó)
             int side = _groundWave ? 0 : transform.position.x < t.Center.x ? -1 : 1;
             HitReport r = t.TakeHit(e, dmg, crit, armorScale, side);
@@ -365,7 +370,7 @@ namespace SON.Combat
             bool shattered = HitTarget(t, p.Element, p.Damage / tuning.basicDamage, p.ArmorScale, 0f, 0f, dir);
             if (!shattered) HitstopService.Light();
             Vitals.GainBloom(tuning.bloomPerHit + (shattered ? tuning.bloomPerShatter : 0f));
-            if (p.FromSkill) OnSkillProjectileHit(p, t);
+            if (p.FromSkill) { if (Armed) OnWeaponShotHit(p, t); else OnSkillProjectileHit(p, t); }
             else Vitals.GainSpirit(tuning.spiritPerHit);
             _hits[0] = t;
             RegisterSynergy(p.Element, 1);

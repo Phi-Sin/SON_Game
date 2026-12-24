@@ -9,11 +9,21 @@ using UnityEngine;
 
 namespace SON.Chapter
 {
+    /// <summary>Một vũ khí SON đã có: bậc và nguyên tố đang khảm.</summary>
+    [Serializable]
+    public class WeaponSave
+    {
+        public string id;
+        public int tier = 1;
+        public int element = (int)ElementType.Hoa;
+    }
+
     /// <summary>Dữ liệu một lần chơi, ghi ra JSON khi chạm Đài Hoa Nhụy.</summary>
     [Serializable]
     public class SaveData
     {
-        public int version = 1;
+        public const int Current = 2;
+        public int version = Current;
         public string area = "LongThan";
         /// <summary>Đài Hoa đã lưu (id đài) hoặc tên điểm vào khu.</summary>
         public string point = "start";
@@ -23,9 +33,37 @@ namespace SON.Chapter
         public int abilities = (int)Ability.Dash;
         public int elements = 1 << (int)ElementType.Hoa;
         public int flaskMax = 3;
+        /// <summary>Save bản 1: bậc của vũ khí duy nhất. Chỉ đọc để chuyển sang <see cref="weapons"/>.</summary>
         public int weaponTier = 1;
+        public List<WeaponSave> weapons = new List<WeaponSave>();
+        public string melee = "kiem";
+        public string ranged = "cung";
+        /// <summary>Bậc sáu món giáp theo thứ tự GearSlot.</summary>
+        public int[] gear = { 1, 1, 1, 1, 1, 1 };
         public float playTime;
         public int deaths;
+
+        public WeaponSave Weapon(string id)
+        {
+            for (int i = 0; i < weapons.Count; i++) if (weapons[i].id == id) return weapons[i];
+            return null;
+        }
+
+        /// <summary>Thêm phần còn thiếu (chơi mới, save bản 1) để phần còn lại của game luôn có đủ dữ liệu.</summary>
+        public void Upgrade()
+        {
+            if (weapons == null) weapons = new List<WeaponSave>();
+            if (gear == null || gear.Length != 6) gear = new[] { 1, 1, 1, 1, 1, 1 };
+            if (Weapon("kiem") == null)
+            {
+                weapons.Add(new WeaponSave { id = "kiem", tier = Mathf.Max(1, weaponTier) });
+                if (weaponTier >= 2 && !flags.Contains("own_goblin_heart")) flags.Add("own_goblin_heart"); // tim đã dùng ở lò rèn cũ
+            }
+            if (Weapon("cung") == null) weapons.Add(new WeaponSave { id = "cung" });
+            if (Weapon(melee) == null) melee = "kiem";
+            if (Weapon(ranged) == null) ranged = "cung";
+            version = Current;
+        }
     }
 
     /// <summary>
@@ -37,6 +75,8 @@ namespace SON.Chapter
     {
         /// <summary>Boss vùng Kim đã bị hạ và Lõi Kim đã về: đất hoang hồi sinh giai đoạn 1.</summary>
         public const string Restored = "kim_restored";
+        /// <summary>Đã hạ boss đầu tiên: tự khảm nguyên tố vào vũ khí ở đền phép.</summary>
+        public const string Inlay = "inlay_open";
 
         static readonly HashSet<string> s_flags = new HashSet<string>();
         /// <summary>Cây, đá, thú đã lấy trong phiên chơi này. Không ghi vào save: thoát ra menu rồi vào lại thì chúng mọc lại.</summary>
@@ -85,6 +125,7 @@ namespace SON.Chapter
             {
                 var d = JsonUtility.FromJson<SaveData>(File.ReadAllText(SavePath));
                 if (d == null || string.IsNullOrEmpty(d.area)) return false;
+                d.Upgrade();
                 Data = d;
                 s_taken.Clear();
                 s_flags.Clear();

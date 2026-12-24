@@ -82,6 +82,14 @@ namespace SON.EditorTools.Chapter
             "huou" => "gac_re", "cua" => "cang_lo", "cu" => "long_muc", "kiemsi" => "manh_giap_rong", "ran" => "vay_ngoc", _ => null,
         };
 
+        public static ResourceSO Get(string id)
+        {
+            string path = id == "goblin_heart" ? HeartPath : id == "kim_ore" ? "Assets/_Project/Data/Resources/Resource_QuangBacRen.asset" : $"{Dir}/Item_{id}.asset";
+            var r = AssetDatabase.LoadAssetAtPath<ResourceSO>(path);
+            if (r == null) throw new System.InvalidOperationException($"Chưa có nguyên liệu '{id}'");
+            return r;
+        }
+
         public static ResourceSO[] EnsureAll()
         {
             WorldManifestImporter.EnsureFolder(Dir);

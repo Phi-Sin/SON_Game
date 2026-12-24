@@ -50,6 +50,14 @@ namespace SON.Combat
             return true;
         }
 
+        /// <summary>Kỹ năng 2 của vũ khí tiêu một phần Nộ Hoa.</summary>
+        public bool SpendBloom(float amount)
+        {
+            if (Bloom + 0.001f < amount) return false;
+            Bloom = Mathf.Max(0f, Bloom - amount);
+            return true;
+        }
+
         /// <summary>Lá chắn tạm: lấy giá trị lớn hơn nếu đang có, làm mới thời gian.</summary>
         public void AddShield(float amount, float duration)
         {

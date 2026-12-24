@@ -21,6 +21,7 @@ namespace SON.Chapter
         float _a, _w, _phase, _nextRing, _busy;
         Renderer _r;
 
+        public bool StopsShots => false;
         public Rect StrikeBounds => new Rect(transform.position.x - size.x * 0.5f, transform.position.y - size.y, size.x, size.y * 0.75f);
         public float Angle => _a;
         public void Configure(Vector2 s, bool isBell, Color c) { size = s; bell = isBell; spark = c; }

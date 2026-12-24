@@ -199,10 +199,28 @@ namespace SON.Chapter
         {
             PlayerCombat c = PlayerHealth.Current != null ? PlayerHealth.Current.GetComponent<PlayerCombat>() : null;
             if (c == null) return;
-            ChapterContentSO d = ChapterContentSO.Current;
-            bool t2 = WorldState.Data.weaponTier >= 2;
-            c.WeaponPower = t2 ? d.tier2Power : 1f;
-            c.AttackSpeed = t2 ? d.tier2Speed : 1f;
+            WorldState.Data.Upgrade();
+            // chưa mở khảm: vũ khí gần giữ Tàn Hỏa, vũ khí xa tự nhận nguyên tố vừa chinh phục
+            if (!WorldState.Has(WorldState.Inlay))
+            {
+                bool kim = PlayerAbilities.Current != null && PlayerAbilities.Current.Set != null && (PlayerAbilities.Current.Set.ElementMask & Elements.Bit(ElementType.Kim)) != 0;
+                WorldState.Data.Weapon(WorldState.Data.melee).element = (int)ElementType.Hoa;
+                WorldState.Data.Weapon(WorldState.Data.ranged).element = (int)(kim ? ElementType.Kim : ElementType.Hoa);
+            }
+            c.SlamVfx = SpriteBankSO.Fx("slam_impact");
+            c.GuardVfx = SpriteBankSO.Fx("guard_block");
+            c.Equip(0, SlotOf(WorldState.Data.melee));
+            c.Equip(1, SlotOf(WorldState.Data.ranged));
+        }
+
+        /// <summary>Số liệu lúc đánh của một vũ khí trong save.</summary>
+        static WeaponSlot SlotOf(string id)
+        {
+            CraftingSO craft = CraftingSO.Current;
+            WeaponSave s = WorldState.Data.Weapon(id);
+            if (craft == null || s == null) return default;
+            int t = Mathf.Clamp(s.tier, 1, Tiers.Max);
+            return new WeaponSlot { weapon = craft.Weapon(id), tier = t, element = (ElementType)s.element, power = craft.weaponPower[t - 1], speed = craft.weaponSpeed[t - 1] };
         }
 
         public static void Quit()

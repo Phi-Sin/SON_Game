@@ -60,6 +60,10 @@ namespace SON.Combat
         public float comboWindow = 0.45f;
         [Tooltip("Gom phím tấn công bấm sớm (giây).")]
         public float attackBuffer = 0.15f;
+        [Tooltip("Gom phím đánh / đổi vũ khí khi đang ra đòn (giây): bấm sớm vẫn nối được combo.")]
+        public float weaponBuffer = 0.28f;
+        [Tooltip("Đánh tiếp ngay trong động tác thu thế hoặc sau đòn tráo: nhân sát thương nhịp nối.")]
+        public float linkBonus = 1.25f;
         public float basicCooldown = 0.28f;
         [Tooltip("Vùng chém trước mặt: rộng × cao (u).")]
         public Vector2 basicReach = new Vector2(2.6f, 2.6f);

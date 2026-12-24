@@ -478,6 +478,7 @@ GameObject:
   - component: {fileID: 1676702631790246786}
   - component: {fileID: 4928840596948021958}
   - component: {fileID: 1596661882827280169}
+  - component: {fileID: 3716577592610909602}
   m_Layer: 0
   m_Name: Visual_Sprite
   m_TagString: Untagged
@@ -587,6 +588,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2a7f42454437c3e48bf2412c56f9d6a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.SonAnimator
+--- !u!114 &3716577592610909602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2390013792708434456}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c93c06013ff5df9438016928016c7b8d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.WeaponView
 --- !u!1 &5652972310017023319
 GameObject:
   m_ObjectHideFlags: 0

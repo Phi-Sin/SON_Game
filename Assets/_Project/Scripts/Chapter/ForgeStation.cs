@@ -10,13 +10,15 @@ namespace SON.Chapter
         public override string Prompt => "Lò Rèn";
         public override bool Available => WorldState.Has("kiem_talk");
 
+        static int Tier { get { WorldState.Data.Upgrade(); return WorldState.Data.Weapon("kiem").tier; } }
+
         public static bool CanForge
         {
             get
             {
                 ChapterContentSO c = ChapterContentSO.Current;
                 PlayerInventory inv = PlayerInventory.Current;
-                return WorldState.Data.weaponTier < 2 && inv != null && inv.Count(c.ore) >= c.tier2Ore && inv.Count(c.goblinHeart) >= c.tier2Heart;
+                return Tier < 2 && inv != null && inv.Count(c.ore) >= c.tier2Ore && inv.Count(c.goblinHeart) >= c.tier2Heart;
             }
         }
 
@@ -24,7 +26,7 @@ namespace SON.Chapter
         {
             ChapterContentSO c = ChapterContentSO.Current;
             PlayerInventory inv = PlayerInventory.Current;
-            if (WorldState.Data.weaponTier >= 2) { ChapterUI.Read(Story.Text("forge.done"), null); return; }
+            if (Tier >= 2) { ChapterUI.Read(Story.Text("forge.done"), null); return; }
             if (!CanForge)
             {
                 ChapterUI.Read(Story.Text("forge.need") + $"\n\n{c.ore.displayName}: {inv.Count(c.ore)}/{c.tier2Ore}    {c.goblinHeart.displayName}: {inv.Count(c.goblinHeart)}/{c.tier2Heart}", null);
@@ -35,7 +37,7 @@ namespace SON.Chapter
                 if (i != 0 || !CanForge) return;
                 inv.Spend(c.ore, c.tier2Ore);
                 inv.Spend(c.goblinHeart, c.tier2Heart);
-                WorldState.Data.weaponTier = 2;
+                WorldState.Data.Weapon("kiem").tier = 2;
                 WorldState.Set("weapon_tier2");
                 GameFlow.ApplyWeapon();
                 VfxPool.Play(SpriteBankSO.Fx("react_tempered"), transform.position + Vector3.up * 3f);

@@ -39,8 +39,19 @@ namespace SON.Combat
         public float blastRadius;
         [Tooltip("Độ cao nòng so với chân SON (u).")]
         public float muzzleHeight;
+        [Tooltip("Hình viên đạn rời nòng cao hơn đường bay thật bao nhiêu (u) rồi hạ dần về: nòng súng ngang vai mà vẫn trúng quái thấp.")]
+        public float visualLift;
         public VfxClipSO flight;
         public VfxClipSO impact;
+        [Tooltip("Hình riêng của viên đạn: khung 0 = thân, khung cuối = phần nguyên tố (nhuộm màu). Trống = chỉ có hiệu ứng bay.")]
+        public VfxClipSO sprite;
+        [Tooltip("Tự xoay khi bay (độ/giây).")]
+        public float spin;
+        [Tooltip("Xuyên qua mọi mục tiêu trên đường.")]
+        public bool pierce;
+        [Tooltip("Choáng / trói mục tiêu trúng (giây), chỉ với đạn kỹ năng.")]
+        public float stun;
+        public float root;
     }
 
     /// <summary>
