@@ -46,9 +46,9 @@ Năm khóa này đang dùng tạm tiếng nền cũ trong project. Có file củ
 
 ## SFX/Enemies
 
-`enemy_warn` quái báo trước đòn · `enemy_attack` quái vung đòn · `enemy_shoot` Máy Gác bắn · `enemy_hit_armor` chém trúng giáp · `enemy_hit` chém trúng thịt · `enemy_block` bị khiên chặn · `enemy_shatter` vỡ giáp · `enemy_death` quái chết
+`enemy_spot` quái vừa phát hiện SON · `enemy_warn` quái báo trước đòn · `enemy_attack` quái vung đòn · `enemy_shoot` Máy Gác bắn · `enemy_hit_armor` chém trúng giáp · `enemy_hit` chém trúng thịt · `enemy_block` bị khiên chặn · `enemy_shatter` vỡ giáp · `enemy_death` quái chết
 
-Boss: `boss_roar` gầm · `boss_step` bước · `boss_slam` nện đất · `boss_sweep` quét tay · `boss_shoot` phun lửa · `boss_clang` chém vào giáp thép · `boss_core_open` lộ lõi · `boss_core_hit` chém trúng lõi · `boss_death` gục
+Boss: `boss_weak_grow` điểm yếu mọc ra · `boss_weak_hit` chém trúng điểm yếu · `boss_weak_break` điểm yếu vỡ · `boss_collapse` gục xuống · `boss_rise` đứng dậy · `boss_sweep_wind` hạ tay lấy đà quét · `boss_breath` phun lửa · `boss_roar` gầm · `boss_step` bước · `boss_slam` nện đất · `boss_sweep` quét tay · `boss_shoot` phun lửa · `boss_clang` chém vào giáp thép · `boss_core_open` lộ lõi · `boss_core_hit` chém trúng lõi · `boss_death` gục
 
 ## SFX/World
 
@@ -57,6 +57,7 @@ Boss: `boss_roar` gầm · `boss_step` bước · `boss_slam` nện đất · `b
 - Cổng: `gate_melt` thép chảy · `gate_chain` đứt xích · `arena_gate` cửa sập phòng đánh quái · `cage_break` phá lồng
 - Phòng đánh quái: `encounter_start` · `encounter_clear`
 - Bẫy: `hazard_spikes` gai · `hazard_toxic` dịch độc · `hazard_saw` cưa · `hazard_press` búa máy · `hazard_vent` xả hơi · `hazard_magnet` nam châm
+- Vật dọc đường: `prop_chain` xích đung đưa · `prop_bell` chuông · `prop_glow` hoa, nấm sáng lên · `prop_chime` tinh thể ngân · `prop_pot_break` bình vỡ · `prop_rattle` đồ kim loại rung · `prop_gear` bánh răng quay · `prop_birds` đàn chim bay lên
 - Khác: `platform_crumble` bệ sập · `trial_start` thử thách dịch dâng · `crate_hit` · `crate_break` · `forge_upgrade` rèn xong · `area_exit` sang khu khác · `area_rise` bay lên khỏi hang · `chapter_end` hết chương
 
 ## SFX/UI

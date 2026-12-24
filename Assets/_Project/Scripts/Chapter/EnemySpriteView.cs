@@ -59,7 +59,8 @@ namespace SON.Chapter
         {
             if (now == _heard) return;
             _heard = now;
-            if (now == EnemyState.Telegraph) AudioDirector.PlayAt("enemy_warn", _t.Center, 0.7f);
+            if (now == EnemyState.Alerted) AudioDirector.PlayAt("enemy_spot", _t.Center, 0.8f);
+            else if (now == EnemyState.Telegraph) AudioDirector.PlayAt("enemy_warn", _t.Center, 0.7f);
             else if (now == EnemyState.Attack) AudioDirector.PlayAt(_c.CurrentAttack.kind == EnemyAttackKind.Shoot ? "enemy_shoot" : "enemy_attack", _t.Center, 0.8f);
         }
 
@@ -94,8 +95,9 @@ namespace SON.Chapter
                 case EnemyState.Chase:
                 case EnemyState.Return:
                 case EnemyState.Patrol:
-                    actor.Play(walk != null && (_c.Definition.patrolRadius > 0f || _c.State != EnemyState.Patrol) ? walk : idle);
+                    actor.Play(walk != null && (_c.Definition.roams ? _c.Moving : _c.Definition.patrolRadius > 0f || _c.State != EnemyState.Patrol) ? walk : idle);
                     break;
+                case EnemyState.Search: actor.Play(_c.Moving && walk != null ? walk : idle); break;
                 default: actor.Play(idle); break;
             }
 

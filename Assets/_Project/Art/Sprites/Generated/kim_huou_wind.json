@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "kim_huou_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 360
+   }
+  },
+  {
+   "filename": "kim_huou_wind_1",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 420,
+    "h": 360
+   }
+  },
+  {
+   "filename": "kim_huou_wind_2",
+   "frame": {
+    "x": 840,
+    "y": 0,
+    "w": 420,
+    "h": 360
+   }
+  },
+  {
+   "filename": "kim_huou_wind_3",
+   "frame": {
+    "x": 1260,
+    "y": 0,
+    "w": 420,
+    "h": 360
+   }
+  },
+  {
+   "filename": "kim_huou_wind_4",
+   "frame": {
+    "x": 1680,
+    "y": 0,
+    "w": 420,
+    "h": 360
+   }
+  },
+  {
+   "filename": "kim_huou_wind_5",
+   "frame": {
+    "x": 2100,
+    "y": 0,
+    "w": 420,
+    "h": 360
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_huou_wind.png",
+  "size": {
+   "w": 2520,
+   "h": 360
+  },
+  "pixelfx": {
+   "id": "son-art/kim_huou_wind",
+   "fps": 10,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    185,
+    348
+   ]
+  }
+ }
+}

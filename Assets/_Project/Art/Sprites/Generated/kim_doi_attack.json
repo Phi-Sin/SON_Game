@@ -1,0 +1,39 @@
+{
+ "frames": [
+  {
+   "filename": "kim_doi_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 190,
+    "h": 140
+   }
+  },
+  {
+   "filename": "kim_doi_attack_1",
+   "frame": {
+    "x": 190,
+    "y": 0,
+    "w": 190,
+    "h": 140
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_doi_attack.png",
+  "size": {
+   "w": 380,
+   "h": 140
+  },
+  "pixelfx": {
+   "id": "son-art/kim_doi_attack",
+   "fps": 16,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    94,
+    70
+   ]
+  }
+ }
+}

@@ -36,7 +36,7 @@ namespace SON.Enemies
                 if (!Enabled || !Intact || !_t.IsAlive || _t.IsStunned) return false;
                 EnemyState s = _c.State;
                 return s == EnemyState.Patrol || s == EnemyState.Chase || s == EnemyState.Return || s == EnemyState.Flinch
-                       || s == EnemyState.Shift || s == EnemyState.Hold;
+                       || s == EnemyState.Shift || s == EnemyState.Hold || s == EnemyState.Alerted || s == EnemyState.Search;
             }
         }
 

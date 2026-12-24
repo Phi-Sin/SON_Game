@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "kim_nam_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_nam_hurt_1",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_nam_hurt_2",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_nam_hurt.png",
+  "size": {
+   "w": 450,
+   "h": 130
+  },
+  "pixelfx": {
+   "id": "son-art/kim_nam_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    74,
+    122
+   ]
+  }
+ }
+}

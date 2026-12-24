@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "kim_coc_walk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 140
+   }
+  },
+  {
+   "filename": "kim_coc_walk_1",
+   "frame": {
+    "x": 180,
+    "y": 0,
+    "w": 180,
+    "h": 140
+   }
+  },
+  {
+   "filename": "kim_coc_walk_2",
+   "frame": {
+    "x": 360,
+    "y": 0,
+    "w": 180,
+    "h": 140
+   }
+  },
+  {
+   "filename": "kim_coc_walk_3",
+   "frame": {
+    "x": 540,
+    "y": 0,
+    "w": 180,
+    "h": 140
+   }
+  },
+  {
+   "filename": "kim_coc_walk_4",
+   "frame": {
+    "x": 720,
+    "y": 0,
+    "w": 180,
+    "h": 140
+   }
+  },
+  {
+   "filename": "kim_coc_walk_5",
+   "frame": {
+    "x": 900,
+    "y": 0,
+    "w": 180,
+    "h": 140
+   }
+  },
+  {
+   "filename": "kim_coc_walk_6",
+   "frame": {
+    "x": 1080,
+    "y": 0,
+    "w": 180,
+    "h": 140
+   }
+  },
+  {
+   "filename": "kim_coc_walk_7",
+   "frame": {
+    "x": 1260,
+    "y": 0,
+    "w": 180,
+    "h": 140
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_coc_walk.png",
+  "size": {
+   "w": 1440,
+   "h": 140
+  },
+  "pixelfx": {
+   "id": "son-art/kim_coc_walk",
+   "fps": 13,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    88,
+    118
+   ]
+  }
+ }
+}

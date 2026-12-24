@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "kim_cu_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 450,
+    "h": 370
+   }
+  },
+  {
+   "filename": "kim_cu_wind_1",
+   "frame": {
+    "x": 450,
+    "y": 0,
+    "w": 450,
+    "h": 370
+   }
+  },
+  {
+   "filename": "kim_cu_wind_2",
+   "frame": {
+    "x": 900,
+    "y": 0,
+    "w": 450,
+    "h": 370
+   }
+  },
+  {
+   "filename": "kim_cu_wind_3",
+   "frame": {
+    "x": 1350,
+    "y": 0,
+    "w": 450,
+    "h": 370
+   }
+  },
+  {
+   "filename": "kim_cu_wind_4",
+   "frame": {
+    "x": 1800,
+    "y": 0,
+    "w": 450,
+    "h": 370
+   }
+  },
+  {
+   "filename": "kim_cu_wind_5",
+   "frame": {
+    "x": 2250,
+    "y": 0,
+    "w": 450,
+    "h": 370
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_cu_wind.png",
+  "size": {
+   "w": 2700,
+   "h": 370
+  },
+  "pixelfx": {
+   "id": "son-art/kim_cu_wind",
+   "fps": 10,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    225,
+    205
+   ]
+  }
+ }
+}

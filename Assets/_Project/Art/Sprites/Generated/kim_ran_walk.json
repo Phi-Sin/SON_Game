@@ -1,0 +1,111 @@
+{
+ "frames": [
+  {
+   "filename": "kim_ran_walk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_walk_1",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_walk_2",
+   "frame": {
+    "x": 800,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_walk_3",
+   "frame": {
+    "x": 1200,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_walk_4",
+   "frame": {
+    "x": 1600,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_walk_5",
+   "frame": {
+    "x": 2000,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_walk_6",
+   "frame": {
+    "x": 2400,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_walk_7",
+   "frame": {
+    "x": 2800,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_walk_8",
+   "frame": {
+    "x": 3200,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_walk_9",
+   "frame": {
+    "x": 3600,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_ran_walk.png",
+  "size": {
+   "w": 4000,
+   "h": 260
+  },
+  "pixelfx": {
+   "id": "son-art/kim_ran_walk",
+   "fps": 13,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    160,
+    250
+   ]
+  }
+ }
+}

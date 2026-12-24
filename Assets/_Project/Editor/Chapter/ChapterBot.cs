@@ -226,6 +226,43 @@ namespace SON.EditorTools.Chapter
             return true;
         }
 
+        static GoblinBoss s_boss;
+        static float s_aimed;
+        static GoblinBoss Boss() { if (s_boss == null) s_boss = UnityEngine.Object.FindAnyObjectByType<GoblinBoss>(); return s_boss; }
+
+        /// <summary>
+        /// Boss khổng lồ: điểm yếu nào đang trong tầm nhảy chém thì đánh, không thì tìm đường tới bệ gần nó nhất rồi chờ.
+        /// Điểm yếu di chuyển theo tay và đầu nên cứ một lúc lại chọn lại.
+        /// </summary>
+        static CombatTarget WeakSpot(GoblinBoss boss, PlayerHealth p, Vector2 at)
+        {
+            CombatTarget near = null;
+            float min = 9999f;
+            foreach (ColossusWeakPoint w in boss.WeakPoints)
+            {
+                if (!w.Alive) continue;
+                Vector2 d = w.Target.Center - p.Center;
+                if (Mathf.Abs(d.x) < 4.5f && d.y > -2.5f && d.y < 6f && d.magnitude < min) { min = d.magnitude; near = w.Target; }
+            }
+            if (near != null) return near;
+            if (Time.time < s_aimed) return null;
+            s_aimed = Time.time + 1.5f;
+            foreach (ColossusWeakPoint w in boss.WeakPoints.Where(q => q.Alive).OrderBy(q => Vector2.Distance(q.Target.Center, p.Center)))
+            {
+                Vector2 c = w.Target.Center;
+                var box = new Rect(c.x - 4f, c.y - 6.5f, 8f, 7f);
+                if (box.yMin < 14f) box.yMin = 13f;
+                if (!s_route.SetGoal(box)) continue;
+                s_goal.Box = box;
+                s_rest = 9999f;
+                return null;
+            }
+            // mọi điểm còn lại đang ở quá tầm: đứng bệ giữa chờ nó cúi đầu
+            s_goal.Box = new Rect(109f, 21.5f, 10f, 3f);
+            s_route.SetGoal(s_goal.Box);
+            return null;
+        }
+
         static readonly Dictionary<CombatTarget, float> s_spent = new Dictionary<CombatTarget, float>();
 
         static MotorInput Fixed()
@@ -264,7 +301,15 @@ namespace SON.EditorTools.Chapter
             }
 
             // đánh quái gần đó trước khi đi tiếp
-            s_enemy = Find(p.Center);
+            GoblinBoss boss = s_goal.Name == "boss" ? Boss() : null;
+            s_enemy = boss != null && !boss.CoreOpen && boss.WeakLeft > 0 ? WeakSpot(boss, p, at) : Find(p.Center);
+            if (boss != null && boss.CoreOpen && at.y > 15f && motor.Grounded)
+            {
+                // lõi mở mà còn đứng trên bệ: xuống sàn đã
+                s_enemy = null;
+                var low = new Rect(boss.Core.Center.x - 5f, 13f, 10f, 3f);
+                if (s_goal.Box != low && s_route.SetGoal(low)) { s_goal.Box = low; s_rest = 9999f; }
+            }
             s_fighting = s_enemy != null;
             if (s_enemy != null && !motor.IsWallClinging)
             {

@@ -50,6 +50,52 @@ namespace SON.Tests
                     Assert.IsTrue(ChapterReach.Load(e.to).ents.Any(x => x.t == "entry" && x.id == e.entry), $"{area} → {e.to}/{e.entry}");
         }
 
+        /// <summary>Boss: đứng được đủ cao để với tới vai, sườn và trán của nó.</summary>
+        [Test]
+        public void BossArenaPlatformsReachTheShoulders()
+        {
+            ChapterReach.Handicap = true;
+            LevelFile l = ChapterReach.Load("LoPhanUng");
+            LevelEnt boss = l.ents.First(e => e.t == "boss"), start = l.ents.First(e => e.id == "start");
+            ChapterReach.Route r = new ChapterReach.Route(l, true).Flood(new Vector2(start.x, start.y));
+            foreach (float dx in new[] { -13f, 13f }) Assert.IsTrue(r.SetGoal(new Rect(boss.x + dx - 4f, boss.y + 15.5f, 8f, 7f)), $"vai {dx}");
+            Assert.IsTrue(r.SetGoal(new Rect(boss.x - 7f, boss.y + 7.5f, 14f, 4f)), "bệ giữa");
+        }
+
+        [Test]
+        public void ColossusTuningGrowsHarderEachPhase()
+        {
+            var t = ScriptableObject.CreateInstance<ColossusTuningSO>();
+            t.Defaults();
+            Assert.AreEqual(t.phases.Length - 1, t.thresholds.Length);
+            for (int i = 0; i < t.phases.Length; i++)
+            {
+                ColossusTuningSO.Phase p = t.phases[i];
+                Assert.Greater(p.collapse, 5f);
+                Assert.IsTrue(p.combos.All(c => c.beats.Length > 1 && c.beats.Last().move == ColossusMove.Rest), "chuỗi nào cũng phải có nhịp nghỉ ở cuối");
+                if (i == 0) continue;
+                Assert.Greater(p.weakPoints, t.phases[i - 1].weakPoints);
+                Assert.Less(p.pace, t.phases[i - 1].pace);
+            }
+            Object.DestroyImmediate(t);
+        }
+
+        [Test]
+        public void EveryCreatureRoamsAndEveryCityAreaHasItsOwnMiniBoss()
+        {
+            var minis = new HashSet<string>();
+            foreach (string area in ChapterSceneBuilder.Areas)
+                foreach (LevelEnt e in ChapterReach.Load(area).ents.Where(e => e.t == "enemy" || e.t == "zone"))
+                    foreach (string kind in e.t == "enemy" ? new[] { e.kind } : e.waves.Split('+', '|'))
+                    {
+                        var d = AssetDatabase.LoadAssetAtPath<SON.Enemies.EnemyDefinitionSO>($"Assets/_Project/Data/Enemies/Chapter1/Enemy_{kind}.asset");
+                        Assert.IsNotNull(d, $"{area}: thiếu loài {kind}");
+                        Assert.IsTrue(d.roams, kind);
+                        if (e.t == "zone" && ChapterContentBuilder.IsMini(kind)) minis.Add(kind);
+                    }
+            Assert.AreEqual(5, minis.Count);
+        }
+
         [Test]
         public void StoryDialogsAllExist()
         {

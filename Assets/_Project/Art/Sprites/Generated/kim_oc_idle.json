@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "kim_oc_idle_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_oc_idle_1",
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_oc_idle_2",
+   "frame": {
+    "x": 340,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_oc_idle_3",
+   "frame": {
+    "x": 510,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_oc_idle_4",
+   "frame": {
+    "x": 680,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_oc_idle_5",
+   "frame": {
+    "x": 850,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_oc_idle_6",
+   "frame": {
+    "x": 1020,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_oc_idle_7",
+   "frame": {
+    "x": 1190,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_oc_idle.png",
+  "size": {
+   "w": 1360,
+   "h": 130
+  },
+  "pixelfx": {
+   "id": "son-art/kim_oc_idle",
+   "fps": 8,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    82,
+    120
+   ]
+  }
+ }
+}

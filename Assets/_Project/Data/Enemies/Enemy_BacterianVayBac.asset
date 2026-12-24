@@ -23,6 +23,15 @@ MonoBehaviour:
   aggroRange: 9
   aggroHeight: 4
   leashRange: 16
+  roams: 0
+  hearRange: 5
+  alertTime: 0.35
+  loseTime: 2.5
+  searchTime: 4
+  callRange: 10
+  jumpHeight: 4.4
+  jumpGap: 5
+  dropDepth: 12
   flying: 0
   hoverHeight: 4.5
   attacks:

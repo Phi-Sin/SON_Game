@@ -30,11 +30,28 @@ Tổng 61 phút là **ước tính lúc thiết kế**. Khi báo cáo phải nó
 2. Bám Tường Từ Tính (thư viện): giếng leo trong thư viện, đường về ngoại ô, kho vũ khí.
 3. Hệ Kim (kho vũ khí): cắt dây xích mở đại tàn tích, và các phòng bí mật ở khu 2–4.
 
-## 4. Quái
+## 4. Quái (làm lại theo yêu cầu 24/12/2026)
 
-Bốn loại thường: Vảy Bạc (đi bộ), Rết Bánh Răng (lao), Chim Đồng (bay, bổ nhào), Máy Gác (robot bắn đạn).
-Một Tinh Anh: Khiên Thiết. Boss: Goblin Thép Khổng Lồ, cao ít nhất 6 lần SON.
-SON chưa có Tidal Bash ở chương 1, nên cửa sổ phản công của boss là **lõi lò trên ngực lộ ra sau cú nện**, đánh bằng Hỏa.
+Quái nhỏ có thiết kế riêng, không phải bản thu nhỏ của boss. Vẽ bằng `Tools/son-art/build-beasts.mjs`, số liệu ở `Data/Enemies/Chapter1`.
+
+| Loài | Cách đánh |
+| :--- | :--- |
+| Sói Than | Chạy nhanh, vồ xa, con thấy SON trước gọi cả đàn |
+| Bọ Hung Đá | Chậm, giáp dày, húc một mạch dài |
+| Cóc Rêu | Nhảy cao, đè từ trên xuống, quất lưỡi tầm xa |
+| Nấm Phun | Phun ba viên bào tử hình quạt, tới gần thì xòe mũ |
+| Dơi Đèn | Bay lượn, bổ nhào |
+| Ốc Pha Lê | Rút vào vỏ, lăn băng băng |
+
+Mini boss: Hươu Rễ (Ngoại Ô), Cua Lò (Xưởng), Cú Thư Viện (bay), Hiệp Sĩ Rỗng (Kho Vũ Khí, có vỏ trước, cũng gặp ngoài phòng khóa), Mãng Xà Ngọc (Đại Tàn Tích).
+
+**AI đi tự do** (`EnemyController.Roam.cs`, bật bằng `roams`): không có điểm neo. Quái tự đi, nghỉ, ngó quanh, nhảy bậc và khe, thả mình xuống tầng dưới, tránh gai và độc. Phát hiện bằng mắt (có vật che thì không thấy) hoặc tai; sững lại, gọi đồng bọn, đuổi; mất dấu thì tới chỗ thấy cuối để tìm rồi mới bỏ.
+
+**Goblin Thép Khổng Lồ** (`GoblinBoss`, `ColossusTuning.asset`): cao khoảng 39 u, gấp 15 lần SON, ghép từ các khúc vẽ rời, tay gập bằng IK.
+
+1. Né chuỗi chiêu chồng lên nhau: đập (sóng chạy hai bên), quét sàn (phải lên bệ từ bậc 2), kẹp hai tay (phải xuống sàn), phun lửa dọc sàn (lên bệ hoặc sang bên kia), mưa than, bi thép.
+2. Phá các tinh thể xanh: mu hai nắm đấm (lúc tay nằm trên sàn), hai bên sườn (bệ giữa), trán (lúc nó cúi thở sau khi phun lửa), hai vai (bệ cao), hai khuỷu tay (leo lên nắm đấm hoặc bệ cao). Phase 1 có 5 điểm, phase 2 có 7, phase 3 có 9.
+3. Vỡ hết thì nó gục 7 đến 8 giây, lõi lò mở. Hết giờ hoặc máu chạm ngưỡng phase thì nó ngồi dậy, điểm yếu mọc lại.
 
 ## 5. Nhiệm vụ
 
@@ -65,4 +82,5 @@ Folder `Assets/_Project/Audio/Source` chia sẵn theo loại, có hướng dẫn
 ## 10. Khác spec
 
 - Ngoại hình SON theo yêu cầu 23/12, thay mô tả "nhỏ nhắn khoác cánh hoa" ở §2.2.
+- Quái chương 1 không dùng tên và hình trong spec §5.5 (Vảy Bạc, Rết Thiết Lân…), theo yêu cầu 24/12.
 - Cửa sổ kết liễu của Goblin không cần Tidal Bash (spec §5.5).

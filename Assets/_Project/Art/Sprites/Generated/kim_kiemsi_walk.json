@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "kim_kiemsi_walk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_walk_1",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_walk_2",
+   "frame": {
+    "x": 840,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_walk_3",
+   "frame": {
+    "x": 1260,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_walk_4",
+   "frame": {
+    "x": 1680,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_walk_5",
+   "frame": {
+    "x": 2100,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_walk_6",
+   "frame": {
+    "x": 2520,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_walk_7",
+   "frame": {
+    "x": 2940,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_kiemsi_walk.png",
+  "size": {
+   "w": 3360,
+   "h": 340
+  },
+  "pixelfx": {
+   "id": "son-art/kim_kiemsi_walk",
+   "fps": 13,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    190,
+    326
+   ]
+  }
+ }
+}

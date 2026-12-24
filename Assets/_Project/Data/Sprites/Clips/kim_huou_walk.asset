@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: kim_huou_walk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -155163264, guid: a33db0c35c56a254fa11a6dacca8ac24, type: 3}
+  - {fileID: -43498210, guid: a33db0c35c56a254fa11a6dacca8ac24, type: 3}
+  - {fileID: -365654426, guid: a33db0c35c56a254fa11a6dacca8ac24, type: 3}
+  - {fileID: 1080927968, guid: a33db0c35c56a254fa11a6dacca8ac24, type: 3}
+  - {fileID: -1144007631, guid: a33db0c35c56a254fa11a6dacca8ac24, type: 3}
+  - {fileID: 48853748, guid: a33db0c35c56a254fa11a6dacca8ac24, type: 3}
+  - {fileID: -1258243323, guid: a33db0c35c56a254fa11a6dacca8ac24, type: 3}
+  - {fileID: 1740024301, guid: a33db0c35c56a254fa11a6dacca8ac24, type: 3}
+  - {fileID: 599660889, guid: a33db0c35c56a254fa11a6dacca8ac24, type: 3}
+  - {fileID: 290363074, guid: a33db0c35c56a254fa11a6dacca8ac24, type: 3}
+  fps: 13
+  loop: 1
+  source: son-art/kim_huou_walk

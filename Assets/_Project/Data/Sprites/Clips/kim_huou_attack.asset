@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: kim_huou_attack
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 2039085207, guid: e4304e295d43d7a418960b0e1cbb964e, type: 3}
+  - {fileID: 1743959394, guid: e4304e295d43d7a418960b0e1cbb964e, type: 3}
+  - {fileID: 2081078593, guid: e4304e295d43d7a418960b0e1cbb964e, type: 3}
+  - {fileID: -177503138, guid: e4304e295d43d7a418960b0e1cbb964e, type: 3}
+  - {fileID: 380548171, guid: e4304e295d43d7a418960b0e1cbb964e, type: 3}
+  - {fileID: -418613831, guid: e4304e295d43d7a418960b0e1cbb964e, type: 3}
+  - {fileID: 16930886, guid: e4304e295d43d7a418960b0e1cbb964e, type: 3}
+  fps: 16
+  loop: 0
+  source: son-art/kim_huou_attack

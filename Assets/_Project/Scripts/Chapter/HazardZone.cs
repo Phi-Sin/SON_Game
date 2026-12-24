@@ -19,6 +19,9 @@ namespace SON.Chapter
         public Rect Bounds => area;
         public void Configure(Rect r, bool isToxic) { area = r; toxic = isToxic; }
 
+        void OnEnable() => Enemies.EnemyHazards.Add(area);
+        void OnDisable() => Enemies.EnemyHazards.Remove(area);
+
         void Update()
         {
             PlayerHealth p = PlayerHealth.Current;

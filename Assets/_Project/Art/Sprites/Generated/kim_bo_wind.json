@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "kim_bo_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_wind_1",
+   "frame": {
+    "x": 210,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_wind_2",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_wind_3",
+   "frame": {
+    "x": 630,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_bo_wind.png",
+  "size": {
+   "w": 840,
+   "h": 130
+  },
+  "pixelfx": {
+   "id": "son-art/kim_bo_wind",
+   "fps": 10,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    92,
+    122
+   ]
+  }
+ }
+}

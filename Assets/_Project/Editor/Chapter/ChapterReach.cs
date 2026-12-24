@@ -376,7 +376,7 @@ namespace SON.EditorTools.Chapter
             NodeData[] nodes = f.Values.ToArray();
             foreach (LevelEnt e in l.ents)
             {
-                if (!Targets.Contains(e.t) || e.kind == "chim") continue;
+                if (!Targets.Contains(e.t) || ChapterContentBuilder.Flying(e.kind)) continue;
                 float t = float.PositiveInfinity;
                 float rx = e.t == "ore" || e.t == "dew" ? 1.8f : 3f, ry = e.t == "ore" ? 3.6f : 4f;
                 foreach (NodeData n in nodes) if (Mathf.Abs(n.P.x - e.x) < rx && n.P.y > e.y - ry && n.P.y < e.y + 2.5f && n.T < t) t = n.T;

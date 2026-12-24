@@ -146,6 +146,59 @@ namespace SON.Tests
             Assert.That(e.State, Is.EqualTo(EnemyState.Telegraph), "đang báo trước thì đòn thường không cắt được");
         }
 
+        void Wall(float x, float height)
+        {
+            var w = GameObject.CreatePrimitive(PrimitiveType.Cube);
+            w.transform.position = new Vector3(x, height * 0.5f, 0f);
+            w.transform.localScale = new Vector3(1f, height, 4f);
+            _spawned.Add(w);
+            Physics.SyncTransforms();
+        }
+
+        [UnityTest]
+        public IEnumerator Roamer_WandersFarFromWhereItWasPlaced()
+        {
+            _def.roams = true;
+            _def.patrolSpeed = 6f;
+            var e = Enemy(0f);
+            float min = 0f, max = 0f;
+            yield return WaitFor(() => { min = Mathf.Min(min, e.transform.position.x); max = Mathf.Max(max, e.transform.position.x); return max - min > 9f; }, 12f);
+            Assert.That(max - min, Is.GreaterThan(9f), "không bị buộc vào chỗ đặt ban đầu");
+        }
+
+        [UnityTest]
+        public IEnumerator Roamer_DoesNotSeeThroughWallsButHearsUpClose()
+        {
+            _def.roams = true;
+            _def.hearRange = 3f;
+            _def.patrolSpeed = 0f;
+            Wall(5f, 12f);
+            Player(0f);
+            var e = Enemy(8.5f);
+            yield return new WaitForSeconds(1f);
+            Assert.That(e.State, Is.EqualTo(EnemyState.Patrol), "có tường chắn thì không thấy");
+            _def.hearRange = 10f;
+            yield return WaitFor(() => e.State != EnemyState.Patrol, 1f);
+            Assert.That(e.State, Is.Not.EqualTo(EnemyState.Patrol), "ở gần thì nghe thấy");
+        }
+
+        [UnityTest]
+        public IEnumerator Roamer_SearchesAfterLosingSon()
+        {
+            _def.roams = true;
+            _def.loseTime = 0.3f;
+            _def.hearRange = 2f;
+            _def.moveSpeed = 1f;
+            var son = Player(0f);
+            var e = Enemy(6f);
+            yield return WaitFor(() => e.State == EnemyState.Chase, 2f);
+            Assert.That(e.State, Is.EqualTo(EnemyState.Chase), "thấy SON thì đuổi");
+            Wall(3f, 12f);
+            yield return WaitFor(() => e.State == EnemyState.Search, 3f);
+            Assert.That(e.State, Is.EqualTo(EnemyState.Search), "mất dấu thì đi tìm");
+            Assert.That(son, Is.Not.Null);
+        }
+
         [UnityTest]
         public IEnumerator Player_IsInvulnerableBrieflyAfterAHit()
         {

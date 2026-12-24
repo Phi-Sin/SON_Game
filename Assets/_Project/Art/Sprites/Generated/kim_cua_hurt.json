@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "kim_cua_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 440,
+    "h": 270
+   }
+  },
+  {
+   "filename": "kim_cua_hurt_1",
+   "frame": {
+    "x": 440,
+    "y": 0,
+    "w": 440,
+    "h": 270
+   }
+  },
+  {
+   "filename": "kim_cua_hurt_2",
+   "frame": {
+    "x": 880,
+    "y": 0,
+    "w": 440,
+    "h": 270
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_cua_hurt.png",
+  "size": {
+   "w": 1320,
+   "h": 270
+  },
+  "pixelfx": {
+   "id": "son-art/kim_cua_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    215,
+    260
+   ]
+  }
+ }
+}

@@ -48,6 +48,7 @@ namespace SON.Chapter
                     GameObject go = Instantiate(prefab, new Vector3(s.position.x, s.position.y, 0f), Quaternion.identity, transform);
                     go.SetActive(false);
                     _units[w][i] = go.GetComponent<EnemyController>();
+                    _units[w][i].AlwaysHunts = true;
                 }
             }
         }

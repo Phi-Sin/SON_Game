@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "kim_nam_walk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_nam_walk_1",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_nam_walk_2",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_nam_walk_3",
+   "frame": {
+    "x": 450,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_nam_walk_4",
+   "frame": {
+    "x": 600,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_nam_walk_5",
+   "frame": {
+    "x": 750,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_nam_walk_6",
+   "frame": {
+    "x": 900,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_nam_walk_7",
+   "frame": {
+    "x": 1050,
+    "y": 0,
+    "w": 150,
+    "h": 130
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_nam_walk.png",
+  "size": {
+   "w": 1200,
+   "h": 130
+  },
+  "pixelfx": {
+   "id": "son-art/kim_nam_walk",
+   "fps": 13,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    74,
+    122
+   ]
+  }
+ }
+}

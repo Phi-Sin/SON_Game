@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: kim_cu_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1965615232, guid: 700a5ac516a404549a683bf9bb6db753, type: 3}
+  - {fileID: -1607378350, guid: 700a5ac516a404549a683bf9bb6db753, type: 3}
+  - {fileID: -854749323, guid: 700a5ac516a404549a683bf9bb6db753, type: 3}
+  - {fileID: -606146, guid: 700a5ac516a404549a683bf9bb6db753, type: 3}
+  - {fileID: -1306855882, guid: 700a5ac516a404549a683bf9bb6db753, type: 3}
+  - {fileID: -1585009916, guid: 700a5ac516a404549a683bf9bb6db753, type: 3}
+  - {fileID: 500639574, guid: 700a5ac516a404549a683bf9bb6db753, type: 3}
+  - {fileID: 410914974, guid: 700a5ac516a404549a683bf9bb6db753, type: 3}
+  - {fileID: -1904329727, guid: 700a5ac516a404549a683bf9bb6db753, type: 3}
+  - {fileID: -239540146, guid: 700a5ac516a404549a683bf9bb6db753, type: 3}
+  fps: 8
+  loop: 1
+  source: son-art/kim_cu_idle

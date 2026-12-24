@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: a33db0c35c56a254fa11a6dacca8ac24
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6042057021946001660
+    second: kim_huou_walk_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kim_huou_walk_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 420
+        height: 360
+      alignment: 9
+      pivot: {x: 0.44047618, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcf21083183b2a24ca79b8dbe3fb9ed3
+      internalID: -155163264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_huou_walk_001
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 360
+        width: 420
+        height: 360
+      alignment: 9
+      pivot: {x: 0.44047618, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbdf4c31bf6843345acf3634840a2917
+      internalID: -43498210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_huou_walk_002
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 360
+        width: 420
+        height: 360
+      alignment: 9
+      pivot: {x: 0.44047618, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be8452403f4f192418cbdb7bf6cb2602
+      internalID: -365654426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_huou_walk_003
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 360
+        width: 420
+        height: 360
+      alignment: 9
+      pivot: {x: 0.44047618, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f5da6924dd4a0e449f64d86d2c800e8
+      internalID: 1080927968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_huou_walk_004
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 360
+        width: 420
+        height: 360
+      alignment: 9
+      pivot: {x: 0.44047618, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc0e898e5b5fe24d89e32899e2565bc
+      internalID: -1144007631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_huou_walk_005
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 360
+        width: 420
+        height: 360
+      alignment: 9
+      pivot: {x: 0.44047618, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85408217b10cb1d4db22f93e606834e4
+      internalID: 48853748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_huou_walk_006
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 360
+        width: 420
+        height: 360
+      alignment: 9
+      pivot: {x: 0.44047618, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0abe0dfce3e7684a82f739e05b2d596
+      internalID: -1258243323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_huou_walk_007
+      rect:
+        serializedVersion: 2
+        x: 2940
+        y: 360
+        width: 420
+        height: 360
+      alignment: 9
+      pivot: {x: 0.44047618, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28f32f827708a364aad8c8f2aadda0f8
+      internalID: 1740024301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_huou_walk_008
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 360
+        width: 420
+        height: 360
+      alignment: 9
+      pivot: {x: 0.44047618, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c917b0924991c41bfc807830f0dd7d
+      internalID: 599660889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_huou_walk_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 420
+        height: 360
+      alignment: 9
+      pivot: {x: 0.44047618, y: 0.033333335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c4c0f11bb875d84f9f71170882227b2
+      internalID: 290363074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b4926237b59b24f4a8db5c8f949a5546
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kim_huou_walk_000: -155163264
+      kim_huou_walk_001: -43498210
+      kim_huou_walk_002: -365654426
+      kim_huou_walk_003: 1080927968
+      kim_huou_walk_004: -1144007631
+      kim_huou_walk_005: 48853748
+      kim_huou_walk_006: -1258243323
+      kim_huou_walk_007: 1740024301
+      kim_huou_walk_008: 599660889
+      kim_huou_walk_009: 290363074
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 32072ba7bec69bcdc57404ee10960fc1
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

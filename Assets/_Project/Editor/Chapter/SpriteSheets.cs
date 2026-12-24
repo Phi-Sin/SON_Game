@@ -43,6 +43,7 @@ namespace SON.EditorTools.Chapter
             foreach (string f in Directory.GetFiles(TileDir, "*.png")) Texture(f.Replace('\\', '/'), f.Contains("Noise") ? Use.Data : Use.Tile);
             foreach (string f in Directory.GetFiles(BackdropDir, "*.png")) Texture(f.Replace('\\', '/'), f.Contains("Hall_") || f.Contains("Than_") ? Use.Hall : Use.Sky);
             foreach (string f in Directory.GetFiles(DecorDir, "*.png")) Texture(f.Replace('\\', '/'), Use.Decor);
+            PropAtlas.ImportAll();
 
             var bank = AssetDatabase.LoadAssetAtPath<SpriteBankSO>(BankPath);
             if (bank == null) { bank = ScriptableObject.CreateInstance<SpriteBankSO>(); AssetDatabase.CreateAsset(bank, BankPath); }

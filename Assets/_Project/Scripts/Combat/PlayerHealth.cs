@@ -51,6 +51,7 @@ namespace SON.Combat
         }
 
         public Vector2 Center => Hurtbox.center;
+        public PlayerMotor Motor => _controller != null ? _controller.Motor : null;
 
         /// <summary>Phần trừ vào máu của mỗi đòn trúng.</summary>
         public event Action<float> Damaged;

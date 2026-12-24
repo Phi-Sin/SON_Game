@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "kim_kiemsi_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_wind_1",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_wind_2",
+   "frame": {
+    "x": 840,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_wind_3",
+   "frame": {
+    "x": 1260,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_wind_4",
+   "frame": {
+    "x": 1680,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  },
+  {
+   "filename": "kim_kiemsi_wind_5",
+   "frame": {
+    "x": 2100,
+    "y": 0,
+    "w": 420,
+    "h": 340
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_kiemsi_wind.png",
+  "size": {
+   "w": 2520,
+   "h": 340
+  },
+  "pixelfx": {
+   "id": "son-art/kim_kiemsi_wind",
+   "fps": 10,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    190,
+    326
+   ]
+  }
+ }
+}

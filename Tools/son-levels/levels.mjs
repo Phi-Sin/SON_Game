@@ -23,7 +23,7 @@ export function NgoaiO() {
   const c = new Canvas('NgoaiO', 216, 92, { theme: 'NgoaiO', backdrop: 'ThanhPho', title: 'Ngoại Ô Đổ Nát', music: 'music_suburb', tint: '#e6ead2', ambient: 0.72 });
   // phòng 1: phố sụp (ngoài trời)
   c.hole(2, 56, 104, 34, ' ');
-  let [x, y] = c.run(2, 56, '@entry:id=start f4 @sign:text=sign_ngoaio f8 @enemy:kind=vaybac f8 u2 f6 g4~ f5 @enemy:kind=vaybac f7 u2 f5 @ore:n=2 f5 @enemy:kind=chim>2^5 f6 d2 g5~ f6 u2 f4 @zone:id=zone_ngoaio,w=22,h=12,waves=vaybac+chim|vaybac+vaybac>8 f18', { clear: 28 });
+  let [x, y] = c.run(2, 56, '@entry:id=start f4 @sign:text=sign_ngoaio f8 @enemy:kind=vaybac f8 u2 f6 g4~ f5 @enemy:kind=vaybac f7 u2 f5 @ore:n=2 f5 @enemy:kind=chim>2^5 f6 d2 g5~ f6 u2 f4 @zone:id=zone_ngoaio,w=22,h=12,waves=soi+doi|coc+soi+nam|huou>8 f18', { clear: 28 });
   const yt = y; c.sol(x + 6, 56, 110 - x, 36);
   c.plat(24, 61, 5); c.plat(31, 63, 5); c.plat(38, 65, 7); c.e('stele', 41, 66, { id: 'stele_1', text: 'stele1' });
   // nhà đổ làm nền phía sau phố
@@ -63,7 +63,7 @@ export function XuongGiaKim() {
   [x, y] = c.run(wx + 9, 16, 'f11 @shrine:id=xuong f8 @press:period=2.4 f5 @press:period=2.4,phase=0.8 f5 @press:period=2.4,phase=1.6 f6 @enemy:kind=vaybac f8 u2 f4 g4^ f4 @enemy:kind=maygac f7 @press:period=2 f5 g4^ f4 @press:period=2,phase=1 f6 @enemy:kind=ret f8 d2 f4 @enemy:kind=chim>1^5 f5 @vent:h=5 f4 @vent:h=5,phase=1 f5 @enemy:kind=vaybac f7 g5^ f6', { dir: -1, clear: 9 });
   // phòng 4: lồng giam Kiem
   const ax = x - 38; c.hole(ax, 16, 40, 16); c.win(ax + 12, 22, 16, 8); c.plat(ax + 5, 20, 7); c.plat(ax + 28, 20, 7); c.plat(ax + 16, 23, 8);
-  c.e('zone', ax + 20, 16, { id: 'zone_kiem', w: 34, h: 14, waves: 'vaybac+vaybac|ret+chim|maygac+maygac+vaybac', done: 'kiem_free' });
+  c.e('zone', ax + 20, 16, { id: 'zone_kiem', w: 34, h: 14, waves: 'soi+bo|oc+doi+nam|cua', done: 'kiem_free' });
   c.e('npc', ax + 7, 16, { id: 'kiem' }); c.e('forge', ax + 12, 16, {}); c.e('shrine', ax + 19, 16, { id: 'loren' });
   [x, y] = c.run(ax - 1, 16, '@gate:kind=steel,key=Hoa,id=gate_xuong f8 @enemy:kind=vaybac f8 u2 f6 @enemy:kind=chim>1^5 f6 g4^ f5 d2 f6 @entry:id=from_thuvien f3 @exit:to=ThuVien,entry=start,w=4,h=10 f4', { dir: -1, clear: 9 });
   c.room('Đại sảnh bánh răng', -80, 40, 162, 56).room('Hành lang cưa', 82, 38, wx - 82, 30).room('Giếng máy', wx - 14, 28, 40, 40).room('Dây chuyền dập', ax + 40, 0, wx + 40 - ax - 40, 34).room('Lò của Kiem', ax - 1, 4, 41, 34).room('Lối thoát', -90, 4, ax - 1 + 90, 28);
@@ -78,7 +78,7 @@ export function ThuVien() {
   c.plat(128, 29, 5); c.plat(134, 31, 6); c.plat(127, 33, 5); c.sol(108, 35, 17, 1); c.e('enemy', 114, 36, { kind: 'chim' }); c.e('ore', 122, 36, { n: 3 }); c.plat(101, 37, 5); c.plat(94, 39, 5); c.sol(64, 39, 27, 1); c.e('enemy', 82, 40, { kind: 'vaybac' }); c.e('enemy', 73, 40, { kind: 'vaybac' }); c.e('shrine', 67, 40, { id: 'thuvien' });
   c.plat(124, 25, 15); c.plat(98, 19, 18); // bệ hứng: trượt chân ở đoạn leo thì không rơi về tận sảnh
   // phòng 2: buồng khắc ấn từ tính
-  c.hole(34, 40, 30, 8); c.sol(60, 48, 4, 1); c.hole(32, 40, 28, 14); c.e('ability', 41, 40, { kind: 'WallCling', id: 'ab_wall' }); c.e('zone', 47, 40, { id: 'zone_tv', w: 24, h: 12, waves: 'maygac+chim|chim+chim+vaybac' }); c.e('hint', 36, 40, { text: 'wall' });
+  c.hole(34, 40, 30, 8); c.sol(60, 48, 4, 1); c.hole(32, 40, 28, 14); c.e('ability', 41, 40, { kind: 'WallCling', id: 'ab_wall' }); c.e('zone', 47, 40, { id: 'zone_tv', w: 24, h: 12, waves: 'nam+doi|oc+doi+doi|cu' }); c.e('hint', 36, 40, { text: 'wall' });
   // phòng 3: giếng leo dọc
   c.hole(12, 40, 12, 100); c.hole(22, 40, 12, 7); c.win(15, 60, 6, 70);
   c.sol(12, 40, 2, 7); c.sol(18, 47, 6, 3); c.hole(12, 47, 6, 4); // bậc đầu
@@ -96,7 +96,7 @@ export function KhoVuKhi() {
   c.win(20, 80, 16, 6).win(56, 82, 16, 4); // búa của Kiem ở gác trên, cần Bám Tường
   c.hole(40, 90, 26, 8); c.hole(50, 84, 4, 8); c.plat(48, 77, 4); c.plat(53, 79, 4); c.plat(48, 81, 4); c.plat(53, 83, 4); c.sol(40, 90, 10, 1).sol(54, 90, 12, 1); c.e('hammer', 44, 91, { id: 'hammer' }); c.e('enemy', 60, 91, { kind: 'maygac' }); c.e('ore', 63, 91, { n: 4 });
   // phòng 2: võ đài Tinh Anh
-  const ax = x; c.hole(ax, y, 34, 16); c.win(ax + 6, y + 6, 22, 8); c.plat(ax + 4, y + 4, 6); c.plat(ax + 24, y + 4, 6); c.e('zone', ax + 17, y, { id: 'zone_elite', w: 30, h: 14, waves: 'khien', done: 'elite_down' }); c.e('ability', ax + 17, y, { kind: 'Kim', id: 'ab_kim', need: 'elite_down' }); c.e('stele', ax + 30, y, { id: 'stele_3', text: 'stele3' });
+  const ax = x; c.hole(ax, y, 34, 16); c.win(ax + 6, y + 6, 22, 8); c.plat(ax + 4, y + 4, 6); c.plat(ax + 24, y + 4, 6); c.e('zone', ax + 17, y, { id: 'zone_elite', w: 30, h: 14, waves: 'kiemsi', done: 'elite_down' }); c.e('ability', ax + 17, y, { kind: 'Kim', id: 'ab_kim', need: 'elite_down' }); c.e('stele', ax + 30, y, { id: 'stele_3', text: 'stele3' });
   // phòng 3: kho dưới, cổng xích
   [x, y] = c.run(ax + 34, y, '@hint:text=kim f4 @gate:kind=chain,key=Kim,id=gate_kho1 f8 @enemy:kind=vaybac f8', { clear: 9 });
   const wx = x; c.hole(wx, 12, 30, y - 12 + 9); c.win(wx + 6, 20, 18, 46);
@@ -113,7 +113,7 @@ export function DaiTanTich() {
   c.plat(tx + 4, ty + 1, 4); c.plat(tx + 12, ty + 3, 5); c.plat(tx + 4, ty + 5, 6); c.plat(tx + 12, ty + 7, 5);
   let s = 0; for (let yy = ty + 9; yy < 116; yy += 2, s++) { const q = s % 9; if (q === 6) c.spike(tx + 10, yy + 1, 2); if (q === 7) { c.sol(tx + 9, yy, 4, 2); c.spike(tx + 9, yy + 2, 4); } c.plat(tx + (s % 2 ? 12 : 4) + (q === 3 ? (s % 2 ? 2 : 0) : 0), yy, q === 7 || q === 8 ? 5 : 6); }
   c.sol(tx + 4, 119, 10, 1); c.e('dew', tx + 7, 120, { id: 'dew_trial' }); c.win(tx + 6, ty + 20, 10, 80);
-  [x, y] = c.run(tx + 20, ty, 'f4 @enemy:kind=vaybac f8 @enemy:kind=khien f8 g5~ f5 u2 f6 @magnet:dir=-1,len=10 f6 @enemy:kind=maygac f8 g4~ f4 g4~ f6 @enemy:kind=vaybac f7 @enemy:kind=chim>-3^6 f6 d2 f6 @shrine:id=truocboss f10 @gate:kind=chain,key=Kim,id=gate_boss f9 @entry:id=from_boss f4 @exit:to=LoPhanUng,entry=start,w=4,h=12 f5', { clear: 16 });
+  [x, y] = c.run(tx + 20, ty, 'f4 @enemy:kind=vaybac f8 @enemy:kind=khien f8 g5~ f5 u2 f6 @magnet:dir=-1,len=10 f6 @enemy:kind=maygac f8 g4~ f4 g4~ f6 @enemy:kind=vaybac f7 @enemy:kind=chim>-3^6 f6 d2 f8 @zone:id=zone_ran,w=26,h=13,waves=coc+oc+doi|soi+soi+nam|ran>10 f22 @shrine:id=truocboss f10 @gate:kind=chain,key=Kim,id=gate_boss f9 @entry:id=from_boss f4 @exit:to=LoPhanUng,entry=start,w=4,h=12 f5', { clear: 16 });
   c.win(-20, 28, 330, 12);
   c.room('Đại tàn tích', -60, 8, 420, 38).room('Giếng rượt đuổi', tx - 4, 46, 30, 110);
   c.ledges({ seed: c.w }); c.lights(); c.deco([['statue', 7], ['statue', 7], ['flask_giant', 6], ['robot_head', 5], ['rock', 2]], { every: 8, seed: 61 }); c.ruin({ seed: 9, cell: 10, bias: 0.012 }); return c;
@@ -121,9 +121,31 @@ export function DaiTanTich() {
 export function LoPhanUng() {
   const c = new Canvas('LoPhanUng', 116, 48, { theme: 'Xuong', backdrop: 'ThanhPho', title: 'Lò Phản Ứng', music: 'music_boss', tint: '#ffd0b0', ambient: 0.62 });
   c.run(2, 12, 'f4 @entry:id=start f8 @prop:name=robot_head,order=-30 f8 @prop:name=statue,order=-30 f8', { clear: 10 });
-  c.hole(28, 12, 50, 28); c.win(36, 18, 34, 20); c.plat(33, 16, 6); c.plat(67, 16, 6); c.plat(40, 19, 5); c.plat(61, 19, 5);
-  c.e('boss', 60, 12, { id: 'goblin', x0: 28 * 2, x1: 78 * 2 }); 
+  c.hole(28, 12, 50, 28); c.win(36, 18, 34, 20); 
+  // bệ hai cánh leo dần tới vai boss (+4 u mỗi bậc), bệ giữa để với tới sườn và trán lúc nó cúi
+  for (const [x, y, n] of [[32, 13, 5], [37, 15, 5], [32, 17, 5], [37, 19, 5], [43, 21, 5], [46, 13, 3]]) { c.plat(x, y, n); c.plat(106 - x - n, y, n); } c.plat(50, 15, 6);
+  c.e('boss', 52.5, 12, { id: 'goblin', x0: 28 * 2, x1: 78 * 2 }); 
   c.run(78, 12, '@gate:kind=arena,key=None,id=gate_after f8 @core:id=core_kim f12 @exit:to=DatHoang,entry=from_boss,w=4,h=10,kind=heal f8', { clear: 10 });
-  c.room('Hành lang lò', 0, 4, 28, 34).room('Lò phản ứng', 28, 6, 50, 34).room('Buồng Lõi Kim', 78, 4, 38, 34); c.lights({ lamp: 14 }); return c;
+  c.room('Hành lang lò', 0, 4, 28, 34).room('Lò phản ứng', 28, 10.5, 50, 29.5).room('Buồng Lõi Kim', 78, 4, 38, 34); c.lights({ lamp: 14 }); return c;
 }
-export const AREAS = [LongThan, DatHoang, NgoaiO, XuongGiaKim, ThuVien, KhoVuKhi, DaiTanTich, LoPhanUng];
+/**
+ * Mỗi khu có bầy riêng: chỗ nào trước đây đặt quái chung thì nay xoay vòng theo bầy của khu, cứ vài con lại có thêm bạn khác loài đi cùng.
+ * g = quái đất thường · a = giáp dày · r = bắn xa · f = bay.
+ */
+const CAST = {
+  LongThan: { g: ['soi'], a: ['soi'], r: ['soi'], f: ['doi'], more: 0 }, DatHoang: { g: ['soi', 'coc', 'soi'], a: ['bo'], r: ['nam'], f: ['doi'], more: 0 },
+  NgoaiO: { g: ['coc', 'soi', 'nam', 'soi'], a: ['bo'], r: ['nam'], f: ['doi'], more: 3 }, XuongGiaKim: { g: ['soi', 'oc', 'bo'], a: ['bo', 'oc'], r: ['nam', 'oc'], f: ['doi'], more: 3 },
+  ThuVien: { g: ['oc', 'nam', 'coc'], a: ['oc', 'bo'], r: ['nam'], f: ['doi'], more: 3 }, KhoVuKhi: { g: ['soi', 'bo', 'oc'], a: ['bo'], r: ['nam', 'oc'], f: ['doi'], more: 3 },
+  DaiTanTich: { g: ['coc', 'soi', 'oc', 'nam'], a: ['bo', 'oc'], r: ['nam'], f: ['doi'], more: 2 }, LoPhanUng: { g: ['soi'], a: ['bo'], r: ['nam'], f: ['doi'], more: 0 },
+};
+const ROLE = { vaybac: 'g', ret: 'a', maygac: 'r', chim: 'f' }, PAL = { soi: 'doi', coc: 'soi', nam: 'coc', oc: 'nam', bo: 'soi', doi: 'doi' };
+function cast(c) {
+  const t = CAST[c.name], n = { g: 0, a: 0, r: 0, f: 0 }, zones = c.ents.filter((e) => e.t === 'zone'); let k = 0;
+  for (const e of c.ents.filter((e) => e.t === 'enemy')) {
+    if (e.kind === 'khien') { e.kind = 'kiemsi'; continue; } const r = ROLE[e.kind]; e.kind = t[r][n[r]++ % t[r].length]; if (!t.more || ++k % t.more) continue;
+    const pal = PAL[e.kind], fly = pal === 'doi' && e.kind !== 'doi', X = Math.floor(e.x / 2), Y = Math.round(e.y / 2);
+    for (const d of [3, -3, 2, -2]) { let ok = true; for (let i = Math.min(0, d); i <= Math.max(0, d) && ok; i++) ok = '. '.includes(c.at(X + i, Y)) && '. '.includes(c.at(X + i, Y + 1)) && (e.kind === 'doi' || '#-'.includes(c.at(X + i, Y - 1))); if (!ok) continue; c.e('enemy', X + d, Y + (fly ? 3 : 0), { kind: pal }); break; }
+  }
+  return c;
+}
+export const AREAS = [LongThan, DatHoang, NgoaiO, XuongGiaKim, ThuVien, KhoVuKhi, DaiTanTich, LoPhanUng].map((f) => () => cast(f()));

@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "kim_ran_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_attack_1",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_attack_2",
+   "frame": {
+    "x": 800,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_attack_3",
+   "frame": {
+    "x": 1200,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_attack_4",
+   "frame": {
+    "x": 1600,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_attack_5",
+   "frame": {
+    "x": 2000,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_ran_attack.png",
+  "size": {
+   "w": 2400,
+   "h": 260
+  },
+  "pixelfx": {
+   "id": "son-art/kim_ran_attack",
+   "fps": 16,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    160,
+    250
+   ]
+  }
+ }
+}

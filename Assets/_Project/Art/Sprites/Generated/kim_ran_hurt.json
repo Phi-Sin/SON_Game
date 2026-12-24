@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "kim_ran_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_hurt_1",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  },
+  {
+   "filename": "kim_ran_hurt_2",
+   "frame": {
+    "x": 800,
+    "y": 0,
+    "w": 400,
+    "h": 260
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_ran_hurt.png",
+  "size": {
+   "w": 1200,
+   "h": 260
+  },
+  "pixelfx": {
+   "id": "son-art/kim_ran_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    160,
+    250
+   ]
+  }
+ }
+}

@@ -124,7 +124,7 @@ namespace SON.EditorTools.Chapter
 
         static void Blend(Material m, bool add) { m.SetFloat("_Src", (float)BlendMode.SrcAlpha); m.SetFloat("_Dst", (float)(add ? BlendMode.One : BlendMode.OneMinusSrcAlpha)); }
 
-        static ParticleSystem Particles(string n, Transform p, Material mat, int order, float gravity, float turbulence, float life)
+        public static ParticleSystem Particles(string n, Transform p, Material mat, int order, float gravity, float turbulence, float life)
         {
             var g = new GameObject(n);
             g.transform.SetParent(p, false);

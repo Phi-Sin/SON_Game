@@ -29,6 +29,10 @@ namespace SON.Enemies
         /// <summary>Đứng yên theo lệnh (Boss chuyển phase).</summary>
         Hold,
         Dead,
+        /// <summary>Đi lại tự do: vừa phát hiện SON, sững lại một nhịp rồi đuổi.</summary>
+        Alerted,
+        /// <summary>Đi lại tự do: mất dấu, tới chỗ thấy cuối và ngó quanh.</summary>
+        Search,
     }
 
     /// <summary>
@@ -39,7 +43,7 @@ namespace SON.Enemies
     /// </summary>
     [RequireComponent(typeof(CombatTarget))]
     [NoAutoStaticsCleanup] // danh sách tự dọn qua OnEnable/OnDisable
-    public class EnemyController : MonoBehaviour
+    public partial class EnemyController : MonoBehaviour
     {
         static readonly List<EnemyController> s_all = new List<EnemyController>(32);
 
@@ -170,6 +174,7 @@ namespace SON.Enemies
             _nextAttack = 0;
             Facing = startFacing >= 0 ? 1 : -1;
             _patrolDir = Facing;
+            ResetRoam();
             Phase = 1;
             SpeedScale = TelegraphScale = CooldownScale = 1f;
             if (definition != null) _target.SetElement(definition.element);
@@ -230,6 +235,7 @@ namespace SON.Enemies
             switch (State)
             {
                 case EnemyState.Patrol:
+                    if (d.roams) return RoamStep(player, hasPlayer);
                     if (hasPlayer && Sees(player)) { Enter(EnemyState.Chase); return 0f; }
                     if (d.patrolRadius <= 0f) return 0f;
                     float px = transform.position.x;
@@ -246,21 +252,26 @@ namespace SON.Enemies
 
                 case EnemyState.Chase:
                 {
-                    if (!hasPlayer || !InLeash(player)) { Enter(EnemyState.Return); return 0f; }
+                    if (d.roams) { if (!KeepsTrack(player, hasPlayer)) return 0f; }
+                    else if (!hasPlayer || !InLeash(player)) { Enter(EnemyState.Return); return 0f; }
                     float dx = player.Center.x - _target.Center.x;
                     if (Mathf.Abs(dx) > FaceDeadZone) Facing = dx > 0f ? 1 : -1;
                     float gap = Mathf.Max(0f, Mathf.Abs(dx) - (_target.Size.x + player.Hurtbox.width) * 0.5f);
                     bool sameLevel = Mathf.Abs(player.Hurtbox.y - transform.position.y) <= d.aggroHeight;
-                    if (_cooldown <= 0f && sameLevel && PickAttack(gap, out int index))
+                    if (_cooldown <= 0f && sameLevel && !_leaping && PickAttack(gap, out int index))
                     {
                         AttackIndex = index;
                         Enter(EnemyState.Telegraph);
                         return 0f;
                     }
                     // quái bay / bắn xa giữ khoảng cách
+                    if (d.roams && !d.flying) return ChaseStep(player, gap);
                     if (d.flying) return gap > 3.5f ? Facing * d.moveSpeed * SpeedScale : gap < 1.5f ? -Facing * d.moveSpeed * 0.7f : 0f;
                     return gap > 0.25f ? Facing * d.moveSpeed * SpeedScale : 0f;
                 }
+
+                case EnemyState.Alerted: return AlertStep(player, hasPlayer);
+                case EnemyState.Search: return SearchStep(player, hasPlayer);
 
                 case EnemyState.Telegraph:
                     if (StateTime >= TelegraphTime) Enter(EnemyState.Attack, player);
@@ -458,8 +469,10 @@ namespace SON.Enemies
             PlayerHealth p = PlayerHealth.Current;
             if (p != null) Facing = p.Center.x >= _target.Center.x ? 1 : -1;
             // đang báo trước / ra đòn thì không khựng (chỉ Choáng cắt đòn); còn lại khựng ngắn rồi đuổi
-            if (State == EnemyState.Patrol || State == EnemyState.Chase || State == EnemyState.Return || State == EnemyState.Recover)
+            if (State == EnemyState.Patrol || State == EnemyState.Chase || State == EnemyState.Return || State == EnemyState.Recover
+                || State == EnemyState.Alerted || State == EnemyState.Search)
             {
+                if (p != null) Remember(p); // bị đánh thì biết ngay SON ở đâu
                 if (definition != null && definition.flinchTime > 0f) Enter(EnemyState.Flinch);
                 else Enter(EnemyState.Chase);
             }
@@ -493,7 +506,7 @@ namespace SON.Enemies
                 if (State == EnemyState.Attack) v += _dive;
                 else
                 {
-                    float goal = _home.y;
+                    float goal = definition.roams ? RoamHeight() : _home.y;
                     if ((State == EnemyState.Chase || State == EnemyState.Recover || State == EnemyState.Flinch) && player != null)
                         goal = player.transform.position.y + definition.hoverHeight;
                     goal += Mathf.Sin(_bob * 2.4f) * 0.35f;
@@ -506,7 +519,8 @@ namespace SON.Enemies
             if (dx != 0f && Physics.Raycast(c, new Vector3(Mathf.Sign(dx), 0f, 0f), out RaycastHit hx, half.x + Mathf.Abs(dx) + Skin, worldMask, QueryTriggerInteraction.Ignore))
             {
                 dx = Mathf.Sign(dx) * Mathf.Max(0f, hx.distance - half.x - Skin);
-                if (State == EnemyState.Patrol) _patrolDir = -_patrolDir;
+                if (definition.roams) RoamTurn();
+                else if (State == EnemyState.Patrol) _patrolDir = -_patrolDir;
             }
             if (dy != 0f && Physics.Raycast(c + new Vector3(dx, 0f, 0f), new Vector3(0f, Mathf.Sign(dy), 0f), out RaycastHit hy, half.y + Mathf.Abs(dy) + Skin, worldMask, QueryTriggerInteraction.Ignore))
             {
@@ -525,8 +539,10 @@ namespace SON.Enemies
             float half = _target.Size.x * 0.5f;
             float midY = p.y + _target.Size.y * 0.5f;
 
+            if (definition.roams) selfVx = Climb(selfVx, p, half, groundMask, dt);
+
             // tự đi: không bước khỏi mép vực
-            if (selfVx != 0f && Grounded)
+            if (selfVx != 0f && Grounded && !_leaping)
             {
                 float dir = Mathf.Sign(selfVx);
                 Vector3 probe = new Vector3(p.x + dir * (half + 0.1f) + selfVx * dt, p.y + 0.5f, 0f);
@@ -545,7 +561,8 @@ namespace SON.Enemies
                         half + Mathf.Abs(dx) + Skin, worldMask, QueryTriggerInteraction.Ignore))
                 {
                     dx = dir * Mathf.Max(0f, wall.distance - half - Skin);
-                    if (State == EnemyState.Patrol) _patrolDir = -_patrolDir;
+                    if (definition.roams) { if (Grounded) RoamTurn(); }
+                    else if (State == EnemyState.Patrol) _patrolDir = -_patrolDir;
                 }
                 p.x += dx;
             }
@@ -558,6 +575,7 @@ namespace SON.Enemies
                 p.y = ground.point.y;
                 _vy = 0f;
                 Grounded = true;
+                _leaping = false;
             }
             else
             {
@@ -568,7 +586,7 @@ namespace SON.Enemies
             transform.position = p;
 
             // rơi khỏi map
-            if (p.y < _home.y - 40f) _target.TakeTrueDamage(_target.Armor.MaxHp, FeedKind.Damage);
+            if (p.y < (definition.roams ? _lastGroundY : _home.y) - 40f) _target.TakeTrueDamage(_target.Armor.MaxHp, FeedKind.Damage);
         }
 
         void ApplyFacing()

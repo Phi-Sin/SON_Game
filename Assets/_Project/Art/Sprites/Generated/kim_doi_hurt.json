@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "kim_doi_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 190,
+    "h": 140
+   }
+  },
+  {
+   "filename": "kim_doi_hurt_1",
+   "frame": {
+    "x": 190,
+    "y": 0,
+    "w": 190,
+    "h": 140
+   }
+  },
+  {
+   "filename": "kim_doi_hurt_2",
+   "frame": {
+    "x": 380,
+    "y": 0,
+    "w": 190,
+    "h": 140
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_doi_hurt.png",
+  "size": {
+   "w": 570,
+   "h": 140
+  },
+  "pixelfx": {
+   "id": "son-art/kim_doi_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    94,
+    70
+   ]
+  }
+ }
+}

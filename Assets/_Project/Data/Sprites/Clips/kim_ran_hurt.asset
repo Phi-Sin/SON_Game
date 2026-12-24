@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: kim_ran_hurt
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -908995543, guid: c36caa241cb140c488b6ba4ffe3a3e95, type: 3}
+  - {fileID: 803236893, guid: c36caa241cb140c488b6ba4ffe3a3e95, type: 3}
+  - {fileID: 1943900605, guid: c36caa241cb140c488b6ba4ffe3a3e95, type: 3}
+  fps: 12
+  loop: 0
+  source: son-art/kim_ran_hurt

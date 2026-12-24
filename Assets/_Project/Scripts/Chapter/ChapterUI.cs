@@ -52,7 +52,7 @@ namespace SON.Chapter
         CanvasGroup _titleGroup; Text _titleText, _titleSub; float _titleTime = 99f;
         CanvasGroup _bossGroup; Image _bossFill, _bossLag; Text _bossName; float _bossTarget; bool _bossOpen; float _bossHp = 1f;
         readonly Text[] _labels = new Text[8]; readonly Vector3[] _labelPos = new Vector3[8]; readonly float[] _labelTime = new float[8]; int _labelNext; float _feedTime;
-        SpriteRenderer _danger; int _dangerFrame = -9;
+        readonly SpriteRenderer[] _danger = new SpriteRenderer[5]; readonly int[] _dangerFrame = { -9, -9, -9, -9, -9 };
         float _saved;
         Text _savedText;
 
@@ -88,7 +88,7 @@ namespace SON.Chapter
             _fade.enabled = false;
         }
 
-        void OnDestroy() { if (s_ui == this) s_ui = null; if (_danger != null) Destroy(_danger.gameObject); }
+        void OnDestroy() { if (s_ui == this) s_ui = null; for (int i = 0; i < _danger.Length; i++) if (_danger[i] != null) Destroy(_danger[i].gameObject); }
 
         // ---------- dựng khối ----------
 
@@ -217,9 +217,9 @@ namespace SON.Chapter
             var mid = new Vector2(0.5f, 0f);
             _bossGroup = Group(_hud, "Boss");
             _bossName = Txt(_bossGroup.transform, "Name", _serif, 34, TextAnchor.LowerCenter, Paper);
-            Place(_bossName, mid, new Vector2(0.5f, 0f), new Vector2(0f, 104f), new Vector2(900f, 44f));
-            _bossFill = Bar(_bossGroup.transform, Vector2.zero, new Vector2(900f, 20f), new Color(0.96f, 0.5f, 0.2f), out _bossLag);
-            Place(_bossFill.transform.parent.parent, mid, new Vector2(0.5f, 0.5f), new Vector2(0f, 80f), new Vector2(908f, 28f));
+            Place(_bossName, mid, new Vector2(0.5f, 0f), new Vector2(0f, 34f), new Vector2(900f, 44f));
+            _bossFill = Bar(_bossGroup.transform, Vector2.zero, new Vector2(900f, 14f), new Color(0.96f, 0.5f, 0.2f), out _bossLag);
+            Place(_bossFill.transform.parent.parent, mid, new Vector2(0.5f, 0.5f), new Vector2(0f, 20f), new Vector2(908f, 22f));
             foreach (float k in new[] { 0.33f, 0.66f })
             {
                 Image tick = Img(_bossFill.transform.parent, "Tick", _white, new Color(0f, 0f, 0f, 0.7f));
@@ -278,13 +278,16 @@ namespace SON.Chapter
             _savedText.text = "Đã lưu";
             _savedText.enabled = false;
 
-            var go = new GameObject("Danger");
-            _danger = go.AddComponent<SpriteRenderer>();
-            _danger.sprite = SpriteBankSO.Frame("fx_dot");
-            if (SpriteBankSO.Current != null) _danger.sharedMaterial = SpriteBankSO.Current.sprite;
-            _danger.sortingOrder = SortOrder.Player + 2;
-            _danger.enabled = false;
-            DontDestroyOnLoad(go);
+            for (int i = 0; i < _danger.Length; i++)
+            {
+                var go = new GameObject("Danger");
+                SpriteRenderer d = _danger[i] = go.AddComponent<SpriteRenderer>();
+                d.sprite = SpriteBankSO.Frame("fx_dot");
+                if (SpriteBankSO.Current != null) d.sharedMaterial = SpriteBankSO.Current.sprite;
+                d.sortingOrder = SortOrder.Player + 2;
+                d.enabled = false;
+                DontDestroyOnLoad(go);
+            }
         }
 
         // ---------- lệnh từ gameplay ----------
@@ -344,12 +347,14 @@ namespace SON.Chapter
 
         public static void HideBoss() { if (s_ui != null) s_ui._bossTarget = 0f; }
 
-        /// <summary>Vùng sắp bị đánh, sáng đỏ dần theo <paramref name="k"/> 0..1 (gọi mỗi khung khi đang báo).</summary>
+        /// <summary>Vùng sắp bị đánh, sáng đỏ dần theo <paramref name="k"/> 0..1 (gọi mỗi khung khi đang báo; tối đa 5 vùng một khung).</summary>
         public static void Danger(Rect r, float k)
         {
             if (s_ui == null) return;
-            SpriteRenderer d = s_ui._danger;
-            s_ui._dangerFrame = Time.frameCount;
+            int slot = 0;
+            while (slot < s_ui._danger.Length - 1 && s_ui._dangerFrame[slot] == Time.frameCount) slot++;
+            SpriteRenderer d = s_ui._danger[slot];
+            s_ui._dangerFrame[slot] = Time.frameCount;
             d.enabled = true;
             d.transform.position = new Vector3(r.center.x, r.center.y, -0.2f);
             d.transform.localScale = new Vector3(r.width / 0.125f, r.height / 0.125f, 1f);
@@ -414,7 +419,7 @@ namespace SON.Chapter
                 SetFill(_bossLag, Mathf.MoveTowards(_bossLag.rectTransform.anchorMax.x, _bossHp, dt * 0.25f));
                 _bossFill.color = _bossOpen ? Color.Lerp(new Color(1f, 0.62f, 0.25f), new Color(1f, 0.95f, 0.7f), 0.5f + 0.5f * Mathf.Sin(Time.unscaledTime * 12f)) : new Color(0.62f, 0.5f, 0.46f);
             }
-            if (_danger.enabled && _dangerFrame < Time.frameCount - 1) _danger.enabled = false;
+            for (int i = 0; i < _danger.Length; i++) if (_danger[i].enabled && _dangerFrame[i] < Time.frameCount - 1) _danger[i].enabled = false;
 
             if (_saved > 0f)
             {

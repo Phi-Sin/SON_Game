@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: 700a5ac516a404549a683bf9bb6db753
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6389487159328296949
+    second: kim_cu_idle_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kim_cu_idle_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 370
+        width: 450
+        height: 370
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44594595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 307c5c3ea991baf44b23a1bf94322212
+      internalID: 1965615232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_cu_idle_001
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 370
+        width: 450
+        height: 370
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44594595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32b160ef11ad06d4a871703e6918c6b4
+      internalID: -1607378350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_cu_idle_002
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 370
+        width: 450
+        height: 370
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44594595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e08e9aa7c8b7ec4f9ce95f0881ec00c
+      internalID: -854749323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_cu_idle_003
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 370
+        width: 450
+        height: 370
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44594595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39cdb89c0308be94d843066e02944688
+      internalID: -606146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_cu_idle_004
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 370
+        width: 450
+        height: 370
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44594595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c521cbfcded183f4f81d57dbc6cdb105
+      internalID: -1306855882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_cu_idle_005
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 370
+        width: 450
+        height: 370
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44594595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a9bba037018474409c534cc50358918
+      internalID: -1585009916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_cu_idle_006
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 370
+        width: 450
+        height: 370
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44594595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac267975fdd5bbd448da0d44f0b78f3c
+      internalID: 500639574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_cu_idle_007
+      rect:
+        serializedVersion: 2
+        x: 3150
+        y: 370
+        width: 450
+        height: 370
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44594595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 555eb1ffbe923184fba82b1a7ff4b6b8
+      internalID: 410914974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_cu_idle_008
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 370
+        width: 450
+        height: 370
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44594595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 689406aa958ae8046a2bff1b8a2e938c
+      internalID: -1904329727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kim_cu_idle_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 450
+        height: 370
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44594595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6abab0db309636489f885ab2e22b081
+      internalID: -239540146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 142fb0826acea5348a3c0049cb2b24a7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kim_cu_idle_000: 1965615232
+      kim_cu_idle_001: -1607378350
+      kim_cu_idle_002: -854749323
+      kim_cu_idle_003: -606146
+      kim_cu_idle_004: -1306855882
+      kim_cu_idle_005: -1585009916
+      kim_cu_idle_006: 500639574
+      kim_cu_idle_007: 410914974
+      kim_cu_idle_008: -1904329727
+      kim_cu_idle_009: -239540146
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: ce5fa36e90ac88773e2c6292677cee97
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

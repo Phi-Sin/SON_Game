@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 464a04bea9a2e3747a28613dac092971, type: 3}
+  m_Name: ColossusTuning
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.ColossusTuningSO
+  hp: 1200
+  thresholds:
+  - 0.66
+  - 0.33
+  phases:
+  - weakPoints: 5
+    weakHp: 70
+    pace: 1
+    stay: 2
+    collapse: 8
+    combos:
+    - beats:
+      - move: 0
+        next: 1.7
+      - move: 1
+        next: 2.6
+      - move: 8
+        next: 0.9
+    - beats:
+      - move: 2
+        next: 2.9
+      - move: 1
+        next: 2.6
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 5
+        next: 4.4
+      - move: 0
+        next: 2.4
+      - move: 8
+        next: 0.9
+    - beats:
+      - move: 7
+        next: 1.6
+      - move: 0
+        next: 1.5
+      - move: 1
+        next: 2.8
+      - move: 8
+        next: 1
+  - weakPoints: 7
+    weakHp: 70
+    pace: 0.88
+    stay: 1.7
+    collapse: 7.5
+    combos:
+    - beats:
+      - move: 0
+        next: 1.1
+      - move: 1
+        next: 1.6
+      - move: 0
+        next: 2.6
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 6
+        next: 1
+      - move: 2
+        next: 2.2
+      - move: 1
+        next: 2.4
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 4
+        next: 2.2
+      - move: 2
+        next: 2.4
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 5
+        next: 2.2
+      - move: 0
+        next: 1.6
+      - move: 1
+        next: 2.6
+      - move: 8
+        next: 0.9
+  - weakPoints: 9
+    weakHp: 65
+    pace: 0.78
+    stay: 1.45
+    collapse: 7
+    combos:
+    - beats:
+      - move: 2
+        next: 1.5
+      - move: 3
+        next: 2
+      - move: 6
+        next: 0.8
+      - move: 0
+        next: 2.4
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 0
+        next: 0.85
+      - move: 1
+        next: 1.2
+      - move: 0
+        next: 0.95
+      - move: 1
+        next: 2.5
+      - move: 8
+        next: 0.9
+    - beats:
+      - move: 4
+        next: 1.9
+      - move: 5
+        next: 2.4
+      - move: 0
+        next: 2.2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 7
+        next: 0.9
+      - move: 4
+        next: 1.9
+      - move: 2
+        next: 1.8
+      - move: 1
+        next: 2.4
+      - move: 8
+        next: 0.9
+  slamAim: 1.05
+  slamLock: 0.3
+  slamFall: 0.12
+  slamSize: {x: 10.5, y: 10}
+  slamDamage: 22
+  waveDamage: 13
+  waveSpeed: 14
+  sweepWind: 1.35
+  sweepSpeed: 40
+  sweepHeight: 6.5
+  sweepWidth: 9
+  sweepDamage: 18
+  clapWind: 1.05
+  clapDamage: 22
+  clapSize: {x: 16, y: 13}
+  breathWind: 1.15
+  breathSpeed: 30
+  breathHeight: 3.4
+  breathDamage: 15
+  breathTired: 3.2
+  rainCount: 9
+  boltFans: 2
+  rainGap: 0.16
+  shotDamage: 10
+  rainSpeed: 15
+  boltSpeed: 14

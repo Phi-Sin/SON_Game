@@ -48,6 +48,8 @@ namespace SON.EditorTools.Chapter
         // ---------- ngữ cảnh của khu đang dựng ----------
         static LevelFile s_l;
         static Transform s_root, s_props, s_actors, s_hazards, s_barren, s_alive;
+        static PropAtlas s_atlas;
+        static PropScatter s_scatter;
         static readonly List<AreaFieldBaker.Lamp> s_lamps = new List<AreaFieldBaker.Lamp>();
         static readonly List<Area.Entry> s_entries = new List<Area.Entry>();
         static ChapterContentSO s_content;
@@ -132,7 +134,12 @@ namespace SON.EditorTools.Chapter
 
             Transform rooms = Node("Rooms", s_root);
             foreach (LevelRoom r in s_l.rooms) Node("Room_" + r.name, rooms).gameObject.AddComponent<CameraRoom>().SetBounds(new Rect(r.x, r.y, r.w, r.h));
+            s_atlas = PropAtlas.Load(s_l.theme);
+            s_scatter = new PropScatter(s_l, s_atlas, s_props, s_barren, s_alive, Light, (p, x, y, size, c) => Glow(p, x, y, size, c, 0f));
+            foreach (LevelEnt e in s_l.ents) if (e.t == "boss") s_scatter.Arena = new Rect(e.x0, e.y, e.x1 - e.x0, 40f);
             foreach (LevelEnt e in s_l.ents) Ent(e);
+            s_scatter.Scatter();
+            PropEffects();
             HazardTiles();
             Arches();
             int boxes = Colliders(terrain);
@@ -348,6 +355,14 @@ namespace SON.EditorTools.Chapter
             g.AddComponent<CameraFollower>().Configure(new Vector3(0f, 0f, -1f));
         }
 
+        /// <summary>Mảnh vỡ và đốm sáng dùng chung cho mọi vật thể tương tác của khu.</summary>
+        static void PropEffects()
+        {
+            var g = Obj("PropFx", s_root, 0f, 0f);
+            Material mote = SpriteSheets.Mat("MoteGlow", "SON/World", SpriteSheets.Tex(SpriteSheets.DecorDir + "/Mote.png"), true);
+            g.AddComponent<PropFx>().Configure(s_atlas.Run("shard", 8), SpriteSheets.Mat("Sprite", "SON/Sprite", null, false), AreaArtBuilder.Particles("Sparks", g.transform, mote, SortOrder.Player + 5, 0.25f, 0.8f, 1.4f), SortOrder.Actors + 1);
+        }
+
         // ---------- vật thể ----------
 
         static void Ent(LevelEnt e)
@@ -371,14 +386,14 @@ namespace SON.EditorTools.Chapter
                 case "sign":
                 {
                     var g = Obj("Sign", s_actors, e.x, e.y);
-                    Still(g.transform, "Sprite", "prop_sign_post", e.x, e.y, 0.6f, SortOrder.Props + 3);
+                    s_scatter.Put("sign_0", e.x, e.y - 0.15f, 0.6f, SortOrder.Props + 3, 1.05f, false, 1f, null, g.transform);
                     g.AddComponent<SignPost>().Configure(e.text, "", null);
                     break;
                 }
                 case "stele":
                 {
                     var g = Obj("Stele", s_actors, e.x, e.y);
-                    Still(g.transform, "Sprite", "prop_stele", e.x, e.y, 0.6f, SortOrder.Props + 3);
+                    s_scatter.Put("stele_0", e.x, e.y - 0.2f, 0.6f, SortOrder.Props + 3, 1f, false, 1f, null, g.transform);
                     SpriteRenderer gl = Glow(g.transform, e.x, e.y + 2.6f, 12f, new Color(0.75f, 0.65f, 1f, 0.6f));
                     g.AddComponent<SignPost>().Configure(e.text, "stele_" + e.text.Substring(5), gl);
                     Light(e.x, e.y + 3f, 11f, new Color(0.7f, 0.6f, 1f), 0.35f);
@@ -389,7 +404,7 @@ namespace SON.EditorTools.Chapter
                 case "forge":
                 {
                     var g = Obj("Forge", s_actors, e.x, e.y);
-                    Still(g.transform, "Sprite", "prop_anvil_forge", e.x, e.y, 0.8f, SortOrder.Props + 3);
+                    s_scatter.Put("forge_0", e.x, e.y - 0.25f, 0.8f, SortOrder.Props + 3, 1f, false, 1f, null, g.transform);
                     Glow(g.transform, e.x - 1f, e.y + 2.6f, 17f, new Color(1f, 0.5f, 0.2f, 0.55f), 0.2f);
                     Light(e.x, e.y + 3f, 20f, Fire, 0.7f);
                     var f = g.AddComponent<ForgeStation>();
@@ -420,7 +435,8 @@ namespace SON.EditorTools.Chapter
                 case "crate":
                 {
                     var g = Obj("Crate", s_actors, e.x, e.y);
-                    Still(g.transform, "Sprite", "prop_crate", e.x, e.y, 0f, SortOrder.Actors);
+                    var cr = ChapterContentBuilder.Sprite(g.transform, "Sprite", s_atlas.Sprite("crate_0"), Vector3.zero, SortOrder.Actors);
+                    cr.transform.localScale = Vector3.one * 1.18f;
                     Box(g, new Vector2(2.5f, 2.5f), new Vector2(0f, 1.25f), WorldLayers.World);
                     g.AddComponent<Breakable>().Configure(new Vector2(3f, 2.7f), 2, 0, "");
                     break;
@@ -518,26 +534,9 @@ namespace SON.EditorTools.Chapter
                 }
                 case "tree": break; // cây do AreaDecor trồng
                 case "vista": Obj("Vista", s_actors, e.x, e.y).AddComponent<VistaZoneTrigger>().Configure(new Rect(e.x - e.w * 0.5f, e.y, e.w, e.h), Mathf.Max(0.25f, e.zoom)); break;
-                case "prop":
-                {
-                    bool dead = e.name.StartsWith("dead_");
-                    if (dead) break; // cây khô, bụi khô do AreaDecor trồng
-                    SpriteRenderer r = Still(dead && s_l.theme == "HoangMac" ? s_barren : s_props, e.name, "prop_" + e.name, e.x, e.y, e.z != 0f ? e.z : 1f, e.order != 0 ? e.order : SortOrder.Props);
-                    r.flipX = e.flip;
-                    if (r.sortingOrder < 0) { float k = Mathf.Lerp(1f, 0.82f, Hash(e.x, e.y, 12)); r.color = new Color(k, k, k); }
-                    else r.color = new Color(0.12f, 0.1f, 0.15f);
-                    break;
-                }
-                case "lamp":
-                    Still(s_props, "Lamp", "prop_lamp", e.x, e.y, 0.8f, SortOrder.Props + 1);
-                    Glow(s_props, e.x + 0.6f, e.y + 4.4f, 15f, new Color(1f, 0.68f, 0.36f, 0.5f));
-                    Light(e.x + 0.6f, e.y + 4f, 16f, Warm, 0.62f);
-                    break;
-                case "hang":
-                    Still(s_props, "Lantern", "prop_lantern_hang", e.x, e.y + T, 0.6f, SortOrder.Props + 1);
-                    Glow(s_props, e.x, e.y + T - 3.8f, 13f, new Color(1f, 0.68f, 0.36f, 0.46f));
-                    Light(e.x, e.y + T - 4f, 15f, Warm, 0.56f);
-                    break;
+                case "prop": break; // công trình và vật thể dọc đường do PropScatter rải
+                case "lamp": s_scatter.Put(Hash(e.x, e.y, 4) < 0.6f ? "lamp_0" : "lamp_1", e.x, e.y - 0.15f, 0.8f, SortOrder.Props + 1); break;
+                case "hang": s_scatter.Put(Hash(e.x, e.y, 5) < 0.6f ? "lantern_0" : "lantern_1", e.x, e.y + T + 0.2f, 0.6f, SortOrder.Props + 2, 0.95f); break;
                 default: throw new System.InvalidOperationException($"{s_l.name}: vật thể lạ '{e.t}'");
             }
         }
@@ -587,8 +586,7 @@ namespace SON.EditorTools.Chapter
         {
             var g = Obj("ArenaGate", p, x, y);
             Box(g, new Vector2(1.6f, 14f), new Vector2(0f, 7f), WorldLayers.World);
-            Still(g.transform, "Sprite", "prop_gate_arena", x, y, -0.1f, SortOrder.Hazard);
-            Still(g.transform, "Sprite2", "prop_gate_arena", x, y + 8.6f, 0.05f, SortOrder.Hazard - 1);
+            for (int i = 0; i < 2; i++) s_scatter.Put("gate_0", x, y - 0.2f + i * 8.9f, -0.1f + i * 0.15f, SortOrder.Hazard - i, 1f, false, 1f, null, g.transform, false);
             return g.transform;
         }
 
@@ -615,12 +613,11 @@ namespace SON.EditorTools.Chapter
                     // xen kẽ hai bên phòng để SON không bị vây ngay lúc quái hiện ra
                     float f = kinds.Length == 1 ? 0.72f : Mathf.Lerp(0.2f, 0.82f, k / (float)(kinds.Length - 1));
                     float sx = x0 + w * f;
-                    waves[i].spawns[k] = new EncounterZone.Spawn { kind = kinds[k], position = new Vector2(sx, FloorAt(sx, e.y + 1f) + (kinds[k] == "chim" ? 7f : 0f)) };
+                    waves[i].spawns[k] = new EncounterZone.Spawn { kind = kinds[k], position = new Vector2(sx, FloorAt(sx, e.y + 1f) + (ChapterContentBuilder.Flying(kinds[k]) ? 7f : 0f)) };
                 }
             }
             var gates = new[] { ArenaGate(g.transform, x0 + 1f, FloorAt(x0 + 1f, e.y + 1f)), ArenaGate(g.transform, x1 - 1f, FloorAt(x1 - 1f, e.y + 1f)) };
-            bool elite = e.waves.Contains("khien");
-            g.AddComponent<EncounterZone>().Configure(new Rect(x0, e.y - 1f, w, h), waves, string.IsNullOrEmpty(e.done) ? $"zone_{s_l.name}_{e.id}" : e.done, gates, elite ? "Kẻ canh kho đã tỉnh giấc" : "Phục kích!");
+            g.AddComponent<EncounterZone>().Configure(new Rect(x0, e.y - 1f, w, h), waves, string.IsNullOrEmpty(e.done) ? $"zone_{s_l.name}_{e.id}" : e.done, gates, ChapterContentBuilder.MiniTitle(e.waves));
         }
 
         static void GateObj(LevelEnt e)
@@ -657,34 +654,103 @@ namespace SON.EditorTools.Chapter
             a.SetRange(new Vector2(5f, 6f), 5f);
         }
 
+        /// <summary>Boss ghép từ các khúc của atlas Props_Colossus (Tools/son-art/build-colossus.mjs).</summary>
         static void Boss(LevelEnt e)
         {
+            const string TuningPath = "Assets/_Project/Data/Enemies/Chapter1/ColossusTuning.asset";
+            var tuning = AssetDatabase.LoadAssetAtPath<ColossusTuningSO>(TuningPath);
+            if (tuning == null)
+            {
+                tuning = ScriptableObject.CreateInstance<ColossusTuningSO>();
+                tuning.Defaults();
+                System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(TuningPath));
+                AssetDatabase.CreateAsset(tuning, TuningPath);
+            }
+            PropAtlas atlas = PropAtlas.Load("Colossus");
+            Material mat = SpriteSheets.Mat("Sprite", "SON/Sprite", null, false);
+            const int Back = SortOrder.Ledge + 2;
+            SpriteRenderer Part(string n, string sprite, Transform p, float x, float y, float z, int order)
+            {
+                var t = Node(n, p);
+                t.localPosition = new Vector3(x, y, z);
+                var r = t.gameObject.AddComponent<SpriteRenderer>();
+                r.sprite = atlas.Sprite(sprite);
+                r.sharedMaterial = mat;
+                r.sortingOrder = order;
+                return r;
+            }
+            SpriteRenderer Shine(Transform p, float x, float y, float size, Color c, int order)
+            {
+                SpriteRenderer r = Glow(p, 0f, 0f, size, c, 0f, order);
+                r.transform.localPosition = new Vector3(x, y, -0.1f);
+                return r;
+            }
             var g = Obj("Boss_Goblin", s_actors, e.x, e.y);
-            VfxClipSO idle = SpriteSheets.Clip("goblin_stunned");
-            SpriteRenderer r = g.AddComponent<SpriteRenderer>();
-            r.sprite = idle.frames[0];
-            r.sharedMaterial = SpriteSheets.Mat("Sprite", "SON/Sprite", null, false);
-            r.sortingOrder = SortOrder.Actors - 5;
-            g.AddComponent<SpriteActor>().Configure(idle);
-            g.transform.localScale = new Vector3(-1f, 1f, 1f);
-            // lõi trước ngực lúc quỵ xuống: đứng dưới đất cũng đánh tới
-            var core = new GameObject("Core");
-            core.transform.SetParent(g.transform, false);
-            core.transform.localPosition = new Vector3(5f, 1.8f, 0f);
-            var t = core.AddComponent<CombatTarget>();
-            t.SetSize(new Vector2(5f, 6.2f));
+            Transform root = g.transform;
+            Transform body = Part("Body", "torso", root, 0f, 0f, 0.6f, Back + 2).transform;
+            Part("Core", "core", body, 0f, 15.9f, -0.05f, Back + 3);
+            SpriteRenderer coreGlow = Shine(body, 0f, 15.9f, 22f, new Color(1f, 0.62f, 0.28f, 0f), Back + 9);
+            Transform door = Part("Door", "door", body, 0f, 15.9f, -0.1f, Back + 4).transform;
+            Transform head = Part("Head", "head", body, 0f, 23.1f, -0.2f, Back + 7).transform;
+            Transform jaw = Part("Jaw", "jaw", head, 0f, 1.9f, 0.02f, Back + 6).transform;
+            var eyes = new[] { Shine(head, -2.75f, 6.2f, 6f, new Color(1f, 0.55f, 0.2f, 0.1f), Back + 8), Shine(head, 2.75f, 6.2f, 6f, new Color(1f, 0.55f, 0.2f, 0.1f), Back + 8) };
+            var arms = new ColossusArm[2];
+            var anchors = new Dictionary<string, Transform>();
+            Transform Anchor(string n, Transform p, float x, float y) { Transform t = Node("Anchor_" + n, p); t.localPosition = new Vector3(x, y, -0.3f); return anchors[n] = t; }
+            for (int i = 0; i < 2; i++)
+            {
+                int side = i == 0 ? -1 : 1;
+                Transform a = Node(i == 0 ? "ArmL" : "ArmR", root);
+                Transform sh = Node("Shoulder" + i, body);
+                sh.localPosition = new Vector3(side * 12.5f, 19.4f, 0f);
+                Transform u = Part("Upper", "upper", a, 0f, 0f, 0.5f, Back + 1).transform;
+                SpriteRenderer pad = Part("Pauldron", "pauldron", body, side * 12.5f, 20f, -0.15f, Back + 5);
+                pad.transform.localScale = new Vector3(side, 1f, 1f);
+                pad.transform.localRotation = Quaternion.Euler(0f, 0f, side * -7f);
+                Transform f = Part("Fore", "fore", a, 0f, 0f, 0.3f, SortOrder.Hazard - 3).transform;
+                SpriteRenderer fist = Part("Fist", "fist", a, 0f, 0f, 0.2f, SortOrder.Hazard - 2), palm = Part("Palm", "palm", a, 0f, 0f, 0.2f, SortOrder.Hazard - 2);
+                palm.transform.localScale = new Vector3(side, 1f, 1f);
+                var ride = Node("Ride", fist.transform).gameObject;
+                BoxCollider top = Box(ride, new Vector2(10f, 0.4f), new Vector2(0f, 0.35f), WorldLayers.OneWay);
+                top.enabled = false;
+                arms[i] = a.gameObject.AddComponent<ColossusArm>();
+                arms[i].Configure(side, sh, u, f, fist.transform, palm.transform, new[] { fist, palm }, top, Anchor("hand" + i, a, 0f, -4.4f));
+                Anchor("rib" + i, body, side * 6.4f, 9.6f);
+                Anchor("shoulder" + i, body, side * 13.4f, 21.6f);
+                Anchor("elbow" + i, f, 0f, 0f);
+            }
+            Anchor("brow", head, 0f, 11.25f);
+            // thứ tự mọc theo phase: dễ với tới trước
+            string[] order = { "hand0", "hand1", "rib0", "rib1", "brow", "shoulder0", "shoulder1", "elbow0", "elbow1" };
+            var weak = new ColossusWeakPoint[order.Length];
+            Transform points = Node("WeakPoints", root);
+            for (int i = 0; i < order.Length; i++)
+            {
+                GameObject w = Obj("Weak_" + order[i], points, e.x, e.y);
+                var ct = w.AddComponent<CombatTarget>();
+                ct.SetSize(new Vector2(3.4f, 3.4f));
+                bool front = order[i].StartsWith("hand") || order[i].StartsWith("elbow");
+                int so = front ? SortOrder.Hazard : order[i].StartsWith("rib") ? Back + 5 : Back + 10;
+                SpriteRenderer on = Part("On", "weak", w.transform, 0f, 1.7f, -0.3f, so), off = Part("Off", "weak_off", w.transform, 0f, 1.7f, -0.3f, so);
+                weak[i] = w.AddComponent<ColossusWeakPoint>();
+                weak[i].Configure(anchors[order[i]], on, off, Shine(w.transform, 0f, 1.7f, 9f, new Color(0.45f, 0.95f, 1f, 0.55f), so + 1));
+            }
+            var core = Obj("CoreTarget", root, e.x, e.y);
+            var target = core.AddComponent<CombatTarget>();
+            target.SetSize(new Vector2(9f, 7f));
             core.AddComponent<CombatTargetFx>();
-            var glow = new GameObject("CoreGlow");
-            glow.transform.SetParent(g.transform, false);
-            SpriteRenderer gr = Glow(glow.transform, 0f, 0f, 20f, new Color(1f, 0.6f, 0.25f, 0.85f), 0.3f, SortOrder.Actors - 4);
-            gr.transform.localPosition = new Vector3(5f, 6f, -0.1f);
+            SpriteRenderer beam = Still(root, "Breath", "fx_beam", e.x, e.y, -0.3f, SortOrder.Player + 1, true);
+            beam.color = new Color(1f, 0.62f, 0.25f, 1f);
+            SpriteRenderer halo = Shine(root, 0f, 0f, 10f, new Color(0.8f, 0.76f, 1f, 0.5f), SortOrder.Player - 1);
             Transform gates = Node("BossGates", s_actors);
             var list = new List<Transform> { ArenaGate(gates, e.x0 + 1f, FloorAt(e.x0 + 1f, e.y + 1f)) };
             LevelEnt after = s_l.ents.FirstOrDefault(q => q.t == "gate" && q.kind == "arena");
             list.Add(ArenaGate(gates, after != null ? after.x : e.x1 - 1f, e.y));
-            var b = g.AddComponent<GoblinBoss>();
-            b.Configure(t, list.ToArray(), e.x0, e.x1, glow);
-            Light(e.x, e.y + 8f, 26f, Fire, 0.35f);
+            g.AddComponent<GoblinBoss>().Configure(tuning, target, list.ToArray(), e.x0, e.x1, body, head, jaw, door, arms, weak, coreGlow, beam, eyes, halo);
+            // lùi máy quay cho thấy trọn người nó
+            Obj("BossVista", s_actors, e.x, e.y).AddComponent<VistaZoneTrigger>().Configure(new Rect(e.x0 + 2f, e.y - 4f, e.x1 - e.x0 - 4f, 56f), 0.35f);
+            foreach (float lx in new[] { -30f, 0f, 30f }) Light(e.x + lx, e.y + 6f, 30f, Fire, 0.4f);
+            Light(e.x, e.y + 26f, 34f, new Color(1f, 0.75f, 0.55f), 0.4f);
         }
     }
 }

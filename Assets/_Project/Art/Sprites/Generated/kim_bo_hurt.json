@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "kim_bo_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_hurt_1",
+   "frame": {
+    "x": 210,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_hurt_2",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_bo_hurt.png",
+  "size": {
+   "w": 630,
+   "h": 130
+  },
+  "pixelfx": {
+   "id": "son-art/kim_bo_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    92,
+    122
+   ]
+  }
+ }
+}

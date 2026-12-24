@@ -6,6 +6,7 @@ Shader "SON/Sprite"
         _MainTex ("Sprite Texture", 2D) = "white" {}
         _Flash ("Flash", Color) = (1,1,1,0)
         _Lit ("Ăn sáng của khu", Range(0,1)) = 0
+        _Haze ("Phủ sương của khu", Range(0,1)) = 0
         [Enum(UnityEngine.Rendering.BlendMode)] _Src ("Src", Float) = 5
         [Enum(UnityEngine.Rendering.BlendMode)] _Dst ("Dst", Float) = 10
         [HideInInspector] _Color ("Tint", Color) = (1,1,1,1)
@@ -47,6 +48,7 @@ Shader "SON/Sprite"
                 float _Src;
                 float _Dst;
                 float _Lit;
+                float _Haze;
             CBUFFER_END
             Varyings UnlitVertex(Attributes input)
             {
@@ -74,6 +76,7 @@ Shader "SON/Sprite"
                 input.uv = (seam + clamp((px - seam) / max(fwidth(px), 1e-4), -0.5, 0.5)) / ts;
                 half4 c = CommonUnlitFragment(input, input.color);
                 c.rgb = lerp(c.rgb, _Flash.rgb, _Flash.a);
+                if (_SonArea.w > 0.5) c.rgb = lerp(c.rgb, _SonFog.rgb, _Haze);
                 return c;
             }
             ENDHLSL

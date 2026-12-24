@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: kim_oc_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1187414565, guid: b1d7b48327048d54abb755b8f38b0c45, type: 3}
+  - {fileID: -1351568630, guid: b1d7b48327048d54abb755b8f38b0c45, type: 3}
+  - {fileID: -1125641326, guid: b1d7b48327048d54abb755b8f38b0c45, type: 3}
+  - {fileID: -1508225580, guid: b1d7b48327048d54abb755b8f38b0c45, type: 3}
+  - {fileID: 1772047209, guid: b1d7b48327048d54abb755b8f38b0c45, type: 3}
+  - {fileID: 1761872499, guid: b1d7b48327048d54abb755b8f38b0c45, type: 3}
+  - {fileID: 242264497, guid: b1d7b48327048d54abb755b8f38b0c45, type: 3}
+  - {fileID: -1009614382, guid: b1d7b48327048d54abb755b8f38b0c45, type: 3}
+  fps: 8
+  loop: 1
+  source: son-art/kim_oc_idle

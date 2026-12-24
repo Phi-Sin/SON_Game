@@ -88,6 +88,24 @@ namespace SON.Enemies
         [Tooltip("SON đi xa quá khoảng này (u, tính từ chỗ gốc) thì bỏ đuổi, quay về.")]
         public float leashRange = 16f;
 
+        [Header("Đi lại tự do (quái chương 1)")]
+        [Tooltip("Bật: không bị buộc vào chỗ gốc. Tự đi khắp nơi đi được, nghỉ, ngó quanh, nhảy bậc / khe, thả mình xuống tầng dưới; thấy hoặc nghe SON thì đuổi, mất dấu thì tới chỗ thấy cuối để tìm. Tắt: đi tuần và dây buộc như cũ.")]
+        public bool roams;
+        [Tooltip("Nghe thấy SON trong khoảng này dù quay lưng hoặc bị che (u).")]
+        public float hearRange = 5f;
+        [Tooltip("Sững lại khi vừa phát hiện (giây).")]
+        public float alertTime = 0.35f;
+        [Tooltip("Không thấy SON bao lâu thì coi là mất dấu (giây).")]
+        public float loseTime = 2.5f;
+        [Tooltip("Tìm quanh chỗ thấy cuối trong bao lâu (giây).")]
+        public float searchTime = 4f;
+        [Tooltip("Phát hiện SON thì gọi đồng bọn trong khoảng này (u). 0 = không gọi.")]
+        public float callRange = 10f;
+        [Tooltip("Nhảy cao nhất / xa nhất, và dám thả mình xuống sâu nhất (u). 0 = không làm được.")]
+        public float jumpHeight = 4.4f;
+        public float jumpGap = 5f;
+        public float dropDepth = 12f;
+
         [Header("Bay")]
         [Tooltip("Quái bay: lượn trên đầu SON, đòn Lao thành cú bổ nhào.")]
         public bool flying;

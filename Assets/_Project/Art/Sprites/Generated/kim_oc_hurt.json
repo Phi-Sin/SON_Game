@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "kim_oc_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_oc_hurt_1",
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_oc_hurt_2",
+   "frame": {
+    "x": 340,
+    "y": 0,
+    "w": 170,
+    "h": 130
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_oc_hurt.png",
+  "size": {
+   "w": 510,
+   "h": 130
+  },
+  "pixelfx": {
+   "id": "son-art/kim_oc_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    82,
+    120
+   ]
+  }
+ }
+}

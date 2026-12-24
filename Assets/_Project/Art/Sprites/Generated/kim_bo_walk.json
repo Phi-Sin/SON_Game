@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "kim_bo_walk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_walk_1",
+   "frame": {
+    "x": 210,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_walk_2",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_walk_3",
+   "frame": {
+    "x": 630,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_walk_4",
+   "frame": {
+    "x": 840,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_walk_5",
+   "frame": {
+    "x": 1050,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_walk_6",
+   "frame": {
+    "x": 1260,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_walk_7",
+   "frame": {
+    "x": 1470,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_bo_walk.png",
+  "size": {
+   "w": 1680,
+   "h": 130
+  },
+  "pixelfx": {
+   "id": "son-art/kim_bo_walk",
+   "fps": 13,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    92,
+    122
+   ]
+  }
+ }
+}

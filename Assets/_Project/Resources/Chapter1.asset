@@ -14,20 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.ChapterContentSO
   story: {fileID: 4900000, guid: 87094ba9aed0cc3429521afff771d739, type: 3}
   enemies:
-  - kind: vaybac
-    prefab: {fileID: 1329186061739077211, guid: 5a67bb7437af35d4bbceab1d96c6ac29, type: 3}
-    weakPrefab: {fileID: 7491710382520347449, guid: e3f6be1aa8e0c9c41be5f821b3eb37a9, type: 3}
-  - kind: ret
-    prefab: {fileID: 4171827166072141535, guid: 197b0bfb2dbf050488ffd5b8e98086d4, type: 3}
+  - kind: soi
+    prefab: {fileID: 1298993389736969265, guid: 3efbd76c2a07a894081828472e0427c7, type: 3}
+    weakPrefab: {fileID: 7920179835304868074, guid: 05a2fbbc6d5d0f04ea8beb37adab95f8, type: 3}
+  - kind: bo
+    prefab: {fileID: 6759673296184777344, guid: 1189516092fe1114aaad0fa62c4918e1, type: 3}
     weakPrefab: {fileID: 0}
-  - kind: chim
-    prefab: {fileID: 3709193203988118181, guid: 50ea354e6ec1e534ebf4114422120467, type: 3}
+  - kind: coc
+    prefab: {fileID: 9027418008482651663, guid: 01b8ee4c43af73041b03c71246fd8892, type: 3}
     weakPrefab: {fileID: 0}
-  - kind: maygac
-    prefab: {fileID: 8600142401494893672, guid: 42baf171f1c8cbd4dbc11450e46d5ffc, type: 3}
+  - kind: nam
+    prefab: {fileID: 3254147469316136255, guid: 7471679ccc89ca94e94d9c547f4061bb, type: 3}
     weakPrefab: {fileID: 0}
-  - kind: khien
-    prefab: {fileID: 7303777222444753629, guid: d4d5730cd25346d4bb9e841562af3514, type: 3}
+  - kind: doi
+    prefab: {fileID: 4146951604776706694, guid: 8b6f6f4ee49a5d84690f98f79abea59c, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: oc
+    prefab: {fileID: 1781149116829071549, guid: 6993afb4ac305614f9542e25af5f1288, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: huou
+    prefab: {fileID: 6584064734191265527, guid: 32b13421102e09d438bc8bdb14cf510f, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: cua
+    prefab: {fileID: 8582353624753491546, guid: 5258fa258d888d542be909634bf02386, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: cu
+    prefab: {fileID: 6009021556460943756, guid: 380c44459c25e5143ad51de222ac9022, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: kiemsi
+    prefab: {fileID: 6969135650118819440, guid: e52efe47948741e41902d063d201785d, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: ran
+    prefab: {fileID: 3143211453162399438, guid: dd712d6c7b6a46c46be978e38d21eff2, type: 3}
     weakPrefab: {fileID: 0}
   ore: {fileID: 11400000, guid: 4aeeefda7594c05409f3a68b75e735ca, type: 2}
   goblinHeart: {fileID: 11400000, guid: ed2b731182c22f944ae896590ccdcdd2, type: 2}

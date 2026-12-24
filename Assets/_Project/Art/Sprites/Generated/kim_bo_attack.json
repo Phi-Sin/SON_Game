@@ -1,0 +1,66 @@
+{
+ "frames": [
+  {
+   "filename": "kim_bo_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_attack_1",
+   "frame": {
+    "x": 210,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_attack_2",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_attack_3",
+   "frame": {
+    "x": 630,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "kim_bo_attack_4",
+   "frame": {
+    "x": 840,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  }
+ ],
+ "meta": {
+  "image": "kim_bo_attack.png",
+  "size": {
+   "w": 1050,
+   "h": 130
+  },
+  "pixelfx": {
+   "id": "son-art/kim_bo_attack",
+   "fps": 16,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    92,
+    122
+   ]
+  }
+ }
+}
