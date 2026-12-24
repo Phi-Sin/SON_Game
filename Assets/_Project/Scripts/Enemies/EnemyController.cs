@@ -487,7 +487,7 @@ namespace SON.Enemies
             if (definition.death != null) VfxPool.Play(definition.death, new Vector3(c.x, transform.position.y, 0f));
             if (definition.drops != null)
                 for (int i = 0; i < definition.drops.Length; i++)
-                    ResourcePickup.Spawn(definition.drops[i].resource, c, definition.drops[i].count, worldMask);
+                    if (definition.drops[i].Drops(UnityEngine.Random.value)) ResourcePickup.Spawn(definition.drops[i].resource, c, definition.drops[i].count, worldMask);
         }
 
         // ---------- Di chuyển trên đất ----------

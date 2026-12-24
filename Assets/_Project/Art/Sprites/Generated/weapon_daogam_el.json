@@ -1,0 +1,84 @@
+{
+ "frames": [
+  {
+   "filename": "weapon_daogam_el_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_daogam_el_1",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_daogam_el_2",
+   "frame": {
+    "x": 512,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_daogam_el_3",
+   "frame": {
+    "x": 768,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_daogam_el_4",
+   "frame": {
+    "x": 1024,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_daogam_el_5",
+   "frame": {
+    "x": 1280,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_daogam_el_6",
+   "frame": {
+    "x": 1536,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  }
+ ],
+ "meta": {
+  "image": "weapon_daogam_el.png",
+  "size": {
+   "w": 1792,
+   "h": 144
+  },
+  "pixelfx": {
+   "id": "son-sprites/weapon_daogam_el",
+   "fps": 1,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    89,
+    74
+   ]
+  }
+ }
+}

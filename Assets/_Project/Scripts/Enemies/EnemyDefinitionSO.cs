@@ -55,12 +55,17 @@ namespace SON.Enemies
         public VfxClipSO shotImpact;
     }
 
-    /// <summary>Tài nguyên rơi cố định khi quái bị hạ (spec §6.1: không RNG).</summary>
+    /// <summary>Món rơi khi quái bị hạ. Quái nhỏ chương 1: 10% ra món riêng của loài; mini boss và boss chắc chắn rơi.</summary>
     [Serializable]
     public struct EnemyDrop
     {
         public ResourceSO resource;
         [Min(0)] public int count;
+        [Tooltip("Khả năng rơi 0..1. Để 0 = chắc chắn rơi.")]
+        [Range(0f, 1f)] public float chance;
+
+        /// <summary><paramref name="roll"/> là số ngẫu nhiên 0..1.</summary>
+        public bool Drops(float roll) => chance <= 0f || roll < chance;
     }
 
     /// <summary>

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_songkiem_el
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 223303415, guid: 78591aff3f54fbd4eac60997044f1009, type: 3}
+  - {fileID: 2009981780, guid: 78591aff3f54fbd4eac60997044f1009, type: 3}
+  - {fileID: -1512402794, guid: 78591aff3f54fbd4eac60997044f1009, type: 3}
+  - {fileID: -1240380882, guid: 78591aff3f54fbd4eac60997044f1009, type: 3}
+  - {fileID: 1159409666, guid: 78591aff3f54fbd4eac60997044f1009, type: 3}
+  - {fileID: -251855156, guid: 78591aff3f54fbd4eac60997044f1009, type: 3}
+  - {fileID: 1189466153, guid: 78591aff3f54fbd4eac60997044f1009, type: 3}
+  fps: 1
+  loop: 0
+  source: son-sprites/weapon_songkiem_el
+  hands: []

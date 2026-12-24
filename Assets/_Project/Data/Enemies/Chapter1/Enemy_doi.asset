@@ -58,7 +58,10 @@ MonoBehaviour:
   attackCooldown: 1.2
   contactDamage: 5
   flinchTime: 0.2
-  drops: []
+  drops:
+  - resource: {fileID: 11400000, guid: 4667aac8666a71e46a1c1e556786809e, type: 2}
+    count: 1
+    chance: 0.1
   alert: {fileID: 11400000, guid: e121c799842a0d3469543bbe96701442, type: 2}
   death: {fileID: 11400000, guid: 39931ec70cfde584ca0fe46edbd3438d, type: 2}
   frontShell: 0

@@ -1,5 +1,5 @@
 // Tám khu của chương 1. Đơn vị ô = 2 u. Giới hạn: trước Bám Tường, bậc <= 2 ô, hố <= 3 ô (nhảy) hoặc <= 6 ô (nhảy + dash).
-import { Canvas } from './canvas.mjs';
+import { Canvas, hash } from './canvas.mjs';
 export function LongThan() {
   const c = new Canvas('LongThan', 176, 56, { theme: 'Than', backdrop: 'Than', title: 'Lòng Than', music: 'music_prologue', air: ' ', tint: '#ffd9c4', ambient: 0.7 });
   let [x, y] = c.run(3, 8, '@entry:id=start f5 @hint:text=move f9 u1 f3 u1 f4 @hint:text=jump f5 u2 f4 u2 f3 u2 f5 d2 f3 g3^ f5 g3^ f3 u2 f6 @hint:text=dash f3 g6^/5 f7 @prop:name=sword_stuck f6', { clear: 9 });
@@ -148,4 +148,36 @@ function cast(c) {
   }
   return c;
 }
-export const AREAS = [LongThan, DatHoang, NgoaiO, XuongGiaKim, ThuVien, KhoVuKhi, DaiTanTich, LoPhanUng].map((f) => () => cast(f()));
+/**
+ * Nguyên liệu mọc sẵn và thú lành của từng khu: số lượng cố định và ít. Mỗi thứ trải đều theo chiều ngang khu, đứng trên sàn trống,
+ * tránh vật chơi khác. ca / tom sống trong hồ độc.
+ */
+const WILD = {
+  LongThan: { co_tro: 2, da_den: 1, tho: 1 }, DatHoang: { co_tro: 3, da_den: 3, tho: 2, co: 1 },
+  NgoaiO: { hoa_gi: 3, da_den: 3, dong_thau: 2, tho: 1, co: 1, ca: 3 }, XuongGiaKim: { hoa_gi: 2, dong_thau: 4, da_den: 2, tho: 1 },
+  ThuVien: { dia_y_bac: 3, da_den: 2, dong_thau: 1, co: 1 }, KhoVuKhi: { thep_co: 3, dia_y_bac: 1, da_den: 2, dong_thau: 1 },
+  DaiTanTich: { dia_y_bac: 2, thep_co: 2, da_den: 3, hoa_gi: 1, tho: 1, co: 1, tom: 3 }, LoPhanUng: {},
+};
+const PLANTS = ['co_tro', 'hoa_gi', 'dia_y_bac'], CRITTERS = ['tho', 'co', 'ca', 'tom'];
+function wild(c) {
+  const hot = (x, y, r) => c.ents.some((e) => !['prop', 'lamp', 'hang', 'hint', 'vista', 'tree'].includes(e.t) && Math.abs(e.x / 2 - x) < r + (e.t === 'gearplat' || e.t === 'saw' ? Math.abs(e.dx || 0) / 2 : 0) && Math.abs(e.y / 2 - y) < 4);
+  const zones = c.ents.filter((e) => e.t === 'zone' || e.t === 'trial' || e.t === 'press' || e.t === 'magnet');
+  const inZone = (x, y) => zones.some((z) => Math.abs(z.x / 2 - x) < (z.w ?? 6) / 2 + 3 && y >= z.y / 2 - 2 && y < z.y / 2 + (z.h ?? 8));
+  const floors = [], pools = [];
+  for (const [x, y, n] of c.floorRuns()) for (let i = 2; i < n - 2; i++) if (c.headroom(x + i, y) >= 5 && c.headroom(x + i - 1, y) >= 3 && c.headroom(x + i + 1, y) >= 3) floors.push([x + i, y, n]);
+  for (let y = -19; y < c.h - 20; y++) for (let x = -99; x < c.w - 100; x++) if (c.at(x, y) === '~' && c.at(x, y + 1) !== '~') { let n = 0; while (c.at(x + n, y) === '~') n++; if (n >= 3) pools.push([x + n / 2 - 0.5, y + 1]); x += n; }
+  let k = 0;
+  for (const [kind, n] of Object.entries(WILD[c.name])) {
+    k++; const water = kind === 'ca' || kind === 'tom';
+    const list = (water ? pools : floors.filter(([x, y, len]) => !hot(x, y, 3) && !inZone(x, y) && (kind !== 'tho' || len >= 14))).slice().sort((p, q) => p[0] - q[0] || p[1] - q[1]);
+    if (list.length < n) throw new Error(`${c.name}: không đủ chỗ cho ${kind} (${list.length}/${n})`);
+    for (let i = 0; i < n; i++) {
+      // mỗi món một đoạn riêng của khu, trong đoạn thì chọn theo nhiễu
+      const from = Math.floor(list.length * i / n), to = Math.floor(list.length * (i + 1) / n); let put = false;
+      for (let t = 0; t < 40 && !put; t++) { const [x, y] = list[from + Math.floor(hash(i * 7 + t, k, c.w) * (to - from))]; if (hot(x, y, 2)) { if (!water) continue; } c.e(CRITTERS.includes(kind) ? 'critter' : PLANTS.includes(kind) ? 'plant' : 'mineral', x, y, { kind, id: `${kind}_${i + 1}` }); put = true; }
+      if (!put) throw new Error(`${c.name}: không đặt được ${kind} ${i + 1}`);
+    }
+  }
+  return c;
+}
+export const AREAS = [LongThan, DatHoang, NgoaiO, XuongGiaKim, ThuVien, KhoVuKhi, DaiTanTich, LoPhanUng].map((f) => () => wild(cast(f())));

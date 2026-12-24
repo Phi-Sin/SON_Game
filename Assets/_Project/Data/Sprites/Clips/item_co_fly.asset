@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: item_co_fly
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1031748816, guid: 820f54de4f3e16c419855f86993f1deb, type: 3}
+  - {fileID: -1872363981, guid: 820f54de4f3e16c419855f86993f1deb, type: 3}
+  - {fileID: -219589406, guid: 820f54de4f3e16c419855f86993f1deb, type: 3}
+  - {fileID: -1688579193, guid: 820f54de4f3e16c419855f86993f1deb, type: 3}
+  - {fileID: 710791823, guid: 820f54de4f3e16c419855f86993f1deb, type: 3}
+  - {fileID: 719671737, guid: 820f54de4f3e16c419855f86993f1deb, type: 3}
+  fps: 11
+  loop: 1
+  source: son-sprites/item_co_fly

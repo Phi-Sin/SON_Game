@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_bow_a
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -2064252952, guid: 4bc78185bba01c74ba67a3c62bd29034, type: 3}
+  - {fileID: 914553903, guid: 4bc78185bba01c74ba67a3c62bd29034, type: 3}
+  - {fileID: 1279014567, guid: 4bc78185bba01c74ba67a3c62bd29034, type: 3}
+  - {fileID: -432153962, guid: 4bc78185bba01c74ba67a3c62bd29034, type: 3}
+  - {fileID: -1765955636, guid: 4bc78185bba01c74ba67a3c62bd29034, type: 3}
+  - {fileID: 618080145, guid: 4bc78185bba01c74ba67a3c62bd29034, type: 3}
+  - {fileID: 1022964797, guid: 4bc78185bba01c74ba67a3c62bd29034, type: 3}
+  - {fileID: 693475056, guid: 4bc78185bba01c74ba67a3c62bd29034, type: 3}
+  - {fileID: -1859219392, guid: 4bc78185bba01c74ba67a3c62bd29034, type: 3}
+  fps: 28
+  loop: 0
+  source: son-sprites/son_bow_a
+  hands:
+  - 0.899375
+  - 2.281875
+  - 10
+  - 1.355625
+  - 2.318125
+  - 0
+  - 0.60125
+  - 1.95
+  - 6
+  - 1.324375
+  - 2.351875
+  - 0
+  - 0.17625
+  - 1.904375
+  - 2
+  - 1.2925
+  - 2.384375
+  - 0
+  - -0.1275
+  - 2.14625
+  - -2
+  - 1.259375
+  - 2.415625
+  - 0
+  - -0.159375
+  - 2.1725
+  - -4
+  - 1.2425
+  - 2.41875
+  - 0
+  - -0.18625
+  - 2.2
+  - -6
+  - 1.22625
+  - 2.421875
+  - 0
+  - -1.314375
+  - 2.490625
+  - -180
+  - 1.19125
+  - 2.464375
+  - 3
+  - -0.881875
+  - 1.6375
+  - -110
+  - 1.258125
+  - 2.435
+  - 1.5
+  - 0.024375
+  - 1.555625
+  - -40
+  - 1.32375
+  - 2.401875
+  - 0

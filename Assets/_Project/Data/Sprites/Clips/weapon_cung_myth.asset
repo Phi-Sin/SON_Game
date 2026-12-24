@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_cung_myth
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1662135030, guid: 31d108fb525175c48b3dd994c2b885e0, type: 3}
+  - {fileID: -561382523, guid: 31d108fb525175c48b3dd994c2b885e0, type: 3}
+  - {fileID: 519126039, guid: 31d108fb525175c48b3dd994c2b885e0, type: 3}
+  - {fileID: 1684983024, guid: 31d108fb525175c48b3dd994c2b885e0, type: 3}
+  - {fileID: -1032588380, guid: 31d108fb525175c48b3dd994c2b885e0, type: 3}
+  - {fileID: 1120039488, guid: 31d108fb525175c48b3dd994c2b885e0, type: 3}
+  - {fileID: -1445802920, guid: 31d108fb525175c48b3dd994c2b885e0, type: 3}
+  - {fileID: 407328770, guid: 31d108fb525175c48b3dd994c2b885e0, type: 3}
+  fps: 12
+  loop: 1
+  source: son-sprites/weapon_cung_myth
+  hands: []

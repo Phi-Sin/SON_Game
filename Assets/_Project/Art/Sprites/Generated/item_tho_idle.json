@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "item_tho_idle_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 64
+   }
+  },
+  {
+   "filename": "item_tho_idle_1",
+   "frame": {
+    "x": 80,
+    "y": 0,
+    "w": 80,
+    "h": 64
+   }
+  },
+  {
+   "filename": "item_tho_idle_2",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 80,
+    "h": 64
+   }
+  },
+  {
+   "filename": "item_tho_idle_3",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 80,
+    "h": 64
+   }
+  },
+  {
+   "filename": "item_tho_idle_4",
+   "frame": {
+    "x": 320,
+    "y": 0,
+    "w": 80,
+    "h": 64
+   }
+  },
+  {
+   "filename": "item_tho_idle_5",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 80,
+    "h": 64
+   }
+  }
+ ],
+ "meta": {
+  "image": "item_tho_idle.png",
+  "size": {
+   "w": 480,
+   "h": 64
+  },
+  "pixelfx": {
+   "id": "son-sprites/item_tho_idle",
+   "fps": 5,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    41,
+    58
+   ]
+  }
+ }
+}

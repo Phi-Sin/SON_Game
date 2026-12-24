@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "item_ca_jump_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   }
+  },
+  {
+   "filename": "item_ca_jump_1",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   }
+  },
+  {
+   "filename": "item_ca_jump_2",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   }
+  },
+  {
+   "filename": "item_ca_jump_3",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   }
+  }
+ ],
+ "meta": {
+  "image": "item_ca_jump.png",
+  "size": {
+   "w": 256,
+   "h": 56
+  },
+  "pixelfx": {
+   "id": "son-sprites/item_ca_jump",
+   "fps": 12,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    33,
+    30
+   ]
+  }
+ }
+}

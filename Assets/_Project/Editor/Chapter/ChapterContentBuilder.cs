@@ -22,7 +22,8 @@ namespace SON.EditorTools.Chapter
     {
         const string EnemyDir = "Assets/_Project/Data/Enemies/Chapter1";
         const string PrefabDir = "Assets/_Project/Prefabs/Enemies/Chapter1";
-        const string HeartPath = "Assets/_Project/Data/Resources/Resource_TimGoblinThep.asset";
+        /// <summary>Khả năng một quái nhỏ rơi món riêng của loài (Phi chốt 10%).</summary>
+        public const float DropChance = 0.1f;
         public const string ContentPath = "Assets/_Project/Resources/Chapter1.asset";
 
         [MenuItem("SON/Chapter 1/2. Build Content")]
@@ -142,15 +143,14 @@ namespace SON.EditorTools.Chapter
             return "Phục kích!";
         }
 
-        static EnemyDefinitionSO Definition(string kind, bool weak, bool overwrite, ResourceSO ore)
+        static EnemyDefinitionSO Definition(string kind, bool weak, bool overwrite, ResourceSO[] items)
         {
             var d = Ensure<EnemyDefinitionSO>($"{EnemyDir}/Enemy_{kind}{(weak ? "_weak" : "")}.asset", out bool created);
-            if (created || overwrite)
-            {
-                Fill(d, kind, weak);
-                d.drops = IsMini(kind) ? new[] { new EnemyDrop { count = 3 } } : kind == "bo" || kind == "oc" ? new[] { new EnemyDrop { count = 1 } } : new EnemyDrop[0];
-            }
-            for (int i = 0; i < d.drops.Length; i++) d.drops[i].resource = ore;
+            if (created || overwrite) Fill(d, kind, weak);
+            // quái nhỏ: 10% ra một món của loài; mini boss chỉ đánh một lần nên chắc chắn rơi
+            ResourceSO own = System.Array.Find(items, r => r.id == ItemTable.DropOf(kind));
+            if (own == null) throw new System.InvalidOperationException($"Quái '{kind}' chưa có món rơi");
+            d.drops = new[] { new EnemyDrop { resource = own, count = 1, chance = IsMini(kind) ? 0f : DropChance } };
             for (int i = 0; i < d.attacks.Length; i++)
             {
                 d.attacks[i].vfx = d.attacks[i].kind == EnemyAttackKind.Swipe ? PixelfxImporter.LoadClip("kim_slash") : null;
@@ -224,24 +224,20 @@ namespace SON.EditorTools.Chapter
         public static ChapterContentSO Build(bool overwrite)
         {
             var tuning = CombatArenaBuilder.EnsureTuning();
-            var ore = EnemyContentBuilder.EnsureKimOre();
-            var heart = Ensure<ResourceSO>(HeartPath, out _);
-            heart.id = "goblin_heart"; heart.displayName = "Tim Goblin Thép"; heart.color = new Color(1f, 0.6f, 0.3f); heart.idleTint = heart.color;
-            heart.idle = PixelfxImporter.LoadClip("ore_kim"); heart.collect = PixelfxImporter.LoadClip("collect");
-            EditorUtility.SetDirty(heart);
+            ResourceSO[] items = ItemTable.EnsureAll();
 
             var c = Ensure<ChapterContentSO>(ContentPath, out _);
             string[] kinds = { "soi", "bo", "coc", "nam", "doi", "oc", "huou", "cua", "cu", "kiemsi", "ran" };
             c.enemies = new ChapterContentSO.EnemyEntry[kinds.Length];
             for (int i = 0; i < kinds.Length; i++)
             {
-                c.enemies[i] = new ChapterContentSO.EnemyEntry { kind = kinds[i], prefab = Prefab(kinds[i], false, Definition(kinds[i], false, overwrite, ore), tuning) };
-                if (kinds[i] == "soi") c.enemies[i].weakPrefab = Prefab(kinds[i], true, Definition(kinds[i], true, overwrite, ore), tuning);
+                c.enemies[i] = new ChapterContentSO.EnemyEntry { kind = kinds[i], prefab = Prefab(kinds[i], false, Definition(kinds[i], false, overwrite, items), tuning) };
+                if (kinds[i] == "soi") c.enemies[i].weakPrefab = Prefab(kinds[i], true, Definition(kinds[i], true, overwrite, items), tuning);
             }
             c.story = AssetDatabase.LoadAssetAtPath<TextAsset>("Assets/_Project/Data/Story/chapter1.json");
-            c.ore = ore;
-            c.goblinHeart = heart;
-            c.resources = new[] { ore, heart };
+            c.resources = items;
+            c.ore = c.Resource("kim_ore");
+            c.goblinHeart = c.Resource("goblin_heart");
             c.startLoadout = AssetDatabase.LoadAssetAtPath<AbilityLoadoutSO>("Assets/_Project/Data/Player/AbilityLoadout_Start.asset");
             c.audio = AudioSourceImporter.Refresh();
             EditorUtility.SetDirty(c);

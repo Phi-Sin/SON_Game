@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_gun_c
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1048884555, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  - {fileID: -1011580236, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  - {fileID: -1498922278, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  - {fileID: 1989290505, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  - {fileID: -2109732502, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  - {fileID: 223122445, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  - {fileID: -483022784, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  - {fileID: -303901807, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  - {fileID: 1811880712, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  - {fileID: 218498560, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  - {fileID: 128682256, guid: e006d54a1bfd9d342a2f7b3037adf716, type: 3}
+  fps: 28
+  loop: 0
+  source: son-sprites/son_gun_c
+  hands:
+  - 1.000625
+  - 2.34625
+  - 0
+  - 1.38125
+  - 2.256875
+  - 10
+  - 1.06375
+  - 2.2725
+  - 0
+  - 1.4525
+  - 2.1825
+  - 8
+  - 1.126875
+  - 2.198125
+  - 0
+  - 1.5225
+  - 2.108125
+  - 6
+  - 1.189375
+  - 2.12375
+  - 0
+  - 1.590625
+  - 2.03375
+  - 4
+  - 0.09625
+  - 2.869375
+  - 44
+  - 0.55
+  - 2.8475
+  - 60
+  - 0.17625
+  - 2.845625
+  - 39.33
+  - 0.626875
+  - 2.801875
+  - 56.67
+  - 0.255
+  - 2.8175
+  - 34.67
+  - 0.700625
+  - 2.753125
+  - 53.33
+  - 0.331875
+  - 2.785625
+  - 30
+  - 0.771875
+  - 2.7
+  - 50
+  - 0.600625
+  - 2.669375
+  - 20
+  - 1.009375
+  - 2.575
+  - 36.67
+  - 0.825625
+  - 2.51875
+  - 10
+  - 1.21375
+  - 2.425
+  - 23.33
+  - 1.000625
+  - 2.34625
+  - 0
+  - 1.38125
+  - 2.256875
+  - 10

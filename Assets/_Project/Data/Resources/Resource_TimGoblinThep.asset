@@ -14,7 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.Progression.ResourceSO
   id: goblin_heart
   displayName: "Tim Goblin Th\xE9p"
-  color: {r: 1, g: 0.6, b: 0.3, a: 1}
+  kind: 1
+  icon: {fileID: 1004271873, guid: e54b9d0dfcea66c418390eabdd249cad, type: 3}
+  source: "Goblin Th\xE9p, L\xF2 Ph\u1EA3n \u1EE8ng"
+  color: {r: 1, g: 0.75, b: 0.35, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
-  idleTint: {r: 1, g: 0.6, b: 0.3, a: 1}
+  idleTint: {r: 1, g: 0.75, b: 0.35, a: 1}
   collect: {fileID: 11400000, guid: cbcead18ccb3fc543b2d7efeb471ed9e, type: 2}

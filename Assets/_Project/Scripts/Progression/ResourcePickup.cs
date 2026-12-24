@@ -42,6 +42,7 @@ namespace SON.Progression
         int _worldMask;
         bool _grounded;
         VfxHandle _idle;
+        SpriteRenderer _icon;
 
         public ResourceSO Resource => _resource;
 
@@ -82,7 +83,13 @@ namespace SON.Progression
             var go = new GameObject("Pickup");
             go.SetActive(false);
             go.transform.SetParent(s_root, false);
-            return go.AddComponent<ResourcePickup>();
+            var p = go.AddComponent<ResourcePickup>();
+            var icon = new GameObject("Icon").transform;
+            icon.SetParent(go.transform, false);
+            p._icon = icon.gameObject.AddComponent<SpriteRenderer>();
+            if (Chapter.SpriteBankSO.Current != null) p._icon.sharedMaterial = Chapter.SpriteBankSO.Current.sprite;
+            p._icon.sortingOrder = Chapter.SortOrder.Player + 1;
+            return p;
         }
 
         void Launch(ResourceSO resource, Vector3 position, Vector2 velocity, int worldMask)
@@ -96,7 +103,8 @@ namespace SON.Progression
             gameObject.SetActive(true);
             s_live.Add(this);
             // sprite gốc ở giữa, nhích lên để viên quặng nằm trên đất
-            _idle = resource.idle != null ? VfxPool.Play(resource.idle, transform.position + Vector3.up * 0.4f, false, 0f, transform, resource.idleTint, 0) : default;
+            _icon.sprite = resource.icon;
+            _idle = resource.icon == null && resource.idle != null ? VfxPool.Play(resource.idle, transform.position + Vector3.up * 0.4f, false, 0f, transform, resource.idleTint, 0) : default;
         }
 
         void Update()
@@ -105,6 +113,7 @@ namespace SON.Progression
             _age += dt;
             Transform player = PlayerInventory.Current != null ? PlayerInventory.Current.transform : null;
             Vector3 p = transform.position;
+            if (_icon.sprite != null) _icon.transform.localPosition = new Vector3(0f, _grounded ? 0.2f + Mathf.Sin(_age * 3f) * 0.12f : 0f, 0f);
 
             if (player != null && _age >= MagnetDelay)
             {

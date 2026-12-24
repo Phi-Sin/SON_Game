@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_spin_b
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 951633496, guid: e7e3dd9c502d23e4784f28247dc75bb3, type: 3}
+  - {fileID: 776926156, guid: e7e3dd9c502d23e4784f28247dc75bb3, type: 3}
+  - {fileID: -1329814665, guid: e7e3dd9c502d23e4784f28247dc75bb3, type: 3}
+  - {fileID: -1287840695, guid: e7e3dd9c502d23e4784f28247dc75bb3, type: 3}
+  - {fileID: -154327487, guid: e7e3dd9c502d23e4784f28247dc75bb3, type: 3}
+  - {fileID: -131615241, guid: e7e3dd9c502d23e4784f28247dc75bb3, type: 3}
+  - {fileID: -804414373, guid: e7e3dd9c502d23e4784f28247dc75bb3, type: 3}
+  - {fileID: 282838347, guid: e7e3dd9c502d23e4784f28247dc75bb3, type: 3}
+  - {fileID: -1257231641, guid: e7e3dd9c502d23e4784f28247dc75bb3, type: 3}
+  fps: 32
+  loop: 0
+  source: son-sprites/son_spin_b
+  hands:
+  - 0.794375
+  - 1.98875
+  - 130
+  - 0.326875
+  - 1.534375
+  - -60
+  - 0.925625
+  - 2.1625
+  - 192.5
+  - 0.251875
+  - 1.49
+  - -67.5
+  - 0.98125
+  - 2.380625
+  - 255
+  - 0.174375
+  - 1.454375
+  - -75
+  - 0.945625
+  - 2.615
+  - 317.5
+  - 0.09375
+  - 1.4275
+  - -82.5
+  - 0.81625
+  - 2.831875
+  - 380
+  - 0.013125
+  - 1.40875
+  - -90
+  - 0.479375
+  - 3.080625
+  - 425
+  - -0.0175
+  - 1.465625
+  - -87.5
+  - 0.095625
+  - 3.21625
+  - 470
+  - -0.0475
+  - 1.5225
+  - -85
+  - -0.293125
+  - 3.23
+  - 515
+  - -0.07875
+  - 1.58
+  - -82.5
+  - -0.643125
+  - 3.13125
+  - 560
+  - -0.109375
+  - 1.6375
+  - -80

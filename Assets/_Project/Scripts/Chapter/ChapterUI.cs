@@ -88,7 +88,7 @@ namespace SON.Chapter
             _fade.enabled = false;
         }
 
-        void OnDestroy() { if (s_ui == this) s_ui = null; for (int i = 0; i < _danger.Length; i++) if (_danger[i] != null) Destroy(_danger[i].gameObject); }
+        void OnDestroy() { if (_bag != null) _bag.Changed -= OnBag; if (s_ui == this) s_ui = null; for (int i = 0; i < _danger.Length; i++) if (_danger[i] != null) Destroy(_danger[i].gameObject); }
 
         // ---------- dựng khối ----------
 
@@ -430,8 +430,26 @@ namespace SON.Chapter
             Labels(cam);
         }
 
+        PlayerInventory _bag;
+
+        /// <summary>Nghe túi đồ để báo món vừa nhặt.</summary>
+        void WatchBag()
+        {
+            if (_bag == PlayerInventory.Current) return;
+            if (_bag != null) _bag.Changed -= OnBag;
+            _bag = PlayerInventory.Current;
+            if (_bag != null) _bag.Changed += OnBag;
+        }
+
+        static void OnBag(ResourceSO r, int gained, int total)
+        {
+            if (gained <= 0 || GameFlow.State != GameFlow.Mode.Playing) return;
+            Toast($"<color=#{ColorUtility.ToHtmlStringRGB(r.color)}>+{gained} {r.displayName}</color>   <size=22>có {total}</size>");
+        }
+
         void Hud(PlayerHealth p, float dt)
         {
+            WatchBag();
             PlayerVitals v = p.Vitals;
             float k = v.MaxHp > 0f ? v.Hp / v.MaxHp : 0f;
             SetFill(_hp, k);

@@ -39,6 +39,8 @@ namespace SON.Chapter
         public const string Restored = "kim_restored";
 
         static readonly HashSet<string> s_flags = new HashSet<string>();
+        /// <summary>Cây, đá, thú đã lấy trong phiên chơi này. Không ghi vào save: thoát ra menu rồi vào lại thì chúng mọc lại.</summary>
+        static readonly HashSet<string> s_taken = new HashSet<string>();
         public static SaveData Data { get; private set; } = new SaveData();
         /// <summary>Cờ vừa bật.</summary>
         public static event Action<string> FlagSet;
@@ -47,6 +49,7 @@ namespace SON.Chapter
         static void ResetStatics()
         {
             s_flags.Clear();
+            s_taken.Clear();
             Data = new SaveData();
             FlagSet = null;
         }
@@ -65,8 +68,12 @@ namespace SON.Chapter
             FlagSet?.Invoke(flag);
         }
 
+        public static bool Taken(string node) => s_taken.Contains(node);
+        public static void Take(string node) => s_taken.Add(node);
+
         public static void NewGame()
         {
+            s_taken.Clear();
             s_flags.Clear();
             Data = new SaveData();
         }
@@ -79,6 +86,7 @@ namespace SON.Chapter
                 var d = JsonUtility.FromJson<SaveData>(File.ReadAllText(SavePath));
                 if (d == null || string.IsNullOrEmpty(d.area)) return false;
                 Data = d;
+                s_taken.Clear();
                 s_flags.Clear();
                 foreach (string f in d.flags) s_flags.Add(f);
                 return true;

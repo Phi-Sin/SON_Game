@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_cung
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -182995052, guid: 0e3983b4e28b4e345b117f63dcd7e223, type: 3}
+  - {fileID: -286027432, guid: 0e3983b4e28b4e345b117f63dcd7e223, type: 3}
+  - {fileID: -1704795352, guid: 0e3983b4e28b4e345b117f63dcd7e223, type: 3}
+  - {fileID: 923109743, guid: 0e3983b4e28b4e345b117f63dcd7e223, type: 3}
+  - {fileID: -812961486, guid: 0e3983b4e28b4e345b117f63dcd7e223, type: 3}
+  - {fileID: -509234558, guid: 0e3983b4e28b4e345b117f63dcd7e223, type: 3}
+  - {fileID: -1196770856, guid: 0e3983b4e28b4e345b117f63dcd7e223, type: 3}
+  fps: 1
+  loop: 0
+  source: son-sprites/weapon_cung
+  hands: []

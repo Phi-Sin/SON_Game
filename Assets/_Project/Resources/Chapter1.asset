@@ -52,6 +52,50 @@ MonoBehaviour:
   resources:
   - {fileID: 11400000, guid: 4aeeefda7594c05409f3a68b75e735ca, type: 2}
   - {fileID: 11400000, guid: ed2b731182c22f944ae896590ccdcdd2, type: 2}
+  - {fileID: 11400000, guid: 4982afd546524214e8c697a503b01030, type: 2}
+  - {fileID: 11400000, guid: 6a4a478233b2fb346a9028790d0d36f1, type: 2}
+  - {fileID: 11400000, guid: d2337b56d2580a245b80dc96f1d66720, type: 2}
+  - {fileID: 11400000, guid: 3be8198c0d443434bb79dec490c82539, type: 2}
+  - {fileID: 11400000, guid: 4667aac8666a71e46a1c1e556786809e, type: 2}
+  - {fileID: 11400000, guid: df6f22cff4802ea45a9dc5d6a23edd6d, type: 2}
+  - {fileID: 11400000, guid: c6f12d7890bdfc942a3713152e51a812, type: 2}
+  - {fileID: 11400000, guid: 09b63e4a3b979574bbbbd1ca65c455ee, type: 2}
+  - {fileID: 11400000, guid: 18bb458d7e35e6a4a8480bbc22c363eb, type: 2}
+  - {fileID: 11400000, guid: 6e43af731fa803d4eb38f683f579cc78, type: 2}
+  - {fileID: 11400000, guid: 1b0138aa1c5626046818c1d9a4241f3f, type: 2}
+  - {fileID: 11400000, guid: c26baf786e7b70241badbc5d6d1b4f6e, type: 2}
+  - {fileID: 11400000, guid: cbde42a9beb1c684b81531f94b27c517, type: 2}
+  - {fileID: 11400000, guid: 47fe52f694749074ea2f9e456c944ffc, type: 2}
+  - {fileID: 11400000, guid: 74e2a84ae69e01242bcf1f42681ded9b, type: 2}
+  - {fileID: 11400000, guid: 055e1d72d19a7174bb9f516e6396ed8c, type: 2}
+  - {fileID: 11400000, guid: ea7e6892c315eb94fbb873604888ea65, type: 2}
+  - {fileID: 11400000, guid: 9028606cea3e12144afe52e8cddeabfe, type: 2}
+  - {fileID: 11400000, guid: 6f2ae1477aaba684ba5a15a478ea2bb3, type: 2}
+  - {fileID: 11400000, guid: 75b98b706d7046f4392ee886f5c90163, type: 2}
+  - {fileID: 11400000, guid: 8e51beda376fab84098a63a803d3c655, type: 2}
+  - {fileID: 11400000, guid: 842383c60ddbe5149864723d4080443f, type: 2}
+  - {fileID: 11400000, guid: 4da5578e887ae6a46906326f4d4af465, type: 2}
+  - {fileID: 11400000, guid: 6bb04774388d65e458940809a21f6eb7, type: 2}
+  - {fileID: 11400000, guid: 874fc36f66ea170428bb8a203edb412e, type: 2}
+  - {fileID: 11400000, guid: 2b22f4859858546459e4ee7cd1026bfb, type: 2}
+  - {fileID: 11400000, guid: b31a5891fdc046b4fb140f8dde565977, type: 2}
+  - {fileID: 11400000, guid: 1751a421c8e04b34bbcf00c5e463263e, type: 2}
+  - {fileID: 11400000, guid: d17cde28f6556184ea07cc8683ebc9d9, type: 2}
+  - {fileID: 11400000, guid: ce719f80b743da645a766eee776eb975, type: 2}
+  - {fileID: 11400000, guid: 06a99763b89d0054cb82d80f68181a7a, type: 2}
+  - {fileID: 11400000, guid: 2715a45cd5d9e6644b486bdaa1495611, type: 2}
+  - {fileID: 11400000, guid: 58fffce4f08aea544b203034998e6a48, type: 2}
+  - {fileID: 11400000, guid: c70fd303cd08d414fa3b93538db4b68e, type: 2}
+  - {fileID: 11400000, guid: 9c8f1195260940d4e98904bc10f8a7bd, type: 2}
+  - {fileID: 11400000, guid: a1e0597553366944eb8807c55080e752, type: 2}
+  - {fileID: 11400000, guid: c0046639831728e43b40bac72e5158f8, type: 2}
+  - {fileID: 11400000, guid: 74a8afd82dbf4ba4387f4acbe43f6b66, type: 2}
+  - {fileID: 11400000, guid: 235861e7d031c404dbd87acb6ab9c7ae, type: 2}
+  - {fileID: 11400000, guid: 82092822828d97046898c2ae754196c6, type: 2}
+  - {fileID: 11400000, guid: 824a5c6db7736704fa755b70454acc94, type: 2}
+  - {fileID: 11400000, guid: 97dc94a5ca3058945a7b023dfee358d1, type: 2}
+  - {fileID: 11400000, guid: 5553791507be3c04dbe7fcc54d948030, type: 2}
+  - {fileID: 11400000, guid: 9d0524bd018160243a23daab47565570, type: 2}
   startLoadout: {fileID: 11400000, guid: 1f87e69c6ab352f498b3b41b26455a61, type: 2}
   audio: {fileID: 11400000, guid: aac1ca04f5076c94baa2d5d4cdddfc32, type: 2}
   flaskHeal: 40

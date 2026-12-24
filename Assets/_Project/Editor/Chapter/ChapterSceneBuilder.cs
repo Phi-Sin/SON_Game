@@ -425,11 +425,20 @@ namespace SON.EditorTools.Chapter
                 case "ability": Altar(e); break;
                 case "ore":
                 {
-                    var g = Obj("Ore", s_actors, e.x, e.y);
-                    Ore(g.transform, e.x, e.y + 1f, 0f, SortOrder.Actors, Hash(e.x, e.y, 2));
-                    if (e.n > 1) Ore(g.transform, e.x + 0.9f, e.y + 1.7f, 0.1f, SortOrder.Actors - 1, Hash(e.x, e.y, 5));
-                    Glow(g.transform, e.x, e.y + 1.1f, 6f, new Color(0.7f, 0.85f, 1f, 0.45f));
-                    g.AddComponent<OrePickup>().Configure(Mathf.Max(1, e.n), "ore_" + id);
+                    Gather("kim_ore", "item_node_quang_bac", Mathf.Max(1, e.n), 3, id, e.x, e.y, new Color(0.7f, 0.85f, 1f, 0.45f));
+                    break;
+                }
+                case "plant": Gather(e.kind, "item_node_" + e.kind, 1, 0, id, e.x, e.y, new Color(1f, 0.85f, 0.6f, 0.3f)); break;
+                case "mineral": Gather(e.kind, "item_node_" + e.kind, 1, e.kind == "thep_co" ? 5 : 3, id, e.x, e.y, new Color(1f, 0.75f, 0.85f, 0.3f)); break;
+                case "critter":
+                {
+                    bool rabbit = e.kind == "tho", bird = e.kind == "co";
+                    var g = Obj("Critter_" + e.kind, s_actors, e.x, e.y);
+                    string rest = rabbit ? "item_tho_idle" : bird ? "item_co_idle" : e.kind == "ca" ? "item_ca_jump" : "item_tom_jump", run = rabbit ? "item_tho_run" : bird ? "item_co_fly" : rest;
+                    SpriteActor a = Actor(g.transform, "Sprite", rest, e.x, e.y, 0f, SortOrder.Actors);
+                    g.AddComponent<Wildlife>().Configure(rabbit ? WildlifeKind.Hopper : bird ? WildlifeKind.Wader : WildlifeKind.Fish,
+                        Item(rabbit ? "da_mem" : bird ? "long_vu" : e.kind == "ca" ? "ca_mu_cong" : "tom_kinh"), "node_" + id, a, SpriteSheets.Clip(rest), SpriteSheets.Clip(run),
+                        rabbit ? new Vector2(1.8f, 1.5f) : bird ? new Vector2(2.4f, 3f) : new Vector2(1.8f, 1.6f), Hash(e.x, e.y, 6) * 4f);
                     break;
                 }
                 case "crate":
@@ -541,12 +550,23 @@ namespace SON.EditorTools.Chapter
             }
         }
 
-        static void Ore(Transform p, float x, float y, float z, int order, float phase)
+        static SON.Progression.ResourceSO Item(string id)
         {
-            VfxClipSO c = PixelfxImporter.LoadClip("ore_kim");
-            SpriteRenderer r = ChapterContentBuilder.Sprite(p, "Ore", c.frames[0], Vector3.zero, order);
-            r.transform.position = new Vector3(x, y, z);
-            r.gameObject.AddComponent<SpriteActor>().Configure(c, phase);
+            SON.Progression.ResourceSO r = s_content.Resource(id);
+            if (r == null) throw new System.InvalidOperationException($"{s_l.name}: nguyên liệu lạ '{id}'");
+            return r;
+        }
+
+        /// <summary>Cây cỏ, đá, kim loại: <paramref name="hits"/> đòn để vỡ, 0 = bấm F để hái.</summary>
+        static void Gather(string item, string clip, int n, int hits, string id, float x, float y, Color glow)
+        {
+            var g = Obj("Gather_" + item, s_actors, x, y);
+            Transform v = Node("View", g.transform);
+            Still(v, "Sprite", clip, x, y - 0.1f, 0f, SortOrder.Actors - 1);
+            Glow(g.transform, x, y + 1.1f, 6f, glow);
+            var node = g.AddComponent<GatherNode>();
+            node.SetRange(new Vector2(4f, 5f), 3.6f);
+            node.Configure(Item(item), n, hits, "node_" + id, v);
         }
 
         static void Shrine(LevelEnt e)

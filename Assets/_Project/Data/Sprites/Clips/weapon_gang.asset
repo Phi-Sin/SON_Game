@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_gang
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 2063527713, guid: 59b7f3a639e966a48834f59e01bf669c, type: 3}
+  - {fileID: 155049102, guid: 59b7f3a639e966a48834f59e01bf669c, type: 3}
+  - {fileID: -1145773882, guid: 59b7f3a639e966a48834f59e01bf669c, type: 3}
+  - {fileID: 1090393551, guid: 59b7f3a639e966a48834f59e01bf669c, type: 3}
+  - {fileID: -187494893, guid: 59b7f3a639e966a48834f59e01bf669c, type: 3}
+  - {fileID: -700580294, guid: 59b7f3a639e966a48834f59e01bf669c, type: 3}
+  - {fileID: -1323519551, guid: 59b7f3a639e966a48834f59e01bf669c, type: 3}
+  fps: 1
+  loop: 0
+  source: son-sprites/weapon_gang
+  hands: []

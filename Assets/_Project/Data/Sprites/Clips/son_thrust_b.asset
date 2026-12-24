@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_thrust_b
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -868860633, guid: 0a449d83ba45a56449c795097945e1e3, type: 3}
+  - {fileID: -242483687, guid: 0a449d83ba45a56449c795097945e1e3, type: 3}
+  - {fileID: 1136223974, guid: 0a449d83ba45a56449c795097945e1e3, type: 3}
+  - {fileID: -565418684, guid: 0a449d83ba45a56449c795097945e1e3, type: 3}
+  - {fileID: -1883956357, guid: 0a449d83ba45a56449c795097945e1e3, type: 3}
+  - {fileID: 1890526823, guid: 0a449d83ba45a56449c795097945e1e3, type: 3}
+  - {fileID: -1260369726, guid: 0a449d83ba45a56449c795097945e1e3, type: 3}
+  - {fileID: -264236189, guid: 0a449d83ba45a56449c795097945e1e3, type: 3}
+  - {fileID: 1891936457, guid: 0a449d83ba45a56449c795097945e1e3, type: 3}
+  fps: 30
+  loop: 0
+  source: son-sprites/son_thrust_b
+  hands:
+  - 0.283125
+  - 1.738125
+  - 12
+  - 1.223125
+  - 1.9675
+  - 10
+  - -0.230625
+  - 1.571875
+  - 21
+  - 0.954375
+  - 1.96125
+  - 15
+  - -0.7375
+  - 1.50625
+  - 30
+  - 0.6725
+  - 1.929375
+  - 20
+  - 0.514375
+  - 1.4625
+  - 28
+  - 1.1875
+  - 2.081875
+  - 25
+  - 1.18375
+  - 2.55625
+  - 26
+  - 1.583125
+  - 2.27875
+  - 30
+  - 1.095625
+  - 2.67625
+  - 43
+  - 1.533125
+  - 2.379375
+  - 35
+  - 0.99375
+  - 2.7875
+  - 60
+  - 1.475
+  - 2.476875
+  - 40
+  - 0.196875
+  - 3.1575
+  - 95
+  - 0.81
+  - 2.999375
+  - 75
+  - -0.694375
+  - 3.16375
+  - 130
+  - -0.031875
+  - 3.230625
+  - 110

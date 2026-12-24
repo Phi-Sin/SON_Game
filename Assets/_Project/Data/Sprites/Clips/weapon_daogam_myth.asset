@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_daogam_myth
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1793438811, guid: 75d864b2d80f85840a94285e268cd432, type: 3}
+  - {fileID: -1922026842, guid: 75d864b2d80f85840a94285e268cd432, type: 3}
+  - {fileID: 1811747341, guid: 75d864b2d80f85840a94285e268cd432, type: 3}
+  - {fileID: 1375352970, guid: 75d864b2d80f85840a94285e268cd432, type: 3}
+  - {fileID: 276799177, guid: 75d864b2d80f85840a94285e268cd432, type: 3}
+  - {fileID: 99762324, guid: 75d864b2d80f85840a94285e268cd432, type: 3}
+  - {fileID: 2083511461, guid: 75d864b2d80f85840a94285e268cd432, type: 3}
+  - {fileID: 1152315713, guid: 75d864b2d80f85840a94285e268cd432, type: 3}
+  fps: 12
+  loop: 1
+  source: son-sprites/weapon_daogam_myth
+  hands: []

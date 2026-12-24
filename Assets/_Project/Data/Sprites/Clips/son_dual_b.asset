@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_dual_b
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1290754415, guid: 71e2ab30b47de80459288a0462aed573, type: 3}
+  - {fileID: -910576585, guid: 71e2ab30b47de80459288a0462aed573, type: 3}
+  - {fileID: 723535720, guid: 71e2ab30b47de80459288a0462aed573, type: 3}
+  - {fileID: -1234889724, guid: 71e2ab30b47de80459288a0462aed573, type: 3}
+  - {fileID: -2082624113, guid: 71e2ab30b47de80459288a0462aed573, type: 3}
+  - {fileID: 834737553, guid: 71e2ab30b47de80459288a0462aed573, type: 3}
+  - {fileID: -624368381, guid: 71e2ab30b47de80459288a0462aed573, type: 3}
+  - {fileID: -1440125096, guid: 71e2ab30b47de80459288a0462aed573, type: 3}
+  fps: 32
+  loop: 0
+  source: son-sprites/son_dual_b
+  hands:
+  - 0.8475
+  - 2.12
+  - 20
+  - 0.439375
+  - 1.73875
+  - -40
+  - 0.630625
+  - 2.174375
+  - 30
+  - 0.1775
+  - 1.743125
+  - -60
+  - 0.645
+  - 1.774375
+  - 0
+  - 1.169375
+  - 1.3725
+  - -28
+  - 0.55
+  - 1.515625
+  - -30
+  - 1.875
+  - 1.99375
+  - 4
+  - 0.466875
+  - 1.519375
+  - -35
+  - 1.84625
+  - 2.04875
+  - 9
+  - 0.3825
+  - 1.526875
+  - -40
+  - 1.8125
+  - 2.1025
+  - 14
+  - 0.13125
+  - 1.380625
+  - -60
+  - 1.586875
+  - 2.014375
+  - 27
+  - -0.151875
+  - 1.290625
+  - -80
+  - 1.21625
+  - 1.976875
+  - 40

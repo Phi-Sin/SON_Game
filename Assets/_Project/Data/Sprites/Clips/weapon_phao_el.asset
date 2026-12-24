@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_phao_el
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1980901285, guid: 956895c60d5af1f4bb8589dd1d1bd26f, type: 3}
+  - {fileID: -1788658757, guid: 956895c60d5af1f4bb8589dd1d1bd26f, type: 3}
+  - {fileID: 739366710, guid: 956895c60d5af1f4bb8589dd1d1bd26f, type: 3}
+  - {fileID: 575474433, guid: 956895c60d5af1f4bb8589dd1d1bd26f, type: 3}
+  - {fileID: 1904010450, guid: 956895c60d5af1f4bb8589dd1d1bd26f, type: 3}
+  - {fileID: -583085807, guid: 956895c60d5af1f4bb8589dd1d1bd26f, type: 3}
+  - {fileID: 1379584077, guid: 956895c60d5af1f4bb8589dd1d1bd26f, type: 3}
+  fps: 1
+  loop: 0
+  source: son-sprites/weapon_phao_el
+  hands: []

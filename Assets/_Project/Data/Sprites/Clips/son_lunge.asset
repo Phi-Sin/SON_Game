@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_lunge
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1601127428, guid: 8d3cd7108b16b2647bb8cbda0d1e4cea, type: 3}
+  - {fileID: 2011885669, guid: 8d3cd7108b16b2647bb8cbda0d1e4cea, type: 3}
+  - {fileID: 2137755973, guid: 8d3cd7108b16b2647bb8cbda0d1e4cea, type: 3}
+  - {fileID: -1058749877, guid: 8d3cd7108b16b2647bb8cbda0d1e4cea, type: 3}
+  - {fileID: 4186532, guid: 8d3cd7108b16b2647bb8cbda0d1e4cea, type: 3}
+  - {fileID: -968212051, guid: 8d3cd7108b16b2647bb8cbda0d1e4cea, type: 3}
+  - {fileID: -110932154, guid: 8d3cd7108b16b2647bb8cbda0d1e4cea, type: 3}
+  - {fileID: -2123308922, guid: 8d3cd7108b16b2647bb8cbda0d1e4cea, type: 3}
+  fps: 28
+  loop: 0
+  source: son-sprites/son_lunge
+  hands:
+  - -1.128125
+  - 1.51125
+  - -10
+  - 0.821875
+  - 2.14
+  - 20
+  - 0.604375
+  - 1.15625
+  - -5
+  - 0.6575
+  - 0.955625
+  - -70
+  - 1.91125
+  - 1.76875
+  - 0
+  - 0.10625
+  - 1.176875
+  - -160
+  - 1.901875
+  - 1.73875
+  - -1.33
+  - 0.101875
+  - 1.186875
+  - -160
+  - 1.891875
+  - 1.708125
+  - -2.67
+  - 0.096875
+  - 1.196875
+  - -160
+  - 1.88
+  - 1.678125
+  - -4
+  - 0.091875
+  - 1.206875
+  - -160
+  - 1.62125
+  - 1.705
+  - -17
+  - 0.043125
+  - 1.2175
+  - -140
+  - 1.315
+  - 1.705
+  - -30
+  - 0.026875
+  - 1.25125
+  - -120

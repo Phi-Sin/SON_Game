@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_con_myth
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 743427363, guid: 37c0fa3758c278942afa284058617fee, type: 3}
+  - {fileID: 753585412, guid: 37c0fa3758c278942afa284058617fee, type: 3}
+  - {fileID: 1720398929, guid: 37c0fa3758c278942afa284058617fee, type: 3}
+  - {fileID: 443225159, guid: 37c0fa3758c278942afa284058617fee, type: 3}
+  - {fileID: -1044348589, guid: 37c0fa3758c278942afa284058617fee, type: 3}
+  - {fileID: 1466389742, guid: 37c0fa3758c278942afa284058617fee, type: 3}
+  - {fileID: 574537591, guid: 37c0fa3758c278942afa284058617fee, type: 3}
+  - {fileID: -2062930482, guid: 37c0fa3758c278942afa284058617fee, type: 3}
+  fps: 12
+  loop: 1
+  source: son-sprites/weapon_con_myth
+  hands: []

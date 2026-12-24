@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_thrust_c
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1689388629, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  - {fileID: -1536425924, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  - {fileID: 1460514494, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  - {fileID: -439876930, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  - {fileID: -1312658260, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  - {fileID: -1821693896, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  - {fileID: 141364216, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  - {fileID: -32902138, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  - {fileID: 84897259, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  - {fileID: 1090017291, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  - {fileID: -2095841563, guid: 7190e6afaf8732643b1c8ed32a8b5a53, type: 3}
+  fps: 30
+  loop: 0
+  source: son-sprites/son_thrust_c
+  hands:
+  - -0.694375
+  - 3.16375
+  - 130
+  - -0.031875
+  - 3.230625
+  - 110
+  - -0.610625
+  - 3.113125
+  - 173.33
+  - -0.16875
+  - 3.264375
+  - 113.33
+  - -0.536875
+  - 3.03625
+  - 216.67
+  - -0.313125
+  - 3.270625
+  - 116.67
+  - -0.478125
+  - 2.93625
+  - 260
+  - -0.4575
+  - 3.24875
+  - 120
+  - 0.19125
+  - 1.956875
+  - 309
+  - 0.5025
+  - 3.050625
+  - 70
+  - -0.954375
+  - 1.519375
+  - 358
+  - 0.755
+  - 2.144375
+  - 20
+  - 0.54125
+  - 1.285
+  - 358
+  - 1.46875
+  - 1.931875
+  - 10
+  - 1.755625
+  - 1.96875
+  - 358
+  - 2.08
+  - 1.57375
+  - 0
+  - 1.639375
+  - 1.940625
+  - 356
+  - 1.956875
+  - 1.60375
+  - 0
+  - 1.513125
+  - 1.91
+  - 354
+  - 1.825625
+  - 1.635
+  - 0
+  - 1.3775
+  - 1.87875
+  - 352
+  - 1.68625
+  - 1.666875
+  - 0

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_phao_myth
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1411406446, guid: b3c545c708b5b1f48bea6d10bda6e6c8, type: 3}
+  - {fileID: -2136640481, guid: b3c545c708b5b1f48bea6d10bda6e6c8, type: 3}
+  - {fileID: 905751838, guid: b3c545c708b5b1f48bea6d10bda6e6c8, type: 3}
+  - {fileID: -1037384682, guid: b3c545c708b5b1f48bea6d10bda6e6c8, type: 3}
+  - {fileID: 1592937229, guid: b3c545c708b5b1f48bea6d10bda6e6c8, type: 3}
+  - {fileID: -1533462658, guid: b3c545c708b5b1f48bea6d10bda6e6c8, type: 3}
+  - {fileID: 2137013328, guid: b3c545c708b5b1f48bea6d10bda6e6c8, type: 3}
+  - {fileID: 416801204, guid: b3c545c708b5b1f48bea6d10bda6e6c8, type: 3}
+  fps: 12
+  loop: 1
+  source: son-sprites/weapon_phao_myth
+  hands: []

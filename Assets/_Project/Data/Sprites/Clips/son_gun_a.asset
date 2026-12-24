@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_gun_a
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -412997317, guid: eff4f26eaf345a1468a29255b01d49e1, type: 3}
+  - {fileID: 1873353294, guid: eff4f26eaf345a1468a29255b01d49e1, type: 3}
+  - {fileID: -238104097, guid: eff4f26eaf345a1468a29255b01d49e1, type: 3}
+  - {fileID: 1124063455, guid: eff4f26eaf345a1468a29255b01d49e1, type: 3}
+  - {fileID: 674442775, guid: eff4f26eaf345a1468a29255b01d49e1, type: 3}
+  - {fileID: -866025526, guid: eff4f26eaf345a1468a29255b01d49e1, type: 3}
+  - {fileID: 699931844, guid: eff4f26eaf345a1468a29255b01d49e1, type: 3}
+  fps: 30
+  loop: 0
+  source: son-sprites/son_gun_a
+  hands:
+  - 1.000625
+  - 2.34625
+  - 0
+  - 1.38125
+  - 2.256875
+  - 10
+  - 0.616875
+  - 2.83375
+  - 26
+  - 1.085
+  - 2.685625
+  - 36
+  - 0.696875
+  - 2.76375
+  - 20
+  - 1.1425
+  - 2.61375
+  - 31
+  - 0.769375
+  - 2.6875
+  - 14
+  - 1.195
+  - 2.538125
+  - 26
+  - 0.861875
+  - 2.580625
+  - 9.33
+  - 1.264375
+  - 2.44875
+  - 20.67
+  - 0.939375
+  - 2.46625
+  - 4.67
+  - 1.326875
+  - 2.354375
+  - 15.33
+  - 1.000625
+  - 2.34625
+  - 0
+  - 1.38125
+  - 2.256875
+  - 10

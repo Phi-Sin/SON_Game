@@ -1,0 +1,84 @@
+{
+ "frames": [
+  {
+   "filename": "weapon_con_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_con_1",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_con_2",
+   "frame": {
+    "x": 512,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_con_3",
+   "frame": {
+    "x": 768,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_con_4",
+   "frame": {
+    "x": 1024,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_con_5",
+   "frame": {
+    "x": 1280,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  },
+  {
+   "filename": "weapon_con_6",
+   "frame": {
+    "x": 1536,
+    "y": 0,
+    "w": 256,
+    "h": 144
+   }
+  }
+ ],
+ "meta": {
+  "image": "weapon_con.png",
+  "size": {
+   "w": 1792,
+   "h": 144
+  },
+  "pixelfx": {
+   "id": "son-sprites/weapon_con",
+   "fps": 1,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    89,
+    74
+   ]
+  }
+ }
+}

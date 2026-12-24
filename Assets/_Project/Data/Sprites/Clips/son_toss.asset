@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_toss
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1340708284, guid: 2345b29041a1fdc49afb829cd9355836, type: 3}
+  - {fileID: -894087628, guid: 2345b29041a1fdc49afb829cd9355836, type: 3}
+  - {fileID: -2077281961, guid: 2345b29041a1fdc49afb829cd9355836, type: 3}
+  - {fileID: -1543730854, guid: 2345b29041a1fdc49afb829cd9355836, type: 3}
+  - {fileID: -868819383, guid: 2345b29041a1fdc49afb829cd9355836, type: 3}
+  - {fileID: -535026332, guid: 2345b29041a1fdc49afb829cd9355836, type: 3}
+  - {fileID: -1680085398, guid: 2345b29041a1fdc49afb829cd9355836, type: 3}
+  - {fileID: -1801877380, guid: 2345b29041a1fdc49afb829cd9355836, type: 3}
+  fps: 28
+  loop: 0
+  source: son-sprites/son_toss
+  hands:
+  - -1.38375
+  - 2.566875
+  - 170
+  - 0.871875
+  - 2.21125
+  - 20
+  - -0.470625
+  - 3.19375
+  - 113.33
+  - 0.846875
+  - 1.47875
+  - -26.67
+  - 0.713125
+  - 3.025625
+  - 56.67
+  - 0.416875
+  - 1.13
+  - -73.33
+  - 1.415625
+  - 2.146875
+  - 0
+  - -0.01
+  - 1.33
+  - -120
+  - 1.3125
+  - 2.024375
+  - -7.5
+  - 0.018125
+  - 1.33125
+  - -110
+  - 1.17625
+  - 1.905
+  - -15
+  - 0.053125
+  - 1.3475
+  - -100
+  - 1.00875
+  - 1.795
+  - -22.5
+  - 0.093125
+  - 1.379375
+  - -90
+  - 0.813125
+  - 1.69875
+  - -30
+  - 0.13375
+  - 1.4275
+  - -80

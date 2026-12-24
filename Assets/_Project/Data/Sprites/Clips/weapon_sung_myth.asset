@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_sung_myth
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1551027123, guid: cd0d67ebbeeb9a042895cac5dc6b411f, type: 3}
+  - {fileID: 808241720, guid: cd0d67ebbeeb9a042895cac5dc6b411f, type: 3}
+  - {fileID: -858747811, guid: cd0d67ebbeeb9a042895cac5dc6b411f, type: 3}
+  - {fileID: -703943911, guid: cd0d67ebbeeb9a042895cac5dc6b411f, type: 3}
+  - {fileID: -636993225, guid: cd0d67ebbeeb9a042895cac5dc6b411f, type: 3}
+  - {fileID: -900907773, guid: cd0d67ebbeeb9a042895cac5dc6b411f, type: 3}
+  - {fileID: 7210163, guid: cd0d67ebbeeb9a042895cac5dc6b411f, type: 3}
+  - {fileID: -783615004, guid: cd0d67ebbeeb9a042895cac5dc6b411f, type: 3}
+  fps: 12
+  loop: 1
+  source: son-sprites/weapon_sung_myth
+  hands: []

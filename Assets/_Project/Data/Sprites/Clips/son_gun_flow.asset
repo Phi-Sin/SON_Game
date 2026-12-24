@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_gun_flow
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -2059636601, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: 1225072975, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: -1249990035, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: 495485718, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: -229768443, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: 679603728, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: -1153501625, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: -127322299, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: -1281299117, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: 1324438420, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: 547443715, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  - {fileID: -1703449250, guid: e6799cf362e4ab24c96c6675f7e6ead3, type: 3}
+  fps: 26
+  loop: 0
+  source: son-sprites/son_gun_flow
+  hands:
+  - 1.000625
+  - 2.34625
+  - 0
+  - 1.38125
+  - 2.256875
+  - 10
+  - 0.956875
+  - 2.33875
+  - 45
+  - 1.22125
+  - 1.879375
+  - -7.5
+  - 0.878125
+  - 2.333125
+  - 90
+  - 0.923125
+  - 1.611875
+  - -25
+  - 0.7675
+  - 2.33125
+  - 135
+  - 0.554375
+  - 1.4975
+  - -42.5
+  - 0.628125
+  - 2.33375
+  - 180
+  - 0.193125
+  - 1.544375
+  - -60
+  - 0.644375
+  - 2.348125
+  - 232.5
+  - 0.193125
+  - 1.544375
+  - -60
+  - 0.66
+  - 2.363125
+  - 285
+  - 0.193125
+  - 1.544375
+  - -60
+  - 0.675
+  - 2.37875
+  - 337.5
+  - 0.193125
+  - 1.544375
+  - -60
+  - 0.689375
+  - 2.395
+  - 390
+  - 0.193125
+  - 1.544375
+  - -60
+  - 0.838125
+  - 2.38125
+  - 380
+  - 0.68
+  - 1.5175
+  - -36.67
+  - 0.943125
+  - 2.364375
+  - 370
+  - 1.134375
+  - 1.775625
+  - -13.33
+  - 1.000625
+  - 2.34625
+  - 360
+  - 1.38125
+  - 2.256875
+  - 10

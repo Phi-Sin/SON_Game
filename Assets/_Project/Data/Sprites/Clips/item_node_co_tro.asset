@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: item_node_co_tro
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 286444468, guid: c4195ae94f658734bacf5cb498240352, type: 3}
+  - {fileID: -1459135770, guid: c4195ae94f658734bacf5cb498240352, type: 3}
+  - {fileID: 2142504271, guid: c4195ae94f658734bacf5cb498240352, type: 3}
+  - {fileID: -802713091, guid: c4195ae94f658734bacf5cb498240352, type: 3}
+  - {fileID: 1267253168, guid: c4195ae94f658734bacf5cb498240352, type: 3}
+  - {fileID: 738646554, guid: c4195ae94f658734bacf5cb498240352, type: 3}
+  fps: 6
+  loop: 1
+  source: son-sprites/item_node_co_tro

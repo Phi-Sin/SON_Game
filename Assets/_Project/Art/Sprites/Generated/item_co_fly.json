@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "item_co_fly_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "item_co_fly_1",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "item_co_fly_2",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "item_co_fly_3",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "item_co_fly_4",
+   "frame": {
+    "x": 512,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  },
+  {
+   "filename": "item_co_fly_5",
+   "frame": {
+    "x": 640,
+    "y": 0,
+    "w": 128,
+    "h": 112
+   }
+  }
+ ],
+ "meta": {
+  "image": "item_co_fly.png",
+  "size": {
+   "w": 768,
+   "h": 112
+  },
+  "pixelfx": {
+   "id": "son-sprites/item_co_fly",
+   "fps": 11,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    65,
+    102
+   ]
+  }
+ }
+}

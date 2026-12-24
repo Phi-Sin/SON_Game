@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "item_node_da_den_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_da_den_1",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_da_den_2",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_da_den_3",
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_da_den_4",
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_da_den_5",
+   "frame": {
+    "x": 560,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  }
+ ],
+ "meta": {
+  "image": "item_node_da_den.png",
+  "size": {
+   "w": 672,
+   "h": 96
+  },
+  "pixelfx": {
+   "id": "son-sprites/item_node_da_den",
+   "fps": 6,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    57,
+    90
+   ]
+  }
+ }
+}

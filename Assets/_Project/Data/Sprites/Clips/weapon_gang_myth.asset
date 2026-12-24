@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_gang_myth
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1820986493, guid: ce5e8308b432336479df8e4fd939b532, type: 3}
+  - {fileID: 2102265452, guid: ce5e8308b432336479df8e4fd939b532, type: 3}
+  - {fileID: -1899944934, guid: ce5e8308b432336479df8e4fd939b532, type: 3}
+  - {fileID: -1853084866, guid: ce5e8308b432336479df8e4fd939b532, type: 3}
+  - {fileID: 1690316133, guid: ce5e8308b432336479df8e4fd939b532, type: 3}
+  - {fileID: 823298326, guid: ce5e8308b432336479df8e4fd939b532, type: 3}
+  - {fileID: -953657667, guid: ce5e8308b432336479df8e4fd939b532, type: 3}
+  - {fileID: 1557105284, guid: ce5e8308b432336479df8e4fd939b532, type: 3}
+  fps: 12
+  loop: 1
+  source: son-sprites/weapon_gang_myth
+  hands: []

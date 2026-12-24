@@ -14,6 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.Progression.ResourceSO
   id: elite_essence
   displayName: "Tinh Ch\u1EA5t Tinh Anh"
+  kind: 4
+  icon: {fileID: 0}
+  source: 
   color: {r: 1, g: 0.85, b: 0.45, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
   idleTint: {r: 1, g: 0.85, b: 0.45, a: 1}

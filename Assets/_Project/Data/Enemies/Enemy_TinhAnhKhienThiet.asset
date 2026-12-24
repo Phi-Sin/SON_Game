@@ -81,8 +81,10 @@ MonoBehaviour:
   drops:
   - resource: {fileID: 11400000, guid: eacb26855193cad4cbc6d07dd8403389, type: 2}
     count: 1
+    chance: 0
   - resource: {fileID: 11400000, guid: 4aeeefda7594c05409f3a68b75e735ca, type: 2}
     count: 3
+    chance: 0
   alert: {fileID: 11400000, guid: e121c799842a0d3469543bbe96701442, type: 2}
   death: {fileID: 11400000, guid: 39931ec70cfde584ca0fe46edbd3438d, type: 2}
   frontShell: 1

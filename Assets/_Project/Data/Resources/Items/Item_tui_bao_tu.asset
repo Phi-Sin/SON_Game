@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e276861bb7175043b9f0fca68a20f2b, type: 3}
+  m_Name: Item_tui_bao_tu
+  m_EditorClassIdentifier: SON.Gameplay::SON.Progression.ResourceSO
+  id: tui_bao_tu
+  displayName: "T\xFAi B\xE0o T\u1EED"
+  kind: 0
+  icon: {fileID: 557128299, guid: 20d7a974f36747444a9396ec7517934e, type: 3}
+  source: "N\u1EA5m Phun"
+  color: {r: 1, g: 0.62, b: 0.5, a: 1}
+  idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
+  idleTint: {r: 1, g: 0.62, b: 0.5, a: 1}
+  collect: {fileID: 11400000, guid: cbcead18ccb3fc543b2d7efeb471ed9e, type: 2}

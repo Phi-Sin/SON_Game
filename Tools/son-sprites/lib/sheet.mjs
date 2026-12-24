@@ -13,7 +13,7 @@ export function saveSheet(dir, name, cels, { fps, loop, pivot, id }) {
   });
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, `${name}.png`), encodePNG({ width: W, height: H, data }));
-  fs.writeFileSync(path.join(dir, `${name}.json`), JSON.stringify({ frames, meta: { image: `${name}.png`, size: { w: W, h: H }, pixelfx: { id: id || `son-sprites/${name}`, fps, loop, ppu: 16 * k, pivot: pivot.map((v) => v * k) } } }, null, 1));
+  fs.writeFileSync(path.join(dir, `${name}.json`), JSON.stringify({ frames, meta: { image: `${name}.png`, size: { w: W, h: H }, pixelfx: { id: id || `son-sprites/${name}`, fps, loop, ppu: 16 * k, pivot: pivot.map((v) => v * k), ...(cels[0].hand ? { hands: cels.flatMap((c) => c.hand) } : {}) } } }, null, 1));
 }
 /** Ảnh xem thử: nhiều hàng khung phóng to trên nền màu. */
 export function contact(file, rows, scale = 3, bg = [58, 54, 70]) {

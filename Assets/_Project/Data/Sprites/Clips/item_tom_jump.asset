@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: item_tom_jump
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 450141081, guid: 4edafc02c86fb9b4c8004276bd0613eb, type: 3}
+  - {fileID: -1225079463, guid: 4edafc02c86fb9b4c8004276bd0613eb, type: 3}
+  - {fileID: -1485231679, guid: 4edafc02c86fb9b4c8004276bd0613eb, type: 3}
+  - {fileID: -293086473, guid: 4edafc02c86fb9b4c8004276bd0613eb, type: 3}
+  fps: 12
+  loop: 1
+  source: son-sprites/item_tom_jump

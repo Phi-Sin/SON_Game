@@ -14,6 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.Progression.ResourceSO
   id: mutant_core
   displayName: "L\xF5i Qu\xE1i \u0110\u1ED9t Bi\u1EBFn"
+  kind: 4
+  icon: {fileID: 0}
+  source: 
   color: {r: 0.6, g: 1, b: 0.55, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
   idleTint: {r: 0.6, g: 1, b: 0.55, a: 1}

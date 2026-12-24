@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_phao
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1182994184, guid: e99678c11ddc5c84193856ce36683da9, type: 3}
+  - {fileID: -919748060, guid: e99678c11ddc5c84193856ce36683da9, type: 3}
+  - {fileID: -309344247, guid: e99678c11ddc5c84193856ce36683da9, type: 3}
+  - {fileID: -1896179220, guid: e99678c11ddc5c84193856ce36683da9, type: 3}
+  - {fileID: 916834446, guid: e99678c11ddc5c84193856ce36683da9, type: 3}
+  - {fileID: -706998468, guid: e99678c11ddc5c84193856ce36683da9, type: 3}
+  - {fileID: -619041922, guid: e99678c11ddc5c84193856ce36683da9, type: 3}
+  fps: 1
+  loop: 0
+  source: son-sprites/weapon_phao
+  hands: []

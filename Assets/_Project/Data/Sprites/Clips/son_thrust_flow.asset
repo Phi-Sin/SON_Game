@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_thrust_flow
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1355038177, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: 1905500584, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: 1063044827, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: 1424559466, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: -84220762, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: 1712096952, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: -1943544453, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: -2120179457, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: -1143842426, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: 639609881, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: -1792784224, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  - {fileID: -406571482, guid: db2a0af7aff359346b8c8e0777f1d248, type: 3}
+  fps: 26
+  loop: 0
+  source: son-sprites/son_thrust_flow
+  hands:
+  - 1.3775
+  - 1.87875
+  - -8
+  - 1.68625
+  - 1.666875
+  - 0
+  - 1.214375
+  - 1.885
+  - 24.67
+  - 1.5925
+  - 1.8975
+  - 10
+  - 1.02625
+  - 1.900625
+  - 57.33
+  - 1.47625
+  - 2.12125
+  - 20
+  - 0.816875
+  - 1.93
+  - 90
+  - 1.339375
+  - 2.334375
+  - 30
+  - 0.821875
+  - 2.140625
+  - 136.67
+  - 1.2575
+  - 2.53625
+  - 43.33
+  - 0.77125
+  - 2.3475
+  - 183.33
+  - 1.138125
+  - 2.72125
+  - 56.67
+  - 0.67
+  - 2.535625
+  - 230
+  - 0.986875
+  - 2.88125
+  - 70
+  - 0.705625
+  - 2.255625
+  - 268.33
+  - 1.15625
+  - 2.633125
+  - 50
+  - 0.64375
+  - 1.9875
+  - 306.67
+  - 1.241875
+  - 2.344375
+  - 30
+  - 0.49375
+  - 1.76375
+  - 345
+  - 1.233125
+  - 2.044375
+  - 10
+  - 0.31125
+  - 1.655
+  - 354.5
+  - 1.235625
+  - 1.95625
+  - 5
+  - 0.114375
+  - 1.61875
+  - 364
+  - 1.231875
+  - 1.87
+  - 0

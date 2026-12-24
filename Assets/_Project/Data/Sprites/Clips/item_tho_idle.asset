@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: item_tho_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1560753407, guid: 963237c35c9ec1545b7d7831cdc25955, type: 3}
+  - {fileID: 1067266871, guid: 963237c35c9ec1545b7d7831cdc25955, type: 3}
+  - {fileID: -403935065, guid: 963237c35c9ec1545b7d7831cdc25955, type: 3}
+  - {fileID: 1520124230, guid: 963237c35c9ec1545b7d7831cdc25955, type: 3}
+  - {fileID: -1142193342, guid: 963237c35c9ec1545b7d7831cdc25955, type: 3}
+  - {fileID: -656256643, guid: 963237c35c9ec1545b7d7831cdc25955, type: 3}
+  fps: 5
+  loop: 1
+  source: son-sprites/item_tho_idle

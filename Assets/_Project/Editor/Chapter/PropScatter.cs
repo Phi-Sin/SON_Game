@@ -48,7 +48,7 @@ namespace SON.EditorTools.Chapter
             int seed = 17;
             foreach (char c in l.name) seed = seed * 31 + c;
             _r = new System.Random(seed);
-            foreach (LevelEnt e in l.ents) if (e.t != "prop" && e.t != "ore" && e.t != "hint" && e.t != "tree" && e.t != "vista") _hot.Add(e);
+            foreach (LevelEnt e in l.ents) if (e.t != "prop" && e.t != "ore" && e.t != "hint" && e.t != "tree" && e.t != "vista" && e.t != "critter") _hot.Add(e);
         }
 
         float R(float a, float b) => a + (float)_r.NextDouble() * (b - a);

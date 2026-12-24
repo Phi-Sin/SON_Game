@@ -14,7 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.Progression.ResourceSO
   id: kim_ore
   displayName: "Qu\u1EB7ng B\u1EA1c R\xE8n"
+  kind: 4
+  icon: {fileID: -1426374508, guid: b0d6e5f6abddee2408c3ad1aff105ebc, type: 3}
+  source: "Ngo\u1EA1i \xD4, X\u01B0\u1EDFng, Th\u01B0 Vi\u1EC7n, Kho V\u0169 Kh\xED, \u0110\u1EA1i T\xE0n T\xEDch"
   color: {r: 0.8666667, g: 0.8901961, b: 0.91764706, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
-  idleTint: {r: 1, g: 1, b: 1, a: 1}
+  idleTint: {r: 0.75, g: 0.86, b: 1, a: 1}
   collect: {fileID: 11400000, guid: cbcead18ccb3fc543b2d7efeb471ed9e, type: 2}

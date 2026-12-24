@@ -179,7 +179,13 @@ namespace SON.Chapter
         public static void NewGame() { if (s_flow != null) s_flow.StartCoroutine(s_flow.NewGameRoutine()); }
         public static void Continue() { if (s_flow != null) s_flow.StartCoroutine(s_flow.ContinueRoutine()); }
         public static void StartAt(TestStart t) { if (s_flow != null) s_flow.StartCoroutine(s_flow.StartAtRoutine(t)); }
-        public static void ToTitle() { if (s_flow != null) s_flow.StartCoroutine(s_flow.TitleRoutine()); }
+        /// <summary>Về menu chờ: ghi lại túi đồ trước, nếu không thì mất món vừa nhặt. Vào lại thì cây, đá, thú mọc lại.</summary>
+        public static void ToTitle()
+        {
+            if (s_flow == null) return;
+            SaveHere();
+            s_flow.StartCoroutine(s_flow.TitleRoutine());
+        }
         public static void Travel(string area, string entry, string kind) { if (s_flow != null && s_flow._mode == Mode.Playing) s_flow.StartCoroutine(s_flow.TravelRoutine(area, entry, kind)); }
         public static void ReturnToSave() { if (s_flow != null && s_flow._mode == Mode.Playing) s_flow.StartCoroutine(s_flow.RespawnRoutine()); }
 
@@ -201,6 +207,7 @@ namespace SON.Chapter
 
         public static void Quit()
         {
+            SaveHere();
             PlayerPrefs.Save();
 #if UNITY_EDITOR
             UnityEditor.EditorApplication.isPlaying = false;

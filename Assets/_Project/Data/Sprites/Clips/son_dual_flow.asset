@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: son_dual_flow
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -479976930, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  - {fileID: 823678047, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  - {fileID: 999933407, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  - {fileID: -724223042, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  - {fileID: -1554100838, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  - {fileID: -320672060, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  - {fileID: -345800695, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  - {fileID: 1586440009, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  - {fileID: -646529950, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  - {fileID: -189059803, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  - {fileID: 79252314, guid: 3c7c929887a9311458c3989a0e054578, type: 3}
+  fps: 26
+  loop: 0
+  source: son-sprites/son_dual_flow
+  hands:
+  - 0.179375
+  - 3.15375
+  - 100
+  - 0.634375
+  - 3.0875
+  - 100
+  - 0.44375
+  - 3.008125
+  - 86.67
+  - 1.07375
+  - 2.490625
+  - 53.33
+  - 0.6475
+  - 2.815
+  - 73.33
+  - 0.93875
+  - 1.87375
+  - 6.67
+  - 0.783125
+  - 2.598125
+  - 60
+  - 0.47625
+  - 1.66
+  - -40
+  - 0.694375
+  - 2.213125
+  - 33.33
+  - 0.854375
+  - 1.74875
+  - -6.67
+  - 0.42625
+  - 1.941875
+  - 6.67
+  - 1.12625
+  - 2.118125
+  - 26.67
+  - 0.085625
+  - 1.8475
+  - -20
+  - 1.10875
+  - 2.64625
+  - 60
+  - 0.155
+  - 1.824375
+  - -17.5
+  - 1.14875
+  - 2.52
+  - 52.5
+  - 0.22875
+  - 1.8075
+  - -15
+  - 1.169375
+  - 2.393125
+  - 45
+  - 0.306875
+  - 1.798125
+  - -12.5
+  - 1.171875
+  - 2.269375
+  - 37.5
+  - 0.3875
+  - 1.795625
+  - -10
+  - 1.15625
+  - 2.15125
+  - 30

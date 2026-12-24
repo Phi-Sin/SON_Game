@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: weapon_kiem_el
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1420574460, guid: ff5b7518be6e13443877b4d24ecc29fb, type: 3}
+  - {fileID: -652373848, guid: ff5b7518be6e13443877b4d24ecc29fb, type: 3}
+  - {fileID: 1349969717, guid: ff5b7518be6e13443877b4d24ecc29fb, type: 3}
+  - {fileID: -1748401600, guid: ff5b7518be6e13443877b4d24ecc29fb, type: 3}
+  - {fileID: 1620009239, guid: ff5b7518be6e13443877b4d24ecc29fb, type: 3}
+  - {fileID: -626104071, guid: ff5b7518be6e13443877b4d24ecc29fb, type: 3}
+  - {fileID: 1411877989, guid: ff5b7518be6e13443877b4d24ecc29fb, type: 3}
+  fps: 1
+  loop: 0
+  source: son-sprites/weapon_kiem_el
+  hands: []

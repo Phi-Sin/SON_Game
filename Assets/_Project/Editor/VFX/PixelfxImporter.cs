@@ -27,7 +27,7 @@ namespace SON.EditorTools.VFX
         [Serializable] class Box { public int x, y, w, h; }
         [Serializable] class Meta { public string image; public Size size; public Pfx pixelfx; }
         [Serializable] class Size { public int w, h; }
-        [Serializable] class Pfx { public string id; public float fps; public bool loop; public float ppu; public float[] pivot; public bool font; public string chars; }
+        [Serializable] class Pfx { public string id; public float fps; public bool loop; public float ppu; public float[] pivot; public bool font; public string chars; public float[] hands; }
 
         [MenuItem("SON/VFX/Import Pixelfx Sheets")]
         public static void ImportAllMenu()
@@ -174,6 +174,9 @@ namespace SON.EditorTools.VFX
             clip.fps = meta.fps > 0f ? meta.fps : 30f;
             clip.loop = meta.loop;
             clip.source = meta.id;
+            // toạ độ tay trong sheet tính theo pixel gốc (16 px = 1 u)
+            clip.hands = meta.hands == null ? null : (float[])meta.hands.Clone();
+            if (clip.hands != null) for (int i = 0; i < clip.hands.Length; i++) if (i % 3 != 2) clip.hands[i] /= PixelsPerUnit;
             EditorUtility.SetDirty(clip);
         }
 
