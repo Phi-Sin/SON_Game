@@ -30,7 +30,7 @@ namespace SON.Chapter
         [SerializeField] SpriteRenderer[] eyes;
 
         public const string DefeatFlag = "boss_goblin";
-        const float Sunk = -46f, Kneel = -13f, FistDrop = 10.06f, HeadUp = 23.1f;
+        const float Sunk = -46f, Kneel = -12f, FistDrop = 10.06f, HeadUp = 23.1f;
 
         class Arm { public H s; public float t, x, from, to; public int dir; public bool hit; public Vector2 at; }
         readonly Arm[] _arm = { new Arm(), new Arm() };
@@ -493,9 +493,10 @@ namespace SON.Chapter
             {
                 float q = 1f - Mathf.Exp(-5f * dt);
                 _lean = Mathf.Lerp(_lean, 0f, q);
-                _headX = Mathf.Lerp(_headX, 0f, q);
-                _neck = Mathf.Lerp(_neck, down ? HeadUp - 3.5f : HeadUp - (asleep ? 2f : 0f), dt <= 0f ? 1f : q);
-                _headTilt = Mathf.Lerp(_headTilt, down ? 9f + 2f * Mathf.Sin(Time.time * 2f) : asleep ? 6f : 0f, dt <= 0f ? 1f : q);
+                // gục: đầu ngoẹo sang một bên vai, để lộ lõi lò trên ngực
+                _headX = Mathf.Lerp(_headX, down ? 9.5f : 0f, q);
+                _neck = Mathf.Lerp(_neck, down ? HeadUp - 2.5f : HeadUp - (asleep ? 2f : 0f), dt <= 0f ? 1f : q);
+                _headTilt = Mathf.Lerp(_headTilt, down ? -27f + 2f * Mathf.Sin(Time.time * 2f) : asleep ? 6f : 0f, dt <= 0f ? 1f : q);
                 if (down || asleep) _jaw = Mathf.Lerp(_jaw, down ? 0.5f : 0f, q);
                 for (int i = 0; i < 2; i++)
                 {
@@ -517,7 +518,7 @@ namespace SON.Chapter
             _door = Mathf.MoveTowards(_door, _s == S.Open || _s == S.Dead ? 1f : 0f, dt * 2.4f);
             door.localPosition = new Vector3(5.4f * Ease(_door), 15.9f - 1.6f * Ease(_door), door.localPosition.z);
             door.localRotation = Quaternion.Euler(0f, 0f, -80f * Ease(_door));
-            coreGlow.color = new Color(1f, 0.62f, 0.28f, _door * (0.75f + 0.2f * Mathf.Sin(Time.time * 7f)));
+            coreGlow.color = new Color(1f, 0.62f, 0.28f, _door * (0.85f + 0.15f * Mathf.Sin(Time.time * 7f)));
             float eye = asleep || down ? 0.12f : 0.75f + 0.15f * Mathf.Sin(Time.time * 9f);
             for (int i = 0; i < eyes.Length; i++) { Color c = eyes[i].color; c.a = Mathf.MoveTowards(c.a, eye, dt * 2f); eyes[i].color = c; }
             for (int i = 0; i < 2; i++) { arms[i].Wrist = _arm[i].at; arms[i].Pose(); }

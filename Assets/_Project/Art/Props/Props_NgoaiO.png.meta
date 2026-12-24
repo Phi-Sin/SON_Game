@@ -458,11 +458,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1727
-        y: 902
-        width: 274
-        height: 248
+        y: 904
+        width: 271
+        height: 246
       alignment: 9
-      pivot: {x: 0.49270073, y: 0.004032258}
+      pivot: {x: 0.49815497, y: 0.0040650405}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1474,7 +1474,7 @@ TextureImporter:
       wheel_2: 1113206981
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: props:c17e618ddddf0e50502aa6f05926edc6
+  userData: props:7a006d3a4685fdda671ee685146c9f2c
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
