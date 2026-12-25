@@ -243,8 +243,8 @@ namespace SON.Chapter
             "<color=#ffd36a>K</color>  kỹ năng 1 của vũ khí (Spirit)          <color=#ffd36a>U</color>  kỹ năng 2 (Nộ Hoa)\n" +
             "<color=#ffd36a>1 2 3 4</color>  thuốc và bẫy          <color=#ffd36a>R</color>  uống Bình Nhựa Hoa\n" +
             "<color=#ffd36a>Ctrl</color>  bám tường (khi đã học)          <color=#ffd36a>S + Space</color>  tụt qua bệ mỏng\n" +
-            "<color=#ffd36a>F</color>  tương tác, nói chuyện          <color=#ffd36a>Esc</color>  tạm dừng\n\n" +
-            "Tay cầm: cần trái, A nhảy, B lướt, X đánh, Y và RT hai kỹ năng, LB RB đổi vũ khí, D-pad lên tương tác, xuống uống bình, trái chọn đồ nghề, phải dùng.",
+            "<color=#ffd36a>F</color>  tương tác, nói chuyện          <color=#ffd36a>T</color>  hỏi Lép nên làm gì          <color=#ffd36a>Esc</color>  tạm dừng, giữ để bỏ qua phân cảnh\n\n" +
+            "Tay cầm: cần trái, A nhảy, B lướt, X đánh, Y và RT hai kỹ năng, LB RB đổi vũ khí, D-pad lên tương tác, xuống uống bình, trái chọn đồ nghề, phải dùng, nhấn cần phải để hỏi Lép.",
             1, _ => "Quay lại", _ => back(), back, null, false, 0, 1240f);
 
         // ---------- tạm dừng ----------
@@ -296,7 +296,7 @@ namespace SON.Chapter
                 int cur = Story.CurrentStep(q);
                 if (!full && cur < 0) continue;
                 b.Append(cur < 0 ? "<color=#8fce7a>✓ " : "<color=#ffd36a>◆ ").Append(q.title).Append("</color>");
-                if (cur >= 0) b.Append("   ").Append(q.steps[cur].text);
+                if (cur >= 0) b.Append("   ").Append(q.steps[cur].text).Append(string.IsNullOrEmpty(q.giver) ? "" : "  <color=#9e94a8>(" + q.giver + ")</color>");
                 b.Append('\n');
             }
             if (!full) return b.ToString();

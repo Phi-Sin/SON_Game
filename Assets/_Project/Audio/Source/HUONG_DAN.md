@@ -63,7 +63,9 @@ Boss: `boss_weak_grow` điểm yếu mọc ra · `boss_weak_hit` chém trúng đ
 
 ## SFX/UI
 
-`ui_open` · `ui_close` · `ui_move` · `ui_confirm` · `ui_talk` (tiếng chữ chạy khi hội thoại)
+`ui_open` · `ui_close` · `ui_move` · `ui_confirm` · `ui_talk` (một tiếng tít ngắn dưới 0,05 giây, phát cho từng ký tự; mỗi nhân vật tự có cao độ riêng nên chỉ cần một file)
+
+Phân cảnh: `lep_chirp` Lép gọi · `qte_show` nút bấm nhanh hiện ra · `qte_hit` bấm trúng · `qte_miss` bấm hụt · `scene_wonder` hiện tượng đẹp · `puzzle_chime` chuông câu đố (cao độ tự đổi theo từng chuông). Bảy khóa này đang có tiếng tạm tự tổng hợp trong `Audio/UI`, thả file cùng tên vào đây là thay.
 
 ## Voice (cutscene, không bắt buộc)
 

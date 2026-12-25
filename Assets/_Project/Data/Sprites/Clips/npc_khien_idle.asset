@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_khien_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 66364415, guid: 5dea951eb4103ff4a97435b2a8cc60fa, type: 3}
+  - {fileID: 1067709730, guid: 5dea951eb4103ff4a97435b2a8cc60fa, type: 3}
+  - {fileID: 506760294, guid: 5dea951eb4103ff4a97435b2a8cc60fa, type: 3}
+  - {fileID: -428507976, guid: 5dea951eb4103ff4a97435b2a8cc60fa, type: 3}
+  - {fileID: 760362588, guid: 5dea951eb4103ff4a97435b2a8cc60fa, type: 3}
+  - {fileID: 336783311, guid: 5dea951eb4103ff4a97435b2a8cc60fa, type: 3}
+  - {fileID: 691531562, guid: 5dea951eb4103ff4a97435b2a8cc60fa, type: 3}
+  - {fileID: 987930896, guid: 5dea951eb4103ff4a97435b2a8cc60fa, type: 3}
+  - {fileID: 402635098, guid: 5dea951eb4103ff4a97435b2a8cc60fa, type: 3}
+  - {fileID: -293174450, guid: 5dea951eb4103ff4a97435b2a8cc60fa, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/npc_khien_idle
+  hands: []

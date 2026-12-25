@@ -95,8 +95,8 @@ namespace SON.Chapter
             return p != null ? p.GetComponent<PlayerCombat>().Tuning : null;
         }
 
-        void OnEnable() => StrikeReceivers.Add(this);
-        void OnDisable() { StrikeReceivers.Remove(this); ChapterUI.HideBoss(); }
+        void OnEnable() { StrikeReceivers.Add(this); Current = this; }
+        void OnDisable() { if (Current == this) Current = null; StrikeReceivers.Remove(this); ChapterUI.HideBoss(); }
         void OnDestroy() { if (core != null) core.Hit -= OnCoreHit; }
 
         void SetGate(int i, float lifted)
@@ -122,6 +122,68 @@ namespace SON.Chapter
             AudioDirector.Play("boss_core_hit");
             ScreenShake.Kick(0.12f);
             _shake = 0.35f;
+        }
+
+        // ---------- phân cảnh ----------
+
+        /// <summary>Boss của khu đang mở; mốc "head" và "core" cho máy quay phân cảnh.</summary>
+        public static GoblinBoss Current { get; private set; }
+        /// <summary>Hình cái đầu, làm chân dung trong hộp thoại.</summary>
+        public Sprite HeadSprite => head != null && head.TryGetComponent(out SpriteRenderer r) ? r.sprite : null;
+        public Vector2 HeadPoint => (Vector2)head.position + new Vector2(0f, 5f);
+        public Vector2 CorePoint => new Vector2(_cx + _lean, _floor + _hip + 18f);
+        enum Act { None, Raise, Drop }
+        Act _act;
+        int _actArm;
+        float _actX, _actT;
+        bool _finishing;
+
+        /// <summary>Diễn trong phân cảnh: raise = giơ nắm đấm trên đầu SON, drop = nện xuống (chỉ là diễn, không gây sát thương), roar, rest.</summary>
+        public void Perform(string what)
+        {
+            PlayerHealth p = PlayerHealth.Current;
+            switch (what)
+            {
+                case "raise":
+                    _act = Act.Raise; _actT = 0f;
+                    _actX = Mathf.Clamp(p.Center.x, x0 + 6f, x1 - 6f);
+                    _actArm = _actX < _cx ? 0 : 1;
+                    AudioDirector.Play("boss_sweep_wind");
+                    break;
+                case "drop": _act = Act.Drop; _actT = 0f; break;
+                case "roar": AudioDirector.Play("boss_roar"); ScreenShake.Kick(1f); _jaw = 1f; break;
+                default: _act = Act.None; break;
+            }
+        }
+
+        bool Acting(int i, float dt)
+        {
+            if (_act == Act.None || i != _actArm) return false;
+            _actT += dt;
+            float high = _floor + FistDrop + 17f;
+            if (_act == Act.Raise)
+            {
+                _arm[i].at = Vector2.Lerp(_arm[i].at, new Vector2(_actX, high), 1f - Mathf.Exp(-7f * dt));
+                ChapterUI.Danger(new Rect(_actX - 5f, _floor, 10f, 20f), Mathf.Clamp01(_actT));
+                return true;
+            }
+            float k = Mathf.Clamp01(_actT / 0.16f);
+            _arm[i].at = new Vector2(_actX, Mathf.Lerp(high, _floor + FistDrop - 0.3f, k * k));
+            if (k >= 1f && _actT - dt < 0.16f)
+            {
+                VfxPool.Play(SpriteBankSO.Fx("boss_slam"), new Vector3(_actX, _floor, 0f));
+                ScreenShake.Kick(1.2f);
+                AudioDirector.Play("boss_slam");
+                Dust(_actX, 10);
+            }
+            return true;
+        }
+
+        void Finish()
+        {
+            _finishing = true;
+            core.enabled = false;
+            StoryDirector.Play("boss_finish", transform, Die);
         }
 
         // ---------- vòng lặp ----------
@@ -169,14 +231,15 @@ namespace SON.Chapter
                     ChapterUI.Toast("Nó gục rồi! Lõi lò đang mở, xả hết đòn đi");
                     break;
                 case S.Open:
-                    if (!core.IsAlive) { Die(); break; }
-                    if (_phase < tuning.phases.Length && core.Armor.HpFraction <= tuning.thresholds[_phase - 1]) { _phase++; Stand(); break; }
+                    if (_finishing) break;
+                    if (!core.IsAlive) { Finish(); break; }
+                    if (_phase < tuning.phases.Length && core.Armor.HpFraction <= tuning.thresholds[_phase - 1]) { _phase++; Stand(); StoryDirector.Play("boss_phase" + _phase, transform, null); break; }
                     if (_t >= P.collapse) Stand();
                     break;
                 case S.Rise:
                     _hip = Mathf.Lerp(Kneel, 0f, Ease((_t - 0.3f) / 1f));
                     if (_t < 1.3f) Rumble(dt, 0.25f); else Roar(dt, 1.3f);
-                    if (_t > 2.4f) { Grow(); Go(S.Fight); _next = 0.3f; _combo = -1; }
+                    if (_t > 2.4f && !Player.PlayerControl.Blocked) { Grow(); Go(S.Fight); _next = 0.3f; _combo = -1; }
                     break;
                 case S.Dead:
                     if (_t < 4f && Mathf.Repeat(_t, 0.16f) < dt)
@@ -231,6 +294,7 @@ namespace SON.Chapter
 
         void Die()
         {
+            _act = Act.None;
             core.enabled = false;
             StopAll();
             Go(S.Dead);
@@ -500,6 +564,7 @@ namespace SON.Chapter
                 if (down || asleep) _jaw = Mathf.Lerp(_jaw, down ? 0.5f : 0f, q);
                 for (int i = 0; i < 2; i++)
                 {
+                    if (Acting(i, dt)) continue;
                     bool limp = down || asleep;
                     // nằm sát sàn để leo lên được
                     Vector2 to = limp ? new Vector2(_cx + (i == 0 ? -23f : 23f), _floor + FistDrop - 0.4f + (_s == S.Dead ? Mathf.Min(0f, _hip - Kneel) : 0f)) : Home(i);

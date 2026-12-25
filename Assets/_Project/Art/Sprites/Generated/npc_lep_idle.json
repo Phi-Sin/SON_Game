@@ -1,0 +1,111 @@
+{
+ "frames": [
+  {
+   "filename": "npc_lep_idle_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "npc_lep_idle_1",
+   "frame": {
+    "x": 88,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "npc_lep_idle_2",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "npc_lep_idle_3",
+   "frame": {
+    "x": 264,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "npc_lep_idle_4",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "npc_lep_idle_5",
+   "frame": {
+    "x": 440,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "npc_lep_idle_6",
+   "frame": {
+    "x": 528,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "npc_lep_idle_7",
+   "frame": {
+    "x": 616,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "npc_lep_idle_8",
+   "frame": {
+    "x": 704,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "npc_lep_idle_9",
+   "frame": {
+    "x": 792,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  }
+ ],
+ "meta": {
+  "image": "npc_lep_idle.png",
+  "size": {
+   "w": 880,
+   "h": 88
+  },
+  "pixelfx": {
+   "id": "son-sprites/npc_lep_idle",
+   "fps": 9,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    45,
+    62
+   ]
+  }
+ }
+}

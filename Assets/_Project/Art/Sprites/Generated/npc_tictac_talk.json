@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "npc_tictac_talk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_tictac_talk_1",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_tictac_talk_2",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_tictac_talk_3",
+   "frame": {
+    "x": 528,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_tictac_talk_4",
+   "frame": {
+    "x": 704,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_tictac_talk_5",
+   "frame": {
+    "x": 880,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_tictac_talk_6",
+   "frame": {
+    "x": 1056,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_tictac_talk_7",
+   "frame": {
+    "x": 1232,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  }
+ ],
+ "meta": {
+  "image": "npc_tictac_talk.png",
+  "size": {
+   "w": 1408,
+   "h": 192
+  },
+  "pixelfx": {
+   "id": "son-sprites/npc_tictac_talk",
+   "fps": 10,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    89,
+    178
+   ]
+  }
+ }
+}

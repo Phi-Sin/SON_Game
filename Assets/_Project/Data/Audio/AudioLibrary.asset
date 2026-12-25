@@ -28,3 +28,24 @@ MonoBehaviour:
   - key: amb_wasteland_alive
     clips:
     - {fileID: 8300000, guid: 04339819a25ee7d4f8e2e853cfb8b67e, type: 3}
+  - key: lep_chirp
+    clips:
+    - {fileID: 8300000, guid: a76db16ae5e2f96429efd90061db8ed7, type: 3}
+  - key: puzzle_chime
+    clips:
+    - {fileID: 8300000, guid: 98b8bd46aee693544831387ce71f30d7, type: 3}
+  - key: qte_hit
+    clips:
+    - {fileID: 8300000, guid: caf5a4704d5a2004b8b4922e49ec03c6, type: 3}
+  - key: qte_miss
+    clips:
+    - {fileID: 8300000, guid: 90c5e7157f52b4c448124766e10af65c, type: 3}
+  - key: qte_show
+    clips:
+    - {fileID: 8300000, guid: abb60eee8af4419458aaac68714a4927, type: 3}
+  - key: scene_wonder
+    clips:
+    - {fileID: 8300000, guid: b8605e661d50b1145b0ccfabd70f5093, type: 3}
+  - key: ui_talk
+    clips:
+    - {fileID: 8300000, guid: 96fd19c5240e226408b5319138a1b9ce, type: 3}

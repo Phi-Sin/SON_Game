@@ -1,0 +1,13 @@
+// node Tools/son-story/build.mjs → ghi NPC, nhiệm vụ, câu đố, lời Lép và phân cảnh vào Assets/_Project/Data/Story/chapter1.json.
+// Phần gốc (intro, ending, texts, dialogs cũ) giữ nguyên; mục cùng id thì thay. Sửa lời thoại mới ở story.mjs rồi chạy lại.
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+import * as S from './story.mjs';
+const file = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../Assets/_Project/Data/Story/chapter1.json');
+const j = JSON.parse(fs.readFileSync(file, 'utf8'));
+const merge = (old = [], add) => { const m = new Map(old.map((o) => [o.id, o])); for (const a of add) m.set(a.id, a); return [...m.values()]; };
+j.texts = merge(j.texts, Object.entries(S.texts).map(([id, text]) => ({ id, text })));
+j.dialogs = merge(j.dialogs, Object.entries(S.dialogs).map(([id, lines]) => ({ id, lines: lines.map((l) => { const [who, text, face] = l; return face ? { who, text, face } : { who, text }; }) })));
+j.npcs = merge(j.npcs, S.npcs); j.quests = merge(j.quests, S.quests);
+j.tips = S.tips; j.quizzes = S.quizzes; j.scenes = Object.entries(S.scenes).map(([id, beats]) => ({ id, beats }));
+fs.writeFileSync(file, JSON.stringify(j, null, 1) + '\n');
+console.log(`${j.npcs.length} nhân vật, ${j.quests.length} nhiệm vụ, ${j.dialogs.length} đoạn thoại, ${j.tips.length} câu Lép, ${j.scenes.length} phân cảnh`);

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_vong_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 187515787, guid: 834afbc8ae4150a4d8b5d6134e63aa74, type: 3}
+  - {fileID: -2040706941, guid: 834afbc8ae4150a4d8b5d6134e63aa74, type: 3}
+  - {fileID: 457196127, guid: 834afbc8ae4150a4d8b5d6134e63aa74, type: 3}
+  - {fileID: -1203375378, guid: 834afbc8ae4150a4d8b5d6134e63aa74, type: 3}
+  - {fileID: 914853333, guid: 834afbc8ae4150a4d8b5d6134e63aa74, type: 3}
+  - {fileID: -468626970, guid: 834afbc8ae4150a4d8b5d6134e63aa74, type: 3}
+  - {fileID: -1605466084, guid: 834afbc8ae4150a4d8b5d6134e63aa74, type: 3}
+  - {fileID: 523009031, guid: 834afbc8ae4150a4d8b5d6134e63aa74, type: 3}
+  - {fileID: 508444222, guid: 834afbc8ae4150a4d8b5d6134e63aa74, type: 3}
+  - {fileID: 239980551, guid: 834afbc8ae4150a4d8b5d6134e63aa74, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/npc_vong_idle
+  hands: []

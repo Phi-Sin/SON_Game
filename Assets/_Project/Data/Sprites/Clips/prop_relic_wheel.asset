@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_relic_wheel
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 2146416625, guid: 364ea24f5ff8cbb43a6e2554f96d48b8, type: 3}
+  - {fileID: -293796988, guid: 364ea24f5ff8cbb43a6e2554f96d48b8, type: 3}
+  - {fileID: 1486617836, guid: 364ea24f5ff8cbb43a6e2554f96d48b8, type: 3}
+  - {fileID: -18635870, guid: 364ea24f5ff8cbb43a6e2554f96d48b8, type: 3}
+  - {fileID: 1628620178, guid: 364ea24f5ff8cbb43a6e2554f96d48b8, type: 3}
+  - {fileID: 1041393789, guid: 364ea24f5ff8cbb43a6e2554f96d48b8, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/prop_relic_wheel
+  hands: []

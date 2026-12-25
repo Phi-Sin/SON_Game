@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "face_lep_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  },
+  {
+   "filename": "face_lep_1",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  },
+  {
+   "filename": "face_lep_2",
+   "frame": {
+    "x": 768,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  }
+ ],
+ "meta": {
+  "image": "face_lep.png",
+  "size": {
+   "w": 1152,
+   "h": 384
+  },
+  "pixelfx": {
+   "id": "son-sprites/face_lep",
+   "fps": 8,
+   "loop": true,
+   "ppu": 192,
+   "pivot": [
+    1158,
+    2304
+   ]
+  }
+ }
+}

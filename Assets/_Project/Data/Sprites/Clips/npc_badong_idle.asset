@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_badong_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1067866811, guid: 9d62957ae22598c4a8eccc9f7d58e7fb, type: 3}
+  - {fileID: -830184169, guid: 9d62957ae22598c4a8eccc9f7d58e7fb, type: 3}
+  - {fileID: 1038055141, guid: 9d62957ae22598c4a8eccc9f7d58e7fb, type: 3}
+  - {fileID: -2066260041, guid: 9d62957ae22598c4a8eccc9f7d58e7fb, type: 3}
+  - {fileID: 1845705904, guid: 9d62957ae22598c4a8eccc9f7d58e7fb, type: 3}
+  - {fileID: 106256954, guid: 9d62957ae22598c4a8eccc9f7d58e7fb, type: 3}
+  - {fileID: 1685678667, guid: 9d62957ae22598c4a8eccc9f7d58e7fb, type: 3}
+  - {fileID: 1393746671, guid: 9d62957ae22598c4a8eccc9f7d58e7fb, type: 3}
+  - {fileID: 1920285029, guid: 9d62957ae22598c4a8eccc9f7d58e7fb, type: 3}
+  - {fileID: 562210078, guid: 9d62957ae22598c4a8eccc9f7d58e7fb, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/npc_badong_idle
+  hands: []

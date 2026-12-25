@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "face_mien_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  },
+  {
+   "filename": "face_mien_1",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  },
+  {
+   "filename": "face_mien_2",
+   "frame": {
+    "x": 768,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  }
+ ],
+ "meta": {
+  "image": "face_mien.png",
+  "size": {
+   "w": 1152,
+   "h": 384
+  },
+  "pixelfx": {
+   "id": "son-sprites/face_mien",
+   "fps": 8,
+   "loop": true,
+   "ppu": 161.68421052631578,
+   "pivot": [
+    975.1578947368421,
+    1940.2105263157894
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_chime_1
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -2135681305, guid: a917185d949138f4d88251da4d6ef36e, type: 3}
+  - {fileID: -846257990, guid: a917185d949138f4d88251da4d6ef36e, type: 3}
+  - {fileID: 75727594, guid: a917185d949138f4d88251da4d6ef36e, type: 3}
+  - {fileID: 824997504, guid: a917185d949138f4d88251da4d6ef36e, type: 3}
+  - {fileID: -367966266, guid: a917185d949138f4d88251da4d6ef36e, type: 3}
+  - {fileID: 404019792, guid: a917185d949138f4d88251da4d6ef36e, type: 3}
+  - {fileID: 1611025277, guid: a917185d949138f4d88251da4d6ef36e, type: 3}
+  - {fileID: 1491360319, guid: a917185d949138f4d88251da4d6ef36e, type: 3}
+  fps: 8
+  loop: 1
+  source: son-sprites/prop_chime_1
+  hands: []

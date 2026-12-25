@@ -29,6 +29,14 @@ namespace SON.EditorTools.Chapter
             ("amb_city", "Assets/_Project/Audio/Ambience/Amb_Kim.wav"),
             ("amb_city_alive", "Assets/_Project/Audio/Ambience/Amb_Kim_Restored.wav"),
             ("amb_cave", "Assets/_Project/Audio/Ambience/Amb_Hoa.wav"),
+            // tiếng tít hội thoại, QTE và phân cảnh: bản tự tổng hợp, Phi thả file cùng khóa vào Source là thay ngay
+            ("ui_talk", "Assets/_Project/Audio/UI/Talk_Blip.wav"),
+            ("lep_chirp", "Assets/_Project/Audio/UI/Lep_Chirp.wav"),
+            ("qte_show", "Assets/_Project/Audio/UI/Qte_Show.wav"),
+            ("qte_hit", "Assets/_Project/Audio/UI/Qte_Hit.wav"),
+            ("qte_miss", "Assets/_Project/Audio/UI/Qte_Miss.wav"),
+            ("scene_wonder", "Assets/_Project/Audio/UI/Wonder.wav"),
+            ("puzzle_chime", "Assets/_Project/Audio/UI/Chime.wav"),
         };
 
         void OnPreprocessAudio()

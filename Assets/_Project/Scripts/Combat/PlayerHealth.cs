@@ -35,7 +35,7 @@ namespace SON.Combat
 
         public bool IsDead { get; private set; }
         public float InvulnerableRemaining => _invulnerable;
-        public bool Invulnerable => IsDead || _invulnerable > 0f;
+        public bool Invulnerable => IsDead || _invulnerable > 0f || PlayerControl.Protected;
         public PlayerVitals Vitals => _combat.Vitals;
         CombatTuningSO Tuning => _combat.Tuning;
 

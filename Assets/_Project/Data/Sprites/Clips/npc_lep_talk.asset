@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_lep_talk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1387064015, guid: ce398d8d6ecc52146be2606e9c8d0b86, type: 3}
+  - {fileID: 1166399962, guid: ce398d8d6ecc52146be2606e9c8d0b86, type: 3}
+  - {fileID: 248231903, guid: ce398d8d6ecc52146be2606e9c8d0b86, type: 3}
+  - {fileID: -1906930174, guid: ce398d8d6ecc52146be2606e9c8d0b86, type: 3}
+  - {fileID: 626582976, guid: ce398d8d6ecc52146be2606e9c8d0b86, type: 3}
+  - {fileID: 1152463991, guid: ce398d8d6ecc52146be2606e9c8d0b86, type: 3}
+  - {fileID: -376332886, guid: ce398d8d6ecc52146be2606e9c8d0b86, type: 3}
+  - {fileID: 856455574, guid: ce398d8d6ecc52146be2606e9c8d0b86, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/npc_lep_talk
+  hands: []

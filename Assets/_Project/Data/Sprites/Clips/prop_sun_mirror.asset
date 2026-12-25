@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_sun_mirror
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1817540502, guid: 9420dcfe324315f488580097746be53d, type: 3}
+  - {fileID: -2058089543, guid: 9420dcfe324315f488580097746be53d, type: 3}
+  - {fileID: 2134657662, guid: 9420dcfe324315f488580097746be53d, type: 3}
+  - {fileID: 509061800, guid: 9420dcfe324315f488580097746be53d, type: 3}
+  - {fileID: -1498971612, guid: 9420dcfe324315f488580097746be53d, type: 3}
+  - {fileID: 1072345000, guid: 9420dcfe324315f488580097746be53d, type: 3}
+  - {fileID: -948531715, guid: 9420dcfe324315f488580097746be53d, type: 3}
+  - {fileID: 1901000862, guid: 9420dcfe324315f488580097746be53d, type: 3}
+  fps: 8
+  loop: 1
+  source: son-sprites/prop_sun_mirror
+  hands: []

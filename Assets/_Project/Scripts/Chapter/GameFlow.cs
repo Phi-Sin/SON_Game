@@ -39,8 +39,8 @@ namespace SON.Chapter
         }
 
         const int Hoa = 1 << (int)ElementType.Hoa, HoaKim = Hoa | 1 << (int)ElementType.Kim;
-        const string City = "visit_LongThan|visit_DatHoang|oru_met|gate_city|";
-        const string Factory = City + "visit_NgoaiO|visit_XuongGiaKim|kiem_free|kiem_talk|gate_xuong|";
+        const string City = "visit_LongThan|lep_met|scene_lep|visit_DatHoang|oru_met|gate_city|";
+        const string Factory = City + "visit_NgoaiO|visit_XuongGiaKim|kiem_free|kiem_talk|kiem_met|gate_xuong|";
         const string Library = Factory + "visit_ThuVien|ab_wall|";
         const string Armory = Library + "visit_KhoVuKhi|elite_down|ab_kim|gate_kho1|gate_kho2|hammer|";
         const string Ruins = Armory + "visit_DaiTanTich|gate_boss|";
@@ -48,7 +48,7 @@ namespace SON.Chapter
         public static readonly TestStart[] TestStarts =
         {
             new TestStart("Lòng Than (mở đầu)", "LongThan", "start", Ability.Dash, Hoa, ""),
-            new TestStart("Vùng Đất Hoang", "DatHoang", "start", Ability.Dash, Hoa, "visit_LongThan"),
+            new TestStart("Vùng Đất Hoang", "DatHoang", "start", Ability.Dash, Hoa, "visit_LongThan|lep_met|scene_lep"),
             new TestStart("Ngoại Ô Đổ Nát", "NgoaiO", "start", Ability.Dash, Hoa, City),
             new TestStart("Xưởng Giả Kim", "XuongGiaKim", "start", Ability.Dash, Hoa, City + "visit_NgoaiO", 3, 6),
             new TestStart("Thư Viện Công Thức", "ThuVien", "start", Ability.Dash, Hoa, Factory, 3, 9),
@@ -151,6 +151,20 @@ namespace SON.Chapter
         void OnFlag(string f)
         {
             if (_mode == Mode.Playing || _mode == Mode.Busy) RefreshQuest();
+            if (_mode == Mode.Playing) QuestNews(f);
+        }
+
+        /// <summary>Báo nhiệm vụ phụ vừa nhận hoặc vừa xong.</summary>
+        static void QuestNews(string flag)
+        {
+            StoryQuest[] qs = Story.File.quests;
+            if (qs == null) return;
+            foreach (StoryQuest q in qs)
+            {
+                if (q.id.StartsWith("MQ") || !Story.Started(q)) continue;
+                if (q.steps[q.steps.Length - 1].done == flag) { ChapterUI.Toast("<color=#8fce7a>✓ Xong nhiệm vụ: " + q.title + "</color>"); AudioDirector.Play("ability_get", 0.5f); }
+                else if (q.start == flag) ChapterUI.Toast("<color=#ffd36a>◆ Nhiệm vụ mới: " + q.title + "</color>");
+            }
         }
 
         static void RefreshQuest()
@@ -278,9 +292,9 @@ namespace SON.Chapter
         IEnumerator BossIntroRoutine()
         {
             PlayerControl.Set(ControlLock.Cutscene, true);
-            yield return new WaitForSeconds(SkipCutscenes ? 0.1f : 2.4f);
+            yield return new WaitForSeconds(0.1f);
             PlayerControl.Set(ControlLock.Cutscene, false);
-            if (!SkipCutscenes) ChapterUI.Talk(Story.Dialog("boss_intro"), null);
+            StoryDirector.Play("boss_wake", GoblinBoss.Current != null ? GoblinBoss.Current.transform : null, null);
         }
 
         public static void BossDefeated() { if (s_flow != null) s_flow.StartCoroutine(s_flow.BossDefeatedRoutine()); }
@@ -317,6 +331,7 @@ namespace SON.Chapter
             _mode = Mode.Busy;
             _fellFade = 0f;
             _saveQueued = false;
+            StoryDirector.Abort();
             PlayerControl.Set(ControlLock.Transition, true);
             ChapterUI.HidePrompt();
             ChapterUI.HideBoss();

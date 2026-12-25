@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_dongcon_talk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -121999616, guid: 2ac2966c1d522ae4e9eb344fdd614b78, type: 3}
+  - {fileID: 982033395, guid: 2ac2966c1d522ae4e9eb344fdd614b78, type: 3}
+  - {fileID: 872307361, guid: 2ac2966c1d522ae4e9eb344fdd614b78, type: 3}
+  - {fileID: 397266685, guid: 2ac2966c1d522ae4e9eb344fdd614b78, type: 3}
+  - {fileID: 412143298, guid: 2ac2966c1d522ae4e9eb344fdd614b78, type: 3}
+  - {fileID: -1123303421, guid: 2ac2966c1d522ae4e9eb344fdd614b78, type: 3}
+  - {fileID: -1016274554, guid: 2ac2966c1d522ae4e9eb344fdd614b78, type: 3}
+  - {fileID: -1125997249, guid: 2ac2966c1d522ae4e9eb344fdd614b78, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/npc_dongcon_talk
+  hands: []

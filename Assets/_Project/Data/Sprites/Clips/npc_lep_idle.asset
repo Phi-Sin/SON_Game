@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_lep_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -331359071, guid: be4d336dab03dee4b9b098d03d3eaa76, type: 3}
+  - {fileID: -1859674213, guid: be4d336dab03dee4b9b098d03d3eaa76, type: 3}
+  - {fileID: -1186288805, guid: be4d336dab03dee4b9b098d03d3eaa76, type: 3}
+  - {fileID: -848702261, guid: be4d336dab03dee4b9b098d03d3eaa76, type: 3}
+  - {fileID: 1419658353, guid: be4d336dab03dee4b9b098d03d3eaa76, type: 3}
+  - {fileID: 286933823, guid: be4d336dab03dee4b9b098d03d3eaa76, type: 3}
+  - {fileID: 399567390, guid: be4d336dab03dee4b9b098d03d3eaa76, type: 3}
+  - {fileID: 1894897923, guid: be4d336dab03dee4b9b098d03d3eaa76, type: 3}
+  - {fileID: 690262354, guid: be4d336dab03dee4b9b098d03d3eaa76, type: 3}
+  - {fileID: 580335276, guid: be4d336dab03dee4b9b098d03d3eaa76, type: 3}
+  fps: 9
+  loop: 1
+  source: son-sprites/npc_lep_idle
+  hands: []

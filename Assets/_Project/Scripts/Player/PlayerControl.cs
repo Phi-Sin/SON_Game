@@ -23,10 +23,23 @@ namespace SON.Player
         public static ControlLock Locks { get; private set; }
         public static bool Blocked => Locks != ControlLock.None;
 
+        /// <summary>Đang nói chuyện hoặc xem phân cảnh: SON không nhận đòn.</summary>
+        public static bool Protected => (Locks & (ControlLock.Dialogue | ControlLock.Cutscene)) != 0;
+
+        /// <summary>Đạo diễn phân cảnh điều khiển SON thay người chơi trong lúc khóa. Nhảy và lướt chỉ dùng một lần rồi tự tắt.</summary>
+        public static MotorInput Script;
+
         public static void Set(ControlLock reason, bool on) => Locks = on ? Locks | reason : Locks & ~reason;
 
+        public static MotorInput ConsumeScript()
+        {
+            MotorInput i = Script;
+            Script.JumpPressed = Script.DashPressed = false;
+            return i;
+        }
+
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        public static void Reset() => Locks = ControlLock.None;
+        public static void Reset() { Locks = ControlLock.None; Script = MotorInput.None; }
     }
 
     /// <summary>Nền không vững (bệ di động, bệ rơi): đứng trên đó không được ghi nhớ làm chỗ hồi sinh.</summary>

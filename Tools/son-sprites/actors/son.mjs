@@ -16,8 +16,9 @@ const INK = hex(0x08070e);
 export const POSE0 = { hip: [0, 25], lean: 4, head: 0, nA: [-75, 25], fA: [-100, 25], nF: [4, 0], fF: [-5, 0], nFt: 0, fFt: 0, scarf: 0, scarfLift: 0, blade: 0, bladeA: 0, eye: 1, puff: 0, breath: 0, slim: 0 };
 
 const KIM = { on: false };
+let view = null; /** Chân dung hộp thoại đổi khung vẽ (actors/face.mjs). */ export const setCel = (f) => { view = f; };
 export function drawSon(p0) {
-  const p = { ...POSE0, kim: KIM.on, ...p0 }, c = new Cel(CELL.w, CELL.h, CELL.ox, CELL.oy);
+  const p = { ...POSE0, kim: KIM.on, ...p0 }, c = view ? view() : new Cel(CELL.w, CELL.h, CELL.ox, CELL.oy);
   const hip = p.hip, R = (v) => add(hip, rot(v, -p.lean));
   const neck = R([0.5, 18 + p.breath]), shN = R([-2.5, 14.6 + p.breath]), shF = R([4.2, 14.8 + p.breath]);
   const head = add(neck, rot([1.2, 5.2], -p.lean * 0.5 - p.head));
@@ -90,7 +91,7 @@ function drawHead(c, h, p) {
   c.dot(...r(-1.4, -0.4), SKIN[1]); c.dot(...r(-1.4, 0.6), SKIN[2]);
   if (p.eye) { c.dot(...r(2.6, 0.8), hex(0xffb347), 1); c.dot(...r(1.6, 0.8), INK); c.dot(...r(1.6, 1.8), HAIR[0]); c.dot(...r(2.6, 1.8), HAIR[0]); c.dot(...r(3.4, 1.6), HAIR[1]); }
   else { c.dot(...r(1.6, 0.6), SKIN[0]); c.dot(...r(2.6, 0.6), SKIN[0]); }
-  c.dot(...r(2.8, -2.4), SKIN[1]); c.dot(...r(3.2, -2.4), SKIN[1]);
+  c.dot(...r(2.8, -2.4), SKIN[1]); c.dot(...r(3.2, -2.4), SKIN[1]); if (p.mouth) { c.dot(...r(2.8, -2.9), SKIN[0]); c.dot(...r(3.2, -2.9), SKIN[0]); }
   // tóc ngắn rối: khối nền liền mảng, các mớ to gốc rộng chĩa ra sau; chỉ vài ngọn bén ánh tàn lửa
   const w = p.scarf, up = p.scarfLift;
   const lock = (a, t, b, bias, ember) => {

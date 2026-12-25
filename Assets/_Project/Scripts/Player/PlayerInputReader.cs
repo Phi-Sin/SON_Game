@@ -59,7 +59,7 @@ namespace SON.Player
             if (PlayerControl.Blocked)
             {
                 _jumpPressedLatched = _dashPressedLatched = _bashPressedLatched = false;
-                return MotorInput.None;
+                return PlayerControl.ConsumeScript();
             }
             if (MovementLocked)
             {

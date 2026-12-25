@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_thepcon_talk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1347082636, guid: b0481791b1831874887a16ef111bad33, type: 3}
+  - {fileID: -1541015581, guid: b0481791b1831874887a16ef111bad33, type: 3}
+  - {fileID: -794807239, guid: b0481791b1831874887a16ef111bad33, type: 3}
+  - {fileID: 86807566, guid: b0481791b1831874887a16ef111bad33, type: 3}
+  - {fileID: -170860932, guid: b0481791b1831874887a16ef111bad33, type: 3}
+  - {fileID: -1698226417, guid: b0481791b1831874887a16ef111bad33, type: 3}
+  - {fileID: -500826705, guid: b0481791b1831874887a16ef111bad33, type: 3}
+  - {fileID: 1154640613, guid: b0481791b1831874887a16ef111bad33, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/npc_thepcon_talk
+  hands: []

@@ -466,6 +466,29 @@ namespace SON.EditorTools.Chapter
                     g.AddComponent<KeyItem>().Configure(flag, core ? "item.core" : ham ? "item.hammer" : "item.dew", core ? GoblinBoss.DefeatFlag : "", core ? "core_kim" : ham ? "hammer_item" : "dew", e.t == "dew" ? 1 : 0, v.gameObject);
                     break;
                 }
+                case "relic":
+                {
+                    var g = Obj("Relic_" + e.id, s_actors, e.x, e.y);
+                    Transform v = Node("View", g.transform);
+                    Color c = e.kind == "relic_pearl" ? new Color(0.5f, 0.95f, 1f) : e.kind == "relic_page" ? new Color(0.85f, 0.78f, 1f) : Warm;
+                    Actor(v, "Sprite", "prop_" + e.kind, e.x, e.y, 0f, SortOrder.Actors);
+                    Glow(v, e.x, e.y + 1.6f, 10f, new Color(c.r, c.g, c.b, 0.6f), 0.18f);
+                    Light(e.x, e.y + 2f, 11f, c, 0.4f);
+                    g.AddComponent<KeyItem>().Configure(e.id, e.text, e.need, e.kind, 0, v.gameObject);
+                    break;
+                }
+                case "chime":
+                {
+                    var g = Obj("Chime_" + e.id, s_actors, e.x, e.y);
+                    bool mirror = e.kind == "sun_mirror";
+                    // màu của chuông là lời giải: bình minh đỏ, giữa trưa vàng, đêm xanh
+                    Color c = mirror ? new Color(1f, 0.82f, 0.4f) : e.order == 0 ? new Color(1f, 0.36f, 0.26f) : e.order == 1 ? new Color(1f, 0.85f, 0.32f) : new Color(0.36f, 0.62f, 1f);
+                    SpriteActor a = Actor(g.transform, "Sprite", mirror ? "prop_sun_mirror" : "prop_chime_" + e.order, e.x, e.y, 0.4f, SortOrder.Actors - 2);
+                    SpriteRenderer gl = Glow(g.transform, e.x, e.y + (mirror ? 3.6f : 3.2f), 11f, c, 0f);
+                    g.AddComponent<PuzzleChime>().Configure(e.done, e.need, e.text, e.order, e.time, a.Renderer, gl, c);
+                    break;
+                }
+                case "event": Obj("Scene_" + e.id, s_actors, e.x, e.y).AddComponent<StoryTrigger>().Configure(e.id, e.need, new Vector2(e.w, e.h)); break;
                 case "boss": Boss(e); break;
                 case "saw":
                 {
@@ -593,13 +616,18 @@ namespace SON.EditorTools.Chapter
         {
             var g = Obj("NPC_" + e.id, s_actors, e.x, e.y);
             bool kiem = e.id == "kiem";
-            SpriteActor a = Actor(g.transform, "Sprite", kiem ? "npc_kiem_idle" : "npc_oru_idle", e.x, e.y, 0.3f, SortOrder.Actors - 1);
+            string clip = "npc_" + e.id;
+            SpriteActor a = Actor(g.transform, "Sprite", clip + "_idle", e.x, e.y, 0.3f, SortOrder.Actors - 1);
             GameObject cage = null;
             if (kiem) cage = Still(g.transform, "Cage", "prop_kiem_cage", e.x, e.y, 0.2f, SortOrder.Actors).gameObject;
             var n = g.AddComponent<NpcTalker>();
-            n.Configure(e.id, a, SpriteSheets.Clip(kiem ? "npc_kiem_idle" : "npc_oru_idle"), kiem ? null : SpriteSheets.Clip("npc_oru_talk"), kiem ? SpriteSheets.Clip("npc_kiem_bound") : null,
+            n.Configure(e.id, a, SpriteSheets.Clip(clip + "_idle"), kiem ? null : SpriteSheets.Clip(clip + "_talk"), kiem ? SpriteSheets.Clip("npc_kiem_bound") : null,
                 kiem ? SpriteSheets.Clip("npc_kiem_forge") : null, cage, kiem ? "kiem_free" : "", kiem ? "sq01_done" : "");
-            n.SetRange(new Vector2(6f, 5f), 5.4f);
+            float top = a.Renderer.sprite.bounds.max.y;
+            SpriteRenderer mark = Still(g.transform, "Mark", "prop_mark_new", e.x, e.y + top + 1.1f, 0f, SortOrder.Player + 2);
+            mark.enabled = false;
+            n.SetPresence(e.need, e.done, mark);
+            n.SetRange(new Vector2(6f, 5f), Mathf.Max(5.4f, top + 2.6f));
         }
 
         static Transform ArenaGate(Transform p, float x, float y)

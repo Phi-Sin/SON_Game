@@ -363,7 +363,7 @@ namespace SON.EditorTools.Chapter
             return string.Join(" ", Flood(l, "start", wall).Values.Where(n => n.P.x >= x0 && n.P.x <= x1 && n.P.y >= y0 && n.P.y <= y1).OrderBy(n => n.P.x).Select(n => $"{n.P.x:0.#},{n.P.y:0.#}"));
         }
 
-        static readonly HashSet<string> Targets = new HashSet<string> { "exit", "shrine", "npc", "forge", "ability", "dew", "hammer", "core", "ore", "plant", "mineral", "stele", "sign", "gate", "zone", "entry", "enemy", "tree" };
+        static readonly HashSet<string> Targets = new HashSet<string> { "exit", "shrine", "npc", "relic", "chime", "event", "forge", "ability", "dew", "hammer", "core", "ore", "plant", "mineral", "stele", "sign", "gate", "zone", "entry", "enemy", "tree" };
 
         /// <summary>Báo cáo một khu: vật không tới được, và thời gian tới lối ra.</summary>
         public static string Check(string area, bool wall, out List<string> missing, out float exitTime)
@@ -378,7 +378,7 @@ namespace SON.EditorTools.Chapter
             {
                 if (!Targets.Contains(e.t) || ChapterContentBuilder.Flying(e.kind)) continue;
                 float t = float.PositiveInfinity;
-                float rx = e.t == "ore" || e.t == "dew" || e.t == "plant" || e.t == "mineral" ? 1.8f : 3f, ry = e.t == "ore" ? 3.6f : 4f;
+                float rx = e.t == "ore" || e.t == "dew" || e.t == "relic" || e.t == "plant" || e.t == "mineral" ? 1.8f : 3f, ry = e.t == "ore" ? 3.6f : 4f;
                 foreach (NodeData n in nodes) if (Mathf.Abs(n.P.x - e.x) < rx && n.P.y > e.y - ry && n.P.y < e.y + 2.5f && n.T < t) t = n.T;
                 if (float.IsInfinity(t)) missing.Add($"{e.t}:{e.id}@{e.x},{e.y}");
                 else if (e.t == "exit") exitTime = t;

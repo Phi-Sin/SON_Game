@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_badong_talk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1110473899, guid: dcefd5dd793e48e4886e3e5efd1c096e, type: 3}
+  - {fileID: 841813968, guid: dcefd5dd793e48e4886e3e5efd1c096e, type: 3}
+  - {fileID: -1814043167, guid: dcefd5dd793e48e4886e3e5efd1c096e, type: 3}
+  - {fileID: 505416323, guid: dcefd5dd793e48e4886e3e5efd1c096e, type: 3}
+  - {fileID: -1823448099, guid: dcefd5dd793e48e4886e3e5efd1c096e, type: 3}
+  - {fileID: 1804889665, guid: dcefd5dd793e48e4886e3e5efd1c096e, type: 3}
+  - {fileID: 426908805, guid: dcefd5dd793e48e4886e3e5efd1c096e, type: 3}
+  - {fileID: 865182153, guid: dcefd5dd793e48e4886e3e5efd1c096e, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/npc_badong_talk
+  hands: []

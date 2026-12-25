@@ -1,0 +1,23 @@
+// NPC, vật nhiệm vụ, chuông câu đố và phân cảnh đặt lên bản đồ đã dựng xong (ô của file JSON, y = ô ngay trên sàn). Không đổi địa hình.
+// npc: need = chỉ có mặt khi đủ cờ, done = có cờ thì đi khỏi. event: id = phân cảnh trong Tools/son-story/story.mjs, w × h theo đơn vị u.
+const npc = (id, x, y, o = {}) => ['npc', x, y, { id, ...o }], ev = (id, x, y, w = 12, o = {}) => ['event', x, y, { id, w, h: 9, ...o }], relic = (id, kind, x, y, text) => ['relic', x, y, { id, kind, text }];
+const chime = (kind, order, x, y, o) => ['chime', x, y, { id: `${o.done}_${order}`, kind, order, ...o }];
+const bells = { done: 'bells', need: 'tictac_ask', text: 'bells_done' }, sun = { done: 'sun', need: 'dongcon_ask', text: 'sun_done', time: 7 };
+export const STORY = {
+  LongThan: [npc('lep', 30, 9, { done: 'lep_met' }), ev('lep', 27, 9, 7), npc('vui', 151, 21), ev('wonder_than', 165, 41)],
+  DatHoang: [ev('wonder_hoang', 41, 12), npc('mien', 57, 13), npc('thepcon', 87, 12, { need: 'kim_restored|thepcon_ask' })],
+  NgoaiO: [npc('badong', 8, 9), relic('pearl', 'relic_pearl', 53, 11, 'item.pearl'), ev('danger_ngoaio', 122, 13, 7), npc('rii', 134, 11), relic('wheel', 'relic_wheel', 157, 29, 'item.wheel'), ev('wonder_ngoaio', 148, 11)],
+  XuongGiaKim: [ev('wonder_xuong', 41, 67, 8), npc('tictac', 99, 11), chime('chime', 1, 81, 11, bells), chime('chime', 2, 86, 11, bells), chime('chime', 0, 91, 11, bells)],
+  ThuVien: [relic('page_1', 'relic_page', 104, 11, 'item.page'), relic('page_2', 'relic_page', 88, 23, 'item.page'), ev('wonder_thuvien', 116, 37), npc('muc', 65, 41), relic('page_3', 'relic_page', 10, 41, 'item.page'), npc('hac', 65, 134, { need: 'hac_here' }), ev('meet_hac', 61, 134, 10)],
+  KhoVuKhi: [npc('vodanh', 17, 69, { need: 'vodanh_here' }), ev('meet_vodanh', 13, 69, 8), relic('tag', 'relic_tag', 68, 86, 'item.tag'), npc('khien', 134, 71), ev('wonder_kho', 230, 7)],
+  DaiTanTich: [ev('danger_tantich', 75, 15, 9), npc('dongcon', 94, 13), chime('sun_mirror', 0, 103, 13, sun), chime('sun_mirror', 1, 109, 13, sun), chime('sun_mirror', 2, 115, 13, sun), npc('thach', 211, 13, { need: 'thach_here' }), ev('meet_thach', 205, 15, 10)],
+  LoPhanUng: [npc('vong', 14, 7, { need: 'vong_here', done: 'boss_goblin' }), ev('meet_vong', 11, 7, 8), npc('vong', 86, 7, { need: 'boss_goblin' }), npc('thepcon', 96, 7, { need: 'boss_goblin', done: 'kim_restored' })],
+};
+/** Thêm vào JSON của khu; báo lỗi nếu đặt giữa không trung hoặc trong tường. */
+export function addStory(j) {
+  for (const [t, x, y, o] of STORY[j.name] ?? []) {
+    if (j.rows[y][x] === '#' || j.rows[y - 1][x] !== '#') throw new Error(`${j.name}: ${t} ${o.id} ở ${x},${y} không đứng trên sàn`);
+    j.ents.push({ t, x: (x + 0.5) * 2, y: y * 2, ...o });
+  }
+  return j;
+}

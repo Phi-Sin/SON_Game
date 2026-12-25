@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_rii_talk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1759709598, guid: ec124f5f72cb65f4b9306a098792456e, type: 3}
+  - {fileID: 1363268019, guid: ec124f5f72cb65f4b9306a098792456e, type: 3}
+  - {fileID: 541200648, guid: ec124f5f72cb65f4b9306a098792456e, type: 3}
+  - {fileID: -1534788969, guid: ec124f5f72cb65f4b9306a098792456e, type: 3}
+  - {fileID: 1332070581, guid: ec124f5f72cb65f4b9306a098792456e, type: 3}
+  - {fileID: 66834569, guid: ec124f5f72cb65f4b9306a098792456e, type: 3}
+  - {fileID: 2005082162, guid: ec124f5f72cb65f4b9306a098792456e, type: 3}
+  - {fileID: -728648737, guid: ec124f5f72cb65f4b9306a098792456e, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/npc_rii_talk
+  hands: []

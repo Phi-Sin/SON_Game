@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "prop_relic_page_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 88
+   }
+  },
+  {
+   "filename": "prop_relic_page_1",
+   "frame": {
+    "x": 72,
+    "y": 0,
+    "w": 72,
+    "h": 88
+   }
+  },
+  {
+   "filename": "prop_relic_page_2",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 72,
+    "h": 88
+   }
+  },
+  {
+   "filename": "prop_relic_page_3",
+   "frame": {
+    "x": 216,
+    "y": 0,
+    "w": 72,
+    "h": 88
+   }
+  },
+  {
+   "filename": "prop_relic_page_4",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 72,
+    "h": 88
+   }
+  },
+  {
+   "filename": "prop_relic_page_5",
+   "frame": {
+    "x": 360,
+    "y": 0,
+    "w": 72,
+    "h": 88
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_relic_page.png",
+  "size": {
+   "w": 432,
+   "h": 88
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_relic_page",
+   "fps": 8,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    37,
+    82
+   ]
+  }
+ }
+}

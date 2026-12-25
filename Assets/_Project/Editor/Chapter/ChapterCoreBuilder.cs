@@ -89,6 +89,12 @@ namespace SON.EditorTools.Chapter
             On<AudioDirector>(audio);
             var cut = On<CutscenePlayer>(Child("Cutscene"));
             cut.Configure(new[] { "Than", "DatHoang", "DatHoang1", "ThanhPho", "ThanhPho_R" }.SelectMany(t => SpriteSheets.Layers.Select(l => SpriteSheets.BackdropTex(t, l))).ToArray());
+            const string tuning = "Assets/_Project/Resources/StoryTuning.asset";
+            if (AssetDatabase.LoadAssetAtPath<StoryTuningSO>(tuning) == null) AssetDatabase.CreateAsset(ScriptableObject.CreateInstance<StoryTuningSO>(), tuning);
+            var story = Child("Story");
+            On<StoryDirector>(story);
+            On<Qte>(story);
+            On<LepCompanion>(Child("Lep"));
             On<GameFlow>(game).Configure(cut, ui, new Behaviour[0]);
             Camera cam = scene.GetRootGameObjects().Select(g => g.GetComponent<Camera>()).First(c => c != null);
             On<ScreenShake>(cam.gameObject);

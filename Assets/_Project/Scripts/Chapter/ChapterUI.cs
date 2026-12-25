@@ -82,6 +82,7 @@ namespace SON.Chapter
             BuildHud();
             BuildArms();
             BuildFloaters();
+            BuildScene();
             BuildDialogue();
             BuildMenu();
             BuildCraft();
@@ -270,10 +271,12 @@ namespace SON.Chapter
             }
 
             _titleGroup = Group(_hud, "AreaTitle");
+            Image shade = Img(_titleGroup.transform, "Shade", SpriteBankSO.Frame("fx_glow"), new Color(0.02f, 0.01f, 0.04f, 0.85f));
+            Place(shade, new Vector2(0.5f, 1f), new Vector2(0.5f, 0.5f), new Vector2(0f, -310f), new Vector2(1500f, 460f));
             _titleText = Txt(_titleGroup.transform, "Title", _serif, 86, TextAnchor.MiddleCenter, Paper);
             Place(_titleText, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -230f), new Vector2(1400f, 110f));
-            _titleSub = Txt(_titleGroup.transform, "Sub", _sans, 28, TextAnchor.MiddleCenter, Gold);
-            Place(_titleSub, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -344f), new Vector2(1400f, 40f));
+            _titleSub = Txt(_titleGroup.transform, "Sub", _sans, 34, TextAnchor.MiddleCenter, Gold);
+            Place(_titleSub, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -344f), new Vector2(1400f, 48f));
 
             _savedText = Txt(_topLayer, "Saved", _sans, 24, TextAnchor.LowerRight, Pink);
             Place(_savedText, new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(-48f, 40f), new Vector2(400f, 40f));
@@ -383,6 +386,7 @@ namespace SON.Chapter
         void Update()
         {
             UpdateDialogue();
+            UpdateScene();
             UpdateMenu();
             UpdateCraft();
         }

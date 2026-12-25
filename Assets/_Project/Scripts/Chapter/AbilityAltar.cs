@@ -35,8 +35,11 @@ namespace SON.Chapter
         public override void Interact()
         {
             var trial = GetComponent<ElementTrial>();
-            if (trial != null) trial.Begin(Grant); else Grant();
+            if (trial != null) trial.Begin(Awaken); else Awaken();
         }
+
+        /// <summary>Phân cảnh tiếp nhận sức mạnh (power_&lt;cờ&gt; trong chapter1.json) rồi mới trao.</summary>
+        void Awaken() => StoryDirector.Play("power_" + flag, transform, Grant);
 
         void Grant()
         {

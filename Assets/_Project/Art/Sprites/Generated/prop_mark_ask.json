@@ -1,0 +1,30 @@
+{
+ "frames": [
+  {
+   "filename": "prop_mark_ask_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 64
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_mark_ask.png",
+  "size": {
+   "w": 56,
+   "h": 64
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_mark_ask",
+   "fps": 1,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    29,
+    58
+   ]
+  }
+ }
+}

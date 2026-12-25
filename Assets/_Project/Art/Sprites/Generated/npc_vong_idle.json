@@ -1,0 +1,111 @@
+{
+ "frames": [
+  {
+   "filename": "npc_vong_idle_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_vong_idle_1",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_vong_idle_2",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_vong_idle_3",
+   "frame": {
+    "x": 528,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_vong_idle_4",
+   "frame": {
+    "x": 704,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_vong_idle_5",
+   "frame": {
+    "x": 880,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_vong_idle_6",
+   "frame": {
+    "x": 1056,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_vong_idle_7",
+   "frame": {
+    "x": 1232,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_vong_idle_8",
+   "frame": {
+    "x": 1408,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  },
+  {
+   "filename": "npc_vong_idle_9",
+   "frame": {
+    "x": 1584,
+    "y": 0,
+    "w": 176,
+    "h": 192
+   }
+  }
+ ],
+ "meta": {
+  "image": "npc_vong_idle.png",
+  "size": {
+   "w": 1760,
+   "h": 192
+  },
+  "pixelfx": {
+   "id": "son-sprites/npc_vong_idle",
+   "fps": 7,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    89,
+    178
+   ]
+  }
+ }
+}

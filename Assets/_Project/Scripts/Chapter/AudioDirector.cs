@@ -14,6 +14,8 @@ namespace SON.Chapter
         static AudioDirector s_current;
 
         AudioSource[] _music, _ambience, _voices;
+        AudioSource _blip;
+        AudioClip _blipClip;
         int _m, _a, _v;
         string _musicKey, _ambienceKey;
         float _duck = 1f, _duckTarget = 1f;
@@ -30,6 +32,8 @@ namespace SON.Chapter
             _ambience = Pair("Ambience");
             _voices = new AudioSource[Voices];
             for (int i = 0; i < Voices; i++) _voices[i] = Source("Voice" + i, false);
+            _blip = Source("Blip", false);
+            _blip.volume = 1f;
             RefreshVolumes();
         }
 
@@ -107,6 +111,25 @@ namespace SON.Chapter
             s.pitch = 1f + Random.Range(-pitchJitter, pitchJitter);
             s.volume = volume * d._sfxVol * d._master;
             s.Play();
+        }
+
+        /// <summary>Tiếng tít của một ký tự hội thoại, phát chồng lên nhau bằng PlayOneShot. Cao độ riêng cho từng nhân vật.</summary>
+        public static void Blip(float pitch, float volume)
+        {
+            AudioDirector d = s_current;
+            if (d == null) return;
+            if (d._blipClip == null) d._blipClip = Pick("ui_talk");
+            if (d._blipClip == null) return;
+            d._blip.pitch = pitch;
+            d._blip.PlayOneShot(d._blipClip, volume * d._sfxVol * d._master);
+        }
+
+        /// <summary>Như <see cref="Play"/> nhưng chọn được cao độ (chuông câu đố).</summary>
+        public static void Tone(string key, float pitch, float volume = 1f)
+        {
+            Play(key, volume, 0f);
+            AudioDirector d = s_current;
+            if (d != null) d._voices[(d._v + Voices - 1) % Voices].pitch = pitch;
         }
 
         public static void PlayAt(string key, Vector2 at, float volume = 1f)

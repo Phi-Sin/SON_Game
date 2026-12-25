@@ -12,8 +12,10 @@ namespace SON.World
     /// </summary>
     [DefaultExecutionOrder(-200)]
     [RequireComponent(typeof(CinemachineCamera))]
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup] // Current tự dọn qua OnDisable
     public class CameraDirector : MonoBehaviour
     {
+        public static CameraDirector Current { get; private set; }
         [SerializeField] OriMovementController player;
         [Tooltip("Thời gian trượt biên camera khi sang phòng mới.")]
         [SerializeField, Min(0.01f)] float roomTransitionTime = 0.6f;
@@ -31,6 +33,11 @@ namespace SON.World
         CameraRoom _room;
         Rect _fromRoom, _toRoom;
         float _transition = 1f;
+        // phân cảnh: máy quay bám một mốc riêng, xong thì trôi về SON
+        Transform _proxy, _home;
+        Vector2 _focus, _focusVelocity;
+        float _focusZoom, _focusSmooth = 0.5f;
+        bool _focusing, _returning;
 
         public CameraRoom CurrentRoom => _room;
         public float BaseDistance => _baseDistance;
@@ -68,8 +75,75 @@ namespace SON.World
 
         public void ResetView() => SetView(_homeFov, _homeDistance);
 
+        const float TalkZoom = -0.14f;
+        public bool Focusing => _focusing;
+
+        /// <summary>Phân cảnh: đưa máy quay tới <paramref name="point"/> (giữa khung hình), lùi ra <paramref name="zoom"/> lần khoảng cách gốc (âm = tiến lại gần).</summary>
+        public void Focus(Vector2 point, float zoom, float smooth)
+        {
+            if (_camera == null) return;
+            if (_proxy == null) { _proxy = new GameObject("CameraFocus").transform; _proxy.SetParent(transform.parent, false); }
+            if (!_focusing)
+            {
+                _home = _camera.Follow;
+                _proxy.position = _home != null ? _home.position : (Vector3)point;
+                _camera.Follow = _proxy;
+                _focusVelocity = Vector2.zero;
+            }
+            _focusing = true;
+            _returning = false;
+            _focus = point;
+            _focusZoom = zoom;
+            _focusSmooth = Mathf.Max(0.05f, smooth);
+        }
+
+        /// <summary>Hội thoại: đưa cả hai người vào giữa khung và lên trên hộp thoại (chân ở khoảng 36% chiều cao màn hình).</summary>
+        public void FocusTalk(Vector2 a, Vector2 b)
+        {
+            if (_composer == null) return;
+            float half = CameraFraming.HalfExtents(_homeDistance * (1f + TalkZoom), _camera.Lens.FieldOfView, 1.78f).y;
+            Focus(new Vector2((a.x + b.x) * 0.5f, Mathf.Min(a.y, b.y) + 0.28f * half), TalkZoom, 0.45f);
+        }
+
+        /// <summary>Trả máy quay về SON; <paramref name="instant"/> khi đổi khu.</summary>
+        public void Release(bool instant = false)
+        {
+            if (!_focusing) return;
+            _returning = true;
+            _focusZoom = 0f;
+            if (instant) EndFocus();
+        }
+
+        void EndFocus()
+        {
+            _camera.Follow = _home;
+            _focusing = _returning = false;
+            _focusZoom = 0f;
+        }
+
+        void TickFocus(float dt)
+        {
+            if (!_focusing || dt <= 0f) return;
+            Vector2 goal = _focus;
+            if (_returning && _home != null)
+            {
+                goal = _home.position;
+                _focusSmooth = Mathf.MoveTowards(_focusSmooth, 0.02f, dt * 0.6f); // SON chạy tiếp thì máy quay vẫn đuổi kịp
+            }
+            else if (_composer != null)
+            {
+                // khung hình bình thường đặt SON hơi thấp; mốc phân cảnh thì nằm đúng giữa
+                LensSettings lens = _camera.Lens;
+                goal.y -= _composer.Composition.ScreenPosition.y * 2f * CameraFraming.HalfExtents(_composer.CameraDistance, lens.FieldOfView, 1.78f).y;
+            }
+            Vector2 p = Vector2.SmoothDamp(_proxy.position, goal, ref _focusVelocity, _focusSmooth, Mathf.Infinity, dt);
+            _proxy.position = new Vector3(p.x, p.y, 0f);
+            if (_returning && (p - goal).sqrMagnitude < 0.05f) EndFocus();
+        }
+
         void OnEnable()
         {
+            Current = this;
             if (player != null) player.Teleported += OnTeleported;
         }
 
@@ -95,11 +169,12 @@ namespace SON.World
         {
             if (player == null) return;
             float dt = Time.unscaledDeltaTime;
+            TickFocus(dt);
 
             // P1-12: điểm ngắm cảnh
             if (_composer != null)
             {
-                float target = _baseDistance * (1f + VistaZoneTrigger.ZoomAt(PlayerPoint));
+                float target = _baseDistance * (1f + VistaZoneTrigger.ZoomAt(PlayerPoint) + _focusZoom);
                 _composer.CameraDistance = Mathf.SmoothDamp(_composer.CameraDistance, target, ref _zoomVelocity,
                     zoomSmoothTime, Mathf.Infinity, dt);
             }

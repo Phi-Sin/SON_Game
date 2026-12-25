@@ -163,7 +163,7 @@ Spec: §6, §7, §9.1, §9.3, §10, §8.4.
 
 **Giao diện & thế giới (bản chức năng)**
 - [ ] P4-06 HUD Đóa Hoa 5 cánh bản chức năng (HP, Spirit, bình hồi, hệ đang chọn, mũi tên Tương Sinh) — UI Toolkit, hình giữ chỗ
-- [ ] P4-07 Hệ thoại + `QuestManager` (nhiệm vụ chính/phụ), NPC giữ chỗ
+- [x] P4-07 Hệ thoại + nhiệm vụ chính/phụ, 16 NPC có hình thật, Lép đồng hành, phân cảnh và QTE (dữ liệu trong `story_design.md`)
 - [ ] P4-08 Bản đồ Đóa Hoa bản chức năng (dữ liệu phòng đã khám phá, auto-pin cửa nguyên tố)
 - [ ] P4-09 Streaming phòng: Addressables + additive scene, preload phòng kề (`SceneStreamer`)
 - [ ] P4-10 `RestorationController` + `_RestorationFactor` (phần dữ liệu; phần hình ở GĐ7)

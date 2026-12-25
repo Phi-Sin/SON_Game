@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: face_thepcon
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1566323883, guid: 6997bcc98cc22db48a449ada02348744, type: 3}
+  - {fileID: 901424515, guid: 6997bcc98cc22db48a449ada02348744, type: 3}
+  - {fileID: 71818369, guid: 6997bcc98cc22db48a449ada02348744, type: 3}
+  fps: 8
+  loop: 1
+  source: son-sprites/face_thepcon
+  hands: []

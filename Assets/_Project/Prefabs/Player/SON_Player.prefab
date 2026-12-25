@@ -343,6 +343,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.Player.PlayerFallRespawn
   killY: -40
   safeGroundTime: 0.25
+  edgeMargin: 1
 --- !u!114 &2281664452355380569
 MonoBehaviour:
   m_ObjectHideFlags: 0

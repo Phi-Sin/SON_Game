@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "face_rii_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  },
+  {
+   "filename": "face_rii_1",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  },
+  {
+   "filename": "face_rii_2",
+   "frame": {
+    "x": 768,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  }
+ ],
+ "meta": {
+  "image": "face_rii.png",
+  "size": {
+   "w": 1152,
+   "h": 384
+  },
+  "pixelfx": {
+   "id": "son-sprites/face_rii",
+   "fps": 8,
+   "loop": true,
+   "ppu": 180.7058823529412,
+   "pivot": [
+    1089.8823529411766,
+    2168.470588235294
+   ]
+  }
+ }
+}

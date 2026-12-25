@@ -1,0 +1,62 @@
+# SON: cốt truyện, NPC, hội thoại và phân cảnh (P4-07)
+
+Lời thoại viết ở `Tools/son-story/story.mjs`, chỗ đứng ở `Tools/son-levels/story.mjs`. Số liệu (tốc độ chữ, thời gian QTE, khoảng cách Lép) ở `Resources/StoryTuning.asset`.
+
+## Giọng kể
+
+- Người ở lại sau thảm họa là **Tàn Linh Nguyên Tố**: người đã mất, còn sót một việc chưa làm xong. Nhiệm vụ phụ nào cũng là giúp họ làm xong việc đó.
+- Bacterian đến vì đói, không vì ác. Đóa hoa giữa lòng đất là một lời xin lỗi. SON nói rất ít.
+- Lép là đốm than rơi ra lúc nụ hoa của SON nở. Lép không đánh nhau, chỉ soi đường, hỏi thăm và nhớ hộ.
+
+## Ai ở đâu (chương 1)
+
+| Khu | NPC | Việc nhờ | Quà |
+| --- | --- | --- | --- |
+| Lòng Than | Lép | đi cùng SON tới hết game | gợi ý bằng phím T |
+| | Ông Vùi | 1 nhánh Cỏ Tro | 1 Cao Hồi Máu |
+| Đất Hoang | Lão Oru | nhiệm vụ chính, nghe kể ba tấm bia | thêm 1 Bình Nhựa Hoa |
+| | Mien | 3 Cỏ Tro, rồi 2 Hoa Gỉ và 1 Địa Y Bạc | 2 Cao Hồi Máu, 2 Thuốc Da Đá |
+| | Thép Con (sau khi hồi sinh) | gặp lại | 5 quặng bạc |
+| Ngoại Ô | Bà Đong | hạt nước sạch trong cống | thêm 1 Bình Nhựa Hoa |
+| | Rỉ | bánh xe, rồi 2 Đồng Thau | 4 quặng bạc, 2 Thuốc Cuồng Lực |
+| Xưởng Giả Kim | Kiem | nhiệm vụ chính, búa, rồi 2 Thép Cổ | 6 rồi 5 quặng bạc, 1 Thuốc Cuồng Lực |
+| | Tích Tắc | câu đố ba quả chuông | 5 quặng bạc |
+| Thư Viện | Cô Mực | 3 trang sách, rồi kể tấm bia thứ ba | 2 Sương Tinh Thần, Địa Y Bạc, quặng |
+| | Hạc Giấy | câu đố chọn đáp án | Sương Tinh Thần, 2 nhựa |
+| Kho Vũ Khí | Vô Danh | tìm thẻ tên | 2 bẫy gai |
+| | Khiên Già | hạ kẻ giữ ấn | 2 Thép Cổ |
+| Đại Tàn Tích | Đồng | câu đố ba tấm gương mặt trời | 6 quặng bạc |
+| | Thạch | dọn tổ rắn | 3 Đá Đền, 1 Thuốc Da Đá |
+| Lò Phản Ứng | Tiếng Vọng | cho người khổng lồ được nghỉ | 2 Thép Cổ, 6 quặng bạc |
+| | Thép Con | về Đất Hoang | |
+
+Các chuyện nối nhau: lá thư của Rỉ gửi cho An, chính là Vô Danh. Em gái Oru là người khắc bia và gieo hạt giống của SON. Thép Con về phụ Mien trồng cây.
+
+## Phân cảnh (chương 1)
+
+- **Gặp gỡ**: Lép, Hạc Giấy, Vô Danh, Thạch, Tiếng Vọng.
+- **Hiện tượng lạ**, mỗi khu một cảnh: hoa than, cá voi trên trời, đàn cá đèn, bánh răng ánh sáng, cuốn sách tự đọc, đội quân chờ giải tán, mặt trời đồng thức dậy.
+- **Giải đố**: tan ca ở Xưởng, mặt trời ở Đại Tàn Tích.
+- **Nhận sức mạnh**: Bám Tường, Kim.
+- **Nguy hiểm, có nút bấm nhanh**: trần cống sập, cột đá đổ, boss thức dậy, boss đổi giai đoạn hai lần, đòn kết liễu.
+
+Luật của nút bấm nhanh: game chậm lại, có 1,35 giây để bấm. Hụt thì mất 12% máu rồi được bấm lại, tối đa ba lần, không bao giờ chết vì QTE. Giữ Esc để bỏ qua phân cảnh; hội thoại và nút bấm nhanh thì không bỏ qua được.
+
+## Thiết kế sẵn cho vùng chưa dựng
+
+Tên và việc nhờ có thể đổi khi dựng khu thật.
+
+| Vùng | NPC nhiều nhiệm vụ | NPC một nhiệm vụ | Hiện tượng lạ | Câu đố | QTE của boss |
+| --- | --- | --- | --- | --- | --- |
+| Mộc | Mien (theo SON sang vườn cũ của mẹ) | Cụ Rêu, cây cổ thụ quên mùa; Đom Đóm Út lạc đàn | cả rừng thở cùng một nhịp | gieo hạt đúng thứ tự mùa | giằng dây leo khỏi tay Cự Viên |
+| Thổ | Thạch (gặp lại ở nhà) | Bà Gốm vá bình; Chuột Đào Hầm mất bản đồ | thành phố cát dựng lên trong một phút rồi tan | đặt đá đúng trọng lượng | bám lưng Cự Rết lúc nó chui đất |
+| Thủy | Lưu, người lái đò không còn sông | Ngọc Trai câm chỉ gật và lắc; Người Gác Đèn | mưa rơi ngược lên trời | dẫn dòng nước qua ba cửa | thoát hàm Megalodon |
+| Hỏa | Nhật, con của người thắp lửa đầu tiên | Tro Bay kể chuyện ma; Thợ Pháo | phượng hoàng than nở trong miệng núi lửa | giữ ba ngọn lửa không tắt | nhảy theo nhịp cánh Hỏa Phượng |
+| Lõi | Lép (biết mình là ai) | những tàn linh đã giúp, mỗi người một câu | năm cánh hoa nở cùng lúc | | Hỗn Mang Lõi dùng lại mọi QTE cũ |
+
+## Thêm một NPC mới
+
+1. Vẽ trong `Tools/son-sprites/lib/folk.mjs`, chạy `node Tools/son-sprites/build.mjs npc face`, rồi menu SON/Chapter 1/1. Import Sprites.
+2. Thêm lời, nhiệm vụ vào `Tools/son-story/story.mjs`, chạy `node Tools/son-story/build.mjs`.
+3. Thêm chỗ đứng vào `Tools/son-levels/story.mjs`, chạy `node Tools/son-levels/build.mjs`, rồi menu SON/Chapter 1/4. Build All Areas.
+4. Chạy test `StoryDataTests` và `ChapterLevelTests`.

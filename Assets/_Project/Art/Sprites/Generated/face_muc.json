@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "face_muc_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  },
+  {
+   "filename": "face_muc_1",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  },
+  {
+   "filename": "face_muc_2",
+   "frame": {
+    "x": 768,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   }
+  }
+ ],
+ "meta": {
+  "image": "face_muc.png",
+  "size": {
+   "w": 1152,
+   "h": 384
+  },
+  "pixelfx": {
+   "id": "son-sprites/face_muc",
+   "fps": 8,
+   "loop": true,
+   "ppu": 170.66666666666666,
+   "pivot": [
+    1029.3333333333333,
+    2048
+   ]
+  }
+ }
+}

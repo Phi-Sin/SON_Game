@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_rii_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -63822833, guid: dc98bd5782fd5014381f5920c0212535, type: 3}
+  - {fileID: -450171438, guid: dc98bd5782fd5014381f5920c0212535, type: 3}
+  - {fileID: -37225641, guid: dc98bd5782fd5014381f5920c0212535, type: 3}
+  - {fileID: 160789837, guid: dc98bd5782fd5014381f5920c0212535, type: 3}
+  - {fileID: -702871677, guid: dc98bd5782fd5014381f5920c0212535, type: 3}
+  - {fileID: -809995842, guid: dc98bd5782fd5014381f5920c0212535, type: 3}
+  - {fileID: -749383150, guid: dc98bd5782fd5014381f5920c0212535, type: 3}
+  - {fileID: -1330760932, guid: dc98bd5782fd5014381f5920c0212535, type: 3}
+  - {fileID: -272706240, guid: dc98bd5782fd5014381f5920c0212535, type: 3}
+  - {fileID: -514941341, guid: dc98bd5782fd5014381f5920c0212535, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/npc_rii_idle
+  hands: []

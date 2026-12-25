@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "prop_relic_wheel_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "prop_relic_wheel_1",
+   "frame": {
+    "x": 88,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "prop_relic_wheel_2",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "prop_relic_wheel_3",
+   "frame": {
+    "x": 264,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "prop_relic_wheel_4",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  },
+  {
+   "filename": "prop_relic_wheel_5",
+   "frame": {
+    "x": 440,
+    "y": 0,
+    "w": 88,
+    "h": 88
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_relic_wheel.png",
+  "size": {
+   "w": 528,
+   "h": 88
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_relic_wheel",
+   "fps": 7,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    45,
+    82
+   ]
+  }
+ }
+}

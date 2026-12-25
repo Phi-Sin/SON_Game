@@ -1,10 +1,10 @@
 // node Tools/son-levels/build.mjs [--preview dir]  → Assets/_Project/Data/Levels/ch1/<Khu>.json
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
-import { AREAS } from './levels.mjs'; import { encodePNG } from '../son-sprites/lib/sheet.mjs';
+import { AREAS } from './levels.mjs'; import { addStory } from './story.mjs'; import { encodePNG } from '../son-sprites/lib/sheet.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url)), OUT = path.resolve(here, '../../Assets/_Project/Data/Levels/ch1'); fs.mkdirSync(OUT, { recursive: true });
 const i = process.argv.indexOf('--preview'), dir = i > 0 ? process.argv[i + 1] : null; const total = {};
 for (const f of AREAS) {
-  const c = f().crop(), j = c.json(); fs.writeFileSync(path.join(OUT, c.name + '.json'), JSON.stringify(j));
+  const c = f().crop(), j = addStory(c.json()); fs.writeFileSync(path.join(OUT, c.name + '.json'), JSON.stringify(j));
   const en = j.ents.filter((e) => e.t === 'enemy').length + j.ents.filter((e) => e.t === 'zone').reduce((a, z) => a + z.waves.split(/[+|]/).length, 0); total[c.name] = [c.w, c.h, en, j.ents.length];
   if (dir) { const S = 6, W = c.w * S, H = c.h * S, d = new Uint8Array(W * H * 4); const col = { '#': [70, 66, 84], '.': [28, 26, 38], ' ': [46, 66, 90], '-': [200, 150, 70], '^': [230, 60, 60], v: [230, 60, 60], '~': [90, 210, 90] };
     const px = (x, y, k) => { if (x >= 0 && y >= 0 && x < W && y < H) d.set([...k, 255], ((H - 1 - y) * W + x) * 4); };

@@ -91,7 +91,22 @@ namespace SON.EditorTools.Chapter
 
         static void OnMode(PlayModeStateChange c) { if (c == PlayModeStateChange.ExitingPlayMode) Stop(); }
         static void OnHurt(float a) => s_hurt += a;
-        static void OnFell() { Say($"  rơi / bẫy ở {(Vector2)PlayerHealth.Current.transform.position}"); s_falls++; s_busy = false; }
+        static Vector2 s_fellAt;
+        static int s_same;
+        /// <summary>Rơi rồi hồi sinh đúng một chỗ nhiều lần: cùng thế đứng thì cú nhảy sau cũng hỏng y như vậy, nên lùi lại lấy đà khác.</summary>
+        static void OnFell()
+        {
+            Vector2 at = PlayerHealth.Current.transform.position;
+            Say($"  rơi / bẫy ở {at}");
+            s_falls++;
+            s_busy = false;
+            s_same = Vector2.Distance(at, s_fellAt) < 1f ? s_same + 1 : 0;
+            s_fellAt = at;
+            if (s_same < 3) return;
+            s_roamDir = -PlayerHealth.Current.Motor.Facing;
+            s_roam = 25 + s_falls % 4 * 12;
+            s_same = 0;
+        }
 
         static void Say(string s) => s_log.AppendLine($"[{Time.time - s_start,6:0.0}] {s}");
 
@@ -114,6 +129,8 @@ namespace SON.EditorTools.Chapter
             if (!p.IsDead) p.Vitals.RestoreAll();
             if (!s_fighting || !InFight) s_shield.SetValue(p, 0.2f); // ngoài phòng khóa thì không để quái hất rơi khỏi bệ: máy không biết né
             if (ChapterUI.Talking || ChapterUI.MenuOpen) { s_talk += Time.unscaledDeltaTime; if (s_frame % 3 == 0) Press(Key.Enter); return; }
+            if (Qte.Current != null) { if (s_frame % 6 == 0) Qte.Current.Press(); return; }
+            if (StoryDirector.Playing) return;
             if (ElementTrial.Current != null) { if (ElementTrial.Current.Perfect) Press(Key.J); return; }
             if (GameFlow.State != GameFlow.Mode.Playing || Area.Current == null) return;
             if (Area.Current.areaName != s_area) Enter(Area.Current.areaName);
@@ -269,6 +286,7 @@ namespace SON.EditorTools.Chapter
         static MotorInput Fixed()
         {
             PlayerHealth p = PlayerHealth.Current;
+            if (StoryDirector.Playing) { s_busy = false; s_wait = 6; s_fighting = false; return PlayerControl.ConsumeScript(); }
             if (!Running || p == null || PlayerControl.Blocked || s_goal == null || s_route == null) { s_fighting = false; return MotorInput.None; }
             var ctl = p.GetComponent<OriMovementController>();
             PlayerMotor motor = ctl.Motor;
