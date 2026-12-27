@@ -4,7 +4,7 @@ using UnityEngine;
 namespace SON.Chapter
 {
     /// <summary>
-    /// Hai diện mạo của một khu: hoang tàn, và đã hồi sinh sau khi lấy lại Lõi Kim (<see cref="WorldState.Restored"/>):
+    /// Hai diện mạo của một khu: hoang tàn, và đã hồi sinh sau khi lấy lại Lõi của vùng (<see cref="Realm.RestoredFlag"/>):
     /// đổi chất liệu đất đá, nền xa, không khí (<see cref="AreaStage"/>) và bật tắt các nhóm vật (cỏ hoa, cây, thác nước...).
     /// </summary>
     public class AreaLook : MonoBehaviour
@@ -15,6 +15,7 @@ namespace SON.Chapter
         [SerializeField] GameObject[] barrenOnly = Array.Empty<GameObject>();
         [SerializeField] GameObject[] restoredOnly = Array.Empty<GameObject>();
         [SerializeField] AreaStage stage;
+        string _flag;
         bool _applied;
         public bool IsRestored { get; private set; }
 
@@ -23,11 +24,13 @@ namespace SON.Chapter
         void OnEnable()
         {
             WorldState.FlagSet += OnFlag;
-            Apply(WorldState.Has(WorldState.Restored));
+            var area = GetComponent<Area>();
+            _flag = Realms.Of(area != null ? area.areaName : "").RestoredFlag;
+            Apply(WorldState.Has(_flag));
         }
 
         void OnDisable() { WorldState.FlagSet -= OnFlag; _applied = false; }
-        void OnFlag(string f) { if (f == WorldState.Restored) Apply(true); }
+        void OnFlag(string f) { if (f == _flag) Apply(true); }
 
         public void Apply(bool on)
         {

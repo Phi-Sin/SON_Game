@@ -29,6 +29,19 @@ namespace SON.EditorTools.Chapter
             public Look barren, restored;
             public int fall = 0;                  // 0 không, 1 nước, 2 nước bẩn, 3 nóng chảy, 4 mực
             public bool puddles, dryFalls = true;
+            // từ chương 2: mỗi chủ đề tự khai nền hồi sinh, tiếng nền, hạt bay, màu lối ra
+            public string back1, amb;
+            public bool open;                     // có trời dù khai nền nội thất cho các phòng "Trong ..."
+            public Color exit;
+            public MoteSpec[] motes;
+        }
+
+        public struct MoteSpec
+        {
+            public string name; public Color color; public float rate, size; public Vector2 drift; public bool glow;
+            /// <summary>−1 chỉ khi hoang tàn, 1 chỉ khi hồi sinh, 0 luôn có.</summary>
+            public int when;
+            public MoteSpec(int w, string n, Color c, float r, float dx, float dy, float s, bool g) { when = w; name = n; color = c; rate = r; drift = new Vector2(dx, dy); size = s; glow = g; }
         }
 
         public class Look
@@ -202,7 +215,7 @@ namespace SON.EditorTools.Chapter
                 Renderer r = Sheet(g.transform, part, a, order);
                 rs.Add(r); zs.Add(z); swaps.Add(new AreaLook.Swap { renderer = r, barren = a, restored = b });
             }
-            int gap = s.hall != null && theme != "NgoaiO" ? 20 : 0;
+            int gap = s.hall != null && !s.open && theme != "NgoaiO" ? 20 : 0;
             Air("MistFar", 39f, SortOrder.Backdrop + gap + 7, false, 0.013f, 1.4f, 0.8f, 0.85f, 1.1f);
             Air("RaysFar", 38f, SortOrder.Backdrop + 38, true, 0.02f, 1f, 0.66f, 0f, 0.5f);
             Air("MistDeep", 5f, SortOrder.DeepGround + 3, false, 0.02f, 0.9f, 0f, 0.7f, 0.9f);
@@ -251,8 +264,22 @@ namespace SON.EditorTools.Chapter
                 case 4: return Water("Ink", fall, new Color(0.52f, 0.42f, 0.86f, 0.72f), new Color(0.16f, 0.12f, 0.36f, 0.92f), new Color(0.9f, 0.84f, 1.1f), 0.3f, 0.7f);
                 case 5: return Water("Toxic", fall, new Color(0.3f, 0.56f, 0.16f, 0.9f), new Color(0.03f, 0.12f, 0.06f, 0.97f), new Color(0.72f, 1f, 0.36f), 0.32f, 0.5f);
                 case 6: return Water("Dusk", fall, new Color(0.62f, 0.5f, 0.56f, 0.5f), new Color(0.13f, 0.09f, 0.16f, 0.88f), new Color(1f, 0.82f, 0.76f), 0f, 0.6f);
+                case 7: return Water("Deep", fall, new Color(0.3f, 0.72f, 0.82f, 0.34f), new Color(0.03f, 0.2f, 0.32f, 0.5f), new Color(0.9f, 1f, 1f), 0.1f, 0.9f);
                 default: return Water("Clear", fall, new Color(0.5f, 0.9f, 0.88f, 0.5f), new Color(0.05f, 0.3f, 0.36f, 0.8f), new Color(0.94f, 1f, 1f), 0.08f, 1f);
             }
+        }
+
+        /// <summary>Tàn lửa bay lên trong luồng khí nóng.</summary>
+        public static void Rise(Transform p, Rect area)
+        {
+            Material m = SpriteSheets.Mat("MoteGlow", "SON/World", SpriteSheets.Tex(SpriteSheets.DecorDir + "/Mote.png"), true);
+            ParticleSystem ps = Particles("Rise", p, m, SortOrder.Player + 3, -0.4f, 0.5f, 2.6f);
+            ps.transform.position = new Vector3(area.center.x, area.yMin + 0.5f, 0f);
+            var main = ps.main; main.loop = true; main.playOnAwake = true; main.prewarm = true; main.startSize = new ParticleSystem.MinMaxCurve(0.16f, 0.4f); main.startColor = new Color(1f, 0.62f, 0.3f, 0.9f);
+            var em = ps.emission; em.enabled = true; em.rateOverTime = 5f + area.width * 1.4f;
+            var sh = ps.shape; sh.enabled = true; sh.shapeType = ParticleSystemShapeType.Box; sh.scale = new Vector3(area.width * 0.85f, 1f, 1f);
+            var v = ps.velocityOverLifetime; v.enabled = true; v.space = ParticleSystemSimulationSpace.World; v.x = new ParticleSystem.MinMaxCurve(0f, 0f); v.y = new ParticleSystem.MinMaxCurve(area.height * 0.22f, area.height * 0.4f); v.z = new ParticleSystem.MinMaxCurve(0f, 0f);
+            var li = ps.limitVelocityOverLifetime; li.enabled = false;
         }
 
         static ParticleSystem Splash(Transform root)
@@ -361,7 +388,7 @@ namespace SON.EditorTools.Chapter
                             bool falls = false; float at = -1f;
                             foreach (Vector2 q in used) if (Mathf.Abs(q.y - y * T) < 1f && q.x > a && q.x < b) { falls = true; at = q.x - a; }
                             Transform[] ps = { barren, restored };
-                            foreach (Transform p in ps) Pool(p, root, a, top, b - a, 1.1f, p != barren ? 1 : s.fall == 2 ? 2 : l.theme == "HoangMac" ? 6 : 1, falls ? at : -1f, 1f);
+                            foreach (Transform p in ps) Pool(p, root, a, top, b - a, 1.1f, p != barren ? 1 : s.fall == 2 ? 2 : l.theme == "HoangMac" ? 6 : s.fall == 3 ? 3 : 1, falls ? at : -1f, 1f);
                             np++;
                         }
                     }

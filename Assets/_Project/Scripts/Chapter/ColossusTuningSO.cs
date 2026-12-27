@@ -1,10 +1,29 @@
 using System;
+using SON.Core;
 using UnityEngine;
 
 namespace SON.Chapter
 {
-    /// <summary>Chiêu của Goblin Thép Khổng Lồ.</summary>
-    public enum ColossusMove { Slam, SlamOther, Sweep, SweepOther, Clap, Breath, Rain, Bolts, Rest }
+    /// <summary>Chiêu của các boss khổng lồ. Thêm chiêu mới ở cuối để không lệch số đã lưu trong asset.</summary>
+    public enum ColossusMove { Slam, SlamOther, Sweep, SweepOther, Clap, Breath, Rain, Bolts, Rest, Stomp, Geyser, Dive }
+
+    /// <summary>Danh tính của một boss khổng lồ: tên, nguyên tố, cờ, phân cảnh, hiệu ứng, phần thưởng. Mặc định là Goblin Thép.</summary>
+    [Serializable]
+    public class BossIdentity
+    {
+        public string name = "Goblin Thép Khổng Lồ", flag = "boss_goblin";
+        public ElementType element = ElementType.Kim;
+        [Tooltip("Nguyên tố của hơi thở và mưa đạn.")] public ElementType rainElement = ElementType.Hoa;
+        [Tooltip("Tiền tố phân cảnh: <scene>_wake, _phase2, _phase3, _finish.")] public string scene = "boss";
+        public string fightMusic = "music_boss_fight", afterMusic = "music_ruins";
+        public string boltClip = "fx_bolt", burnVfx = "hoa_impact";
+        public string heart = "goblin_heart", drop = "kim_ore";
+        public string armorLabel = "Giáp quá dày";
+        public string weakHint = "Phá hết các tinh thể xanh trên người nó", openHint = "Nó gục rồi! Lõi lò đang mở, xả hết đòn đi";
+        public string downTitle = "Goblin Thép đã ngã", rewardTitle = "Nhận Tim Goblin Thép";
+        [Tooltip("Hiệu ứng của cột trồi lên khỏi sàn (chiêu Geyser).")] public string geyserVfx = "hoa_ult";
+        public Color spark = new Color(1f, 0.72f, 0.36f), glow = new Color(1f, 0.62f, 0.28f);
+    }
 
     /// <summary>Số liệu trận Goblin Thép Khổng Lồ: chuỗi chiêu, nhịp báo trước, sát thương, máu điểm yếu, thời gian gục.</summary>
     [CreateAssetMenu(menuName = "SON/Chapter/Colossus Tuning")]
@@ -26,6 +45,7 @@ namespace SON.Chapter
             public Combo[] combos = Array.Empty<Combo>();
         }
 
+        public BossIdentity id = new BossIdentity();
         public float hp = 1200f;
         [Tooltip("Máu còn lại thì sang phase kế.")] public float[] thresholds = { 0.66f, 0.33f };
         public Phase[] phases = Array.Empty<Phase>();
@@ -43,9 +63,44 @@ namespace SON.Chapter
         public float breathWind = 1.15f, breathSpeed = 30f, breathHeight = 3.4f, breathDamage = 15f, breathTired = 3.2f;
         [Header("Mưa than, bi thép")]
         public int rainCount = 9, boltFans = 2;
+        [Header("Nhảy dậm, cột trồi, lặn xuống")]
+        public float stompWind = 0.9f, stompHeight = 9f;
+        public int geysers = 5;
+        public float geyserWarn = 0.75f, geyserGap = 0.17f, geyserStep = 6.5f, geyserHeight = 13f, geyserDamage = 16f;
+        public float diveWait = 1.5f, diveDamage = 20f;
         public float rainGap = 0.16f, shotDamage = 10f, rainSpeed = 15f, boltSpeed = 14f;
 
         void Reset() => Defaults();
+
+        /// <summary>Số liệu gốc của từng boss; id như trong bản đồ.</summary>
+        public void Defaults(string boss)
+        {
+            Defaults();
+            if (boss == "goblin") return;
+            Beat B(ColossusMove m, float n) => new Beat(m, n);
+            Combo C(params Beat[] b) => new Combo { beats = b };
+            const ColossusMove Sl = ColossusMove.Slam, So = ColossusMove.SlamOther, Sw = ColossusMove.Sweep, Se = ColossusMove.SweepOther, Cl = ColossusMove.Clap, Br = ColossusMove.Breath, Ra = ColossusMove.Rain, Bo = ColossusMove.Bolts, Re = ColossusMove.Rest, St = ColossusMove.Stomp, Ge = ColossusMove.Geyser;
+            switch (boss)
+            {
+                case "vien": // nhanh hơn Goblin, hay dậm nhảy, gọi rễ trồi dưới chân SON
+                    id = new BossIdentity
+                    {
+                        name = "Cự Viên Cổ Thụ", flag = "boss_vien", element = ElementType.Moc, rainElement = ElementType.Moc, scene = "vien", fightMusic = "music_moc_boss", afterMusic = "music_moc_roots",
+                        boltClip = "fx_thorn", burnVfx = "shatter_moc", geyserVfx = "moc_ult", heart = "tim_vien", drop = "sat_re", armorLabel = "Vỏ cây quá dày",
+                        weakHint = "Phá hết các nụ độc mọc trên người nó", openHint = "Nó gục rồi! Tim cây đang hở, xả hết đòn đi", downTitle = "Cự Viên đã ngủ yên", rewardTitle = "Nhận Tim Cự Viên",
+                        spark = new Color(0.72f, 1f, 0.45f), glow = new Color(0.62f, 1f, 0.42f),
+                    };
+                    hp = 1900f; slamAim = 0.92f; slamDamage = 26f; waveDamage = 15f; sweepDamage = 21f; clapDamage = 25f; breathDamage = 17f; shotDamage = 12f; sweepSpeed = 44f;
+                    phases = new[]
+                    {
+                        new Phase { weakPoints = 5, weakHp = 95f, pace = 0.96f, stay = 1.9f, collapse = 8f, combos = new[] { C(B(St, 2.3f), B(Sl, 2.4f), B(Re, 0.9f)), C(B(Ge, 2.4f), B(Sw, 2.8f), B(Re, 0.8f)), C(B(Br, 4.2f), B(So, 2.4f), B(Re, 0.9f)), C(B(Sl, 1.3f), B(So, 1.9f), B(Ge, 2.6f), B(Re, 0.9f)) } },
+                        new Phase { weakPoints = 7, weakHp = 95f, pace = 0.86f, stay = 1.6f, collapse = 7.5f, combos = new[] { C(B(Sl, 1f), B(So, 1.2f), B(St, 2.6f), B(Re, 0.8f)), C(B(Ge, 1.5f), B(Cl, 2.2f), B(Re, 0.8f)), C(B(Ra, 1f), B(St, 2f), B(Sw, 2.4f), B(Re, 0.8f)), C(B(Br, 2.4f), B(Ge, 2.4f), B(Re, 0.9f)) } },
+                        new Phase { weakPoints = 9, weakHp = 90f, pace = 0.76f, stay = 1.35f, collapse = 7f, combos = new[] { C(B(St, 1.4f), B(St, 1.6f), B(Ge, 2.2f), B(Re, 0.8f)), C(B(Sw, 1.4f), B(Se, 1.8f), B(Ge, 1f), B(Sl, 2.2f), B(Re, 0.8f)), C(B(Cl, 1.7f), B(Ra, 0.8f), B(Br, 2.6f), B(Re, 0.9f)), C(B(Bo, 0.9f), B(Sl, 0.9f), B(So, 1f), B(St, 2.4f), B(Re, 0.9f)) } },
+                    };
+                    break;
+                default: throw new ArgumentException("Boss lạ: " + boss);
+            }
+        }
 
         public void Defaults()
         {

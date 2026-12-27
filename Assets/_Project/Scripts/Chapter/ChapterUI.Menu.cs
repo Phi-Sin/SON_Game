@@ -56,7 +56,8 @@ namespace SON.Chapter
             glow.effectColor = new Color(0.96f, 0.5f, 0.2f, 0.55f); glow.effectDistance = new Vector2(4f, 4f);
             Text sub = Txt(_titleLogo.transform, "Sub", _sans, 32, TextAnchor.MiddleLeft, Gold);
             Place(sub, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(166f, -366f), new Vector2(1000f, 44f));
-            sub.text = "Chương 1 · Tiếng Vang Kim Loại";
+            Realm here = Realms.Of(WorldState.HasSave ? WorldState.Data.area : "");
+            sub.text = here.Subtitle + " · " + here.Title;
             _titleLogo.transform.SetAsFirstSibling(); // dải tối nằm dưới các dòng menu, không đè lên chữ
         }
 
@@ -319,13 +320,13 @@ namespace SON.Chapter
             u.Open("Dịch chuyển", null, labels.Length + 1, i => i < labels.Length ? labels[i] : "Ở lại", i => { End(); if (i < labels.Length) go(i); }, End);
         }
 
-        public static void ChapterEnd()
+        public static void ChapterEnd(Realm realm)
         {
             SaveData d = WorldState.Data;
             int t = Mathf.RoundToInt(d.playTime), steles = 0;
             for (int i = 1; i <= 3; i++) if (WorldState.Has("stele_" + i)) steles++;
-            string body = $"Lõi Kim đã trở về. Cánh hoa đầu tiên lại sáng.\n\nThời gian: {t / 60} phút {t % 60} giây\nNgã xuống: {d.deaths} lần\nMảnh Hồi Ức: {steles}/3\nBình Nhựa Hoa: {d.flaskMax}\nVũ khí: Bậc {d.Weapon(d.melee)?.tier ?? 1}";
-            Choose("Hết Chương 1", body, new[] { "Ở lại vùng đất hoang", "Về menu chờ" }, i => { if (i == 1) GameFlow.ToTitle(); });
+            string body = $"{realm.EndText}\n\nCánh hoa đã sáng: {Realms.Petals}/5\nThời gian: {t / 60} phút {t % 60} giây\nNgã xuống: {d.deaths} lần\nMảnh Hồi Ức: {steles}/3\nBình Nhựa Hoa: {d.flaskMax}\nVũ khí: Bậc {d.Weapon(d.melee)?.tier ?? 1}";
+            Choose("Hết " + realm.Subtitle, body, new[] { "Ở lại đi tiếp", "Về menu chờ" }, i => { if (i == 1) GameFlow.ToTitle(); });
         }
     }
 }

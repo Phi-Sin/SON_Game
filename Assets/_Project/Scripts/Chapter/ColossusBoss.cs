@@ -9,11 +9,11 @@ using UnityEngine;
 namespace SON.Chapter
 {
     /// <summary>
-    /// Goblin Thép Khổng Lồ: tượng lò cao hơn chục lần SON, mọc lên từ sau sàn đấu, hai tay đánh phủ cả sân.
+    /// Boss khổng lồ, dùng chung cho mọi vùng (tên, nguyên tố, chiêu ở <see cref="ColossusTuningSO"/>): cao hơn chục lần SON, mọc lên từ sau sàn đấu, hai tay đánh phủ cả sân.
     /// Vòng lặp: né chuỗi chiêu → leo bệ, leo nắm đấm, chờ đầu cúi để phá các điểm yếu nhỏ → vỡ hết thì gục, mở lõi cho xả đòn → đứng dậy,
     /// điểm yếu mọc lại nhiều hơn. Ba phase; máu lõi chạm ngưỡng thì đứng dậy ngay sang phase kế.
     /// </summary>
-    public class GoblinBoss : MonoBehaviour, IStrikeReceiver
+    public class ColossusBoss : MonoBehaviour, IStrikeReceiver
     {
         enum S { Sleep, Wake, Fight, Fall, Open, Rise, Dead, Gone }
         enum H { Idle, Aim, Lock, Drop, Stay, SweepWind, Sweep, ClapWind, Clap, Limp }
@@ -29,7 +29,6 @@ namespace SON.Chapter
         [SerializeField] SpriteRenderer coreGlow, beam, halo;
         [SerializeField] SpriteRenderer[] eyes;
 
-        public const string DefeatFlag = "boss_goblin";
         const float Sunk = -46f, Kneel = -12f, FistDrop = 10.06f, HeadUp = 23.1f;
 
         class Arm { public H s; public float t, x, from, to; public int dir; public bool hit; public Vector2 at; }
@@ -43,9 +42,15 @@ namespace SON.Chapter
         float _next, _rain, _bolt, _clang, _fireX, _burnTick, _gate = 1f;
         int _rainLeft, _boltLeft;
         float[] _gateY;
+        struct Column { public float x, t; public bool live, burst, hit; }
+        readonly Column[] _col = new Column[14];
+        float _hop, _sink, _stomp = -1f, _dive = -1f, _diveTo;
+        bool _diveHit;
+        VfxClipSO _geyser;
         VfxClipSO _boltFx, _boltHit, _flame;
         string[] _names;
 
+        public BossIdentity Id => tuning.id;
         public int Phase => _phase;
         public bool CoreOpen => _s == S.Open;
         public CombatTarget Core => core;
@@ -63,7 +68,7 @@ namespace SON.Chapter
 
         void Awake()
         {
-            _boltFx = SpriteBankSO.Get("fx_bolt"); _boltHit = SpriteBankSO.Get("fx_bolt_hit"); _flame = SpriteBankSO.Fx("hoa_impact");
+            _boltFx = SpriteBankSO.Get(Id.boltClip); _boltHit = SpriteBankSO.Get(Id.boltClip + "_hit"); _flame = SpriteBankSO.Fx(Id.burnVfx); _geyser = SpriteBankSO.Fx(Id.geyserVfx);
             _cx = transform.position.x;
             _floor = transform.position.y;
             _gateY = new float[gates.Length];
@@ -71,19 +76,19 @@ namespace SON.Chapter
             for (int i = 0; i < _waves.Length; i++) _waves[i] = GroundWave.Create(transform.parent);
             for (int i = 0; i < 2; i++) _arm[i].at = Home(i);
             _names = new string[weak.Length + 1];
-            for (int i = 0; i < _names.Length; i++) _names[i] = i == 0 ? "Goblin Thép Khổng Lồ" : $"Goblin Thép Khổng Lồ   ·   còn {i} điểm yếu";
+            for (int i = 0; i < _names.Length; i++) _names[i] = i == 0 ? Id.name : $"{Id.name}   ·   còn {i} điểm yếu";
         }
 
         void Start()
         {
-            core.Configure(Tuning(), ElementType.Kim, 0f, tuning.hp);
+            core.Configure(Tuning(), Id.element, 0f, tuning.hp);
             core.DriveKnockback = false;
             core.TrainingDummy = false;
             core.RootableFlag = false;
             core.enabled = false;
             core.Hit += OnCoreHit;
             beam.enabled = halo.enabled = false;
-            if (WorldState.Has(DefeatFlag)) { _s = S.Gone; body.gameObject.SetActive(false); arms[0].gameObject.SetActive(false); arms[1].gameObject.SetActive(false); return; }
+            if (WorldState.Has(Id.flag)) { _s = S.Gone; body.gameObject.SetActive(false); arms[0].gameObject.SetActive(false); arms[1].gameObject.SetActive(false); return; }
             // ngủ: chỉ nhô đầu và hai nắm đấm trên mặt sàn
             _hip = -24f;
             Pose(0f);
@@ -114,7 +119,7 @@ namespace SON.Chapter
             _clang = Time.time + 0.6f;
             VfxPool.Play(SpriteBankSO.Fx("guard_block"), area.center);
             AudioDirector.Play("boss_clang");
-            CombatFeed.Push(new FeedEntry { Position = area.center + Vector2.up * 1.5f, Kind = FeedKind.Blocked, Label = "Giáp quá dày", Element = ElementType.Kim, Time = Time.time });
+            CombatFeed.Push(new FeedEntry { Position = area.center + Vector2.up * 1.5f, Kind = FeedKind.Blocked, Label = Id.armorLabel, Element = Id.element, Time = Time.time });
         }
 
         void OnCoreHit(CombatTarget t, HitReport r)
@@ -127,7 +132,7 @@ namespace SON.Chapter
         // ---------- phân cảnh ----------
 
         /// <summary>Boss của khu đang mở; mốc "head" và "core" cho máy quay phân cảnh.</summary>
-        public static GoblinBoss Current { get; private set; }
+        public static ColossusBoss Current { get; private set; }
         /// <summary>Hình cái đầu, làm chân dung trong hộp thoại.</summary>
         public Sprite HeadSprite => head != null && head.TryGetComponent(out SpriteRenderer r) ? r.sprite : null;
         public Vector2 HeadPoint => (Vector2)head.position + new Vector2(0f, 5f);
@@ -183,7 +188,7 @@ namespace SON.Chapter
         {
             _finishing = true;
             core.enabled = false;
-            StoryDirector.Play("boss_finish", transform, Die);
+            StoryDirector.Play(Id.scene + "_finish", transform, Die);
         }
 
         // ---------- vòng lặp ----------
@@ -212,13 +217,13 @@ namespace SON.Chapter
             switch (_s)
             {
                 case S.Sleep:
-                    if (p.Center.x > x0 + 9f && p.Center.x < x1 && !Player.PlayerControl.Blocked) { Go(S.Wake); AudioDirector.PlayMusic("music_boss_fight"); GameFlow.BossIntro(); }
+                    if (p.Center.x > x0 + 9f && p.Center.x < x1 && !Player.PlayerControl.Blocked) { Go(S.Wake); AudioDirector.PlayMusic(Id.fightMusic); GameFlow.BossIntro(); }
                     break;
                 case S.Wake:
                     _hip = Mathf.SmoothStep(-24f, 0f, (_t - 0.6f) / 2.6f);
                     if (_t > 0.5f && _t < 3f) { Rumble(dt, 0.3f); }
                     if (_t > 3f) Roar(dt, 3f);
-                    if (_t > 4.4f && !Player.PlayerControl.Blocked) { Grow(); Go(S.Fight); _next = 0.4f; ChapterUI.Toast("Phá hết các tinh thể xanh trên người nó"); }
+                    if (_t > 4.4f && !Player.PlayerControl.Blocked) { Grow(); Go(S.Fight); _next = 0.4f; ChapterUI.Toast(Id.weakHint); }
                     break;
                 case S.Fight: Fight(p, dt); break;
                 case S.Fall:
@@ -228,12 +233,12 @@ namespace SON.Chapter
                     Go(S.Open);
                     core.enabled = true;
                     AudioDirector.Play("boss_core_open");
-                    ChapterUI.Toast("Nó gục rồi! Lõi lò đang mở, xả hết đòn đi");
+                    ChapterUI.Toast(Id.openHint);
                     break;
                 case S.Open:
                     if (_finishing) break;
                     if (!core.IsAlive) { Finish(); break; }
-                    if (_phase < tuning.phases.Length && core.Armor.HpFraction <= tuning.thresholds[_phase - 1]) { _phase++; Stand(); StoryDirector.Play("boss_phase" + _phase, transform, null); break; }
+                    if (_phase < tuning.phases.Length && core.Armor.HpFraction <= tuning.thresholds[_phase - 1]) { _phase++; Stand(); StoryDirector.Play(Id.scene + "_phase" + _phase, transform, null); break; }
                     if (_t >= P.collapse) Stand();
                     break;
                 case S.Rise:
@@ -246,7 +251,7 @@ namespace SON.Chapter
                     {
                         Vector3 at = new Vector3(_cx + Random.Range(-14f, 14f), _floor + Random.Range(1f, 26f), 0f);
                         VfxPool.Play(_flame, at);
-                        if (PropFx.Current != null) { PropFx.Current.Shatter(at, new Vector2(4f, 2f), Random.value < 0.5f ? 2 : 3, 4, Vector2.zero); PropFx.Current.Spark(at, new Color(1f, 0.7f, 0.3f), 14, 12f, 2f); }
+                        if (PropFx.Current != null) { PropFx.Current.Shatter(at, new Vector2(4f, 2f), Random.value < 0.5f ? 2 : 3, 4, Vector2.zero); PropFx.Current.Spark(at, Id.spark, 14, 12f, 2f); }
                         ScreenShake.Kick(0.4f);
                     }
                     if (_t > 1.4f) _hip = Mathf.Lerp(Kneel, Sunk, (_t - 1.4f) * (_t - 1.4f) / 9f);
@@ -288,6 +293,8 @@ namespace SON.Chapter
             for (int i = 0; i < _waves.Length; i++) _waves[i].Stop();
             for (int i = 0; i < 2; i++) { Set(i, H.Limp); arms[i].Open(false); arms[i].Behind(false); }
             _head = Hd.Idle;
+            for (int i = 0; i < _col.Length; i++) _col[i].live = false;
+            _stomp = _dive = -1f;
             beam.enabled = false;
             _rainLeft = _boltLeft = 0;
         }
@@ -303,11 +310,11 @@ namespace SON.Chapter
             ScreenShake.Kick(1.2f);
             AudioDirector.Play("boss_death");
             AudioDirector.PlayMusic("");
-            WorldState.Set(DefeatFlag);
+            WorldState.Set(Id.flag);
             ChapterContentSO c = ChapterContentSO.Current;
-            if (PlayerInventory.Current != null) PlayerInventory.Current.Add(c.goblinHeart, 1);
-            ResourcePickup.Spawn(c.ore, new Vector3(_cx, _floor + 5f, 0f), 6, Player.WorldLayers.WorldMask);
-            GameFlow.BossDefeated();
+            if (PlayerInventory.Current != null) PlayerInventory.Current.Add(c.Resource(Id.heart), 1);
+            ResourcePickup.Spawn(c.Resource(Id.drop), new Vector3(_cx, _floor + 5f, 0f), 6, Player.WorldLayers.WorldMask);
+            GameFlow.BossDefeated(Id);
         }
 
         // ---------- chiêu ----------
@@ -318,12 +325,14 @@ namespace SON.Chapter
             if ((_next -= dt) <= 0f) NextBeat(p);
             for (int i = 0; i < 2; i++) TickArm(i, p, dt);
             TickHead(p, dt);
+            TickBody(p, dt);
+            TickColumns(p, dt);
             if (_rainLeft > 0 && (_rain -= dt) <= 0f)
             {
                 _rain = tuning.rainGap * P.pace;
                 _rainLeft--;
                 float rx = _rainLeft % 3 == 0 ? p.Center.x : Random.Range(x0 + 3f, x1 - 3f);
-                EnemyProjectile.Fire(new Vector2(rx, _floor + 42f), -90f, tuning.rainSpeed, tuning.shotDamage, ElementType.Hoa, 0.6f, _boltFx, _boltHit, Player.WorldLayers.WorldMask);
+                EnemyProjectile.Fire(new Vector2(rx, _floor + 42f), -90f, tuning.rainSpeed, tuning.shotDamage, Id.rainElement, 0.6f, _boltFx, _boltHit, Player.WorldLayers.WorldMask);
             }
             if (_boltLeft > 0 && (_bolt -= dt) <= 0f)
             {
@@ -331,7 +340,7 @@ namespace SON.Chapter
                 _bolt = 0.55f * P.pace;
                 Vector2 m = (Vector2)head.position + new Vector2(0f, 5f), d = p.Center - m;
                 float ang = Mathf.Atan2(d.y, d.x) * Mathf.Rad2Deg;
-                for (int i = -2; i <= 2; i++) EnemyProjectile.Fire(m, ang + i * 12f, tuning.boltSpeed, tuning.shotDamage, ElementType.Kim, 0.7f, _boltFx, _boltHit, Player.WorldLayers.WorldMask);
+                for (int i = -2; i <= 2; i++) EnemyProjectile.Fire(m, ang + i * 12f, tuning.boltSpeed, tuning.shotDamage, Id.element, 0.7f, _boltFx, _boltHit, Player.WorldLayers.WorldMask);
                 AudioDirector.Play("boss_shoot");
             }
         }
@@ -374,7 +383,102 @@ namespace SON.Chapter
                     AudioDirector.Play("boss_roar"); ScreenShake.Kick(0.7f);
                     break;
                 case ColossusMove.Bolts: _boltLeft = tuning.boltFans + (_phase > 2 ? 1 : 0); _bolt = 0.7f * P.pace; break;
+                case ColossusMove.Stomp:
+                    if (_stomp >= 0f || _dive >= 0f) break;
+                    _stomp = 0f;
+                    AudioDirector.Play("boss_sweep_wind");
+                    break;
+                case ColossusMove.Geyser: Geysers(p); break;
+                case ColossusMove.Dive:
+                    if (_stomp >= 0f || _dive >= 0f || _head != Hd.Idle) break;
+                    _dive = 0f; _diveHit = false;
+                    AudioDirector.Play("boss_step");
+                    ScreenShake.Kick(0.6f);
+                    break;
             }
+        }
+
+        /// <summary>Một hàng cột trồi từ phía boss chạy về phía SON, mỗi cột báo trước rồi mới phụt.</summary>
+        void Geysers(PlayerHealth p)
+        {
+            int n = Mathf.Min(_col.Length, tuning.geysers + _phase), dir = p.Center.x >= _cx ? 1 : -1;
+            // cột giữa nhắm đúng chỗ SON đang đứng
+            float start = p.Center.x - dir * (n / 2) * tuning.geyserStep;
+            for (int i = 0; i < _col.Length; i++)
+            {
+                float x = start + dir * i * tuning.geyserStep;
+                _col[i] = new Column { x = x, t = -i * tuning.geyserGap * P.pace, live = i < n && x > x0 + 2f && x < x1 - 2f };
+            }
+            AudioDirector.Play("quake");
+        }
+
+        void TickColumns(PlayerHealth p, float dt)
+        {
+            float warn = tuning.geyserWarn * P.pace;
+            for (int i = 0; i < _col.Length; i++)
+            {
+                if (!_col[i].live) continue;
+                _col[i].t += dt;
+                float t = _col[i].t, x = _col[i].x;
+                if (t < 0f) continue;
+                if (t < warn) { ChapterUI.Danger(new Rect(x - 2f, _floor, 4f, tuning.geyserHeight), t / warn); continue; }
+                if (!_col[i].burst)
+                {
+                    _col[i].burst = true;
+                    VfxPool.Play(_geyser, new Vector3(x, _floor, 0f));
+                    ScreenShake.Kick(0.3f);
+                    AudioDirector.Play("boss_shoot", 0.8f);
+                    Dust(x, 3);
+                }
+                if (!_col[i].hit && new Rect(x - 1.9f, _floor, 3.8f, tuning.geyserHeight).Overlaps(p.Hurtbox)) _col[i].hit = p.TakeHit(tuning.geyserDamage, Id.element, new Vector2(x, _floor), 1.4f);
+                if (t > warn + 0.32f) _col[i].live = false;
+            }
+        }
+
+        /// <summary>Cả thân mình: nhún nhảy rồi dậm xuống tạo sóng hai phía; hoặc lặn xuống dưới sàn rồi trồi lên ngay dưới chân SON.</summary>
+        void TickBody(PlayerHealth p, float dt)
+        {
+            if (_stomp >= 0f)
+            {
+                float before = _stomp, wind = tuning.stompWind * P.pace;
+                _stomp += dt;
+                ChapterUI.Danger(new Rect(x0, _floor, x1 - x0, 2.2f), _stomp / (wind + 0.3f));
+                if (_stomp < wind) _hop = _stomp < wind * 0.35f ? -2.4f * Ease(_stomp / (wind * 0.35f)) : Mathf.Lerp(-2.4f, tuning.stompHeight, Ease((_stomp - wind * 0.35f) / (wind * 0.65f)));
+                else
+                {
+                    float k = Mathf.Clamp01((_stomp - wind) / 0.16f);
+                    _hop = Mathf.Lerp(tuning.stompHeight, -0.8f, k * k);
+                    if (k >= 1f && before - wind < 0.16f)
+                    {
+                        ScreenShake.Kick(1.2f);
+                        HitstopService.Heavy();
+                        AudioDirector.Play("boss_slam");
+                        Dust(_cx - 10f, 9); Dust(_cx + 10f, 9);
+                        Wave(_cx + 9f, 1);
+                        Wave(_cx - 9f, -1);
+                    }
+                    if (_stomp > wind + 0.5f) _stomp = -1f;
+                }
+            }
+            else if (_dive < 0f) _hop = Mathf.MoveTowards(_hop, 0f, dt * 8f);
+            if (_dive < 0f) { _sink = Mathf.MoveTowards(_sink, 0f, dt * 40f); return; }
+            float was = _dive, wait = tuning.diveWait * P.pace;
+            _dive += dt;
+            if (_dive < 0.8f) { _sink = -40f * Ease(_dive / 0.8f); if (Mathf.Repeat(_dive, 0.1f) < dt) Dust(_cx + Random.Range(-8f, 8f), 3); _diveTo = p.Center.x; return; }
+            if (_dive < 0.8f + wait)
+            {
+                // bóng của nó đuổi theo SON dưới sàn, khựng lại một nhịp rồi mới trồi lên
+                if (_dive < 0.8f + wait * 0.68f) _diveTo = Mathf.MoveTowards(_diveTo, Mathf.Clamp(p.Center.x, x0 + 16f, x1 - 16f), dt * 34f);
+                _cx = _diveTo; _lean = 0f; _sink = -40f;
+                ChapterUI.Danger(new Rect(_cx - 9f, _floor, 18f, 20f), (_dive - 0.8f) / wait);
+                if (Mathf.Repeat(_dive, 0.12f) < dt) Dust(_cx + Random.Range(-7f, 7f), 2);
+                return;
+            }
+            float up = Mathf.Clamp01((_dive - 0.8f - wait) / 0.28f);
+            _sink = Mathf.Lerp(-40f, 0f, up * (2f - up));
+            if (was < 0.8f + wait) { AudioDirector.Play("boss_roar"); ScreenShake.Kick(1.2f); Dust(_cx - 6f, 9); Dust(_cx + 6f, 9); VfxPool.Play(_geyser, new Vector3(_cx, _floor, 0f)); }
+            if (!_diveHit && up < 1f && new Rect(_cx - 8f, _floor, 16f, 18f).Overlaps(p.Hurtbox)) _diveHit = p.TakeHit(tuning.diveDamage, Id.element, new Vector2(_cx, _floor), 1.8f);
+            if (_dive > 0.8f + wait + 0.6f) _dive = -1f;
         }
 
         const int Brow = 4; // thứ tự gắn điểm yếu trong ChapterSceneBuilder.Boss
@@ -411,12 +515,12 @@ namespace SON.Chapter
             AudioDirector.Play("boss_sweep_wind");
         }
 
-        Vector2 Home(int i) => new Vector2(_cx + _lean + (i == 0 ? -1f : 1f) * 20f, _floor + 15.5f + _hip + 0.6f * Mathf.Sin(Time.time * 1.3f + i * 2f));
+        Vector2 Home(int i) => new Vector2(_cx + _lean + (i == 0 ? -1f : 1f) * 20f, _floor + 15.5f + _hip + _hop + _sink + 0.6f * Mathf.Sin(Time.time * 1.3f + i * 2f));
 
         void Strike(PlayerHealth p, Arm a, Rect box, float damage, float knock, float fromX)
         {
             if (a.hit || !box.Overlaps(p.Hurtbox)) return;
-            if (p.TakeHit(damage, ElementType.Kim, new Vector2(fromX, p.Center.y), knock)) a.hit = true;
+            if (p.TakeHit(damage, Id.element, new Vector2(fromX, p.Center.y), knock)) a.hit = true;
         }
 
         void TickArm(int i, PlayerHealth p, float dt)
@@ -496,7 +600,7 @@ namespace SON.Chapter
                     a.at.x = Mathf.Lerp(a.from, a.x + arm.Side * 4f, k * k);
                     tilt = arm.Side * Mathf.Lerp(24f, -6f, k);
                     if (i == 0 && k > 0.5f && a.t < 0.3f) Strike(p, a, new Rect(a.x - tuning.clapSize.x * 0.5f, a.to - tuning.clapSize.y * 0.5f, tuning.clapSize.x, tuning.clapSize.y), tuning.clapDamage, 1.6f, a.x);
-                    if (i == 0 && k >= 1f && a.t - dt < 0.14f) { ScreenShake.Kick(0.8f); AudioDirector.Play("boss_slam"); if (PropFx.Current != null) PropFx.Current.Spark(new Vector2(a.x, a.to), new Color(1f, 0.8f, 0.4f), 30, 14f, 2f); }
+                    if (i == 0 && k >= 1f && a.t - dt < 0.14f) { ScreenShake.Kick(0.8f); AudioDirector.Play("boss_slam"); if (PropFx.Current != null) PropFx.Current.Spark(new Vector2(a.x, a.to), Id.spark, 30, 14f, 2f); }
                     if (a.t > 0.14f + P.stay * 0.6f) { Set(i, H.Idle); arm.Open(false); }
                     break;
                 }
@@ -530,9 +634,9 @@ namespace SON.Chapter
                     beam.transform.SetPositionAndRotation(new Vector3((m.x + to.x) * 0.5f, (m.y + to.y) * 0.5f, -0.3f), Quaternion.Euler(0f, 0f, Mathf.Atan2(d.y, d.x) * Mathf.Rad2Deg + 90f));
                     Vector2 bs = beam.sprite.bounds.size;
                     beam.transform.localScale = new Vector3((3.2f + 0.7f * Mathf.Sin(Time.time * 50f)) / bs.x, d.magnitude / bs.y, 1f);
-                    if ((_burnTick -= dt) <= 0f) { _burnTick = 0.07f; VfxPool.Play(_flame, new Vector3(_fireX, _floor + 1.2f, 0f)); if (PropFx.Current != null) PropFx.Current.Spark(to, new Color(1f, 0.6f, 0.25f), 5, 9f, 1f); ScreenShake.Kick(0.15f); }
+                    if ((_burnTick -= dt) <= 0f) { _burnTick = 0.07f; VfxPool.Play(_flame, new Vector3(_fireX, _floor + 1.2f, 0f)); if (PropFx.Current != null) PropFx.Current.Spark(to, Id.spark, 5, 9f, 1f); ScreenShake.Kick(0.15f); }
                     float tail = Mathf.Min(8f, Mathf.Abs(_fireX - _cx));
-                    if (new Rect(_side > 0 ? _fireX - tail : _fireX, _floor, tail, tuning.breathHeight).Overlaps(p.Hurtbox)) p.TakeHit(tuning.breathDamage, ElementType.Hoa, new Vector2(_fireX - _side * 3f, _floor), 1.2f);
+                    if (new Rect(_side > 0 ? _fireX - tail : _fireX, _floor, tail, tuning.breathHeight).Overlaps(p.Hurtbox)) p.TakeHit(tuning.breathDamage, Id.rainElement, new Vector2(_fireX - _side * 3f, _floor), 1.2f);
                     if (_side > 0 ? _fireX < x1 - 1f : _fireX > x0 + 1f) break;
                     beam.enabled = false; _head = Hd.Tired; _ht = 0f;
                     break;
@@ -556,6 +660,7 @@ namespace SON.Chapter
             if (_s != S.Fight)
             {
                 float q = 1f - Mathf.Exp(-5f * dt);
+                _hop = Mathf.Lerp(_hop, 0f, q); _sink = Mathf.MoveTowards(_sink, 0f, dt * 40f);
                 _lean = Mathf.Lerp(_lean, 0f, q);
                 // gục: đầu ngoẹo sang một bên vai, để lộ lõi lò trên ngực
                 _headX = Mathf.Lerp(_headX, down ? 9.5f : 0f, q);
@@ -575,7 +680,7 @@ namespace SON.Chapter
             }
             _shake = Mathf.MoveTowards(_shake, 0f, dt * 2f);
             float sx = _shake > 0f ? Mathf.Sin(Time.time * 70f) * _shake : 0f;
-            body.position = new Vector3(_cx + _lean + sx, _floor + _hip, body.position.z);
+            body.position = new Vector3(_cx + _lean + sx, _floor + _hip + _hop + _sink, body.position.z);
             body.rotation = Quaternion.Euler(0f, 0f, -_lean * 0.35f);
             head.localPosition = new Vector3(_headX, _neck, head.localPosition.z);
             head.localRotation = Quaternion.Euler(0f, 0f, _headTilt);
@@ -583,7 +688,7 @@ namespace SON.Chapter
             _door = Mathf.MoveTowards(_door, _s == S.Open || _s == S.Dead ? 1f : 0f, dt * 2.4f);
             door.localPosition = new Vector3(5.4f * Ease(_door), 15.9f - 1.6f * Ease(_door), door.localPosition.z);
             door.localRotation = Quaternion.Euler(0f, 0f, -80f * Ease(_door));
-            coreGlow.color = new Color(1f, 0.62f, 0.28f, _door * (0.85f + 0.15f * Mathf.Sin(Time.time * 7f)));
+            coreGlow.color = new Color(Id.glow.r, Id.glow.g, Id.glow.b, _door * (0.85f + 0.15f * Mathf.Sin(Time.time * 7f)));
             float eye = asleep || down ? 0.12f : 0.75f + 0.15f * Mathf.Sin(Time.time * 9f);
             for (int i = 0; i < eyes.Length; i++) { Color c = eyes[i].color; c.a = Mathf.MoveTowards(c.a, eye, dt * 2f); eyes[i].color = c; }
             for (int i = 0; i < 2; i++) { arms[i].Wrist = _arm[i].at; arms[i].Pose(); }
@@ -618,7 +723,7 @@ namespace SON.Chapter
         {
             if (PropFx.Current == null) return;
             PropFx.Current.Shatter(new Vector2(x, _floor), new Vector2(8f, 1f), 2, n, Vector2.up * 2f);
-            PropFx.Current.Spark(new Vector2(x, _floor + 0.6f), new Color(1f, 0.72f, 0.42f), n * 2, 9f, 3f);
+            PropFx.Current.Spark(new Vector2(x, _floor + 0.6f), Id.spark, n * 2, 9f, 3f);
         }
 
         void Wave(float x, int dir)

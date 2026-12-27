@@ -109,7 +109,7 @@ namespace SON.Chapter
             Qte.Cancel();
             TimeScaleService.ClearSlowMotion();
             if (_swarm != null) _swarm.Disperse();
-            if (GoblinBoss.Current != null) GoblinBoss.Current.Perform("rest");
+            if (ColossusBoss.Current != null) ColossusBoss.Current.Perform("rest");
             if (CameraDirector.Current != null) CameraDirector.Current.Release();
             ChapterUI.Letterbox(false);
             if (!ChapterUI.Talking) ChapterUI.HudVisible(true);
@@ -130,7 +130,7 @@ namespace SON.Chapter
             Vector2 o = new Vector2(b.x, b.y);
             PlayerHealth p = PlayerHealth.Current;
             if (b.who == "son" && p != null) return p.Center + o;
-            GoblinBoss boss = GoblinBoss.Current;
+            ColossusBoss boss = ColossusBoss.Current;
             if (boss != null && b.who == "head") return boss.HeadPoint + o;
             if (boss != null && b.who == "core") return boss.CorePoint + o;
             NpcTalker n = string.IsNullOrEmpty(b.who) ? null : NpcTalker.Find(b.who);
@@ -212,7 +212,7 @@ namespace SON.Chapter
                     yield return Hold(b.t);
                     break;
                 case "disperse": if (_swarm != null) _swarm.Disperse(); yield return Hold(b.t); break;
-                case "boss": if (GoblinBoss.Current != null) GoblinBoss.Current.Perform(b.key); break;
+                case "boss": if (ColossusBoss.Current != null) ColossusBoss.Current.Perform(b.key); break;
                 case "qte": yield return Quick(b, p); break;
                 default: Debug.LogError($"[SON] Phân cảnh '{Now}' có nhịp lạ '{b.act}'"); break;
             }

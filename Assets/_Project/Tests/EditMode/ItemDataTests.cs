@@ -80,13 +80,15 @@ namespace SON.Tests
         {
             var need = new Dictionary<string, int>();
             var have = new Dictionary<string, int>();
-            foreach (string guid in AssetDatabase.FindAssets("t:Scene Ch1_", new[] { "Assets/_Project" }))
+            foreach (string guid in AssetDatabase.FindAssets("t:Scene Ch", new[] { "Assets/_Project" }))
             {
                 string path = AssetDatabase.GUIDToAssetPath(guid);
                 var scene = UnityEditor.SceneManagement.EditorSceneManager.OpenPreviewScene(path);
                 try
                 {
-                    string area = System.IO.Path.GetFileNameWithoutExtension(path).Substring(GameFlow.ScenePrefix.Length);
+                    string file = System.IO.Path.GetFileNameWithoutExtension(path);
+                    if (!Realms.IsAreaScene(file)) continue;
+                    string area = Realms.AreaOfScene(file);
                     foreach (GameObject root in scene.GetRootGameObjects())
                     {
                         foreach (ShrineView s in root.GetComponentsInChildren<ShrineView>(true))

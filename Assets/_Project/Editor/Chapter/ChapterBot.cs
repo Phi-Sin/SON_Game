@@ -209,7 +209,7 @@ namespace SON.EditorTools.Chapter
                 case "ThuVien": Use("ab_wall", "ab_wall"); Zone("zone_tv", "zone_ThuVien_zone_tv"); Exit(); break;
                 case "KhoVuKhi": Get("hammer"); Zone("zone_elite", "elite_down"); Use("ab_kim", "ab_kim"); Use("stele_3", "stele_3"); Open("gate_kho1", ElementType.Kim); Open("gate_kho2", ElementType.Kim); Exit(); break;
                 case "DaiTanTich": Get("dew_trial"); Open("gate_boss", ElementType.Kim); Exit(); break;
-                case "LoPhanUng": s_goals.Enqueue(new Goal { Name = "boss", Box = new Rect(120f, 13f, 12f, 4f), Done = () => WorldState.Has(GoblinBoss.DefeatFlag) && UnityEngine.Object.FindAnyObjectByType<GoblinBoss>().StateName == "Gone", Fight = true }); Get("core_kim"); Exit(); break;
+                case "LoPhanUng": s_goals.Enqueue(new Goal { Name = "boss", Box = new Rect(120f, 13f, 12f, 4f), Done = () => WorldState.Has(Realms.Kim.BossFlag) && UnityEngine.Object.FindAnyObjectByType<ColossusBoss>().StateName == "Gone", Fight = true }); Get("core_kim"); Exit(); break;
             }
             Say($"== {area}");
             Next();
@@ -219,7 +219,7 @@ namespace SON.EditorTools.Chapter
         /// <summary>Đang đứng trong phòng khóa hoặc sân boss (không bỏ qua quái nào).</summary>
         static bool InFight => s_goal != null && s_goal.Fight && Vector2.Distance(s_goal.Box.center, PlayerHealth.Current.Center) < (s_goal.Name == "boss" ? 60f : 17f);
 
-        static bool Hostile(CombatTarget t) => t != null && t.IsAlive && t.isActiveAndEnabled && !(s_skip.TryGetValue(t, out float until) && Time.time < until) && (t.GetComponent<EnemyController>() != null || t.GetComponentInParent<GoblinBoss>() != null);
+        static bool Hostile(CombatTarget t) => t != null && t.IsAlive && t.isActiveAndEnabled && !(s_skip.TryGetValue(t, out float until) && Time.time < until) && (t.GetComponent<EnemyController>() != null || t.GetComponentInParent<ColossusBoss>() != null);
 
         static CombatTarget Find(Vector2 c)
         {
@@ -229,7 +229,7 @@ namespace SON.EditorTools.Chapter
             {
                 if (!Hostile(t)) continue;
                 Vector2 d = t.Center - c;
-                float high = t.GetComponentInParent<GoblinBoss>() != null || InFight ? 14f : 6f;
+                float high = t.GetComponentInParent<ColossusBoss>() != null || InFight ? 14f : 6f;
                 if (Mathf.Abs(d.y) > high || Mathf.Abs(d.x) > min || !InFight && !Clear(c, t.Center)) continue;
                 min = Mathf.Abs(d.x);
                 best = t;
@@ -244,15 +244,15 @@ namespace SON.EditorTools.Chapter
             return true;
         }
 
-        static GoblinBoss s_boss;
+        static ColossusBoss s_boss;
         static float s_aimed;
-        static GoblinBoss Boss() { if (s_boss == null) s_boss = UnityEngine.Object.FindAnyObjectByType<GoblinBoss>(); return s_boss; }
+        static ColossusBoss Boss() { if (s_boss == null) s_boss = UnityEngine.Object.FindAnyObjectByType<ColossusBoss>(); return s_boss; }
 
         /// <summary>
         /// Boss khổng lồ: điểm yếu nào đang trong tầm nhảy chém thì đánh, không thì tìm đường tới bệ gần nó nhất rồi chờ.
         /// Điểm yếu di chuyển theo tay và đầu nên cứ một lúc lại chọn lại.
         /// </summary>
-        static CombatTarget WeakSpot(GoblinBoss boss, PlayerHealth p, Vector2 at)
+        static CombatTarget WeakSpot(ColossusBoss boss, PlayerHealth p, Vector2 at)
         {
             CombatTarget near = null;
             float min = 9999f;
@@ -320,7 +320,7 @@ namespace SON.EditorTools.Chapter
             }
 
             // đánh quái gần đó trước khi đi tiếp
-            GoblinBoss boss = s_goal.Name == "boss" ? Boss() : null;
+            ColossusBoss boss = s_goal.Name == "boss" ? Boss() : null;
             s_enemy = boss != null && !boss.CoreOpen && boss.WeakLeft > 0 ? WeakSpot(boss, p, at) : Find(p.Center);
             if (boss != null && boss.CoreOpen && at.y > 15f && motor.Grounded)
             {

@@ -59,8 +59,6 @@ namespace SON.Chapter
             new TestStart("Thử hết vũ khí và chế tạo", "DatHoang", "from_boss", Ability.Dash | Ability.WallCling, 0b111110, Ruins + "visit_LoPhanUng|boss_goblin|core_kim|kim_restored|own_goblin_heart|" + WorldState.Inlay, 4, 20, true),
         };
 
-        public const string ScenePrefix = "Ch1_";
-
         static GameFlow s_flow;
         public static Mode State => s_flow != null ? s_flow._mode : Mode.Sandbox;
         /// <summary>Test tự động: bỏ qua menu và cutscene.</summary>
@@ -273,15 +271,16 @@ namespace SON.Chapter
 
         static int Order(string flag)
         {
-            for (int i = 0; i < TestStarts.Length; i++) if (flag.StartsWith("rebuilt_" + TestStarts[i].Area + "|")) return i;
-            return 99;
+            int cut = flag.IndexOf('|');
+            return cut < 9 ? 999 : Realms.Order(flag.Substring(8, cut - 8));
         }
 
         public static void OnTalkEnded(string npc, string dialog)
         {
             if (s_flow == null) return;
-            if (dialog == "oru_5") s_flow.StartCoroutine(s_flow.ChapterEndRoutine());
-            else SaveHere();
+            foreach (Realm r in Realms.All)
+                if (dialog == r.EndDialog) { s_flow.StartCoroutine(s_flow.ChapterEndRoutine(r)); return; }
+            SaveHere();
         }
 
         public static void BossIntro()
@@ -294,21 +293,25 @@ namespace SON.Chapter
             PlayerControl.Set(ControlLock.Cutscene, true);
             yield return new WaitForSeconds(0.1f);
             PlayerControl.Set(ControlLock.Cutscene, false);
-            StoryDirector.Play("boss_wake", GoblinBoss.Current != null ? GoblinBoss.Current.transform : null, null);
+            ColossusBoss boss = ColossusBoss.Current;
+            if (boss != null) StoryDirector.Play(boss.Id.scene + "_wake", boss.transform, null);
         }
 
-        public static void BossDefeated() { if (s_flow != null) s_flow.StartCoroutine(s_flow.BossDefeatedRoutine()); }
+        public static void BossDefeated(BossIdentity id) { if (s_flow != null) s_flow.StartCoroutine(s_flow.BossDefeatedRoutine(id)); }
 
-        IEnumerator BossDefeatedRoutine()
+        IEnumerator BossDefeatedRoutine(BossIdentity id)
         {
             TimeScaleService.SetSlowMotion(0.25f);
             yield return new WaitForSecondsRealtime(1.6f);
             TimeScaleService.ClearSlowMotion();
             yield return new WaitForSeconds(3.4f);
-            AudioDirector.PlayMusic("music_ruins");
-            ChapterUI.AreaTitle("Goblin Thép đã ngã", "Nhận Tim Goblin Thép");
-            WorldState.Set(WorldState.Inlay);
-            ChapterUI.Toast("Đã mở Khảm Nguyên Tố: tới đền phép đã dựng lại để chọn nguyên tố cho từng vũ khí");
+            AudioDirector.PlayMusic(id.afterMusic);
+            ChapterUI.AreaTitle(id.downTitle, id.rewardTitle);
+            if (!WorldState.Has(WorldState.Inlay))
+            {
+                WorldState.Set(WorldState.Inlay);
+                ChapterUI.Toast("Đã mở Khảm Nguyên Tố: tới đền phép đã dựng lại để chọn nguyên tố cho từng vũ khí");
+            }
             SaveHere();
         }
 
@@ -339,7 +342,7 @@ namespace SON.Chapter
 
         IEnumerator LoadArea(string area)
         {
-            string scene = ScenePrefix + area;
+            string scene = Realms.SceneOf(area);
             EnemyProjectile.ClearAll();
             ResourcePickup.ClearAll();
             Trap.ClearAll();
@@ -370,7 +373,8 @@ namespace SON.Chapter
 
         void Begin(Area area, bool title = true)
         {
-            bool restored = WorldState.Has(WorldState.Restored);
+            Realm realm = Realms.Of(area.areaName);
+            bool restored = WorldState.Has(realm.RestoredFlag);
             AudioDirector.Restored = restored;
             AudioDirector.PlayMusic(restored && !string.IsNullOrEmpty(area.restoredMusic) ? area.restoredMusic : area.music);
             AudioDirector.PlayAmbience(restored && !string.IsNullOrEmpty(area.restoredAmbience) ? area.restoredAmbience : area.ambience);
@@ -380,7 +384,7 @@ namespace SON.Chapter
             ChapterUI.HudVisible(true);
             WorldState.Set("visit_" + area.areaName);
             RefreshQuest();
-            if (title) ChapterUI.AreaTitle(area.title, area.areaName == "LongThan" ? "Mở đầu" : "Chương 1");
+            if (title) ChapterUI.AreaTitle(area.title, area.areaName == "LongThan" ? "Mở đầu" : realm.Subtitle);
         }
 
         /// <summary>Đưa bộ kỹ năng, túi đồ, vũ khí của <see cref="WorldState.Data"/> vào nhân vật.</summary>
@@ -508,7 +512,8 @@ namespace SON.Chapter
         IEnumerator TravelRoutine(string area, string entry, string kind)
         {
             Leave();
-            bool heal = kind == "heal" && !WorldState.Has(WorldState.Restored);
+            Realm realm = Realms.Of(Area.Current != null ? Area.Current.areaName : area);
+            bool heal = kind == "heal" && !WorldState.Has(realm.RestoredFlag);
             bool bright = kind == "rise" || heal;
             Color c = bright ? new Color(1f, 0.96f, 0.88f) : Color.black;
             if (kind == "warp") VfxPool.Play(SpriteBankSO.Fx("shrine_bloom"), _player.transform.position);
@@ -516,12 +521,12 @@ namespace SON.Chapter
             yield return Fade(1f, bright ? 1.1f : 0.4f, c);
             if (heal)
             {
-                WorldState.Set(WorldState.Restored);
+                WorldState.Set(realm.RestoredFlag);
                 ChapterUI.HudVisible(false, true);
                 if (cutscene != null && !SkipCutscenes)
                 {
                     AudioDirector.PlayMusic("music_ending");
-                    yield return cutscene.Play(Story.File.ending);
+                    yield return cutscene.Play(Story.Ending(realm.Id));
                 }
             }
             yield return Enter(area, entry, c);
@@ -543,13 +548,13 @@ namespace SON.Chapter
             yield return Fade(0f, 0.5f, Color.black);
         }
 
-        IEnumerator ChapterEndRoutine()
+        IEnumerator ChapterEndRoutine(Realm realm)
         {
             SaveHere();
             yield return new WaitForSeconds(1.2f);
-            WorldState.Set("chapter1_done");
+            WorldState.Set(realm.DoneFlag);
             AudioDirector.Play("chapter_end");
-            ChapterUI.ChapterEnd();
+            ChapterUI.ChapterEnd(realm);
         }
     }
 }

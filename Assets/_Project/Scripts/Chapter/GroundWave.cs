@@ -46,7 +46,7 @@ namespace SON.Chapter
             transform.position = p;
             if (p.x < _min + 1f || p.x > _max - 1f) { Stop(); return; }
             PlayerHealth s = PlayerHealth.Current;
-            if (_hit || s == null || s.IsDead) return;
+            if (_hit || _damage <= 0f || s == null || s.IsDead) return;
             if (new Rect(p.x - 1.3f, p.y, 2.6f, 2f).Overlaps(s.Hurtbox)) _hit = s.TakeHit(_damage, ElementType.Hoa, new Vector2(p.x - _dir, p.y), 1f);
         }
     }

@@ -18,15 +18,16 @@ using UnityEngine.SceneManagement;
 namespace SON.EditorTools.Chapter
 {
     /// <summary>
-    /// Dựng scene từng khu của chương 1 từ <c>Data/Levels/ch1/*.json</c> (vẽ bằng Tools/son-levels). Mỗi lần chạy dựng lại từ đầu,
+    /// Dựng scene từng khu của mọi chương (bảng <see cref="Realms"/>) từ <c>Data/Levels/ch&lt;n&gt;/*.json</c> (vẽ bằng Tools/son-levels). Mỗi lần chạy dựng lại từ đầu,
     /// nên muốn sửa bản đồ thì sửa file nguồn rồi chạy lại, không sửa tay trong scene.
     /// </summary>
     [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup] // chỉ dùng trong một lần dựng
-    public static class ChapterSceneBuilder
+    public static partial class ChapterSceneBuilder
     {
-        public const string LevelDir = "Assets/_Project/Data/Levels/ch1";
-        public const string SceneDir = "Assets/_Project/Scenes/Chapter1";
-        public static readonly string[] Areas = { "LongThan", "DatHoang", "NgoaiO", "XuongGiaKim", "ThuVien", "KhoVuKhi", "DaiTanTich", "LoPhanUng" };
+        public static string LevelPath(string area) => $"Assets/_Project/Data/Levels/ch{Realms.Of(area).Chapter}/{area}.json";
+        public static string SceneDir(string area) => "Assets/_Project/Scenes/Chapter" + Realms.Of(area).Chapter;
+        public static string ScenePath(string area) => $"{SceneDir(area)}/{Realms.SceneOf(area)}.unity";
+        public static readonly string[] Areas = Realms.All.SelectMany(r => r.Areas).ToArray();
         const float T = LevelFile.Tile;
 
         [MenuItem("SON/Chapter 1/4. Build All Areas")]
@@ -34,6 +35,9 @@ namespace SON.EditorTools.Chapter
         {
             foreach (string a in Areas) Debug.Log("[SON] " + BuildArea(a));
         }
+
+        [MenuItem("SON/Chapter 2/Build Areas (Mộc)")] static void BuildMoc() => BuildRealm(Realms.Moc);
+        public static void BuildRealm(Realm r) { foreach (string a in r.Areas) Debug.Log("[SON] " + BuildArea(a)); }
 
         [MenuItem("SON/Chapter 1/Build All (1-4)")]
         public static void BuildAll()
@@ -53,6 +57,8 @@ namespace SON.EditorTools.Chapter
         static readonly List<AreaFieldBaker.Lamp> s_lamps = new List<AreaFieldBaker.Lamp>();
         static readonly List<Area.Entry> s_entries = new List<Area.Entry>();
         static ChapterContentSO s_content;
+        static Realm s_realm;
+        static AreaArtBuilder.Style s_style;
 
         static float Hash(float x, float y, int s) => Mathf.Repeat(Mathf.Sin(x * 12.9898f + y * 78.233f + s * 37.719f) * 43758.547f, 1f);
 
@@ -114,11 +120,13 @@ namespace SON.EditorTools.Chapter
 
         public static string BuildArea(string name)
         {
-            string json = $"{LevelDir}/{name}.json", path = $"{SceneDir}/{GameFlow.ScenePrefix}{name}.unity";
+            string json = LevelPath(name), path = ScenePath(name);
+            s_realm = Realms.Of(name);
+            s_style = AreaArtBuilder.StyleOf(JsonUtility.FromJson<LevelFile>(AssetDatabase.LoadAssetAtPath<TextAsset>(json).text).theme);
             var asset = AssetDatabase.LoadAssetAtPath<TextAsset>(json);
             s_l = JsonUtility.FromJson<LevelFile>(asset.text);
             s_content = AssetDatabase.LoadAssetAtPath<ChapterContentSO>(ChapterContentBuilder.ContentPath);
-            WorldManifestImporter.EnsureFolder(SceneDir);
+            WorldManifestImporter.EnsureFolder(SceneDir(name));
             Scene scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
             s_lamps.Clear();
             s_entries.Clear();
@@ -162,8 +170,8 @@ namespace SON.EditorTools.Chapter
             area.title = s_l.title;
             area.music = s_l.music;
             area.restoredMusic = valley ? "music_wasteland_alive" : "";
-            area.ambience = still ? "amb_cave" : valley ? "amb_wasteland" : "amb_city";
-            area.restoredAmbience = still ? "amb_cave" : valley ? "amb_wasteland_alive" : "amb_city_alive";
+            area.ambience = style.amb ?? (still ? "amb_cave" : valley ? "amb_wasteland" : "amb_city");
+            area.restoredAmbience = style.amb != null ? style.amb + "_alive" : still ? "amb_cave" : valley ? "amb_wasteland_alive" : "amb_city_alive";
             area.entries = s_entries.ToArray();
             area.size = new Vector2(s_l.w * T, s_l.h * T);
             s_alive.gameObject.SetActive(false);
@@ -272,14 +280,14 @@ namespace SON.EditorTools.Chapter
         /// <summary>Khu ngoài trời có hai nền (hoang, hồi sinh); phòng kín đè nền nội thất lên; khu toàn nội thất chỉ có nền nội thất.</summary>
         static void Backdrops(AreaArtBuilder.Style style, List<GameObject> off, List<GameObject> on)
         {
-            bool outdoor = style.hall == null || s_l.theme == "NgoaiO";
+            bool outdoor = style.hall == null || style.open || s_l.theme == "NgoaiO";
             if (outdoor)
             {
                 off.Add(Backdrop(s_l.backdrop, "Backdrop", 0, false, System.Array.Empty<Rect>()));
-                on.Add(Backdrop(s_l.backdrop == "DatHoang" ? "DatHoang1" : "ThanhPho_R", "Backdrop_Restored", 0, false, System.Array.Empty<Rect>()));
+                on.Add(Backdrop(style.back1 ?? (s_l.backdrop == "DatHoang" ? "DatHoang1" : "ThanhPho_R"), "Backdrop_Restored", 0, false, System.Array.Empty<Rect>()));
             }
             if (style.hall == null) return;
-            Rect[] rooms = outdoor ? s_l.rooms.Where(r => r.name.StartsWith("Cống")).Select(r => new Rect(r.x, r.y, r.w, r.h)).ToArray() : System.Array.Empty<Rect>();
+            Rect[] rooms = outdoor ? s_l.rooms.Where(r => r.name.StartsWith("Cống") || r.name.StartsWith("Trong ")).Select(r => new Rect(r.x, r.y, r.w, r.h)).ToArray() : System.Array.Empty<Rect>();
             if (!outdoor || rooms.Length > 0) Backdrop(style.hall, "Backdrop_Hall", 20, true, rooms);
         }
 
@@ -306,6 +314,11 @@ namespace SON.EditorTools.Chapter
 
         static void Motes(string theme)
         {
+            if (s_style.motes != null)
+            {
+                foreach (AreaArtBuilder.MoteSpec m in s_style.motes) Mote(m.when < 0 ? s_barren : m.when > 0 ? s_alive : s_root, m.name, m.color, m.rate, m.drift, m.size, m.glow);
+                return;
+            }
             switch (theme)
             {
                 case "Than": Mote(s_root, "Embers", new Color(1f, 0.55f, 0.2f, 0.9f), 26f, new Vector2(0.2f, 1.6f), 0.2f, true); break;
@@ -347,7 +360,7 @@ namespace SON.EditorTools.Chapter
             gr.SetKeys(new[] { new GradientColorKey(Color.white, 0f), new GradientColorKey(Color.white, 1f) }, new[] { new GradientAlphaKey(0f, 0f), new GradientAlphaKey(1f, 0.2f), new GradientAlphaKey(1f, 0.7f), new GradientAlphaKey(0f, 1f) });
             col.color = gr;
             var r = g.GetComponent<ParticleSystemRenderer>();
-            bool petal = n == "Petals";
+            bool petal = n.StartsWith("Petals") || n.StartsWith("Leaves");
             if (petal) { main.startRotation = new ParticleSystem.MinMaxCurve(0f, 6.28f); var ro = ps.rotationOverLifetime; ro.enabled = true; ro.z = new ParticleSystem.MinMaxCurve(-1.4f, 1.4f); }
             r.sharedMaterial = petal ? AssetDatabase.LoadAssetAtPath<Material>(SpriteSheets.MatDir + "/Leaf.mat") : SpriteSheets.Mat(glow ? "MoteGlow" : "Mote", "SON/World", SpriteSheets.Tex(SpriteSheets.DecorDir + "/Mote.png"), glow);
             r.sortingOrder = SortOrder.Foreground;
@@ -374,9 +387,9 @@ namespace SON.EditorTools.Chapter
                 case "exit":
                 {
                     var g = Obj("Exit_" + e.to, s_actors, e.x, e.y);
-                    g.AddComponent<ExitZone>().Configure(e.to, e.entry, e.kind, e.kind == "heal" ? "core_kim" : e.need, new Vector2(Mathf.Max(3f, e.w), Mathf.Max(8f, e.h)));
+                    g.AddComponent<ExitZone>().Configure(e.to, e.entry, e.kind, e.kind == "heal" ? s_realm.CoreFlag : e.need, new Vector2(Mathf.Max(3f, e.w), Mathf.Max(8f, e.h)));
                     bool heal = e.kind == "heal", rise = e.kind == "rise";
-                    Color c = heal ? Rose : rise ? new Color(1f, 0.95f, 0.8f) : s_l.theme == "HoangMac" ? Blue : new Color(1f, 0.86f, 0.62f);
+                    Color c = heal ? Rose : rise ? new Color(1f, 0.95f, 0.8f) : s_l.theme == "HoangMac" ? Blue : s_style.exit.a > 0f ? s_style.exit : new Color(1f, 0.86f, 0.62f);
                     Glow(g.transform, e.x + 1f, e.y + 4f, rise ? 30f : 17f, new Color(c.r, c.g, c.b, 0.5f), 0.06f);
                     Light(e.x, e.y + 5f, 18f, c, 0.45f);
                     if (rise) for (int i = 0; i < 3; i++) { SpriteRenderer b = Still(g.transform, "Beam", "fx_beam", e.x - 3f + i * 3f, e.y + 2f, 1f, SortOrder.Glow, true); b.transform.localScale = new Vector3(1f, 2f, 1f); b.color = new Color(1f, 0.95f, 0.8f, 0.4f); }
@@ -425,7 +438,8 @@ namespace SON.EditorTools.Chapter
                 case "ability": Altar(e); break;
                 case "ore":
                 {
-                    Gather("kim_ore", "item_node_quang_bac", Mathf.Max(1, e.n), 3, id, e.x, e.y, new Color(0.7f, 0.85f, 1f, 0.45f));
+                    if (string.IsNullOrEmpty(e.kind)) Gather("kim_ore", "item_node_quang_bac", Mathf.Max(1, e.n), 3, id, e.x, e.y, new Color(0.7f, 0.85f, 1f, 0.45f));
+                    else Gather(e.kind, "item_node_" + e.kind, Mathf.Max(1, e.n), 3, id, e.x, e.y, new Color(0.8f, 0.85f, 0.9f, 0.45f));
                     break;
                 }
                 case "plant": Gather(e.kind, "item_node_" + e.kind, 1, 0, id, e.x, e.y, new Color(1f, 0.85f, 0.6f, 0.3f)); break;
@@ -458,12 +472,38 @@ namespace SON.EditorTools.Chapter
                     Transform v = Node("View", g.transform);
                     bool core = e.t == "core", ham = e.t == "hammer";
                     Color c = core ? new Color(0.85f, 0.95f, 1f) : ham ? Warm : Rose;
-                    SpriteActor a = Actor(v, "Sprite", core ? "prop_core_kim" : ham ? "prop_hammer_item" : "prop_dew", e.x, e.y + (core ? 1f : 0f), 0f, SortOrder.Actors);
+                    SpriteActor a = Actor(v, "Sprite", core ? "prop_core_" + s_realm.Id : ham ? "prop_hammer_item" : "prop_dew", e.x, e.y + (core ? 1f : 0f), 0f, SortOrder.Actors);
                     if (core) a.transform.localScale = Vector3.one * 1.5f;
                     Glow(v, e.x, e.y + 2f, core ? 26f : 11f, new Color(c.r, c.g, c.b, 0.65f), 0.15f);
                     Light(e.x, e.y + 2f, core ? 26f : 12f, c, core ? 0.7f : 0.4f);
-                    string flag = core ? "core_kim" : ham ? "hammer" : e.id;
-                    g.AddComponent<KeyItem>().Configure(flag, core ? "item.core" : ham ? "item.hammer" : "item.dew", core ? GoblinBoss.DefeatFlag : "", core ? "core_kim" : ham ? "hammer_item" : "dew", e.t == "dew" ? 1 : 0, v.gameObject);
+                    string flag = core ? s_realm.CoreFlag : ham ? "hammer" : e.id;
+                    g.AddComponent<KeyItem>().Configure(flag, core ? (s_realm.Chapter == 1 ? "item.core" : "item." + s_realm.CoreFlag) : ham ? "item.hammer" : "item.dew", core ? s_realm.BossFlag : "", core ? s_realm.CoreFlag : ham ? "hammer_item" : "dew", e.t == "dew" ? 1 : 0, v.gameObject);
+                    break;
+                }
+                case "anchor":
+                {
+                    var g = Obj("GrappleBud", s_actors, e.x, e.y);
+                    Actor(g.transform, "Sprite", "prop_anchor_bud", e.x, e.y, 0f, SortOrder.Actors, false, Hash(e.x, e.y, 2));
+                    Glow(g.transform, e.x, e.y, 7f, new Color(1f, 0.62f, 0.82f, 0.5f), 0.12f);
+                    Light(e.x, e.y, 8f, Rose, 0.3f);
+                    g.AddComponent<GrappleAnchor>();
+                    break;
+                }
+                case "seed": Seed(e); break;
+                case "water":
+                {
+                    var g = Obj("Water", s_hazards, e.x, e.y);
+                    g.AddComponent<WaterVolume>().Configure(new Rect(e.x, e.y, e.w * T, e.h * T), new Vector2(e.dx, e.dy));
+                    if (string.IsNullOrEmpty(e.kind)) AreaArtBuilder.Pool(g.transform, s_root, e.x, e.y + e.h * T - 0.3f, e.w * T, e.h * T, s_realm.Id == "thuy" ? 7 : 1, -1f, 1.6f);
+                    break;
+                }
+                case "updraft":
+                {
+                    var g = Obj("Updraft", s_hazards, e.x, e.y);
+                    g.AddComponent<ThermalUpdraft>().Configure(new Rect(e.x - e.w, e.y, e.w * T, e.h * T), 40f);
+                    for (float yy = 2f; yy < e.h * T; yy += 6f) { SpriteRenderer b = Still(g.transform, "Heat", "fx_beam", e.x, e.y + yy, 1f, SortOrder.Glow, true); b.transform.localScale = new Vector3(e.w * 0.6f, 1.5f, 1f); b.color = new Color(1f, 0.6f, 0.3f, 0.16f); }
+                    AreaArtBuilder.Rise(g.transform, new Rect(e.x - e.w, e.y, e.w * T, e.h * T));
+                    Light(e.x, e.y + 3f, 14f, Fire, 0.5f);
                     break;
                 }
                 case "relic":
@@ -480,6 +520,7 @@ namespace SON.EditorTools.Chapter
                 case "chime":
                 {
                     var g = Obj("Chime_" + e.id, s_actors, e.x, e.y);
+                    if (e.kind != "chime" && e.kind != "sun_mirror") { Puzzle(e, g); break; }
                     bool mirror = e.kind == "sun_mirror";
                     // màu của chuông là lời giải: bình minh đỏ, giữa trưa vàng, đêm xanh
                     Color c = mirror ? new Color(1f, 0.82f, 0.4f) : e.order == 0 ? new Color(1f, 0.36f, 0.26f) : e.order == 1 ? new Color(1f, 0.85f, 0.32f) : new Color(0.36f, 0.62f, 1f);
@@ -671,6 +712,7 @@ namespace SON.EditorTools.Chapter
         static void GateObj(LevelEnt e)
         {
             if (e.kind == "arena") return; // cửa sau của boss: Boss() dựng
+            if (s_gates.TryGetValue(e.kind, out GateLook look)) { Barrier(e, look); return; }
             bool steel = e.kind == "steel";
             var wrap = Obj("Gate_" + e.id, s_actors, e.x, e.y);
             var g = Obj("Lock", wrap.transform, e.x, e.y);
@@ -690,6 +732,7 @@ namespace SON.EditorTools.Chapter
         static void Altar(LevelEnt e)
         {
             var g = Obj("Ability_" + e.id, s_actors, e.x, e.y);
+            if (s_altars.TryGetValue(e.kind, out AltarLook look)) { Altar(e, g, look); return; }
             bool kim = e.kind == "Kim";
             Still(g.transform, "Base", "prop_emblem_wall", e.x, e.y, 1.6f, SortOrder.Props + 1);
             Transform v = Node("View", g.transform);
@@ -706,16 +749,9 @@ namespace SON.EditorTools.Chapter
         /// <summary>Boss ghép từ các khúc của atlas Props_Colossus (Tools/son-art/build-colossus.mjs).</summary>
         static void Boss(LevelEnt e)
         {
-            const string TuningPath = "Assets/_Project/Data/Enemies/Chapter1/ColossusTuning.asset";
-            var tuning = AssetDatabase.LoadAssetAtPath<ColossusTuningSO>(TuningPath);
-            if (tuning == null)
-            {
-                tuning = ScriptableObject.CreateInstance<ColossusTuningSO>();
-                tuning.Defaults();
-                System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(TuningPath));
-                AssetDatabase.CreateAsset(tuning, TuningPath);
-            }
-            PropAtlas atlas = PropAtlas.Load("Colossus");
+            BossTable.Look look = BossTable.Of(e.id);
+            ColossusTuningSO tuning = BossTable.Tuning(e.id);
+            PropAtlas atlas = PropAtlas.Load(look.atlas);
             Material mat = SpriteSheets.Mat("Sprite", "SON/Sprite", null, false);
             const int Back = SortOrder.Ledge + 2;
             SpriteRenderer Part(string n, string sprite, Transform p, float x, float y, float z, int order)
@@ -734,15 +770,15 @@ namespace SON.EditorTools.Chapter
                 r.transform.localPosition = new Vector3(x, y, -0.1f);
                 return r;
             }
-            var g = Obj("Boss_Goblin", s_actors, e.x, e.y);
+            var g = Obj("Boss_" + e.id, s_actors, e.x, e.y);
             Transform root = g.transform;
             Transform body = Part("Body", "torso", root, 0f, 0f, 0.6f, Back + 2).transform;
             Part("Core", "core", body, 0f, 15.9f, -0.05f, Back + 3);
-            SpriteRenderer coreGlow = Shine(body, 0f, 15.9f, 22f, new Color(1f, 0.62f, 0.28f, 0f), Back + 9);
+            SpriteRenderer coreGlow = Shine(body, 0f, 15.9f, 22f, new Color(look.glow.r, look.glow.g, look.glow.b, 0f), Back + 9);
             Transform door = Part("Door", "door", body, 0f, 15.9f, -0.1f, Back + 4).transform;
             Transform head = Part("Head", "head", body, 0f, 23.1f, -0.2f, Back + 7).transform;
             Transform jaw = Part("Jaw", "jaw", head, 0f, 1.9f, 0.02f, Back + 6).transform;
-            var eyes = new[] { Shine(head, -2.75f, 6.2f, 6f, new Color(1f, 0.55f, 0.2f, 0.1f), Back + 8), Shine(head, 2.75f, 6.2f, 6f, new Color(1f, 0.55f, 0.2f, 0.1f), Back + 8) };
+            var eyes = new[] { Shine(head, -look.eye.x, look.eye.y, 6f, look.eyeColor, Back + 8), Shine(head, look.eye.x, look.eye.y, 6f, look.eyeColor, Back + 8) };
             var arms = new ColossusArm[2];
             var anchors = new Dictionary<string, Transform>();
             Transform Anchor(string n, Transform p, float x, float y) { Transform t = Node("Anchor_" + n, p); t.localPosition = new Vector3(x, y, -0.3f); return anchors[n] = t; }
@@ -789,17 +825,17 @@ namespace SON.EditorTools.Chapter
             target.SetSize(new Vector2(9f, 7f));
             core.AddComponent<CombatTargetFx>();
             SpriteRenderer beam = Still(root, "Breath", "fx_beam", e.x, e.y, -0.3f, SortOrder.Player + 1, true);
-            beam.color = new Color(1f, 0.62f, 0.25f, 1f);
+            beam.color = look.beam;
             SpriteRenderer halo = Shine(root, 0f, 0f, 10f, new Color(0.8f, 0.76f, 1f, 0.5f), SortOrder.Player - 1);
             Transform gates = Node("BossGates", s_actors);
             var list = new List<Transform> { ArenaGate(gates, e.x0 + 1f, FloorAt(e.x0 + 1f, e.y + 1f)) };
             LevelEnt after = s_l.ents.FirstOrDefault(q => q.t == "gate" && q.kind == "arena");
             list.Add(ArenaGate(gates, after != null ? after.x : e.x1 - 1f, e.y));
-            g.AddComponent<GoblinBoss>().Configure(tuning, target, list.ToArray(), e.x0, e.x1, body, head, jaw, door, arms, weak, coreGlow, beam, eyes, halo);
+            g.AddComponent<ColossusBoss>().Configure(tuning, target, list.ToArray(), e.x0, e.x1, body, head, jaw, door, arms, weak, coreGlow, beam, eyes, halo);
             // lùi máy quay cho thấy trọn người nó
             Obj("BossVista", s_actors, e.x, e.y).AddComponent<VistaZoneTrigger>().Configure(new Rect(e.x0 + 2f, e.y - 4f, e.x1 - e.x0 - 4f, 56f), 0.35f);
-            foreach (float lx in new[] { -30f, 0f, 30f }) Light(e.x + lx, e.y + 6f, 30f, Fire, 0.4f);
-            Light(e.x, e.y + 26f, 34f, new Color(1f, 0.75f, 0.55f), 0.4f);
+            foreach (float lx in new[] { -30f, 0f, 30f }) Light(e.x + lx, e.y + 6f, 30f, look.light, 0.4f);
+            Light(e.x, e.y + 26f, 34f, Color.Lerp(look.light, Color.white, 0.4f), 0.4f);
         }
     }
 }

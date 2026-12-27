@@ -94,10 +94,11 @@ namespace SON.EditorTools.Chapter
             }
         }
 
-        internal struct Macro { public int D1, D2, Turn, Hold, Dash, Regrab, Climb; public bool Jump, Grab, DropThru, Walk; public int Steps; }
+        internal struct Macro { public int D1, D2, Turn, Hold, Dash, Regrab, Climb, Again, Latch, Let; public bool Jump, Grab, DropThru, Walk, Glide; public int Steps; }
 
-        static List<Macro> Macros(bool wall)
+        static List<Macro> Macros(Ability ab, bool anchors)
         {
+            bool wall = ab.HasFlag(Ability.WallCling), twice = ab.HasFlag(Ability.BloomJump), glide = ab.HasFlag(Ability.ThermalGlide), vine = anchors && ab.HasFlag(Ability.VineGrapple);
             var m = new List<Macro>();
             foreach (int d in new[] { -1, 1 })
             {
@@ -114,7 +115,29 @@ namespace SON.EditorTools.Chapter
                 }
                 m.Add(new Macro { Walk = true, D1 = d, D2 = -d, Turn = 14, Steps = 40, Dash = -1 });
                 m.Add(new Macro { DropThru = true, D1 = 0, D2 = d, Turn = 12, Dash = -1, Steps = 260 });
+                if (twice)
+                {
+                    // nhảy kép: nhịp hai ở gần đỉnh hoặc lúc đã rơi, có hoặc không lướt sau đó
+                    foreach (int again in new[] { 16, 30, 44 })
+                    {
+                        m.Add(new Macro { Jump = true, D1 = d, D2 = d, Hold = 300, Again = again, Dash = -1, Steps = 320 });
+                        m.Add(new Macro { Jump = true, D1 = d, D2 = d, Hold = 300, Again = again, Dash = again + 14, Steps = 320 });
+                    }
+                    foreach (int turn in new[] { 14, 30, 46 }) m.Add(new Macro { Jump = true, D1 = 0, D2 = d, Turn = turn, Hold = 300, Again = 24, Dash = -1, Steps = 320 });
+                    m.Add(new Macro { Jump = true, D1 = d, D2 = -d, Turn = 24, Hold = 300, Again = 24, Dash = -1, Steps = 320 });
+                }
+                if (vine)
+                    foreach (int latch in new[] { 6, 16, 28 })
+                        foreach (int let in new[] { 26, 40, 56, 76 })
+                            foreach (int dash in new[] { -1, 10 })
+                                m.Add(new Macro { Jump = true, D1 = d, D2 = d, Hold = 40, Latch = latch, Let = let, Dash = dash < 0 ? -1 : latch + let + dash, Steps = 420 });
+                if (glide)
+                {
+                    m.Add(new Macro { Jump = true, D1 = d, D2 = d, Hold = 40, Glide = true, Again = twice ? 26 : 0, Dash = -1, Steps = 900 });
+                    foreach (int turn in new[] { 60, 120, 200, 300 }) m.Add(new Macro { Jump = true, D1 = 0, D2 = d, Turn = turn, Hold = 40, Glide = true, Dash = -1, Steps = 900 });
+                }
                 if (!wall) continue;
+                if (twice) foreach (int again in new[] { 16, 34 }) m.Add(new Macro { Jump = true, D1 = d, D2 = d, Hold = 300, Again = again, Dash = -1, Grab = true, Steps = 320 });
                 foreach (int dash in new[] { -1, 12, 24 }) m.Add(new Macro { Jump = true, D1 = d, D2 = d, Hold = 40, Dash = dash, Grab = true, Steps = 260 });
                 m.Add(new Macro { Jump = true, D1 = d, D2 = -d, Turn = 14, Hold = 40, Dash = -1, Grab = true, Steps = 260 });
                 m.Add(new Macro { Walk = true, D1 = d, D2 = d, Grab = true, Steps = 20, Dash = -1 });
@@ -134,6 +157,13 @@ namespace SON.EditorTools.Chapter
             new Macro { D1 = -1, D2 = -1, Dash = -1, Steps = 260 },
         };
 
+        /// <summary>Bơi: tám hướng, và lao từ dưới nước lên bờ.</summary>
+        static readonly Macro[] SwimMacros =
+        {
+            new Macro { D1 = 1, D2 = 1, Climb = 0, Dash = -1, Steps = 40 }, new Macro { D1 = -1, D2 = -1, Dash = -1, Steps = 40 }, new Macro { Climb = 1, Dash = -1, Steps = 40, Glide = true }, new Macro { Climb = -1, Dash = -1, Steps = 40, Glide = true },
+            new Macro { D1 = 1, D2 = 1, Climb = 1, Dash = 0, Steps = 40, Glide = true }, new Macro { D1 = -1, D2 = -1, Climb = 1, Dash = 0, Steps = 40, Glide = true }, new Macro { D1 = 1, D2 = 1, Climb = -1, Dash = 0, Steps = 40, Glide = true }, new Macro { D1 = -1, D2 = -1, Climb = -1, Dash = 0, Steps = 40, Glide = true },
+        };
+
         internal struct NodeData { public Vector2 P; public float T; public int Side; }
 
         static long Key(Vector2 p, int side) => ((long)(side + 1) << 48) | ((long)Mathf.RoundToInt(p.x) << 24) | (uint)Mathf.RoundToInt(p.y * (side == 0 ? 2f : 1f));
@@ -149,13 +179,18 @@ namespace SON.EditorTools.Chapter
             readonly List<Rect> _still = new List<Rect>(), _all = new List<Rect>();
             readonly PlayerMotor _motor;
             readonly List<Macro> _macros;
+            readonly List<Vector2> _anchors = new List<Vector2>();
+            readonly List<(Rect area, Vector2 flow, bool water)> _env = new List<(Rect, Vector2, bool)>();
+            readonly MovementTuningSO _tune;
             internal readonly Dictionary<long, NodeData> Nodes = new Dictionary<long, NodeData>();
             readonly Dictionary<long, List<(long from, float cost)>> _into = new Dictionary<long, List<(long, float)>>();
             Dictionary<long, float> _value;
             readonly Dictionary<long, int> _visits = new Dictionary<long, int>();
             Action<Vector2, float, int, int> _reach;
 
-            public Route(LevelFile l, bool wall)
+            public Route(LevelFile l, bool wall) : this(l, wall ? Ability.Dash | Ability.WallCling : Ability.Dash) { }
+
+            public Route(LevelFile l, Ability ab)
             {
                 Level = l;
                 _body.L = l;
@@ -170,6 +205,14 @@ namespace SON.EditorTools.Chapter
                     }
                 _all.AddRange(_still);
                 foreach (LevelEnt e in l.ents)
+                {
+                    if (e.t == "anchor") _anchors.Add(new Vector2(e.x, e.y));
+                    else if (e.t == "water") _env.Add((new Rect(e.x, e.y, e.w * 2f, e.h * 2f), new Vector2(e.dx, e.dy), true));
+                    else if (e.t == "stop" && l.theme == "ReCay") _all.Add(new Rect(e.x - 2.8f, e.y - 0.4f, 5.6f, 0.4f));
+                    else if (e.t == "seed") for (int k = 0; k < Mathf.Max(1, e.n); k++) { Vector2 at = ChapterSceneBuilder.SeedLeaf(e, k); _all.Add(new Rect(at.x - 2.8f, at.y - 0.4f, 5.6f, 0.4f)); }
+                    else if (e.t == "updraft") _env.Add((new Rect(e.x - e.w, e.y, e.w * 2f, e.h * 2f), new Vector2(0f, 40f), false));
+                }
+                foreach (LevelEnt e in l.ents)
                     if (e.t == "gearplat" || e.t == "crumble")
                         for (int k = 0; k <= (e.t == "crumble" ? 0 : 2); k++) _all.Add(new Rect(e.x + e.dx * k * 0.5f - 3.1f, e.y + e.dy * k * 0.5f - 0.4f, 6.2f, 0.4f));
                 var tuning = AssetDatabase.LoadAssetAtPath<MovementTuningSO>("Assets/_Project/Data/Player/MovementTuning_Default.asset");
@@ -181,8 +224,14 @@ namespace SON.EditorTools.Chapter
                     tuning.maxRunSpeed *= 0.88f;
                     tuning.dashDistance *= 0.85f;
                 }
-                _motor = new PlayerMotor(tuning) { AirJumpLimit = 0, WallClingEnabled = wall, SlamEnabled = false, PillarEnabled = false, GlideEnabled = false, SolarEnabled = false };
-                _macros = Macros(wall);
+                _tune = tuning;
+                _motor = new PlayerMotor(tuning)
+                {
+                    AirJumpLimit = ab.HasFlag(Ability.BloomJump) ? tuning.maxAirJumps : 0, WallClingEnabled = ab.HasFlag(Ability.WallCling), SlamEnabled = false, PillarEnabled = false,
+                    GlideEnabled = ab.HasFlag(Ability.ThermalGlide), SolarEnabled = false, DiveEnabled = ab.HasFlag(Ability.HydroDash), HydroDashEnabled = ab.HasFlag(Ability.HydroDash),
+                };
+                _macros = Macros(ab, _anchors.Count > 0);
+                if (ab.HasFlag(Ability.HydroDash) && _env.Exists(v => v.water)) _macros.AddRange(SwimMacros);
             }
 
             internal IReadOnlyList<Macro> For(int side) => side == 0 ? (IReadOnlyList<Macro>)_macros : ClingMacros;
@@ -194,8 +243,36 @@ namespace SON.EditorTools.Chapter
                 return new MotorInput
                 {
                     MoveX = dir, MoveY = m.DropThru && i == 0 ? -1f : m.Climb, JumpPressed = (m.Jump || m.DropThru) && i == 0,
-                    JumpHeld = m.Jump && i < m.Hold, DashPressed = i == m.Dash, GrabHeld = m.Grab || m.Climb != 0 || m.Regrab > 0 && i >= m.Regrab,
+                    JumpHeld = m.Jump && i < m.Hold, DashPressed = i == m.Dash, GrabHeld = m.Grab || m.Climb != 0 && !m.Glide || m.Glide && i > 24 || m.Regrab > 0 && i >= m.Regrab,
                 };
+            }
+
+            /// <summary>Nụ hoa gần nhất trong tầm móc và không bị đất che (như <see cref="GrappleAnchor.Query"/>).</summary>
+            bool Anchor(Vector2 c, out Vector2 best)
+            {
+                best = default;
+                float min = _tune.grappleRadius * 0.96f;
+                foreach (Vector2 a in _anchors)
+                {
+                    float d = Vector2.Distance(a, c);
+                    if (d >= min || a.y < c.y) continue;
+                    bool clear = true;
+                    for (float q = 0f; q < d && clear; q += 0.8f) { Vector2 s = Vector2.Lerp(c, a, q / d); clear = !Level.Solid(Mathf.FloorToInt(s.x / 2f), Mathf.FloorToInt(s.y / 2f)); }
+                    if (clear) { min = d; best = a; }
+                }
+                return min < _tune.grappleRadius * 0.96f;
+            }
+
+            EnvironmentSample Env(Vector2 c)
+            {
+                EnvironmentSample s = EnvironmentSample.None;
+                foreach (var v in _env)
+                {
+                    if (!v.area.Contains(c)) continue;
+                    if (v.water) { s.InWater = true; s.WaterSurfaceY = Mathf.Max(s.WaterSurfaceY, v.area.yMax); s.Current += v.flow; }
+                    else s.Updraft += v.flow.y * Mathf.Clamp01((v.area.yMax - c.y) / (v.area.height * 0.25f));
+                }
+                return s;
             }
 
             void Run(Vector2 from, int side, in Macro m)
@@ -215,11 +292,25 @@ namespace SON.EditorTools.Chapter
                     if (!_body.OnThin) return;
                     _body.Drop = 0.22f;
                 }
-                bool left = false;
+                bool left = false, hung = false;
+                int letGo = 0;
                 for (int i = 0; i < m.Steps; i++)
                 {
                     MotorInput input = InputAt(m, i, side);
                     if (m.DropThru) { input.JumpPressed = false; input.MoveY = 0f; }
+                    if (m.Again > 0 && i == m.Again) input.JumpPressed = true;
+                    if (_env.Count > 0) _motor.SetEnvironment(Env(_body.P + new Vector2(0f, H * 0.5f)));
+                    if (m.Latch > 0)
+                    {
+                        if (!hung && i >= m.Latch && i < m.Latch + 14 && !_motor.Grounded && Anchor(_body.P + new Vector2(0f, H * 0.5f), out Vector2 hook))
+                        {
+                            _motor.BeginGrapple(hook, Vector2.Distance(hook, _body.P + new Vector2(0f, H * 0.5f)) * _tune.grappleSnap);
+                            hung = true;
+                            letGo = i + m.Let;
+                        }
+                        else if (!hung && i >= m.Latch + 14) return;
+                        if (hung && i == letGo && _motor.IsGrappling) _motor.ReleaseGrapple(_tune.grappleReleaseBoost);
+                    }
                     MoveResult r = _body.Move(_motor.Step(input, Dt));
                     _motor.ApplyResult(r);
                     bool grounded = _motor.Grounded;
@@ -229,6 +320,8 @@ namespace SON.EditorTools.Chapter
                     if (_motor.IsWallClinging && (m.Climb == 0 ? i > 2 : i % 12 == 11)) { _reach(_body.P, cost, _motor.WallSide, i + 1); if (m.Climb == 0) return; }
                     if (grounded && (left || m.Walk && i % 8 == 7)) _reach(_body.P, cost + (m.Dash >= 0 ? 0.6f : 0f), 0, i + 1);
                     if (grounded && left && i > 2) return;
+                    // đang bơi: mỗi nhịp là một chỗ dừng được
+                    if (_motor.IsSwimming && i % 20 == 19) { _reach(_body.P, cost, 0, i + 1); if (m.Steps < 100) return; }
                 }
             }
 
@@ -335,7 +428,9 @@ namespace SON.EditorTools.Chapter
         }
 
         /// <summary>Chỗ vào được mà không còn đường ra lối thoát (hố kẹt).</summary>
-        public static List<string> Traps(string area, bool wall, Vector2? goal = null)
+        public static List<string> Traps(string area, bool wall, Vector2? goal = null) => Traps(area, Of(wall), goal);
+        static Ability Of(bool wall) => wall ? Ability.Dash | Ability.WallCling : Ability.Dash;
+        public static List<string> Traps(string area, Ability wall, Vector2? goal = null)
         {
             LevelFile l = Load(area);
             LevelEnt s = l.ents.First(e => e.t == "entry" && e.id == "start"), x = l.ents.Last(e => e.t == "exit");
@@ -348,9 +443,9 @@ namespace SON.EditorTools.Chapter
             return found.OrderBy(v => v.x).Select(v => $"{v.x:0},{v.y:0}").ToList();
         }
 
-        public static LevelFile Load(string area) => JsonUtility.FromJson<LevelFile>(AssetDatabase.LoadAssetAtPath<TextAsset>($"{ChapterSceneBuilder.LevelDir}/{area}.json").text);
+        public static LevelFile Load(string area) => JsonUtility.FromJson<LevelFile>(AssetDatabase.LoadAssetAtPath<TextAsset>(ChapterSceneBuilder.LevelPath(area)).text);
 
-        static Dictionary<long, NodeData> Flood(LevelFile l, string entry, bool wall)
+        static Dictionary<long, NodeData> Flood(LevelFile l, string entry, Ability wall)
         {
             LevelEnt s = l.ents.First(e => e.t == "entry" && e.id == entry);
             return new Route(l, wall).Flood(new Vector2(s.x, s.y)).Nodes;
@@ -360,13 +455,14 @@ namespace SON.EditorTools.Chapter
         public static string Near(string area, bool wall, float x0, float x1, float y0, float y1)
         {
             LevelFile l = Load(area);
-            return string.Join(" ", Flood(l, "start", wall).Values.Where(n => n.P.x >= x0 && n.P.x <= x1 && n.P.y >= y0 && n.P.y <= y1).OrderBy(n => n.P.x).Select(n => $"{n.P.x:0.#},{n.P.y:0.#}"));
+            return string.Join(" ", Flood(l, "start", Of(wall)).Values.Where(n => n.P.x >= x0 && n.P.x <= x1 && n.P.y >= y0 && n.P.y <= y1).OrderBy(n => n.P.x).Select(n => $"{n.P.x:0.#},{n.P.y:0.#}"));
         }
 
-        static readonly HashSet<string> Targets = new HashSet<string> { "exit", "shrine", "npc", "relic", "chime", "event", "forge", "ability", "dew", "hammer", "core", "ore", "plant", "mineral", "stele", "sign", "gate", "zone", "entry", "enemy", "tree" };
+        static readonly HashSet<string> Targets = new HashSet<string> { "exit", "shrine", "npc", "relic", "chime", "event", "forge", "ability", "dew", "hammer", "core", "ore", "plant", "mineral", "stele", "sign", "gate", "zone", "entry", "enemy", "tree", "seed" };
 
         /// <summary>Báo cáo một khu: vật không tới được, và thời gian tới lối ra.</summary>
-        public static string Check(string area, bool wall, out List<string> missing, out float exitTime)
+        public static string Check(string area, bool wall, out List<string> missing, out float exitTime) => Check(area, Of(wall), out missing, out exitTime);
+        public static string Check(string area, Ability wall, out List<string> missing, out float exitTime)
         {
             LevelFile l = Load(area);
             Dictionary<long, NodeData> f = Flood(l, "start", wall);
@@ -390,10 +486,11 @@ namespace SON.EditorTools.Chapter
         [MenuItem("SON/Chapter 1/Check Reachability")]
         static void Menu()
         {
-            foreach (string a in ChapterSceneBuilder.Areas) Debug.Log("[SON] " + Check(a, HasWall(a), out _, out _));
+            foreach (string a in ChapterSceneBuilder.Areas) Debug.Log("[SON] " + Check(a, AbilityAt(a), out _, out _));
         }
 
         /// <summary>Khu nào SON đã có Bám Tường khi tới lần đầu (lấy từ bảng tiến trình của GameFlow).</summary>
         public static bool HasWall(string area) => GameFlow.TestStarts.First(t => t.Area == area).Abilities.HasFlag(Ability.WallCling);
+        public static Ability AbilityAt(string area) => GameFlow.TestStarts.First(t => t.Area == area).Abilities;
     }
 }

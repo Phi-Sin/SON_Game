@@ -19,6 +19,13 @@ namespace SON.Chapter
         public Vector2 Size => size;
         public void Configure(string area, string entry, string k, string n, Vector2 s) { toArea = area; toEntry = entry; kind = k; need = n; size = s; }
 
+        /// <summary>Vì sao chưa đi được: thiếu Lõi của vùng này, hoặc câu riêng của lối ra ("exit.&lt;cờ&gt;").</summary>
+        string Notice()
+        {
+            Realm r = Realms.OfCore(need);
+            return r != null ? r.CoreLeft : Story.Text("exit." + need);
+        }
+
         void Update()
         {
             PlayerHealth p = PlayerHealth.Current;
@@ -28,7 +35,7 @@ namespace SON.Chapter
             if (!_armed) return;
             if (!string.IsNullOrEmpty(need) && !WorldState.Has(need))
             {
-                if (Time.time > _warn) { _warn = Time.time + 4f; ChapterUI.Toast("Lõi Kim vẫn còn ở phía sau"); }
+                if (Time.time > _warn) { _warn = Time.time + 4f; ChapterUI.Toast(Notice()); }
                 return;
             }
             _armed = false;

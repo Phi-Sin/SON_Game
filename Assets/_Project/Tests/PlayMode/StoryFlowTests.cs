@@ -44,7 +44,7 @@ namespace SON.Tests
             for (int i = SceneManager.sceneCount - 1; i >= 0; i--)
             {
                 Scene s = SceneManager.GetSceneAt(i);
-                if (s != empty && (s.name == "PersistentCore" || s.name.StartsWith(GameFlow.ScenePrefix))) yield return SceneManager.UnloadSceneAsync(s);
+                if (s != empty && (s.name == "PersistentCore" || Realms.IsAreaScene(s.name))) yield return SceneManager.UnloadSceneAsync(s);
             }
         }
 

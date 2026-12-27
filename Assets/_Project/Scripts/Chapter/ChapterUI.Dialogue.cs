@@ -230,7 +230,7 @@ namespace SON.Chapter
             f.Img.localScale = new Vector3(flip ? -1f : 1f, 1f, 1f);
             f.Img.anchoredPosition = Vector2.zero;
             if (f.Clip != null) { f.Face.sprite = f.Clip.frames[0]; f.Img.pivot = new Vector2(0.5f, 0.5f); f.Img.sizeDelta = new Vector2(262f, 262f); return; }
-            Sprite giant = GoblinBoss.Current != null ? GoblinBoss.Current.HeadSprite : null;
+            Sprite giant = ColossusBoss.Current != null ? ColossusBoss.Current.HeadSprite : null;
             if (giant != null)
             {
                 f.Face.sprite = giant;

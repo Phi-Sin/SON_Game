@@ -26,6 +26,8 @@ namespace SON.Chapter
     [Serializable] public class StoryBeat { public string act, who, key, text; public float x, y, t, k; }
     [Serializable] public class StoryScene { public string id; public StoryBeat[] beats; }
 
+    [Serializable] public class StoryEnding { public string id; public StoryShot[] shots; }
+
     [Serializable]
     public class StoryFile
     {
@@ -37,6 +39,8 @@ namespace SON.Chapter
         public StoryTip[] tips;
         public StoryQuiz[] quizzes;
         public StoryScene[] scenes;
+        /// <summary>Phim kết của các vùng sau vùng đầu; id là <see cref="Realm.Id"/>.</summary>
+        public StoryEnding[] endings;
     }
 
     /// <summary>Lời thoại, bảng chỉ dẫn, nhiệm vụ, phân cảnh của chương 1, đọc từ <c>Data/Story/chapter1.json</c>.</summary>
@@ -71,6 +75,12 @@ namespace SON.Chapter
         public static string Text(string id) => File != null && id != null && s_texts.TryGetValue(id, out string t) ? t : id;
         public static StoryDialog Dialog(string id) => File != null && id != null && s_dialogs.TryGetValue(id, out var d) ? d : null;
         public static StoryScene Scene(string id) => File != null && id != null && s_scenes.TryGetValue(id, out var s) ? s : null;
+
+        public static StoryShot[] Ending(string realm)
+        {
+            if (File.endings != null) foreach (var e in s_file.endings) if (e.id == realm) return e.shots;
+            return s_file.ending;
+        }
 
         public static StoryNpc Npc(string id)
         {
