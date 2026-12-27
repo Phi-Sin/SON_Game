@@ -222,7 +222,7 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 - [x] P7-06 Nhạc nền động 3 lớp cho Hub + Kim; SFX Phá Giáp / Trung tính / Hấp thụ (xem P4-13). Còn chờ Phi nghe thử
 - [ ] P7-07 Hiệu năng: 60 FPS GTX 1060, < 150 batches, VRAM < 512 MB
 - [ ] P7-08 (**chờ Phi chơi thử**, 27/12/2026) Vùng Mộc (Rừng Nguyên Sinh Cổ Thụ) + quái Mộc (cây ăn thịt, côn trùng, bò sát) + Boss **Cự Viên Cổ Thụ**; NPC Mien + Vườn Giả Kim; Đột Kích #1 (MQ-04). Đã có trên nhánh `feat/P7-08-moc`: 5 khu (Đồng Cỏ Lớn, Bìa Rừng, Rừng Già, Rễ Cổ Thụ, Lồng Cây), 4 loài quái nhỏ, 3 mini boss, boss Cự Viên Cổ Thụ, Móc Dây Leo, Nhảy Kép, thử thách leo mầm cây, 5 NPC, 5 nhiệm vụ; máy chơi thử đi hết từ Đồng Cỏ tới lúc rừng hồi sinh. Đột Kích #1 có từ 28/12/2026 (P4-11). **Chưa có**: Vườn Giả Kim nâng cấp được
-- [ ] P7-09 Demo: build Windows, playtest 5–10 người, sửa lỗi, trang Steam / itch.io (trailer, ảnh chụp)
+- [ ] P7-09 (**đang làm**, 28/12/2026: menu `SON/Build/Windows Demo` xuất được, nhưng bản chạy sập khi nạp khu thứ 18, nhật ký báo `level18 is corrupted, Position out of bounds`. Chưa rõ nguyên nhân; bước kế: xuất sạch với `CleanBuildCache` rồi chạy lại `SON.exe -sontour <thư mục>`) Demo: build Windows, playtest 5–10 người, sửa lỗi, trang Steam / itch.io (trailer, ảnh chụp)
 
 **Xong khi:** demo 1.5–2 giờ được người ngoài chơi hết không cần hướng dẫn.
 
