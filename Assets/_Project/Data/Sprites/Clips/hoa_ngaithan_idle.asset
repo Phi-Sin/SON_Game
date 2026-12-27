@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: hoa_ngaithan_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -106881125, guid: e9fe41c1b0b7b274996b2d741b1ad24b, type: 3}
+  - {fileID: -208225692, guid: e9fe41c1b0b7b274996b2d741b1ad24b, type: 3}
+  - {fileID: 1403345860, guid: e9fe41c1b0b7b274996b2d741b1ad24b, type: 3}
+  - {fileID: -386070869, guid: e9fe41c1b0b7b274996b2d741b1ad24b, type: 3}
+  - {fileID: -174781456, guid: e9fe41c1b0b7b274996b2d741b1ad24b, type: 3}
+  - {fileID: -1323344469, guid: e9fe41c1b0b7b274996b2d741b1ad24b, type: 3}
+  - {fileID: -495326632, guid: e9fe41c1b0b7b274996b2d741b1ad24b, type: 3}
+  - {fileID: -670224984, guid: e9fe41c1b0b7b274996b2d741b1ad24b, type: 3}
+  fps: 8
+  loop: 1
+  source: son-art/hoa_ngaithan_idle
+  hands: []

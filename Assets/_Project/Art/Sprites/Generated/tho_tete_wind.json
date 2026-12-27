@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "tho_tete_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 120
+   }
+  },
+  {
+   "filename": "tho_tete_wind_1",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 200,
+    "h": 120
+   }
+  },
+  {
+   "filename": "tho_tete_wind_2",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 200,
+    "h": 120
+   }
+  },
+  {
+   "filename": "tho_tete_wind_3",
+   "frame": {
+    "x": 600,
+    "y": 0,
+    "w": 200,
+    "h": 120
+   }
+  }
+ ],
+ "meta": {
+  "image": "tho_tete_wind.png",
+  "size": {
+   "w": 800,
+   "h": 120
+  },
+  "pixelfx": {
+   "id": "son-art/tho_tete_wind",
+   "fps": 10,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    104,
+    112
+   ]
+  }
+ }
+}

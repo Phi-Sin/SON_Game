@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "thuy_longden_idle_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_idle_1",
+   "frame": {
+    "x": 380,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_idle_2",
+   "frame": {
+    "x": 760,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_idle_3",
+   "frame": {
+    "x": 1140,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_idle_4",
+   "frame": {
+    "x": 1520,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_idle_5",
+   "frame": {
+    "x": 1900,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_idle_6",
+   "frame": {
+    "x": 2280,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_idle_7",
+   "frame": {
+    "x": 2660,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  }
+ ],
+ "meta": {
+  "image": "thuy_longden_idle.png",
+  "size": {
+   "w": 3040,
+   "h": 320
+  },
+  "pixelfx": {
+   "id": "son-art/thuy_longden_idle",
+   "fps": 8,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    190,
+    160
+   ]
+  }
+ }
+}

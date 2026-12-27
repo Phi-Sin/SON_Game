@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: thuy_cachuon_attack
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1258515980, guid: dc529e33e8d32984887bdf094ff5e39a, type: 3}
+  - {fileID: -1201084121, guid: dc529e33e8d32984887bdf094ff5e39a, type: 3}
+  - {fileID: 1533679111, guid: dc529e33e8d32984887bdf094ff5e39a, type: 3}
+  - {fileID: -592212189, guid: dc529e33e8d32984887bdf094ff5e39a, type: 3}
+  fps: 16
+  loop: 1
+  source: son-art/thuy_cachuon_attack
+  hands: []

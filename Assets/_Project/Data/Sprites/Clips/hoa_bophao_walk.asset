@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: hoa_bophao_walk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -996229077, guid: bcb958bf680af3a4195eb3759bbe5c0d, type: 3}
+  - {fileID: -883815120, guid: bcb958bf680af3a4195eb3759bbe5c0d, type: 3}
+  - {fileID: -1206355476, guid: bcb958bf680af3a4195eb3759bbe5c0d, type: 3}
+  - {fileID: 1901871130, guid: bcb958bf680af3a4195eb3759bbe5c0d, type: 3}
+  - {fileID: -222303696, guid: bcb958bf680af3a4195eb3759bbe5c0d, type: 3}
+  - {fileID: -1418075933, guid: bcb958bf680af3a4195eb3759bbe5c0d, type: 3}
+  - {fileID: -1522958446, guid: bcb958bf680af3a4195eb3759bbe5c0d, type: 3}
+  - {fileID: -398637638, guid: bcb958bf680af3a4195eb3759bbe5c0d, type: 3}
+  fps: 13
+  loop: 1
+  source: son-art/hoa_bophao_walk
+  hands: []

@@ -2,7 +2,7 @@
 // Mọi hàm nhận (t 0..1, talk 0/1). Vẽ bằng Cel nên chân dung hộp thoại dùng lại đúng hàm này ở độ phân giải cao hơn (actors/face.mjs).
 import { Cel, ramp, add, pol, rot, hex } from './raster.mjs';
 import { STEEL, DARK, BRASS, RUST, VERD, HOT, INK, gear, grime, rivet } from './metal.mjs';
-import moc from './folk-moc.mjs';
+import moc from './folk-moc.mjs'; import sau from './folk-sau.mjs';
 export const BIG = { w: 88, h: 96, ox: 44, oy: 88 }; const TAU = Math.PI * 2, S = Math.sin, C = Math.cos;
 /** Chân dung: view = khung cắt quanh mặt, mouth 0/1, blink 0/1. */
 export const VIEW = { cel: null, mouth: null, blink: null };
@@ -157,4 +157,4 @@ export function thepcon(t, talk = 0) {
 }
 /** id → [hàm vẽ, tâm mặt, nửa cạnh khung chân dung] (đơn vị pixel gốc). */
 export const FOLK = { vui: [vui, [2, 32], 19], mien: [mien, [2, 51], 19], rii: [rii, [1, 40], 17], badong: [badong, [2, 50], 18], tictac: [tictac, [1, 55], 20], muc: [muc, [2, 50], 18], hac: [hac, [14, 52], 18], khien: [khien, [1, 48], 22], vodanh: [vodanh, [1, 49], 18], dongcon: [dongcon, [1, 38], 18], thach: [thach, [3, 56], 21], vong: [vong, [2, 56], 18], thepcon: [thepcon, [1, 35], 17] };
-Object.assign(FOLK, moc({ cel, look, glowEye, mouth, lid, jaw }));
+for (const more of [moc, sau]) Object.assign(FOLK, more({ cel, look, glowEye, mouth, lid, jaw }));

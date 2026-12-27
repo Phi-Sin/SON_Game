@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "hoa_rongthan_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 480,
+    "h": 440
+   }
+  },
+  {
+   "filename": "hoa_rongthan_hurt_1",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 480,
+    "h": 440
+   }
+  },
+  {
+   "filename": "hoa_rongthan_hurt_2",
+   "frame": {
+    "x": 960,
+    "y": 0,
+    "w": 480,
+    "h": 440
+   }
+  }
+ ],
+ "meta": {
+  "image": "hoa_rongthan_hurt.png",
+  "size": {
+   "w": 1440,
+   "h": 440
+  },
+  "pixelfx": {
+   "id": "son-art/hoa_rongthan_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    240,
+    220
+   ]
+  }
+ }
+}

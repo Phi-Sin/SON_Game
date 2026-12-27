@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "thuy_bachtuoc_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_wind_1",
+   "frame": {
+    "x": 460,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_wind_2",
+   "frame": {
+    "x": 920,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_wind_3",
+   "frame": {
+    "x": 1380,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_wind_4",
+   "frame": {
+    "x": 1840,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_wind_5",
+   "frame": {
+    "x": 2300,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  }
+ ],
+ "meta": {
+  "image": "thuy_bachtuoc_wind.png",
+  "size": {
+   "w": 2760,
+   "h": 280
+  },
+  "pixelfx": {
+   "id": "son-art/thuy_bachtuoc_wind",
+   "fps": 10,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    230,
+    262
+   ]
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "hoa_ngaithan_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 150
+   }
+  },
+  {
+   "filename": "hoa_ngaithan_hurt_1",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 150,
+    "h": 150
+   }
+  },
+  {
+   "filename": "hoa_ngaithan_hurt_2",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 150,
+    "h": 150
+   }
+  }
+ ],
+ "meta": {
+  "image": "hoa_ngaithan_hurt.png",
+  "size": {
+   "w": 450,
+   "h": 150
+  },
+  "pixelfx": {
+   "id": "son-art/hoa_ngaithan_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    75,
+    75
+   ]
+  }
+ }
+}

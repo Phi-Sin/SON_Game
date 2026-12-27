@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "tho_ruanui_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 270
+   }
+  },
+  {
+   "filename": "tho_ruanui_attack_1",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 420,
+    "h": 270
+   }
+  },
+  {
+   "filename": "tho_ruanui_attack_2",
+   "frame": {
+    "x": 840,
+    "y": 0,
+    "w": 420,
+    "h": 270
+   }
+  },
+  {
+   "filename": "tho_ruanui_attack_3",
+   "frame": {
+    "x": 1260,
+    "y": 0,
+    "w": 420,
+    "h": 270
+   }
+  },
+  {
+   "filename": "tho_ruanui_attack_4",
+   "frame": {
+    "x": 1680,
+    "y": 0,
+    "w": 420,
+    "h": 270
+   }
+  },
+  {
+   "filename": "tho_ruanui_attack_5",
+   "frame": {
+    "x": 2100,
+    "y": 0,
+    "w": 420,
+    "h": 270
+   }
+  }
+ ],
+ "meta": {
+  "image": "tho_ruanui_attack.png",
+  "size": {
+   "w": 2520,
+   "h": 270
+  },
+  "pixelfx": {
+   "id": "son-art/tho_ruanui_attack",
+   "fps": 16,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    190,
+    258
+   ]
+  }
+ }
+}

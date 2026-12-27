@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: loi_manh_attack
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1416639319, guid: 8f2af0b6a4b240d4ba7975aa205812ba, type: 3}
+  - {fileID: -930841369, guid: 8f2af0b6a4b240d4ba7975aa205812ba, type: 3}
+  - {fileID: 2109332961, guid: 8f2af0b6a4b240d4ba7975aa205812ba, type: 3}
+  - {fileID: 1401384618, guid: 8f2af0b6a4b240d4ba7975aa205812ba, type: 3}
+  fps: 16
+  loop: 1
+  source: son-art/loi_manh_attack
+  hands: []

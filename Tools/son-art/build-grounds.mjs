@@ -32,6 +32,20 @@ export const THEMES = {
   Rung: () => paint(rock(7, 43, { strata: 0.2 }), ramp(0x242a2c, 0x40494a, 0x666c62, 0x949680), { moss: ramp(0x26361f, 0x46562a, 0x7a7e3e), mossAt: 0.5 }),
   Rung_R: () => paint(rock(7, 43, { strata: 0.2 }), ramp(0x2a342c, 0x4a5a44, 0x748060, 0xaab284), { moss: ramp(0x1f4a26, 0x3f7e2c, 0x86b83e), mossAt: 0.62 }),
   ReCay: () => paint(grain(7), ramp(0x2a1c12, 0x523820, 0x845e34, 0xbc9254), { moss: ramp(0x243418, 0x445c24, 0x7c8c38), mossAt: 0.38 }),
+  // vùng Thổ: đá trầm tích phân tầng, đá mỏ có vân hổ phách
+  HemNui: () => paint(rock(7, 53, { strata: 0.95, big: 4 }), ramp(0x4a2c26, 0x7c4a34, 0xae7448, 0xdcac70)),
+  HemNui_R: () => paint(rock(7, 53, { strata: 0.95, big: 4 }), ramp(0x52322a, 0x8a5438, 0xbe8250, 0xecc080), { moss: ramp(0x3a5226, 0x6a8432, 0xa8b848), mossAt: 0.44 }),
+  MoQuang: () => paint(rock(9, 63, { strata: 0.4, big: 6 }), ramp(0x2c2224, 0x4c3a34, 0x745848, 0xa4805c), { rust: ramp(0x5a3410, 0xa06a1c, 0xe0a83c), rustAt: 0.34 }),
+  // vùng Thủy: đá suối ẩm rêu, gạch san hô của thành phố chìm
+  ThacNuoc: () => paint(rock(8, 73, { strata: 0.3 }), ramp(0x26303c, 0x42525c, 0x687c80, 0x98aca4), { moss: ramp(0x24403c, 0x3c6054, 0x6c8c6c), mossAt: 0.4 }),
+  ThacNuoc_R: () => paint(rock(8, 73, { strata: 0.3 }), ramp(0x2a3a44, 0x486270, 0x749498, 0xa8c8bc), { moss: ramp(0x1c4c38, 0x3a8450, 0x84c468), mossAt: 0.58 }),
+  ThanhPhoChim: () => paint(ashlar(35, { rows: 9, wide: [1.2, 2.6], rough: 1.2, chip: 1.2, gap: 4 }), ramp(0x1c3444, 0x34586a, 0x5c8890, 0x98c0b4), { moss: ramp(0x4a2a4c, 0x8a4668, 0xd88088), mossAt: 0.3 }),
+  // vùng Hỏa: tro nguội, đá núi lửa có khe đỏ
+  TroNui: () => paint(rock(8, 83, { strata: 0.3 }), ramp(0x2a2628, 0x484144, 0x6e6462, 0x9c9088), { rust: ramp(0x5a2418, 0xa04420, 0xe08038), rustAt: 0.24 }),
+  TroNui_R: () => paint(rock(8, 83, { strata: 0.3 }), ramp(0x342c2c, 0x584a44, 0x82705e, 0xb4a284), { moss: ramp(0x34481e, 0x64802c, 0xa8b844), mossAt: 0.52 }),
+  MiengLua: () => paint(rock(9, 93, { strata: 0.2, big: 6 }), ramp(0x1e181e, 0x382a30, 0x5a4242, 0x886258), { rust: ramp(0x7a2410, 0xd85818, 0xffb848), rustAt: 0.3 }),
+  // Tầng Đáy: kim loại của Lõi, tấm ghép đinh tán
+  TamDia: () => paint(ashlar(45, { rows: 10, plate: 0.6, wide: [1.2, 2.8], rough: 0.4, chip: 0.5 }), ramp(0x28243c, 0x443e60, 0x6c648a, 0xa49cbc), { plate: ramp(0x2c2838, 0x504a60, 0x80788c, 0xbcb0b8), rust: ramp(0x5c3a18, 0xa87430, 0xf0c468), rustAt: 0.26 }),
   DaiTanTich: () => paint(ashlar(25, { rows: 8, wide: [1.2, 2.4], rough: 1.3, chip: 1.4, gap: 4 }), ramp(0x24403f, 0x406460, 0x688a7c, 0x9cb498), { moss: ramp(0x1f4a30, 0x3c7a3c, 0x7eac4c), mossAt: 0.5 }),
 };
 const a = process.argv.slice(2), pi = a.indexOf('--preview'), prev = pi >= 0 ? a.splice(pi, 2)[1] : null, dry = a.includes('--dry'), want = a.filter((x) => !x.startsWith('--'));

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_chuot_talk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1356991127, guid: 5a3255610a059d8429b554ed694e52e2, type: 3}
+  - {fileID: 1880068455, guid: 5a3255610a059d8429b554ed694e52e2, type: 3}
+  - {fileID: 2089817051, guid: 5a3255610a059d8429b554ed694e52e2, type: 3}
+  - {fileID: 85984789, guid: 5a3255610a059d8429b554ed694e52e2, type: 3}
+  - {fileID: 428775567, guid: 5a3255610a059d8429b554ed694e52e2, type: 3}
+  - {fileID: 2065468615, guid: 5a3255610a059d8429b554ed694e52e2, type: 3}
+  - {fileID: 735141011, guid: 5a3255610a059d8429b554ed694e52e2, type: 3}
+  - {fileID: 1843439084, guid: 5a3255610a059d8429b554ed694e52e2, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/npc_chuot_talk
+  hands: []

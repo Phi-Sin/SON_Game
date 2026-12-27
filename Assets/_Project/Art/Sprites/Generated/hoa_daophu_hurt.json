@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "hoa_daophu_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 420
+   }
+  },
+  {
+   "filename": "hoa_daophu_hurt_1",
+   "frame": {
+    "x": 560,
+    "y": 0,
+    "w": 560,
+    "h": 420
+   }
+  },
+  {
+   "filename": "hoa_daophu_hurt_2",
+   "frame": {
+    "x": 1120,
+    "y": 0,
+    "w": 560,
+    "h": 420
+   }
+  }
+ ],
+ "meta": {
+  "image": "hoa_daophu_hurt.png",
+  "size": {
+   "w": 1680,
+   "h": 420
+  },
+  "pixelfx": {
+   "id": "son-art/hoa_daophu_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    240,
+    408
+   ]
+  }
+ }
+}

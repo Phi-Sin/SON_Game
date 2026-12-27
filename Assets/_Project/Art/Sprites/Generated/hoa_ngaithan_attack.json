@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "hoa_ngaithan_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 150
+   }
+  },
+  {
+   "filename": "hoa_ngaithan_attack_1",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 150,
+    "h": 150
+   }
+  },
+  {
+   "filename": "hoa_ngaithan_attack_2",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 150,
+    "h": 150
+   }
+  },
+  {
+   "filename": "hoa_ngaithan_attack_3",
+   "frame": {
+    "x": 450,
+    "y": 0,
+    "w": 150,
+    "h": 150
+   }
+  }
+ ],
+ "meta": {
+  "image": "hoa_ngaithan_attack.png",
+  "size": {
+   "w": 600,
+   "h": 150
+  },
+  "pixelfx": {
+   "id": "son-art/hoa_ngaithan_attack",
+   "fps": 16,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    75,
+    75
+   ]
+  }
+ }
+}

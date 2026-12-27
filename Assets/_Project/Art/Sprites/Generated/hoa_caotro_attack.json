@@ -1,0 +1,66 @@
+{
+ "frames": [
+  {
+   "filename": "hoa_caotro_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_attack_1",
+   "frame": {
+    "x": 250,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_attack_2",
+   "frame": {
+    "x": 500,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_attack_3",
+   "frame": {
+    "x": 750,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_attack_4",
+   "frame": {
+    "x": 1000,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  }
+ ],
+ "meta": {
+  "image": "hoa_caotro_attack.png",
+  "size": {
+   "w": 1250,
+   "h": 140
+  },
+  "pixelfx": {
+   "id": "son-art/hoa_caotro_attack",
+   "fps": 16,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    130,
+    132
+   ]
+  }
+ }
+}

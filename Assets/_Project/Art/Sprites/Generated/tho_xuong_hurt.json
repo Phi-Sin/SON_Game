@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "tho_xuong_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 170
+   }
+  },
+  {
+   "filename": "tho_xuong_hurt_1",
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 170,
+    "h": 170
+   }
+  },
+  {
+   "filename": "tho_xuong_hurt_2",
+   "frame": {
+    "x": 340,
+    "y": 0,
+    "w": 170,
+    "h": 170
+   }
+  }
+ ],
+ "meta": {
+  "image": "tho_xuong_hurt.png",
+  "size": {
+   "w": 510,
+   "h": 170
+  },
+  "pixelfx": {
+   "id": "son-art/tho_xuong_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    82,
+    162
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: tho_tete_attack
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1007424681, guid: 1e512be6b539d96428e4b9b5c073df3e, type: 3}
+  - {fileID: 919326717, guid: 1e512be6b539d96428e4b9b5c073df3e, type: 3}
+  - {fileID: 707327824, guid: 1e512be6b539d96428e4b9b5c073df3e, type: 3}
+  - {fileID: -1592569945, guid: 1e512be6b539d96428e4b9b5c073df3e, type: 3}
+  - {fileID: 1028767889, guid: 1e512be6b539d96428e4b9b5c073df3e, type: 3}
+  - {fileID: 1117718924, guid: 1e512be6b539d96428e4b9b5c073df3e, type: 3}
+  fps: 16
+  loop: 1
+  source: son-art/tho_tete_attack
+  hands: []

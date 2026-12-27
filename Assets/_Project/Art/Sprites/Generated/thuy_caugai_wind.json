@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "thuy_caugai_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_wind_1",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_wind_2",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_wind_3",
+   "frame": {
+    "x": 450,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  }
+ ],
+ "meta": {
+  "image": "thuy_caugai_wind.png",
+  "size": {
+   "w": 600,
+   "h": 110
+  },
+  "pixelfx": {
+   "id": "son-art/thuy_caugai_wind",
+   "fps": 10,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    75,
+    92
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: loi_vebinh_walk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -2076626592, guid: 1b90097e85a1b5c4eaf4c2e6ab3ca37c, type: 3}
+  - {fileID: 47313874, guid: 1b90097e85a1b5c4eaf4c2e6ab3ca37c, type: 3}
+  - {fileID: 1974999830, guid: 1b90097e85a1b5c4eaf4c2e6ab3ca37c, type: 3}
+  - {fileID: 1900187675, guid: 1b90097e85a1b5c4eaf4c2e6ab3ca37c, type: 3}
+  - {fileID: -2083773417, guid: 1b90097e85a1b5c4eaf4c2e6ab3ca37c, type: 3}
+  - {fileID: 1247929716, guid: 1b90097e85a1b5c4eaf4c2e6ab3ca37c, type: 3}
+  - {fileID: -1665225073, guid: 1b90097e85a1b5c4eaf4c2e6ab3ca37c, type: 3}
+  - {fileID: -26024616, guid: 1b90097e85a1b5c4eaf4c2e6ab3ca37c, type: 3}
+  fps: 13
+  loop: 1
+  source: son-art/loi_vebinh_walk
+  hands: []

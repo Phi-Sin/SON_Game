@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: thuy_sam_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -291488411, guid: 464ec1135e5b30247a53df9e0b7338af, type: 3}
+  - {fileID: -1614466638, guid: 464ec1135e5b30247a53df9e0b7338af, type: 3}
+  - {fileID: -873542893, guid: 464ec1135e5b30247a53df9e0b7338af, type: 3}
+  - {fileID: 706771859, guid: 464ec1135e5b30247a53df9e0b7338af, type: 3}
+  - {fileID: 1275935876, guid: 464ec1135e5b30247a53df9e0b7338af, type: 3}
+  - {fileID: -2080325806, guid: 464ec1135e5b30247a53df9e0b7338af, type: 3}
+  fps: 8
+  loop: 1
+  source: son-art/thuy_sam_idle
+  hands: []

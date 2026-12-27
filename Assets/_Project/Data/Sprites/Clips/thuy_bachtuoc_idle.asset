@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: thuy_bachtuoc_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -45082254, guid: 8fce50112f9f71c49978a2ead67b10cd, type: 3}
+  - {fileID: -1720809987, guid: 8fce50112f9f71c49978a2ead67b10cd, type: 3}
+  - {fileID: -2082039936, guid: 8fce50112f9f71c49978a2ead67b10cd, type: 3}
+  - {fileID: -1049672474, guid: 8fce50112f9f71c49978a2ead67b10cd, type: 3}
+  - {fileID: 81238377, guid: 8fce50112f9f71c49978a2ead67b10cd, type: 3}
+  - {fileID: -108403960, guid: 8fce50112f9f71c49978a2ead67b10cd, type: 3}
+  - {fileID: 2034494684, guid: 8fce50112f9f71c49978a2ead67b10cd, type: 3}
+  - {fileID: -2077816643, guid: 8fce50112f9f71c49978a2ead67b10cd, type: 3}
+  fps: 8
+  loop: 1
+  source: son-art/thuy_bachtuoc_idle
+  hands: []

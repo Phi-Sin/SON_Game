@@ -1,0 +1,66 @@
+{
+ "frames": [
+  {
+   "filename": "tho_xuong_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 170
+   }
+  },
+  {
+   "filename": "tho_xuong_attack_1",
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 170,
+    "h": 170
+   }
+  },
+  {
+   "filename": "tho_xuong_attack_2",
+   "frame": {
+    "x": 340,
+    "y": 0,
+    "w": 170,
+    "h": 170
+   }
+  },
+  {
+   "filename": "tho_xuong_attack_3",
+   "frame": {
+    "x": 510,
+    "y": 0,
+    "w": 170,
+    "h": 170
+   }
+  },
+  {
+   "filename": "tho_xuong_attack_4",
+   "frame": {
+    "x": 680,
+    "y": 0,
+    "w": 170,
+    "h": 170
+   }
+  }
+ ],
+ "meta": {
+  "image": "tho_xuong_attack.png",
+  "size": {
+   "w": 850,
+   "h": 170
+  },
+  "pixelfx": {
+   "id": "son-art/tho_xuong_attack",
+   "fps": 16,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    82,
+    162
+   ]
+  }
+ }
+}

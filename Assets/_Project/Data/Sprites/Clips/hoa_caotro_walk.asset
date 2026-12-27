@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: hoa_caotro_walk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1358311286, guid: e9a4d197d3ab87c439678f3c52085b28, type: 3}
+  - {fileID: -127199566, guid: e9a4d197d3ab87c439678f3c52085b28, type: 3}
+  - {fileID: 1737838923, guid: e9a4d197d3ab87c439678f3c52085b28, type: 3}
+  - {fileID: -958603317, guid: e9a4d197d3ab87c439678f3c52085b28, type: 3}
+  - {fileID: 509558486, guid: e9a4d197d3ab87c439678f3c52085b28, type: 3}
+  - {fileID: 497751759, guid: e9a4d197d3ab87c439678f3c52085b28, type: 3}
+  - {fileID: -1082765434, guid: e9a4d197d3ab87c439678f3c52085b28, type: 3}
+  - {fileID: -568818958, guid: e9a4d197d3ab87c439678f3c52085b28, type: 3}
+  fps: 13
+  loop: 1
+  source: son-art/hoa_caotro_walk
+  hands: []

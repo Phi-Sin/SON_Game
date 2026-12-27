@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "tho_giun_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 380,
+    "h": 260
+   }
+  },
+  {
+   "filename": "tho_giun_hurt_1",
+   "frame": {
+    "x": 380,
+    "y": 0,
+    "w": 380,
+    "h": 260
+   }
+  },
+  {
+   "filename": "tho_giun_hurt_2",
+   "frame": {
+    "x": 760,
+    "y": 0,
+    "w": 380,
+    "h": 260
+   }
+  }
+ ],
+ "meta": {
+  "image": "tho_giun_hurt.png",
+  "size": {
+   "w": 1140,
+   "h": 260
+  },
+  "pixelfx": {
+   "id": "son-art/tho_giun_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    150,
+    246
+   ]
+  }
+ }
+}

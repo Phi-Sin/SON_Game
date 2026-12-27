@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "thuy_caugai_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_hurt_1",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_hurt_2",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  }
+ ],
+ "meta": {
+  "image": "thuy_caugai_hurt.png",
+  "size": {
+   "w": 450,
+   "h": 110
+  },
+  "pixelfx": {
+   "id": "son-art/thuy_caugai_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    75,
+    92
+   ]
+  }
+ }
+}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_gacden_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 54887839, guid: f4a9767d0d6c14349838ddff23d13e80, type: 3}
+  - {fileID: 1972067845, guid: f4a9767d0d6c14349838ddff23d13e80, type: 3}
+  - {fileID: -1503654908, guid: f4a9767d0d6c14349838ddff23d13e80, type: 3}
+  - {fileID: -230184176, guid: f4a9767d0d6c14349838ddff23d13e80, type: 3}
+  - {fileID: -1973209481, guid: f4a9767d0d6c14349838ddff23d13e80, type: 3}
+  - {fileID: -1805682935, guid: f4a9767d0d6c14349838ddff23d13e80, type: 3}
+  - {fileID: -1591910456, guid: f4a9767d0d6c14349838ddff23d13e80, type: 3}
+  - {fileID: -1278625806, guid: f4a9767d0d6c14349838ddff23d13e80, type: 3}
+  - {fileID: 851248810, guid: f4a9767d0d6c14349838ddff23d13e80, type: 3}
+  - {fileID: 456303826, guid: f4a9767d0d6c14349838ddff23d13e80, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/npc_gacden_idle
+  hands: []

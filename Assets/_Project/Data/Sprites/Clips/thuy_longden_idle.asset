@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: thuy_longden_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 564835394, guid: a5dcbb46c7e0bb94e836596971d7d8a2, type: 3}
+  - {fileID: -85356144, guid: a5dcbb46c7e0bb94e836596971d7d8a2, type: 3}
+  - {fileID: 467252815, guid: a5dcbb46c7e0bb94e836596971d7d8a2, type: 3}
+  - {fileID: -1757809796, guid: a5dcbb46c7e0bb94e836596971d7d8a2, type: 3}
+  - {fileID: 696389764, guid: a5dcbb46c7e0bb94e836596971d7d8a2, type: 3}
+  - {fileID: -191302052, guid: a5dcbb46c7e0bb94e836596971d7d8a2, type: 3}
+  - {fileID: -891477510, guid: a5dcbb46c7e0bb94e836596971d7d8a2, type: 3}
+  - {fileID: -1867277816, guid: a5dcbb46c7e0bb94e836596971d7d8a2, type: 3}
+  fps: 8
+  loop: 1
+  source: son-art/thuy_longden_idle
+  hands: []

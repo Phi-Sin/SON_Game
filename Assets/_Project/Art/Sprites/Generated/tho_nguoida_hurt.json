@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "tho_nguoida_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 330
+   }
+  },
+  {
+   "filename": "tho_nguoida_hurt_1",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 420,
+    "h": 330
+   }
+  },
+  {
+   "filename": "tho_nguoida_hurt_2",
+   "frame": {
+    "x": 840,
+    "y": 0,
+    "w": 420,
+    "h": 330
+   }
+  }
+ ],
+ "meta": {
+  "image": "tho_nguoida_hurt.png",
+  "size": {
+   "w": 1260,
+   "h": 330
+  },
+  "pixelfx": {
+   "id": "son-art/tho_nguoida_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    180,
+    318
+   ]
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "thuy_bachtuoc_idle_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_idle_1",
+   "frame": {
+    "x": 460,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_idle_2",
+   "frame": {
+    "x": 920,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_idle_3",
+   "frame": {
+    "x": 1380,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_idle_4",
+   "frame": {
+    "x": 1840,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_idle_5",
+   "frame": {
+    "x": 2300,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_idle_6",
+   "frame": {
+    "x": 2760,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_bachtuoc_idle_7",
+   "frame": {
+    "x": 3220,
+    "y": 0,
+    "w": 460,
+    "h": 280
+   }
+  }
+ ],
+ "meta": {
+  "image": "thuy_bachtuoc_idle.png",
+  "size": {
+   "w": 3680,
+   "h": 280
+  },
+  "pixelfx": {
+   "id": "son-art/thuy_bachtuoc_idle",
+   "fps": 8,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    230,
+    262
+   ]
+  }
+ }
+}

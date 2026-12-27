@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "thuy_caugai_walk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_walk_1",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_walk_2",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_walk_3",
+   "frame": {
+    "x": 450,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_walk_4",
+   "frame": {
+    "x": 600,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_walk_5",
+   "frame": {
+    "x": 750,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_walk_6",
+   "frame": {
+    "x": 900,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "thuy_caugai_walk_7",
+   "frame": {
+    "x": 1050,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  }
+ ],
+ "meta": {
+  "image": "thuy_caugai_walk.png",
+  "size": {
+   "w": 1200,
+   "h": 110
+  },
+  "pixelfx": {
+   "id": "son-art/thuy_caugai_walk",
+   "fps": 13,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    75,
+    92
+   ]
+  }
+ }
+}

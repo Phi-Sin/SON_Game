@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: tho_xuong_wind
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1018362697, guid: e0e737859214f0f438b3eae2fd77dd5b, type: 3}
+  - {fileID: 1388087034, guid: e0e737859214f0f438b3eae2fd77dd5b, type: 3}
+  - {fileID: 1567005934, guid: e0e737859214f0f438b3eae2fd77dd5b, type: 3}
+  - {fileID: -1765871118, guid: e0e737859214f0f438b3eae2fd77dd5b, type: 3}
+  - {fileID: -1287815985, guid: e0e737859214f0f438b3eae2fd77dd5b, type: 3}
+  fps: 10
+  loop: 0
+  source: son-art/tho_xuong_wind
+  hands: []

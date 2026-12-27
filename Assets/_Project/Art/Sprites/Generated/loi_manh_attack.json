@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "loi_manh_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 160
+   }
+  },
+  {
+   "filename": "loi_manh_attack_1",
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 170,
+    "h": 160
+   }
+  },
+  {
+   "filename": "loi_manh_attack_2",
+   "frame": {
+    "x": 340,
+    "y": 0,
+    "w": 170,
+    "h": 160
+   }
+  },
+  {
+   "filename": "loi_manh_attack_3",
+   "frame": {
+    "x": 510,
+    "y": 0,
+    "w": 170,
+    "h": 160
+   }
+  }
+ ],
+ "meta": {
+  "image": "loi_manh_attack.png",
+  "size": {
+   "w": 680,
+   "h": 160
+  },
+  "pixelfx": {
+   "id": "son-art/loi_manh_attack",
+   "fps": 16,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    85,
+    80
+   ]
+  }
+ }
+}

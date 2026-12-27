@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: loi_manh_wind
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1442152684, guid: 781e7ef4aaf66a241b050e1eb2cdd50d, type: 3}
+  - {fileID: 876747582, guid: 781e7ef4aaf66a241b050e1eb2cdd50d, type: 3}
+  - {fileID: 411418965, guid: 781e7ef4aaf66a241b050e1eb2cdd50d, type: 3}
+  - {fileID: 333674429, guid: 781e7ef4aaf66a241b050e1eb2cdd50d, type: 3}
+  fps: 10
+  loop: 0
+  source: son-art/loi_manh_wind
+  hands: []

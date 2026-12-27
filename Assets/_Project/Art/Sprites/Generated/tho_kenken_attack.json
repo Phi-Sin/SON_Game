@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "tho_kenken_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 260,
+    "h": 230
+   }
+  },
+  {
+   "filename": "tho_kenken_attack_1",
+   "frame": {
+    "x": 260,
+    "y": 0,
+    "w": 260,
+    "h": 230
+   }
+  },
+  {
+   "filename": "tho_kenken_attack_2",
+   "frame": {
+    "x": 520,
+    "y": 0,
+    "w": 260,
+    "h": 230
+   }
+  },
+  {
+   "filename": "tho_kenken_attack_3",
+   "frame": {
+    "x": 780,
+    "y": 0,
+    "w": 260,
+    "h": 230
+   }
+  }
+ ],
+ "meta": {
+  "image": "tho_kenken_attack.png",
+  "size": {
+   "w": 1040,
+   "h": 230
+  },
+  "pixelfx": {
+   "id": "son-art/tho_kenken_attack",
+   "fps": 16,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    130,
+    115
+   ]
+  }
+ }
+}

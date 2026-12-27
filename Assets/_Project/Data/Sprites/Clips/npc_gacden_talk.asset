@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_gacden_talk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 702905554, guid: 6ac432e8667ba6d4ab0b7c94cea399ef, type: 3}
+  - {fileID: -904776265, guid: 6ac432e8667ba6d4ab0b7c94cea399ef, type: 3}
+  - {fileID: -274701196, guid: 6ac432e8667ba6d4ab0b7c94cea399ef, type: 3}
+  - {fileID: 944214502, guid: 6ac432e8667ba6d4ab0b7c94cea399ef, type: 3}
+  - {fileID: 1844700556, guid: 6ac432e8667ba6d4ab0b7c94cea399ef, type: 3}
+  - {fileID: -1178085782, guid: 6ac432e8667ba6d4ab0b7c94cea399ef, type: 3}
+  - {fileID: 843274412, guid: 6ac432e8667ba6d4ab0b7c94cea399ef, type: 3}
+  - {fileID: 153556654, guid: 6ac432e8667ba6d4ab0b7c94cea399ef, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/npc_gacden_talk
+  hands: []

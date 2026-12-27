@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "thuy_giaolong_idle_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 400,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_giaolong_idle_1",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 400,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_giaolong_idle_2",
+   "frame": {
+    "x": 800,
+    "y": 0,
+    "w": 400,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_giaolong_idle_3",
+   "frame": {
+    "x": 1200,
+    "y": 0,
+    "w": 400,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_giaolong_idle_4",
+   "frame": {
+    "x": 1600,
+    "y": 0,
+    "w": 400,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_giaolong_idle_5",
+   "frame": {
+    "x": 2000,
+    "y": 0,
+    "w": 400,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_giaolong_idle_6",
+   "frame": {
+    "x": 2400,
+    "y": 0,
+    "w": 400,
+    "h": 280
+   }
+  },
+  {
+   "filename": "thuy_giaolong_idle_7",
+   "frame": {
+    "x": 2800,
+    "y": 0,
+    "w": 400,
+    "h": 280
+   }
+  }
+ ],
+ "meta": {
+  "image": "thuy_giaolong_idle.png",
+  "size": {
+   "w": 3200,
+   "h": 280
+  },
+  "pixelfx": {
+   "id": "son-art/thuy_giaolong_idle",
+   "fps": 8,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    150,
+    266
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: tho_nguoida_walk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -590311474, guid: 8bb72eb50b9349047b573ce25c5eab51, type: 3}
+  - {fileID: -1788920918, guid: 8bb72eb50b9349047b573ce25c5eab51, type: 3}
+  - {fileID: -184584435, guid: 8bb72eb50b9349047b573ce25c5eab51, type: 3}
+  - {fileID: -2080651158, guid: 8bb72eb50b9349047b573ce25c5eab51, type: 3}
+  - {fileID: 2071905645, guid: 8bb72eb50b9349047b573ce25c5eab51, type: 3}
+  - {fileID: -1541570792, guid: 8bb72eb50b9349047b573ce25c5eab51, type: 3}
+  - {fileID: 1664042997, guid: 8bb72eb50b9349047b573ce25c5eab51, type: 3}
+  - {fileID: 949983945, guid: 8bb72eb50b9349047b573ce25c5eab51, type: 3}
+  fps: 13
+  loop: 1
+  source: son-art/tho_nguoida_walk
+  hands: []

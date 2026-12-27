@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_thophao_talk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1940343434, guid: af3a7e80921281d4fa489857f01a6788, type: 3}
+  - {fileID: 681703369, guid: af3a7e80921281d4fa489857f01a6788, type: 3}
+  - {fileID: 1204240005, guid: af3a7e80921281d4fa489857f01a6788, type: 3}
+  - {fileID: -253948253, guid: af3a7e80921281d4fa489857f01a6788, type: 3}
+  - {fileID: 1060461472, guid: af3a7e80921281d4fa489857f01a6788, type: 3}
+  - {fileID: 153553296, guid: af3a7e80921281d4fa489857f01a6788, type: 3}
+  - {fileID: 1389543123, guid: af3a7e80921281d4fa489857f01a6788, type: 3}
+  - {fileID: 1914663305, guid: af3a7e80921281d4fa489857f01a6788, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/npc_thophao_talk
+  hands: []

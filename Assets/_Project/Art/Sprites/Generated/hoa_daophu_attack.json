@@ -1,0 +1,84 @@
+{
+ "frames": [
+  {
+   "filename": "hoa_daophu_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 420
+   }
+  },
+  {
+   "filename": "hoa_daophu_attack_1",
+   "frame": {
+    "x": 560,
+    "y": 0,
+    "w": 560,
+    "h": 420
+   }
+  },
+  {
+   "filename": "hoa_daophu_attack_2",
+   "frame": {
+    "x": 1120,
+    "y": 0,
+    "w": 560,
+    "h": 420
+   }
+  },
+  {
+   "filename": "hoa_daophu_attack_3",
+   "frame": {
+    "x": 1680,
+    "y": 0,
+    "w": 560,
+    "h": 420
+   }
+  },
+  {
+   "filename": "hoa_daophu_attack_4",
+   "frame": {
+    "x": 2240,
+    "y": 0,
+    "w": 560,
+    "h": 420
+   }
+  },
+  {
+   "filename": "hoa_daophu_attack_5",
+   "frame": {
+    "x": 2800,
+    "y": 0,
+    "w": 560,
+    "h": 420
+   }
+  },
+  {
+   "filename": "hoa_daophu_attack_6",
+   "frame": {
+    "x": 3360,
+    "y": 0,
+    "w": 560,
+    "h": 420
+   }
+  }
+ ],
+ "meta": {
+  "image": "hoa_daophu_attack.png",
+  "size": {
+   "w": 3920,
+   "h": 420
+  },
+  "pixelfx": {
+   "id": "son-art/hoa_daophu_attack",
+   "fps": 16,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    240,
+    408
+   ]
+  }
+ }
+}

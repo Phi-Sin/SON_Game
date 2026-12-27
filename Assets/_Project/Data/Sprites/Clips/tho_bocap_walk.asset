@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: tho_bocap_walk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 59551114, guid: 351fa1a17441b814cbb3048dbebd5042, type: 3}
+  - {fileID: -114330807, guid: 351fa1a17441b814cbb3048dbebd5042, type: 3}
+  - {fileID: -1761174341, guid: 351fa1a17441b814cbb3048dbebd5042, type: 3}
+  - {fileID: -588048039, guid: 351fa1a17441b814cbb3048dbebd5042, type: 3}
+  - {fileID: 1947557352, guid: 351fa1a17441b814cbb3048dbebd5042, type: 3}
+  - {fileID: -182779233, guid: 351fa1a17441b814cbb3048dbebd5042, type: 3}
+  - {fileID: 785419437, guid: 351fa1a17441b814cbb3048dbebd5042, type: 3}
+  - {fileID: 1013091229, guid: 351fa1a17441b814cbb3048dbebd5042, type: 3}
+  fps: 13
+  loop: 1
+  source: son-art/tho_bocap_walk
+  hands: []

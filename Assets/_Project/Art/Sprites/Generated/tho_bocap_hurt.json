@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "tho_bocap_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "tho_bocap_hurt_1",
+   "frame": {
+    "x": 210,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  },
+  {
+   "filename": "tho_bocap_hurt_2",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 210,
+    "h": 130
+   }
+  }
+ ],
+ "meta": {
+  "image": "tho_bocap_hurt.png",
+  "size": {
+   "w": 630,
+   "h": 130
+  },
+  "pixelfx": {
+   "id": "son-art/tho_bocap_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    100,
+    122
+   ]
+  }
+ }
+}

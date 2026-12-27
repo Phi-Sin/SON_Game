@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "hoa_caotro_idle_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_idle_1",
+   "frame": {
+    "x": 250,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_idle_2",
+   "frame": {
+    "x": 500,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_idle_3",
+   "frame": {
+    "x": 750,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_idle_4",
+   "frame": {
+    "x": 1000,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_idle_5",
+   "frame": {
+    "x": 1250,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  }
+ ],
+ "meta": {
+  "image": "hoa_caotro_idle.png",
+  "size": {
+   "w": 1500,
+   "h": 140
+  },
+  "pixelfx": {
+   "id": "son-art/hoa_caotro_idle",
+   "fps": 8,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    130,
+    132
+   ]
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "loi_manh_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 160
+   }
+  },
+  {
+   "filename": "loi_manh_hurt_1",
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 170,
+    "h": 160
+   }
+  },
+  {
+   "filename": "loi_manh_hurt_2",
+   "frame": {
+    "x": 340,
+    "y": 0,
+    "w": 170,
+    "h": 160
+   }
+  }
+ ],
+ "meta": {
+  "image": "loi_manh_hurt.png",
+  "size": {
+   "w": 510,
+   "h": 160
+  },
+  "pixelfx": {
+   "id": "son-art/loi_manh_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    85,
+    80
+   ]
+  }
+ }
+}

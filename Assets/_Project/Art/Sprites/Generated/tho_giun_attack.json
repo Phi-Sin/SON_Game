@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "tho_giun_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 380,
+    "h": 260
+   }
+  },
+  {
+   "filename": "tho_giun_attack_1",
+   "frame": {
+    "x": 380,
+    "y": 0,
+    "w": 380,
+    "h": 260
+   }
+  },
+  {
+   "filename": "tho_giun_attack_2",
+   "frame": {
+    "x": 760,
+    "y": 0,
+    "w": 380,
+    "h": 260
+   }
+  },
+  {
+   "filename": "tho_giun_attack_3",
+   "frame": {
+    "x": 1140,
+    "y": 0,
+    "w": 380,
+    "h": 260
+   }
+  },
+  {
+   "filename": "tho_giun_attack_4",
+   "frame": {
+    "x": 1520,
+    "y": 0,
+    "w": 380,
+    "h": 260
+   }
+  },
+  {
+   "filename": "tho_giun_attack_5",
+   "frame": {
+    "x": 1900,
+    "y": 0,
+    "w": 380,
+    "h": 260
+   }
+  }
+ ],
+ "meta": {
+  "image": "tho_giun_attack.png",
+  "size": {
+   "w": 2280,
+   "h": 260
+  },
+  "pixelfx": {
+   "id": "son-art/tho_giun_attack",
+   "fps": 16,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    150,
+    246
+   ]
+  }
+ }
+}

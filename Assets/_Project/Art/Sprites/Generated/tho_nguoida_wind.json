@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "tho_nguoida_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 420,
+    "h": 330
+   }
+  },
+  {
+   "filename": "tho_nguoida_wind_1",
+   "frame": {
+    "x": 420,
+    "y": 0,
+    "w": 420,
+    "h": 330
+   }
+  },
+  {
+   "filename": "tho_nguoida_wind_2",
+   "frame": {
+    "x": 840,
+    "y": 0,
+    "w": 420,
+    "h": 330
+   }
+  },
+  {
+   "filename": "tho_nguoida_wind_3",
+   "frame": {
+    "x": 1260,
+    "y": 0,
+    "w": 420,
+    "h": 330
+   }
+  },
+  {
+   "filename": "tho_nguoida_wind_4",
+   "frame": {
+    "x": 1680,
+    "y": 0,
+    "w": 420,
+    "h": 330
+   }
+  },
+  {
+   "filename": "tho_nguoida_wind_5",
+   "frame": {
+    "x": 2100,
+    "y": 0,
+    "w": 420,
+    "h": 330
+   }
+  }
+ ],
+ "meta": {
+  "image": "tho_nguoida_wind.png",
+  "size": {
+   "w": 2520,
+   "h": 330
+  },
+  "pixelfx": {
+   "id": "son-art/tho_nguoida_wind",
+   "fps": 10,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    180,
+    318
+   ]
+  }
+ }
+}

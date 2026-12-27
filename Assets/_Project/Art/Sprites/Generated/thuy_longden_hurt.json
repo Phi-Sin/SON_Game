@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "thuy_longden_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_hurt_1",
+   "frame": {
+    "x": 380,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_hurt_2",
+   "frame": {
+    "x": 760,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  }
+ ],
+ "meta": {
+  "image": "thuy_longden_hurt.png",
+  "size": {
+   "w": 1140,
+   "h": 320
+  },
+  "pixelfx": {
+   "id": "son-art/thuy_longden_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    190,
+    160
+   ]
+  }
+ }
+}

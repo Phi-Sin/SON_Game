@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "thuy_longden_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_wind_1",
+   "frame": {
+    "x": 380,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_wind_2",
+   "frame": {
+    "x": 760,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  },
+  {
+   "filename": "thuy_longden_wind_3",
+   "frame": {
+    "x": 1140,
+    "y": 0,
+    "w": 380,
+    "h": 320
+   }
+  }
+ ],
+ "meta": {
+  "image": "thuy_longden_wind.png",
+  "size": {
+   "w": 1520,
+   "h": 320
+  },
+  "pixelfx": {
+   "id": "son-art/thuy_longden_wind",
+   "fps": 10,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    190,
+    160
+   ]
+  }
+ }
+}

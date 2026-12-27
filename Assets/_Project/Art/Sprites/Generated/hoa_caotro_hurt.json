@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "hoa_caotro_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_hurt_1",
+   "frame": {
+    "x": 250,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  },
+  {
+   "filename": "hoa_caotro_hurt_2",
+   "frame": {
+    "x": 500,
+    "y": 0,
+    "w": 250,
+    "h": 140
+   }
+  }
+ ],
+ "meta": {
+  "image": "hoa_caotro_hurt.png",
+  "size": {
+   "w": 750,
+   "h": 140
+  },
+  "pixelfx": {
+   "id": "son-art/hoa_caotro_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    130,
+    132
+   ]
+  }
+ }
+}

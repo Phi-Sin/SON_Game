@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: hoa_ngaithan_wind
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 948702990, guid: 6d668e9216854134ea6cd055a3e18cff, type: 3}
+  - {fileID: 1593418192, guid: 6d668e9216854134ea6cd055a3e18cff, type: 3}
+  - {fileID: 533227850, guid: 6d668e9216854134ea6cd055a3e18cff, type: 3}
+  - {fileID: -1440235844, guid: 6d668e9216854134ea6cd055a3e18cff, type: 3}
+  fps: 10
+  loop: 0
+  source: son-art/hoa_ngaithan_wind
+  hands: []

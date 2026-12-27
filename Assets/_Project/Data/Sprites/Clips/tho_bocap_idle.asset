@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: tho_bocap_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1869953798, guid: cc374fa466701b9428fed6d0c7a314c8, type: 3}
+  - {fileID: -121933246, guid: cc374fa466701b9428fed6d0c7a314c8, type: 3}
+  - {fileID: 405588066, guid: cc374fa466701b9428fed6d0c7a314c8, type: 3}
+  - {fileID: 355282928, guid: cc374fa466701b9428fed6d0c7a314c8, type: 3}
+  - {fileID: -2027382484, guid: cc374fa466701b9428fed6d0c7a314c8, type: 3}
+  - {fileID: -1824340128, guid: cc374fa466701b9428fed6d0c7a314c8, type: 3}
+  fps: 8
+  loop: 1
+  source: son-art/tho_bocap_idle
+  hands: []
