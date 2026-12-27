@@ -94,6 +94,8 @@ namespace SON.Chapter
             new TestStart("Sườn Lửa", "SuonLua", "start", Glide, AllFive, Slope, 9, 40),
             new TestStart("Boss Hỏa Phượng", "MiengLua", "start", Solar, AllFive, Crater, 9, 42),
             new TestStart("Hành Lang Vực Sâu (chương cuối)", "HanhLang", "start", Solar, AllFive, Abyss, 10, 44),
+            new TestStart("Đột Kích Thung Lũng lần một", "DatHoang", "hub", Bloom, HoaKimMoc, North, 5, 26),
+            new TestStart("Đột Kích Thung Lũng lần hai", "DatHoang", "hub", Bash, AllFive, Burnt + "scene_siege1_call|siege_1|mutant_ask|", 9, 38),
             new TestStart("Boss Hỗn Mang Lõi", "TamLoi", "start", Solar, AllFive, Abyss + "visit_HanhLang|", 10, 46),
         };
 
@@ -223,7 +225,9 @@ namespace SON.Chapter
             if (_mode != Mode.Playing) return;
             if (!TimeScaleService.Paused) WorldState.Data.playTime += Time.unscaledDeltaTime;
             if (_saveQueued && !_player.IsDead) { _saveQueued = false; SaveHere(); }
-            if (GameInput.Pause && !PlayerControl.Blocked && !_player.IsDead) { ChapterUI.Pause(); return; }
+            MapFog.Walk(_player.transform.position);
+            if (GameInput.Map && !PlayerControl.Blocked && !_player.IsDead && !ChapterUI.MapJustClosed) { ChapterUI.OpenMap(); return; }
+            if (GameInput.Pause && !ChapterUI.MapJustClosed && !PlayerControl.Blocked && !_player.IsDead) { ChapterUI.Pause(); return; }
             Interactable.Tick();
         }
 
@@ -316,6 +320,7 @@ namespace SON.Chapter
         public static void OnTalkEnded(string npc, string dialog)
         {
             if (s_flow == null) return;
+            if (dialog == "lep_true") { s_flow.StartCoroutine(s_flow.TrueEndRoutine()); return; }
             foreach (Realm r in Realms.All)
                 if (dialog == r.EndDialog) { s_flow.StartCoroutine(s_flow.ChapterEndRoutine(r)); return; }
             SaveHere();
@@ -421,6 +426,8 @@ namespace SON.Chapter
             PlayerControl.Set(ControlLock.Cutscene, false);
             ChapterUI.HudVisible(true);
             WorldState.Set("visit_" + area.areaName);
+            MapFog.Enter(area.areaName);
+            Story.CheckMemories();
             RefreshQuest();
             if (title) ChapterUI.AreaTitle(area.title, area.areaName == "LongThan" ? "Mở đầu" : realm.Subtitle);
         }
@@ -592,6 +599,24 @@ namespace SON.Chapter
             _player.Vitals.RestoreAll();
             Begin(Area.Current, false);
             yield return Fade(0f, 0.5f, Color.black);
+        }
+
+        /// <summary>Kết thúc thật: đủ mười tám Mảnh Hồi Ức rồi đi với Lép.</summary>
+        IEnumerator TrueEndRoutine()
+        {
+            SaveHere();
+            yield return new WaitForSeconds(0.6f);
+            string area = Area.Current.areaName, point = _point;
+            Leave();
+            yield return Fade(1f, 1.1f, new Color(1f, 0.96f, 0.88f));
+            ChapterUI.HudVisible(false, true);
+            if (cutscene != null && !SkipCutscenes)
+            {
+                AudioDirector.PlayMusic("music_ending");
+                yield return cutscene.Play(Story.Ending("that"));
+            }
+            yield return Enter(area, point, new Color(1f, 0.96f, 0.88f));
+            SaveHere();
         }
 
         IEnumerator ChapterEndRoutine(Realm realm)

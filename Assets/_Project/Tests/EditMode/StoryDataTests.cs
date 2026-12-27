@@ -106,8 +106,10 @@ namespace SON.Tests
             foreach (string area in ChapterSceneBuilder.Areas)
             {
                 flags.Add("visit_" + area);
-                foreach (LevelEnt e in ChapterReach.Load(area).ents) { flags.Add(e.id); flags.Add(e.done); flags.Add($"zone_{area}_{e.id}"); }
+                foreach (LevelEnt e in ChapterReach.Load(area).ents) { flags.Add(e.id); flags.Add(e.done); flags.Add($"zone_{area}_{e.id}"); if (e.t == "event") flags.Add("scene_" + e.id); if (e.t == "stele") flags.Add("stele_" + e.text.Substring(5)); }
             }
+            // đủ mọi Mảnh Hồi Ức thì game tự bật cờ này
+            if (Enumerable.Range(1, _f.texts.Count(t => System.Text.RegularExpressions.Regex.IsMatch(t.id, @"^stele[1-9]\d*$"))).All(i => flags.Contains("stele_" + i))) flags.Add("memory_all");
             foreach (StoryQuest q in _f.quests)
                 foreach (StoryStep s in q.steps)
                 {

@@ -1,3 +1,4 @@
+using SON.EditorTools.VFX;
 using System.Collections.Generic;
 using System.Linq;
 using SON.Core;
@@ -17,6 +18,8 @@ namespace SON.EditorTools.Chapter
             public string Realm = "kim", Title;
             public bool Fly;
             public float Bar;                       // nâng thanh máu cho loài có sừng, cánh cao hơn thân
+            public string Skin;                     // quái hai màu: mượn hình và đòn của loài này
+            public ElementType Second;
             public System.Action<EnemyDefinitionSO> Fill;
             public bool Mini => Title != null;
         }
@@ -214,6 +217,13 @@ namespace SON.EditorTools.Chapter
                 d.attacks = new[] { Shoot("Phun Lửa", 0.55f, 17f, 26f, 15f, 5, 9f, new Vector2(2.2f, 2.4f)), Lunge("Bổ Vuốt", 0.55f, 26f, 17f, 14f, 5.4f, 4.6f) };
             } },
 
+            // ---------- quái hai màu, mỗi vùng một con, chờ ở phòng khóa cũ khi vùng đã hồi sinh ----------
+            ["kiemsi_x"] = new Beast { Realm = "kim", Skin = "kiemsi", Second = ElementType.Thuy, Title = "Hiệp Sĩ Rỗng mang hai màu" },
+            ["buom_x"] = new Beast { Realm = "moc", Skin = "buom", Second = ElementType.Hoa, Fly = true, Title = "Bướm Nguyệt mang hai màu" },
+            ["nguoida_x"] = new Beast { Realm = "tho", Skin = "nguoida", Second = ElementType.Kim, Title = "Người Đá mang hai màu" },
+            ["bachtuoc_x"] = new Beast { Realm = "thuy", Skin = "bachtuoc", Second = ElementType.Moc, Title = "Bạch Tuộc mang hai màu" },
+            ["daophu_x"] = new Beast { Realm = "hoa", Skin = "daophu", Second = ElementType.Tho, Bar = 2f, Title = "Đao Phủ Tro mang hai màu" },
+
             // ---------- Tâm Địa Cầu ----------
             ["manh"] = new Beast { Realm = "loi", Fly = true, Fill = d => // mảnh vỡ của Hỗn Mang, bay thành đàn
             {
@@ -228,6 +238,18 @@ namespace SON.EditorTools.Chapter
                 d.attacks = new[] { Swipe("Chém Lõi", 0.38f, 23f, 5f, 4.6f, 3.4f, 0.45f), Lunge("Xung Kích", 0.5f, 25f, 13f, 12f, 4f, 3.8f) };
             } },
         };
+
+        /// <summary>Hình của loài: quái hai màu mượn của loài gốc.</summary>
+        static string SkinOf(string kind) => BeastOf(kind)?.Skin ?? kind;
+
+        /// <summary>Bacterian Đột Biến (spec §5.4): loài gốc khỏe hơn, cứ chừng tám giây đổi sang hệ thứ hai.</summary>
+        static void Mutate(EnemyDefinitionSO d, ElementType second)
+        {
+            d.displayName += " Hai Màu";
+            d.maxHp *= 4f; d.maxArmor *= 1.5f; d.attackCooldown *= 0.9f;
+            d.secondElement = second; d.shiftInterval = 8f; d.shiftTime = 1f;
+            d.shiftVfx = PixelfxImporter.LoadClip("react_bloom");
+        }
 
         static Beast BeastOf(string kind) => kind != null && s_beasts.TryGetValue(kind, out Beast b) ? b : null;
         static string RealmOf(string kind) => BeastOf(kind)?.Realm ?? "kim";

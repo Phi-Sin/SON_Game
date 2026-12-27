@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78c8cf0712af5124b8b5944abcc817de, type: 3}
+  m_Name: Enemy_bachtuoc_x
+  m_EditorClassIdentifier: SON.Gameplay::SON.Enemies.EnemyDefinitionSO
+  displayName: "B\u1EA1ch Tu\u1ED9c R\u1ED1i Hai M\xE0u"
+  element: 4
+  maxArmor: 225
+  maxHp: 2400
+  size: {x: 5.6, y: 5.4}
+  moveSpeed: 5
+  patrolRadius: 0
+  patrolSpeed: 1.8
+  aggroRange: 28
+  aggroHeight: 16
+  leashRange: 0
+  roams: 1
+  hearRange: 12
+  alertTime: 0.35
+  loseTime: 6
+  searchTime: 7
+  callRange: 16
+  jumpHeight: 4.4
+  jumpGap: 8
+  dropDepth: 12
+  flying: 0
+  hoverHeight: 4.5
+  attacks:
+  - displayName: "Qu\u1EADt X\xFAc Tu"
+    kind: 0
+    triggerRange: 5.4
+    telegraph: 0.45
+    active: 0.24
+    recovery: 0.55
+    damage: 22
+    knockback: 1
+    reach: {x: 8, y: 5}
+    lungeDistance: 0
+    vfx: {fileID: 11400000, guid: 35817241707ab374aa1e706546639459, type: 2}
+    vfxOffset: {x: 1.6800001, y: 1.5120001}
+    minPhase: 1
+    leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
+  - displayName: "Ch\u1EE5p M\u1ED3i"
+    kind: 2
+    triggerRange: 13
+    telegraph: 0.65
+    active: 0.24
+    recovery: 0.8
+    damage: 25
+    knockback: 1.3
+    reach: {x: 6, y: 3.4}
+    lungeDistance: 0
+    vfx: {fileID: 0}
+    vfxOffset: {x: 1.6800001, y: 1.5120001}
+    minPhase: 1
+    leapHeight: 7
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
+  - displayName: "Phun M\u1EF1c"
+    kind: 3
+    triggerRange: 24
+    telegraph: 0.55
+    active: 0.3
+    recovery: 0.7
+    damage: 15
+    knockback: 0.8
+    reach: {x: 24, y: 9}
+    lungeDistance: 0
+    vfx: {fileID: 0}
+    vfxOffset: {x: 1.6800001, y: 1.5120001}
+    minPhase: 1
+    leapHeight: 0
+    shotSpeed: 12
+    shots: 5
+    shotSpread: 13
+    muzzle: {x: 1.2, y: 2.6}
+    shotVfx: {fileID: 11400000, guid: 296d247278a903449b47da406d488b86, type: 2}
+    shotImpact: {fileID: 11400000, guid: 29faeb0eb2140784f929cfff44040036, type: 2}
+  attackCooldown: 0.585
+  contactDamage: 10
+  flinchTime: 0
+  drops:
+  - resource: {fileID: 11400000, guid: fcd74f72e01239946a2889564bb82c5a, type: 2}
+    count: 1
+    chance: 0
+  alert: {fileID: 11400000, guid: e121c799842a0d3469543bbe96701442, type: 2}
+  death: {fileID: 11400000, guid: 39931ec70cfde584ca0fe46edbd3438d, type: 2}
+  frontShell: 0
+  shellBreakTime: 5
+  blockVfx: {fileID: 11400000, guid: 21f2e17a76a332e40a272f652c7d3870, type: 2}
+  shellBreakVfx: {fileID: 11400000, guid: 5051485070b6f57478b86bc39e1cfab5, type: 2}
+  secondElement: 2
+  shiftInterval: 8
+  shiftTime: 1
+  shiftVfx: {fileID: 11400000, guid: 15f743b7404e85f4b9eda742788f4671, type: 2}

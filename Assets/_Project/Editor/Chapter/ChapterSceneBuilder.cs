@@ -438,7 +438,8 @@ namespace SON.EditorTools.Chapter
                     g.transform.position = new Vector3(e.x, e.y, 0f);
                     break;
                 }
-                case "zone": Zone(e); break;
+                case "zone": Zone(e, e.x).Gate(e.need, false); break;
+                case "siege": Siege(e); break;
                 case "gate": GateObj(e); break;
                 case "ability": Altar(e); break;
                 case "ore":
@@ -748,10 +749,10 @@ namespace SON.EditorTools.Chapter
             return ty * T;
         }
 
-        static void Zone(LevelEnt e)
+        static EncounterZone Zone(LevelEnt e, float cx)
         {
             var g = Obj("Encounter_" + e.id, s_actors, e.x, e.y);
-            float w = e.w * T, h = e.h * T, x0 = e.x - w * 0.5f, x1 = e.x + w * 0.5f;
+            float w = e.w * T, h = e.h * T, x0 = cx - w * 0.5f, x1 = cx + w * 0.5f;
             string[] parts = e.waves.Split('|');
             var waves = new EncounterZone.Wave[parts.Length];
             for (int i = 0; i < parts.Length; i++)
@@ -762,12 +763,31 @@ namespace SON.EditorTools.Chapter
                 {
                     // xen kẽ hai bên phòng để SON không bị vây ngay lúc quái hiện ra
                     float f = kinds.Length == 1 ? 0.72f : Mathf.Lerp(0.2f, 0.82f, k / (float)(kinds.Length - 1));
+                    // giữ thung lũng: chúng kéo xuống từ hai đầu, không hiện ra ngay cạnh đài hoa
+                    if (e.t == "siege") f = k % 2 == 0 ? 0.06f + 0.05f * k : 0.94f - 0.05f * k;
                     float sx = x0 + w * f;
                     waves[i].spawns[k] = new EncounterZone.Spawn { kind = kinds[k], position = new Vector2(sx, FloorAt(sx, e.y + 1f) + (ChapterContentBuilder.Flying(kinds[k]) ? 7f : 0f)) };
                 }
             }
             var gates = new[] { ArenaGate(g.transform, x0 + 1f, FloorAt(x0 + 1f, e.y + 1f)), ArenaGate(g.transform, x1 - 1f, FloorAt(x1 - 1f, e.y + 1f)) };
-            g.AddComponent<EncounterZone>().Configure(new Rect(x0, e.y - 1f, w, h), waves, string.IsNullOrEmpty(e.done) ? $"zone_{s_l.name}_{e.id}" : e.done, gates, ChapterContentBuilder.MiniTitle(e.waves));
+            var zone = g.AddComponent<EncounterZone>();
+            zone.Configure(new Rect(x0, e.y - 1f, w, h), waves, string.IsNullOrEmpty(e.done) ? $"zone_{s_l.name}_{e.id}" : e.done, gates, ChapterContentBuilder.MiniTitle(e.waves));
+            return zone;
+        }
+
+        /// <summary>Trận giữ thung lũng: chuông để bắt đầu, phòng khóa đặt quanh Đài Hoa Lõi (lệch dx so với chuông).</summary>
+        static void Siege(LevelEnt e)
+        {
+            EncounterZone zone = Zone(e, e.x + e.dx);
+            zone.Gate(e.need, true);
+            var g = Obj("Siege_" + e.id, s_actors, e.x, e.y);
+            Actor(g.transform, "Sprite", "prop_chime_1", e.x, e.y, 0.4f, SortOrder.Actors - 2);
+            SpriteRenderer gl = Glow(g.transform, e.x, e.y + 3.2f, 13f, new Color(1f, 0.62f, 0.32f), 0f);
+            LevelEnt hub = s_l.ents.First(q => q.t == "shrine" && q.big);
+            var core = Obj("Core", g.transform, hub.x, hub.y);
+            var c = g.AddComponent<SiegeCore>();
+            c.SetRange(new Vector2(5f, 6f), 6.6f);
+            c.Configure(ChapterContentSO.Current.siege, zone, e.need, e.done, e.text, "Đài Hoa Lõi", core.transform, gl);
         }
 
         static void GateObj(LevelEnt e)

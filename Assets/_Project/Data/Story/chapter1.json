@@ -4532,6 +4532,170 @@
      "text": "Tớ vẫn ở đây mà. Cả ở kia nữa. Và ở dưới đó nữa. Tớ nhiều lắm."
     }
    ]
+  },
+  {
+   "id": "siege1_call",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Cậu về kịp rồi. Nghe thấy không? Đất đang run, mà không phải tại tôi già."
+    },
+    {
+     "who": "Kiem",
+     "text": "Chúng ngửi thấy hai cánh hoa sáng. Cả bầy đang kéo xuống thung lũng."
+    },
+    {
+     "who": "Mien",
+     "text": "Tôi mang phấn hoa theo đây. Không giỏi đánh nhau, nhưng tôi giỏi băng bó."
+    },
+    {
+     "who": "Lép",
+     "text": "Chúng còn sống thì chúng còn hút Đài Hoa. Đứng gần thì hút nhanh hơn, nên kéo chúng ra xa nha!"
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Khi nào sẵn sàng thì đánh cái chuông bên phải đài hoa. Không ai giục cậu cả."
+    }
+   ]
+  },
+  {
+   "id": "siege1_end",
+   "lines": [
+    {
+     "who": "Kiem",
+     "text": "Hết rồi. Tôi đếm lại hai lần, vì tôi không tin."
+    },
+    {
+     "who": "Mien",
+     "text": "Đài hoa còn sáng. Nhỏ thôi, nhưng còn sáng."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Bốn mươi năm tôi ngồi đây một mình canh nó. Hôm nay là lần đầu tôi thấy chật chỗ. Dễ chịu lắm."
+    },
+    {
+     "who": "SON",
+     "text": "Chúng sẽ quay lại."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Ừ. Mà mình thì vẫn ở đây."
+    }
+   ]
+  },
+  {
+   "id": "siege1_oru",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Có chuyện này tôi thấy lúc chúng rút đi. Vài con không chạy. Chúng nuốt lẫn nhau, rồi đổi màu."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Một con mang hai hệ thì không có hệ nào khắc được lâu. Đợi nó đổi màu xong hãy ra đòn."
+    },
+    {
+     "who": "Lép",
+     "text": "Tớ sẽ chấm đỏ trên bản đồ chỗ nào có chúng. Mở bản đồ bằng phím {M} đó."
+    }
+   ]
+  },
+  {
+   "id": "siege2_call",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Tôi chèo một mạch từ bến về đây. Chúng đi dọc theo bờ suối, đông tới mức nước phải tránh sang bên."
+    },
+    {
+     "who": "Thạch",
+     "text": "Tôi đã xếp đá quanh đài. Sẽ đỡ được vài đòn. Đá thì không hứa nhiều hơn thế."
+    },
+    {
+     "who": "Kiem",
+     "text": "Lần này đủ bốn hệ. Trụ từ của tôi giữ chân chúng được mấy nhịp thở, cậu dùng cho khéo."
+    },
+    {
+     "who": "Mien",
+     "text": "Còn tôi thì vẫn băng bó. Lần này tôi mang gấp đôi."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Chuông ở chỗ cũ. Đánh đi, con trai. Tụi tôi đứng sau lưng cậu."
+    }
+   ]
+  },
+  {
+   "id": "siege2_end",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Nước lặng rồi. Tôi nghe được tiếng mình thở."
+    },
+    {
+     "who": "Thạch",
+     "text": "Tảng đá thứ ba bị mẻ một góc. Tôi sẽ để nguyên vậy. Nó có chuyện để kể rồi."
+    },
+    {
+     "who": "Lép",
+     "text": "SON này, hồi mới gặp cậu, tụi mình có hai người. Tớ vừa đếm lại, tớ đếm phải dùng cả hai tay."
+    },
+    {
+     "who": "SON",
+     "text": "Cậu làm gì có tay."
+    },
+    {
+     "who": "Lép",
+     "text": "Thì tớ đếm mượn tay cậu."
+    }
+   ]
+  },
+  {
+   "id": "mutant_done",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Năm con hai màu, cậu dọn sạch cả năm. Lúc tan ra, trông chúng nhẹ nhõm hơn tôi tưởng."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Mang hai thứ trái nhau trong một cái bụng thì mệt lắm. Tôi biết. Cầm lấy cái này, tôi để dành cho người chịu ngồi nghe."
+    }
+   ]
+  },
+  {
+   "id": "lep_true",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Cậu đọc hết rồi hả? Cả mười tám mảnh?"
+    },
+    {
+     "who": "SON",
+     "text": "Ông ấy gọi tớ là con trai."
+    },
+    {
+     "who": "Lép",
+     "text": "Còn tớ thì ông ấy cất trong túi áo. Hạt lép. Người ta hay bỏ hạt lép đi, mà ông ấy không bỏ."
+    },
+    {
+     "who": "SON",
+     "text": "Vậy tụi mình là anh em."
+    },
+    {
+     "who": "Lép",
+     "text": "Ừ. Tớ nghĩ tớ biết từ lâu rồi, mà tớ đợi cậu tự đọc. Đi với tớ một chút không? Có chỗ này tớ muốn cậu xem."
+    }
+   ]
+  },
+  {
+   "id": "lep_true2",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Ngày mai tụi mình trồng gì? Không cần cứu ai hết. Chỉ trồng thôi."
+    }
+   ]
   }
  ],
  "npcs": [
@@ -4540,6 +4704,19 @@
    "name": "Lão Oru",
    "voice": 0.72,
    "talks": [
+    {
+     "need": "mutant_kim|mutant_moc|mutant_tho|mutant_thuy|mutant_hoa",
+     "unless": "mutant_done",
+     "dialog": "mutant_done",
+     "set": "mutant_done",
+     "gift": "flask 1"
+    },
+    {
+     "need": "siege_1",
+     "unless": "mutant_ask",
+     "dialog": "siege1_oru",
+     "set": "mutant_ask"
+    },
     {
      "need": "loi_restored",
      "dialog": "oru_loi"
@@ -4636,6 +4813,16 @@
    "name": "Lép",
    "voice": 1.65,
    "talks": [
+    {
+     "need": "lep_loiend|memory_all",
+     "unless": "true_end",
+     "dialog": "lep_true",
+     "set": "true_end"
+    },
+    {
+     "need": "true_end",
+     "dialog": "lep_true2"
+    },
     {
      "need": "loi_restored",
      "unless": "lep_loiend",
@@ -6436,6 +6623,96 @@
      "hint": "Tớ ở ngay đầu Vùng Đất Hoang này!"
     }
    ]
+  },
+  {
+   "id": "MQ-04B",
+   "title": "Tiếng Gọi Thung Lũng",
+   "start": "mien_mocend",
+   "steps": [
+    {
+     "text": "Trở về vùng đất hoang",
+     "done": "scene_siege1_call",
+     "hint": "Ông Oru gọi mình đó. Tới đền nào đã dựng rồi dịch chuyển về cho nhanh."
+    },
+    {
+     "text": "Đánh chuông, giữ Đài Hoa Lõi qua ba đợt",
+     "done": "siege_1",
+     "hint": "Chuông ở bên phải đài hoa. Kéo quái ra xa đài, đừng để con nào sống lâu."
+    }
+   ]
+  },
+  {
+   "id": "MQ-06B",
+   "title": "Tất Cả Cùng Đứng Dậy",
+   "start": "luu_thuyend",
+   "steps": [
+    {
+     "text": "Trở về vùng đất hoang lần nữa",
+     "done": "scene_siege2_call",
+     "hint": "Lần này chúng kéo cả bốn hệ. Mọi người đang đợi mình ở đài hoa."
+    },
+    {
+     "text": "Giữ Đài Hoa Lõi trước đợt tổng phản công",
+     "done": "siege_2",
+     "hint": "Khảm hai hệ khác nhau vào hai vũ khí trước khi đánh chuông nha."
+    }
+   ]
+  },
+  {
+   "id": "SQ-30",
+   "title": "Năm Con Hai Màu",
+   "giver": "Lão Oru",
+   "start": "mutant_ask",
+   "steps": [
+    {
+     "text": "Hạ con hai màu ở Kho Vũ Khí",
+     "done": "mutant_kim",
+     "hint": "Chỗ Hiệp Sĩ Rỗng từng đứng. Kim rồi Thủy, nhìn màu mà đổi vũ khí."
+    },
+    {
+     "text": "Hạ con hai màu ở Rễ Cổ Thụ",
+     "done": "mutant_moc",
+     "hint": "Chỗ con bướm lớn. Mộc rồi Hỏa."
+    },
+    {
+     "text": "Hạ con hai màu ở Mỏ Quặng",
+     "done": "mutant_tho",
+     "hint": "Sảnh Người Đá. Thổ rồi Kim. Vùng Thổ phải hồi sinh trước đã."
+    },
+    {
+     "text": "Hạ con hai màu ở Thác Nước",
+     "done": "mutant_thuy",
+     "hint": "Hang bạch tuộc. Thủy rồi Mộc. Vùng Thủy phải hồi sinh trước đã."
+    },
+    {
+     "text": "Hạ con hai màu ở Sườn Lửa",
+     "done": "mutant_hoa",
+     "hint": "Chỗ Đao Phủ Tro. Hỏa rồi Thổ. Vùng Hỏa phải hồi sinh trước đã."
+    },
+    {
+     "text": "Kể cho Lão Oru nghe",
+     "done": "mutant_done",
+     "hint": "Ông ấy vẫn ngồi cạnh đài hoa thôi."
+    }
+   ]
+  },
+  {
+   "id": "SQ-31",
+   "title": "Điều Người Cha Giấu",
+   "giver": "Lép",
+   "start": "lep_loiend",
+   "steps": [
+    {
+     "text": "Đọc đủ mười tám Mảnh Hồi Ức",
+     "done": "memory_all",
+     "hint": "Mở bản đồ bằng phím {M} mà xem khu nào còn thiếu bia."
+    },
+    {
+     "text": "Đi với Lép",
+     "done": "true_end",
+     "hint": "Tớ đợi ở đầu Vùng Đất Hoang."
+    }
+   ]
   }
  ],
  "tips": [
@@ -7097,6 +7374,26 @@
    "area": "TamLoi",
    "when": "died",
    "wait": 4,
+   "repeat": false
+  },
+  {
+   "id": "siege1_near",
+   "text": "Chuông ở ngay bên phải đài hoa. Đánh là chúng kéo tới liền đó, uống nước chưa?",
+   "need": "scene_siege1_call",
+   "unless": "siege_1",
+   "area": "DatHoang",
+   "when": "",
+   "wait": 8,
+   "repeat": false
+  },
+  {
+   "id": "siege2_near",
+   "text": "Bốn hệ cùng tới. Hai vũ khí, hai hệ khác nhau, đổi qua đổi lại nha.",
+   "need": "scene_siege2_call",
+   "unless": "siege_2",
+   "area": "DatHoang",
+   "when": "",
+   "wait": 8,
    "repeat": false
   }
  ],
@@ -11824,6 +12121,230 @@
      "t": 0.6
     }
    ]
+  },
+  {
+   "id": "siege1_call",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "sound",
+     "key": "siege_horn"
+    },
+    {
+     "act": "shake",
+     "k": 0.6
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 6,
+     "y": 8,
+     "t": 1.6,
+     "k": 0.3
+    },
+    {
+     "act": "swarm",
+     "key": "gear",
+     "x": 14,
+     "y": 12,
+     "k": 9,
+     "text": "#ff5a50",
+     "t": 2.4
+    },
+    {
+     "act": "wait",
+     "t": 1
+    },
+    {
+     "act": "say",
+     "key": "siege1_call"
+    },
+    {
+     "act": "disperse",
+     "t": 0.8
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "siege1_end",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 7,
+     "t": 1.6,
+     "k": 0.2
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": 0,
+     "y": 10,
+     "k": 9,
+     "text": "#ffd0f0",
+     "t": 2.6
+    },
+    {
+     "act": "fx",
+     "key": "react_bloom",
+     "who": "",
+     "x": 0,
+     "y": 2
+    },
+    {
+     "act": "wait",
+     "t": 1.2
+    },
+    {
+     "act": "say",
+     "key": "siege1_end"
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "siege2_call",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "sound",
+     "key": "siege_horn"
+    },
+    {
+     "act": "shake",
+     "k": 0.9
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 6,
+     "y": 9,
+     "t": 1.6,
+     "k": 0.4
+    },
+    {
+     "act": "swarm",
+     "key": "gear",
+     "x": 14,
+     "y": 13,
+     "k": 11,
+     "text": "#ff4038",
+     "t": 2.4
+    },
+    {
+     "act": "wait",
+     "t": 0.9
+    },
+    {
+     "act": "sound",
+     "key": "scene_rumble"
+    },
+    {
+     "act": "say",
+     "key": "siege2_call"
+    },
+    {
+     "act": "disperse",
+     "t": 0.8
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "siege2_end",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 8,
+     "t": 1.8,
+     "k": 0.25
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": -8,
+     "y": 9,
+     "k": 5,
+     "text": "#e0ecff",
+     "t": 2
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": 0,
+     "y": 13,
+     "k": 6,
+     "text": "#b0f080",
+     "t": 2
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": 8,
+     "y": 9,
+     "k": 5,
+     "text": "#70d8ff",
+     "t": 2
+    },
+    {
+     "act": "fx",
+     "key": "react_bloom",
+     "who": "",
+     "x": 0,
+     "y": 2
+    },
+    {
+     "act": "wait",
+     "t": 1.4
+    },
+    {
+     "act": "say",
+     "key": "siege2_end"
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
   }
  ],
  "endings": [
@@ -11897,6 +12418,35 @@
     {
      "shot": "light_hoa",
      "text": "Còn người con trai của ngọn lửa thì đi về phía có khói bếp. Trên vai anh, có ai đó nói không ngừng."
+    }
+   ]
+  },
+  {
+   "id": "that",
+   "shots": [
+    {
+     "shot": "ash",
+     "text": "Rất lâu về trước, có một người gieo sáu hạt giống. Năm hạt nảy mầm. Hạt thứ sáu, ông giữ lại, vì không nỡ."
+    },
+    {
+     "shot": "ember",
+     "text": "Ông thổi hơi ấm cuối cùng của mình vào một đốm than, và gọi nó là con."
+    },
+    {
+     "shot": "petals",
+     "text": "Bây giờ hạt lép ấy đã nằm trong đất, giữa năm cánh hoa, chỗ ấm nhất."
+    },
+    {
+     "shot": "valley_moc",
+     "text": "Sáng hôm sau có một mầm xanh, bé bằng đầu ngón tay. Nó không thuộc về Kim, Mộc, Thổ, Thủy hay Hỏa. Nó chỉ sống."
+    },
+    {
+     "shot": "valley_thuy",
+     "text": "Bacterian ngửi thấy nó, rồi nằm xuống quanh nó như một bầy chó canh nhà. Không con nào há miệng."
+    },
+    {
+     "shot": "light_hoa",
+     "text": "SON tưới nước. Lép đứng bên cạnh, kể cho cái mầm nghe mọi chuyện từ đầu. Chuyện dài lắm. Không sao cả, tụi mình có thời gian."
     }
    ]
   }

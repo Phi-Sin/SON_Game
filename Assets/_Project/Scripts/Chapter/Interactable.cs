@@ -28,7 +28,7 @@ namespace SON.Chapter
         public static void Tick()
         {
             PlayerHealth p = PlayerHealth.Current;
-            if (p == null || p.IsDead || PlayerControl.Blocked) { ChapterUI.HidePrompt(); return; }
+            if (p == null || p.IsDead || PlayerControl.Blocked || SiegeCore.Running) { ChapterUI.HidePrompt(); return; }
             Interactable best = null;
             float bestD = float.MaxValue;
             for (int i = 0; i < s_all.Count; i++)

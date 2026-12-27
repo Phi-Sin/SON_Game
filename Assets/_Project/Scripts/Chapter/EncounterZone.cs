@@ -20,6 +20,8 @@ namespace SON.Chapter
         [SerializeField] string doneFlag;
         [SerializeField] Transform[] gates;
         [SerializeField] string title;
+        [SerializeField] string need;      // chỉ có mặt khi đủ các cờ này
+        [SerializeField] bool byHand;      // không tự bắt đầu, chờ gọi Begin (trận giữ thung lũng)
 
         EnemyController[][] _units;
         int _wave = -1;
@@ -29,6 +31,13 @@ namespace SON.Chapter
         const float GateLift = 14f;
 
         public Rect Bounds => area;
+        public string Need => need;
+        /// <summary>Đợt đang đánh (0..), -1 khi chưa bắt đầu.</summary>
+        public int Turn => _wave;
+        public int Count => _active && _wave >= 0 ? _units[_wave].Length : 0;
+        /// <summary>Con thứ i của đợt này nếu còn sống.</summary>
+        public CombatTarget Living(int i) { EnemyController e = _units[_wave][i]; return e != null && e.isActiveAndEnabled && e.Target.IsAlive ? e.Target : null; }
+        public void Gate(string needFlags, bool manual) { need = needFlags; byHand = manual; }
         public void Configure(Rect r, Wave[] w, string flag, Transform[] g, string t) { area = r; waves = w; doneFlag = flag; gates = g; title = t; }
 
         void Awake()
@@ -36,6 +45,13 @@ namespace SON.Chapter
             _gateY = new float[gates.Length];
             for (int i = 0; i < gates.Length; i++) { _gateY[i] = gates[i].position.y; SetGate(i, 1f); }
             if (WorldState.Has(doneFlag)) { enabled = false; return; }
+            if (byHand) return; // quái của trận giữ thung lũng chỉ tạo khi đánh chuông
+            if (!Story.Match(need, null)) { enabled = false; return; }
+            Prepare();
+        }
+
+        void Prepare()
+        {
             _units = new EnemyController[waves.Length][];
             for (int w = 0; w < waves.Length; w++)
             {
@@ -51,6 +67,18 @@ namespace SON.Chapter
                     _units[w][i].AlwaysHunts = true;
                 }
             }
+        }
+
+        /// <summary>Bắt đầu ngay, không cần SON bước vào giữa phòng.</summary>
+        public bool Begin()
+        {
+            if (_active || WorldState.Has(doneFlag)) return false;
+            if (_units == null) Prepare();
+            _wave = -1;
+            _active = true;
+            _delay = 1.6f;
+            ChapterUI.Toast(title);
+            return true;
         }
 
         void SetGate(int i, float lifted)
@@ -76,7 +104,7 @@ namespace SON.Chapter
             if (p == null || p.IsDead) return;
             if (!_active)
             {
-                if (_wave < 0 && !WorldState.Has(doneFlag) && !Player.PlayerControl.Blocked &&
+                if (!byHand && _wave < 0 && !WorldState.Has(doneFlag) && !Player.PlayerControl.Blocked &&
                     p.Center.x > area.xMin + 4.5f && p.Center.x < area.xMax - 4.5f && p.Center.y > area.yMin && p.Center.y < area.yMax)
                 {
                     _active = true;

@@ -29,6 +29,7 @@ namespace SON.Chapter
         public static bool Quick(int key) => K != null && K[Key.Digit1 + key].wasPressedThisFrame;
         /// <summary>Nện búa trong thử thách rèn Kim: đúng phím đánh.</summary>
         public static bool Strike => (K != null && K.jKey.wasPressedThisFrame) || Click || (G != null && G.buttonWest.wasPressedThisFrame);
+        public static bool Map => (K != null && K.mKey.wasPressedThisFrame) || (G != null && G.selectButton.wasPressedThisFrame);
         /// <summary>Hỏi Lép xem nên làm gì tiếp.</summary>
         public static bool Ask => (K != null && K.tKey.wasPressedThisFrame) || (G != null && G.rightStickButton.wasPressedThisFrame);
         public static bool JumpPressed => (K != null && K.spaceKey.wasPressedThisFrame) || (G != null && G.buttonSouth.wasPressedThisFrame);

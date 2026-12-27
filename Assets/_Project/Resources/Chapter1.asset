@@ -131,6 +131,21 @@ MonoBehaviour:
   - kind: rongthan
     prefab: {fileID: 4291282893539615319, guid: d827b4736e4709b49ace5f4067d61b1b, type: 3}
     weakPrefab: {fileID: 0}
+  - kind: kiemsi_x
+    prefab: {fileID: 2343810505160801975, guid: 9f9e2118e27acd344a68adad2a7c05e8, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: buom_x
+    prefab: {fileID: 2394095514888779882, guid: e6677cd4c74a70e49975dc4195eb66d5, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: nguoida_x
+    prefab: {fileID: 6923291385622108143, guid: 94b57f21fe28e0f40a9565767fd73994, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: bachtuoc_x
+    prefab: {fileID: 3052623738569743891, guid: d109ef37529feb54ba85a03c5e7edb8a, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: daophu_x
+    prefab: {fileID: 3088781367868017077, guid: 33b327c3a93ce774eae322a58d7af010, type: 3}
+    weakPrefab: {fileID: 0}
   - kind: manh
     prefab: {fileID: 459593785625521225, guid: 711c8d640a5d5d94eb36fc1a18c028f9, type: 3}
     weakPrefab: {fileID: 0}
@@ -222,6 +237,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 9d0524bd018160243a23daab47565570, type: 2}
   startLoadout: {fileID: 11400000, guid: 1f87e69c6ab352f498b3b41b26455a61, type: 2}
   audio: {fileID: 11400000, guid: aac1ca04f5076c94baa2d5d4cdddfc32, type: 2}
+  map: {fileID: 11400000, guid: b3477fbb99dd825449aadaede05bbacd, type: 2}
+  siege: {fileID: 11400000, guid: 2c5dd1120a8864146be893223cebad51, type: 2}
   flaskHeal: 40
   flaskTime: 0.55
   tier2Ore: 8

@@ -21,6 +21,7 @@ namespace SON.Chapter
         EnemyController _c;
         CombatTarget _t;
         MaterialPropertyBlock _block;
+        static readonly Color[] s_hues = { Color.white, new Color(0.62f, 0.76f, 1f), new Color(0.6f, 1f, 0.45f), new Color(1f, 0.8f, 0.36f), new Color(0.4f, 0.85f, 1f), new Color(1f, 0.5f, 0.32f) };
         float _fade = 1f;
         float _appear = 1f;
         EnemyState _heard;
@@ -103,6 +104,12 @@ namespace SON.Chapter
             }
 
             Color c = Color.white;
+            if (_c.Definition != null && _c.Definition.IsMutant)
+            {
+                // quái hai màu: nhuộm theo hệ đang mang, lúc đổi thì chớp dần sang màu kia
+                c = Color.Lerp(s_hues[(int)_t.Element], s_hues[(int)_c.NextElement], _c.ShiftProgress);
+                if (_c.State == EnemyState.Shift) flash = new Color(1f, 1f, 1f, 0.35f + 0.35f * Mathf.Sin(Time.time * 26f));
+            }
             if (_t.Armor.IsBroken) c = Color.Lerp(c, new Color(1f, 0.72f, 0.62f), 0.5f);
             if (_t.IsStunned && Mathf.Repeat(Time.time * 8f, 1f) < 0.5f) c *= 0.7f;
             if (_t.BurnRemaining > 0f) c = Color.Lerp(c, new Color(1f, 0.6f, 0.35f), 0.35f + 0.25f * Mathf.Sin(Time.time * 20f));

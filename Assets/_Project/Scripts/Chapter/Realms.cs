@@ -91,6 +91,15 @@ namespace SON.Chapter
             return Kim;
         }
 
+        /// <summary>Chương của một điểm thử: khu của chương nào thì vào chương đó, riêng thung lũng thì theo số vùng đã hồi sinh.</summary>
+        public static int ChapterOf(string area, string flags)
+        {
+            if (area != "DatHoang") return Of(area).Chapter;
+            int n = 1;
+            foreach (Realm r in All) if (Array.IndexOf(flags.Split('|'), r.RestoredFlag) >= 0) n = r.Chapter;
+            return n;
+        }
+
         public static Realm OfCore(string flag)
         {
             foreach (Realm r in All) if (r.CoreFlag == flag) return r;

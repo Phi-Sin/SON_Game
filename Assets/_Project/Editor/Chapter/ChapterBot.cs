@@ -244,11 +244,15 @@ namespace SON.EditorTools.Chapter
             void Arena(Realm r) => s_goals.Enqueue(new Goal { Name = "boss", Box = new Rect(big.x + 6f, big.y - 1f, 12f, 4f), Done = () => WorldState.Has(r.BossFlag) && UnityEngine.Object.FindAnyObjectByType<ColossusBoss>().StateName == "Gone", Fight = true });
             // nền nứt: nhảy lên rồi dậm xuống
             void Crack(string id) { LevelEnt e = E(id); s_goals.Enqueue(new Goal { Name = id, Box = new Rect(e.x - 9f, e.y - 0.6f, 18f, 3f), Done = () => WorldState.Has(id), Act = () => { if (s_moves.Count > 0) return; float d = e.x - PlayerHealth.Current.transform.position.x; if (Mathf.Abs(d) > 0.8f) { Push(new MotorInput { MoveX = Mathf.Sign(d) }, Mathf.Clamp(Mathf.RoundToInt(Mathf.Abs(d) * 4f), 3, 30)); return; } Push(new MotorInput { JumpPressed = true, JumpHeld = true }, 1); Push(new MotorInput { JumpHeld = true }, 22); Push(new MotorInput { MoveY = -1f, DashPressed = true }, 1); Push(new MotorInput { MoveY = -1f }, 40); } }); }
+            // trận giữ thung lũng: đánh chuông rồi hạ hết ba đợt
+            void Siege(string id) { LevelEnt e = E(id); s_goals.Enqueue(new Goal { Name = id, Box = Box(e), Done = () => WorldState.Has(id) && !StoryDirector.Playing, Fight = true, Act = () => { if (!SiegeCore.Running) Interactable.All.OfType<SiegeCore>().FirstOrDefault(s => s.Available)?.Interact(); } }); }
             s_sockets = l.ents.Where(e => e.t == "socket").Select(e => new Vector2(e.x, e.y)).ToArray();
             s_drops = l.ents.Where(e => e.t == "drop").Select(e => new Vector2(e.x, e.y)).OrderBy(e => e.y).ToArray();
             s_moves.Clear();
             s_socketAt = -99f;
-            switch (area)
+            LevelEnt two = l.ents.FirstOrDefault(e => e.t == "zone" && !string.IsNullOrEmpty(e.need) && !WorldState.Has(e.done) && Story.Match(e.need, null));
+            if (two != null) Zone(two.id, two.done);
+            else switch (area)
             {
                 case "HemNui":
                     if (WorldState.Has(Realms.Tho.RestoredFlag)) { Use("thach", "thach_thoend"); Open("gate_thuy", ElementType.Tho); Exit("BoSuoi"); break; }
@@ -272,7 +276,9 @@ namespace SON.EditorTools.Chapter
                 case "TamLoi": Arena(Realms.Loi); Get(Realms.Loi.CoreFlag); Exit("DatHoang"); break;
                 case "LongThan": Use("stele_0", "stele_0"); Exit(); break;
                 case "DatHoang":
-                    if (WorldState.Has(Realms.Loi.RestoredFlag)) { Use("lep", "lep_loiend"); break; }
+                    if (WorldState.Has("mien_mocend") && !WorldState.Has("siege_1")) { Siege("siege_1"); Use("oru", "mutant_ask"); break; }
+                    if (WorldState.Has("luu_thuyend") && !WorldState.Has("siege_2")) { Siege("siege_2"); break; }
+                    if (WorldState.Has(Realms.Loi.RestoredFlag)) { Use("lep", "lep_loiend"); if (WorldState.Has("memory_all")) Use("lep", "true_end"); break; }
                     if (WorldState.Has(WorldState.Restored)) { if (!WorldState.Has("oru_end")) Use("oru", "oru_end"); Exit("DongCo"); }
                     else { Use("oru", "oru_met"); Open("gate_city", ElementType.Hoa); Exit("NgoaiO"); }
                     break;

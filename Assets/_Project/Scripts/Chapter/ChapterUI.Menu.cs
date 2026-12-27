@@ -25,7 +25,9 @@ namespace SON.Chapter
         float _markTime;
         bool _left;
 
-        public static bool MenuOpen => s_ui != null && (s_ui._menuOpen || s_ui._craftOpen);
+        public static bool MenuOpen => s_ui != null && (s_ui._menuOpen || s_ui._craftOpen || s_ui._mapOpen);
+        /// <summary>Bản đồ vừa đóng trong khung này: phím đóng không được mở lại bản đồ hay menu tạm dừng.</summary>
+        public static bool MapJustClosed => s_ui != null && s_ui._mapClosed == Time.frameCount;
 
         void BuildMenu()
         {
@@ -196,9 +198,16 @@ namespace SON.Chapter
 
         void AreaPick(Action back)
         {
-            GameFlow.TestStart[] list = GameFlow.TestStarts;
-            Open("Chọn khu", "Dành cho lúc thử game: vào thẳng một khu với đủ kỹ năng của đoạn đó. Không đụng tới bản lưu cho tới khi chạm đài hoa.", list.Length + 1,
-                i => i < list.Length ? list[i].Label : "Quay lại", i => { if (i < list.Length) { HideTitle(); GameFlow.StartAt(list[i]); } else back(); }, back);
+            // danh sách dài hơn một trang nên chọn chương trước, rồi chọn khu trong chương
+            Open("Chọn chương", "Dành cho lúc thử game: vào thẳng một khu với đủ kỹ năng của đoạn đó. Không đụng tới bản lưu cho tới khi chạm đài hoa.", Realms.All.Length + 1,
+                i => i < Realms.All.Length ? Realms.All[i].Subtitle + "   " + Realms.All[i].Title : "Quay lại", i => { if (i < Realms.All.Length) StartPick(i, back); else back(); }, back, null, false, 0, 1000f);
+        }
+
+        void StartPick(int realm, Action back)
+        {
+            GameFlow.TestStart[] list = Array.FindAll(GameFlow.TestStarts, t => Realms.ChapterOf(t.Area, t.Flags) == realm + 1);
+            Open(Realms.All[realm].Title, null, list.Length + 1, i => i < list.Length ? list[i].Label : "Quay lại",
+                i => { if (i < list.Length) { HideTitle(); GameFlow.StartAt(list[i]); } else AreaPick(back); }, () => AreaPick(back));
         }
 
         // ---------- cài đặt ----------
@@ -246,8 +255,8 @@ namespace SON.Chapter
             "<color=#ffd36a>K</color>  kỹ năng 1 của vũ khí (Spirit)          <color=#ffd36a>U</color>  kỹ năng 2 (Nộ Hoa)\n" +
             "<color=#ffd36a>1 2 3 4</color>  thuốc và bẫy          <color=#ffd36a>R</color>  uống Bình Nhựa Hoa\n" +
             "<color=#ffd36a>Ctrl</color>  bám tường (khi đã học)          <color=#ffd36a>S + Space</color>  tụt qua bệ mỏng\n" +
-            "<color=#ffd36a>F</color>  tương tác, nói chuyện          <color=#ffd36a>T</color>  hỏi Lép nên làm gì          <color=#ffd36a>Esc</color>  tạm dừng, giữ để bỏ qua phân cảnh\n\n" +
-            "Tay cầm: cần trái, A nhảy, B lướt, X đánh, Y và RT hai kỹ năng, LB RB đổi vũ khí, D-pad lên tương tác, xuống uống bình, trái chọn đồ nghề, phải dùng, nhấn cần phải để hỏi Lép.",
+            "<color=#ffd36a>F</color>  tương tác, nói chuyện          <color=#ffd36a>T</color>  hỏi Lép nên làm gì          <color=#ffd36a>M</color>  bản đồ          <color=#ffd36a>Esc</color>  tạm dừng, giữ để bỏ qua phân cảnh\n\n" +
+            "Tay cầm: cần trái, A nhảy, B lướt, X đánh, Y và RT hai kỹ năng, LB RB đổi vũ khí, D-pad lên tương tác, xuống uống bình, trái chọn đồ nghề, phải dùng, nhấn cần phải để hỏi Lép, nút Select mở bản đồ.",
             1, _ => "Quay lại", _ => back(), back, null, false, 0, 1240f);
 
         // ---------- tạm dừng ----------
@@ -265,17 +274,18 @@ namespace SON.Chapter
 
         void PauseMenu()
         {
-            string[] o = { "Tiếp tục", "Trang bị và túi đồ", "Sổ tay", "Cài đặt", "Về đền gần nhất", "Về menu chờ" };
+            string[] o = { "Tiếp tục", "Trang bị và túi đồ", "Bản đồ", "Sổ tay", "Cài đặt", "Về đền gần nhất", "Về menu chờ" };
             Open("Tạm dừng", QuestLog(false), o.Length, i => o[i], i =>
             {
                 switch (i)
                 {
                     case 0: Unpause(); break;
                     case 1: Close(); OpenCraft(CraftMode.View, () => { PlayerControl.Set(ControlLock.Menu, true); PauseMenu(); }); break;
-                    case 2: Open("Sổ tay", QuestLog(true), 1, _ => "Quay lại", _ => PauseMenu(), PauseMenu, null, false, 0, 1240f); break;
-                    case 3: Settings(PauseMenu); break;
-                    case 4: Unpause(); GameFlow.ReturnToSave(); break;
-                    case 5: Unpause(); GameFlow.ToTitle(); break;
+                    case 2: Close(); OpenMap(PauseMenu); break;
+                    case 3: Journal(); break;
+                    case 4: Settings(PauseMenu); break;
+                    case 5: Unpause(); GameFlow.ReturnToSave(); break;
+                    case 6: Unpause(); GameFlow.ToTitle(); break;
                 }
             }, Unpause);
         }
@@ -288,6 +298,35 @@ namespace SON.Chapter
             AudioDirector.Duck(false);
         }
 
+        /// <summary>Sổ tay: việc đang làm ở trang đầu, việc đã xong và từng Mảnh Hồi Ức ở trang riêng để không tràn khung.</summary>
+        void Journal()
+        {
+            int read = Story.MemoriesRead;
+            string[] o = { "Việc đã xong", "Mảnh Hồi Ức  " + read + "/" + Story.Memories, "Quay lại" };
+            Open("Sổ tay", QuestLog(true), 3, i => o[i], i =>
+            {
+                if (i == 0) Open("Việc đã xong", DoneLog(), 1, _ => "Quay lại", _ => Journal(), Journal, null, false, 0, 1240f);
+                else if (i == 1) Memory(1, 0);
+                else PauseMenu();
+            }, PauseMenu, null, false, 0, 1240f);
+        }
+
+        void Memory(int at, int sel)
+        {
+            int n = Story.Memories;
+            at = (at - 1 + n) % n + 1;
+            string text = WorldState.Has("stele_" + at) ? "<color=#c8b8f0>" + Story.Text("stele" + at) + "</color>" : "<color=#9e94a8>Mảnh này còn nằm đâu đó. Mở bản đồ để xem khu nào còn thiếu bia.</color>";
+            Open("Mảnh Hồi Ức  " + at + "/" + n, text, 3, i => i == 0 ? "Mảnh sau" : i == 1 ? "Mảnh trước" : "Quay lại", i => { if (i == 2) Journal(); else Memory(at + (i == 0 ? 1 : -1), i); }, Journal, null, false, sel, 1240f);
+        }
+
+        static string DoneLog()
+        {
+            var b = new StringBuilder(512);
+            foreach (StoryQuest q in Story.File.quests)
+                if (Story.Started(q) && Story.CurrentStep(q) < 0) b.Append(b.Length > 0 ? "   ·   " : "").Append(q.title);
+            return b.Length == 0 ? "Chưa xong việc nào. Không sao, còn sớm." : "<color=#8fce7a>" + b + "</color>";
+        }
+
         static string QuestLog(bool full)
         {
             var b = new StringBuilder(512);
@@ -297,16 +336,15 @@ namespace SON.Chapter
             {
                 if (!Story.Started(q)) continue;
                 int cur = Story.CurrentStep(q);
-                if (!full && cur < 0) continue;
-                b.Append(cur < 0 ? "<color=#8fce7a>✓ " : "<color=#ffd36a>◆ ").Append(q.title).Append("</color>");
-                if (cur >= 0) b.Append("   ").Append(q.steps[cur].text).Append(string.IsNullOrEmpty(q.giver) ? "" : "  <color=#9e94a8>(" + q.giver + ")</color>");
+                if (cur < 0) continue;
+                b.Append("<color=#ffd36a>◆ ").Append(q.title).Append("</color>");
+                b.Append("   ").Append(q.steps[cur].text).Append(string.IsNullOrEmpty(q.giver) ? "" : "  <color=#9e94a8>(" + q.giver + ")</color>");
                 b.Append('\n');
             }
             if (!full) return b.ToString();
             b.Append('\n');
-            for (int i = 0; i <= 3; i++) if (WorldState.Has("stele_" + i)) b.Append("<color=#c8b8f0>").Append(Story.Text("stele" + i)).Append("</color>\n");
             int t = Mathf.RoundToInt(WorldState.Data.playTime);
-            b.Append("\nThời gian chơi: ").Append(t / 60).Append(" phút ").Append(t % 60).Append(" giây   ·   Ngã xuống: ").Append(WorldState.Data.deaths).Append(" lần   ·   Vũ khí: Bậc ").Append(WorldState.Data.Weapon(WorldState.Data.melee)?.tier ?? 1);
+            b.Append("Thời gian chơi: ").Append(t / 60).Append(" phút ").Append(t % 60).Append(" giây   ·   Ngã xuống: ").Append(WorldState.Data.deaths).Append(" lần   ·   Vũ khí: Bậc ").Append(WorldState.Data.Weapon(WorldState.Data.melee)?.tier ?? 1);
             return b.ToString();
         }
 
@@ -323,9 +361,8 @@ namespace SON.Chapter
         public static void ChapterEnd(Realm realm)
         {
             SaveData d = WorldState.Data;
-            int t = Mathf.RoundToInt(d.playTime), steles = 0;
-            for (int i = 1; i <= 3; i++) if (WorldState.Has("stele_" + i)) steles++;
-            string body = $"{realm.EndText}\n\nCánh hoa đã sáng: {Realms.Petals}/5\nThời gian: {t / 60} phút {t % 60} giây\nNgã xuống: {d.deaths} lần\nMảnh Hồi Ức: {steles}/3\nBình Nhựa Hoa: {d.flaskMax}\nVũ khí: Bậc {d.Weapon(d.melee)?.tier ?? 1}";
+            int t = Mathf.RoundToInt(d.playTime);
+            string body = $"{realm.EndText}\n\nCánh hoa đã sáng: {Realms.Petals}/5\nThời gian: {t / 60} phút {t % 60} giây\nNgã xuống: {d.deaths} lần\nMảnh Hồi Ức: {Story.MemoriesRead}/{Story.Memories}\nBình Nhựa Hoa: {d.flaskMax}\nVũ khí: Bậc {d.Weapon(d.melee)?.tier ?? 1}";
             Choose("Hết " + realm.Subtitle, body, new[] { "Ở lại đi tiếp", "Về menu chờ" }, i => { if (i == 1) GameFlow.ToTitle(); });
         }
     }

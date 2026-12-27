@@ -164,10 +164,10 @@ Spec: §6, §7, §9.1, §9.3, §10, §8.4.
 **Giao diện & thế giới (bản chức năng)**
 - [x] P4-06 HUD Đóa Hoa 5 cánh (HP, Spirit, bình hồi, hệ đã có) — uGUI trong `Scripts/Chapter/ChapterUI*`
 - [x] P4-07 Hệ thoại + nhiệm vụ chính/phụ, 16 NPC có hình thật, Lép đồng hành, phân cảnh và QTE (dữ liệu trong `story_design.md`)
-- [ ] P4-08 Bản đồ Đóa Hoa bản chức năng (dữ liệu phòng đã khám phá, auto-pin cửa nguyên tố)
+- [x] P4-08 Bản đồ Đóa Hoa (phím M, nút Select, hoặc menu tạm dừng): 27 khu quanh đóa hoa, hình khu chỉ hiện phần đã đi qua, tự ghim đền, bia, cổng còn khóa theo màu hệ, quái hai màu (`ChapterUI.Map`, `MapFog`, dữ liệu `Data/World/WorldMap.asset` sinh từ `Data/Levels`)
 - [ ] P4-09 Streaming phòng: Addressables + additive scene, preload phòng kề (`SceneStreamer`)
 - [ ] P4-10 `RestorationController` + `_RestorationFactor` (phần dữ liệu; phần hình ở GĐ7)
-- [ ] P4-11 Nâng cấp căn cứ + cơ chế Đột Kích Căn Cứ (NPC hỗ trợ bị động)
+- [ ] P4-11 (Đột Kích xong 28/12/2026, còn nâng cấp căn cứ) Nâng cấp căn cứ + cơ chế Đột Kích Căn Cứ (NPC hỗ trợ bị động): hai trận ở Vùng Đất Hoang sau chương 2 và chương 4, ba đợt mỗi trận, Đài Hoa Lõi bị hút khi quái còn sống; Kiem làm chậm, Mien hồi máu, Thạch cho khiên, Lưu đẩy lùi (`SiegeCore`, số liệu `Data/World/SiegeTuning.asset`)
 
 **Hệ thống**
 - [ ] P4-12 (menu chính, cài đặt, tay cầm đã có; còn đổi phím, icon theo thiết bị, bản tiếng Anh) Menu chính, cài đặt, đổi phím, tay cầm + Steam Deck, icon nút theo thiết bị; khung Localization Việt/Anh
@@ -221,7 +221,7 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 - [ ] P7-05 (**chờ Phi chơi thử**, 23/12/2026) Chương 1 chơi được từ menu tới hết chương trên nhánh `feat/P7-05-chapter1`: 8 khu, boss Goblin Thép, lưu game, menu chờ, cutscene. Thời lượng đo bằng máy (thuộc đường, không chết) 19 phút; người chơi lần đầu ước 55–70 phút, chưa đo trên người. Mục tiêu gốc: Thung Lũng Lõi + Vùng Kim 12–15 phòng, 3–4 Đài Hoa Nhụy; 4 loại quái Kim + Boss **Goblin Thép Khổng Lồ** (spec §2.3; bản thử Ký Sinh Thiết Lân chuyển sang làm khung cho Cự Rết Lòng Núi của Thổ); NPC Oru + Kiem; MQ-01, MQ-02 + 2 nhiệm vụ phụ
 - [x] P7-06 Nhạc nền động 3 lớp cho Hub + Kim; SFX Phá Giáp / Trung tính / Hấp thụ (xem P4-13). Còn chờ Phi nghe thử
 - [ ] P7-07 Hiệu năng: 60 FPS GTX 1060, < 150 batches, VRAM < 512 MB
-- [ ] P7-08 (**chờ Phi chơi thử**, 27/12/2026) Vùng Mộc (Rừng Nguyên Sinh Cổ Thụ) + quái Mộc (cây ăn thịt, côn trùng, bò sát) + Boss **Cự Viên Cổ Thụ**; NPC Mien + Vườn Giả Kim; Đột Kích #1 (MQ-04). Đã có trên nhánh `feat/P7-08-moc`: 5 khu (Đồng Cỏ Lớn, Bìa Rừng, Rừng Già, Rễ Cổ Thụ, Lồng Cây), 4 loài quái nhỏ, 3 mini boss, boss Cự Viên Cổ Thụ, Móc Dây Leo, Nhảy Kép, thử thách leo mầm cây, 5 NPC, 5 nhiệm vụ; máy chơi thử đi hết từ Đồng Cỏ tới lúc rừng hồi sinh. **Chưa có**: Vườn Giả Kim nâng cấp được và Đột Kích #1 (chờ P4-11)
+- [ ] P7-08 (**chờ Phi chơi thử**, 27/12/2026) Vùng Mộc (Rừng Nguyên Sinh Cổ Thụ) + quái Mộc (cây ăn thịt, côn trùng, bò sát) + Boss **Cự Viên Cổ Thụ**; NPC Mien + Vườn Giả Kim; Đột Kích #1 (MQ-04). Đã có trên nhánh `feat/P7-08-moc`: 5 khu (Đồng Cỏ Lớn, Bìa Rừng, Rừng Già, Rễ Cổ Thụ, Lồng Cây), 4 loài quái nhỏ, 3 mini boss, boss Cự Viên Cổ Thụ, Móc Dây Leo, Nhảy Kép, thử thách leo mầm cây, 5 NPC, 5 nhiệm vụ; máy chơi thử đi hết từ Đồng Cỏ tới lúc rừng hồi sinh. Đột Kích #1 có từ 28/12/2026 (P4-11). **Chưa có**: Vườn Giả Kim nâng cấp được
 - [ ] P7-09 Demo: build Windows, playtest 5–10 người, sửa lỗi, trang Steam / itch.io (trailer, ảnh chụp)
 
 **Xong khi:** demo 1.5–2 giờ được người ngoài chơi hết không cần hướng dẫn.
@@ -230,11 +230,13 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 
 ## Giai đoạn 8 — Sản xuất toàn bộ & phát hành
 
-- [ ] P8-01 Vùng Thổ — Dãy Núi Vạn Động (Boss **Cự Rết Lòng Núi**, NPC Thach): hang tối cần đèn, bão cát, quặng sâu
-- [ ] P8-02 Vùng Thủy — Lưu Vực Mưa & Thành Phố Chìm (Boss **Megalodon Thành Chìm**, NPC Luu): mưa bất chợt, lặn + dưỡng khí từ giữa chương + Đột Kích #2
-- [ ] P8-03 Vùng Hỏa — Đỉnh Hỏa Diệm (Boss **Hỏa Phượng** giữ Tinh Linh Hỏa, NPC Nhat): khói che tầm nhìn, tro, tia lửa
-- [ ] P8-04 Tầng Đáy + Trùm cuối Hỗn Mang Lõi (luân phiên 5 lớp giáp)
-- [ ] P8-05 Lối tắt Tương Sinh (vòng ngoài), 5 Thử Thách Đền Nguyên Tố, 5 Bacterian Đột Biến, 15 Mảnh Hồi Ức, True Ending
+> 28/12/2026: bốn vùng cuối đã dựng xong trên nhánh `feat/P8-01-tho`: 14 khu, 4 boss khổng lồ, 23 loài quái, 8 NPC mới, 13 nhiệm vụ, 45 phân cảnh. Máy chơi thử (bỏ qua cutscene, máu luôn được hồi) đi hết từ Hẻm Núi tới lời cuối với Lép. Độ khó và thời lượng chưa đo trên người.
+
+- [ ] P8-01 (**chờ Phi chơi thử**) Vùng Thổ — Dãy Núi Vạn Động (Boss **Cự Rết Lòng Núi**, NPC Thach): hang tối cần đèn, bão cát, quặng sâu
+- [ ] P8-02 (**chờ Phi chơi thử**; khác spec: Megalodon đánh trong một vòm còn không khí, không phải dưới nước) Vùng Thủy — Lưu Vực Mưa & Thành Phố Chìm (Boss **Megalodon Thành Chìm**, NPC Luu): mưa bất chợt, lặn + dưỡng khí từ giữa chương + Đột Kích #2
+- [ ] P8-03 (**chờ Phi chơi thử**) Vùng Hỏa — Đỉnh Hỏa Diệm (Boss **Hỏa Phượng** giữ Tinh Linh Hỏa, NPC Nhat): khói che tầm nhìn, tro, tia lửa
+- [ ] P8-04 (**chờ Phi chơi thử**) Tầng Đáy + Trùm cuối Hỗn Mang Lõi (luân phiên 5 lớp giáp)
+- [ ] P8-05 (đã có 5 Bacterian Đột Biến, 18 Mảnh Hồi Ức, True Ending; **còn** lối tắt vòng ngoài và 5 Thử Thách Đền) Lối tắt Tương Sinh (vòng ngoài), 5 Thử Thách Đền Nguyên Tố, 5 Bacterian Đột Biến, 15 Mảnh Hồi Ức, True Ending
 - [ ] P8-06 Nội dung Ấn Ngũ Hành Bậc 1–3, Vũ Khí Lõi Tier III–V, Lá Chắn Nhụy Tier III–V
 - [ ] P8-07 Cân bằng độ khó, thành tựu Steam, cloud save, phát hành
 

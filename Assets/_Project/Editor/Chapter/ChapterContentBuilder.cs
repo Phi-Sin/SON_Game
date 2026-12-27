@@ -56,6 +56,7 @@ namespace SON.EditorTools.Chapter
 
         static void Fill(EnemyDefinitionSO d, string kind, bool weak)
         {
+            if (BeastOf(kind) is { Skin: not null } x) { Fill(d, x.Skin, false); Mutate(d, x.Second); return; }
             d.element = LookOf(kind).element;
             d.aggroHeight = 9f;
             d.contactDamage = 5f;
@@ -148,7 +149,7 @@ namespace SON.EditorTools.Chapter
             var d = Ensure<EnemyDefinitionSO>(DataPath(kind, weak), out bool created);
             if (created || overwrite) Fill(d, kind, weak);
             // quái nhỏ: 10% ra một món của loài; mini boss chỉ đánh một lần nên chắc chắn rơi
-            ResourceSO own = System.Array.Find(items, r => r.id == ItemTable.DropOf(kind));
+            ResourceSO own = System.Array.Find(items, r => r.id == ItemTable.DropOf(SkinOf(kind)));
             if (own == null) throw new System.InvalidOperationException($"Quái '{kind}' chưa có món rơi");
             d.drops = new[] { new EnemyDrop { resource = own, count = 1, chance = IsMini(kind) ? 0f : DropChance } };
             RealmLook look = LookOf(kind);
@@ -180,7 +181,7 @@ namespace SON.EditorTools.Chapter
 
         static GameObject Prefab(string kind, bool weak, EnemyDefinitionSO def, CombatTuningSO tuning)
         {
-            string dir = Folder("Prefabs", kind), pre = RealmOf(kind);
+            string dir = Folder("Prefabs", kind), pre = RealmOf(kind), skin = SkinOf(kind);
             WorldManifestImporter.EnsureFolder(dir);
             string path = $"{dir}/{kind}{(weak ? "_weak" : "")}.prefab";
             var root = new GameObject(Path.GetFileNameWithoutExtension(path));
@@ -189,7 +190,7 @@ namespace SON.EditorTools.Chapter
                 var visual = new GameObject("Visual").transform;
                 visual.SetParent(root.transform, false);
                 bool fly = def.flying;
-                var idle = SpriteSheets.Clip($"{pre}_{kind}_idle");
+                var idle = SpriteSheets.Clip($"{pre}_{skin}_idle");
                 SpriteRenderer body = Sprite(visual, "Sprite", idle.frames[0], new Vector3(0f, fly ? def.size.y * 0.5f : 0f, 0f), SortOrder.Actors);
                 var actor = body.gameObject.AddComponent<SpriteActor>();
                 actor.Configure(idle);
@@ -201,7 +202,7 @@ namespace SON.EditorTools.Chapter
                 so.FindProperty("visual").objectReferenceValue = visual;
                 so.FindProperty("startFacing").intValue = -1;
                 so.ApplyModifiedPropertiesWithoutUndo();
-                root.AddComponent<EnemySpriteView>().Configure(actor, idle, fly ? idle : SpriteSheets.Clip($"{pre}_{kind}_walk"), SpriteSheets.Clip($"{pre}_{kind}_wind"), SpriteSheets.Clip($"{pre}_{kind}_attack"), SpriteSheets.Clip($"{pre}_{kind}_hurt"));
+                root.AddComponent<EnemySpriteView>().Configure(actor, idle, fly ? idle : SpriteSheets.Clip($"{pre}_{skin}_walk"), SpriteSheets.Clip($"{pre}_{skin}_wind"), SpriteSheets.Clip($"{pre}_{skin}_attack"), SpriteSheets.Clip($"{pre}_{skin}_hurt"));
                 if (def.frontShell) root.AddComponent<EnemyShell>();
 
                 float w = IsMini(kind) ? 6f : Mathf.Clamp(def.size.x * 1.1f, 2.4f, 4f), y = def.size.y + (kind == "huou" ? 3.6f : IsMini(kind) ? 2f : 1f) + (BeastOf(kind)?.Bar ?? 0f);
@@ -237,6 +238,8 @@ namespace SON.EditorTools.Chapter
                 c.enemies[i] = new ChapterContentSO.EnemyEntry { kind = kinds[i], prefab = Prefab(kinds[i], false, Definition(kinds[i], false, overwrite, items), tuning) };
                 if (kinds[i] == "soi") c.enemies[i].weakPrefab = Prefab(kinds[i], true, Definition(kinds[i], true, overwrite, items), tuning);
             }
+            c.map = WorldMapBuilder.Build();
+            c.siege = Ensure<SiegeTuningSO>("Assets/_Project/Data/World/SiegeTuning.asset", out _);
             c.story = AssetDatabase.LoadAssetAtPath<TextAsset>("Assets/_Project/Data/Story/chapter1.json");
             c.resources = items;
             c.ore = c.Resource("kim_ore");

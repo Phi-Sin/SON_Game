@@ -45,6 +45,8 @@ namespace SON.Chapter
         /// <summary>Món nằm ở phím 1..4.</summary>
         public int[] quick = { 0, 1, 4, 6 };
         public const int ToolKinds = 7;
+        /// <summary>Phần bản đồ đã đi qua của từng khu.</summary>
+        public List<AreaFog> fog = new List<AreaFog>();
         public float playTime;
         public int deaths;
 
@@ -57,6 +59,7 @@ namespace SON.Chapter
         /// <summary>Thêm phần còn thiếu (chơi mới, save bản 1) để phần còn lại của game luôn có đủ dữ liệu.</summary>
         public void Upgrade()
         {
+            if (fog == null) fog = new List<AreaFog>();
             if (weapons == null) weapons = new List<WeaponSave>();
             if (gear == null || gear.Length != 6) gear = new[] { 1, 1, 1, 1, 1, 1 };
             if (tools == null || tools.Length != ToolKinds) tools = new int[ToolKinds];

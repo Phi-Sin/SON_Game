@@ -151,6 +151,36 @@ namespace SON.Tests
         }
 
         [Test]
+        public void FlowerMapMatchesTheLevels()
+        {
+            WorldMapSO map = ChapterContentSO.Current.map;
+            Assert.AreEqual(ChapterSceneBuilder.Areas.Length, map.areas.Length);
+            int steles = 0, mutants = 0;
+            foreach (MapArea a in map.areas)
+            {
+                LevelFile l = ChapterReach.Load(a.name);
+                Assert.AreEqual(l.w, a.w, a.name); Assert.AreEqual(l.h, a.h, a.name);
+                for (int y = 0; y < l.h; y += 3) for (int x = 0; x < l.w; x += 3) if (l.Solid(x, y) != a.Solid(x, y)) Assert.Fail($"{a.name}: bản đồ cũ, ô {x},{y} khác file khu");
+                steles += a.pins.Count(p => p.kind == MapPinKind.Stele);
+                mutants += a.pins.Count(p => p.kind == MapPinKind.Mutant);
+                Assert.IsTrue(a.pins.Where(p => p.kind == MapPinKind.Gate).All(p => !string.IsNullOrEmpty(p.flag)), a.name);
+            }
+            Assert.AreEqual(Story.Memories, steles, "mỗi Mảnh Hồi Ức phải có một tấm bia trên bản đồ");
+            Assert.AreEqual(5, mutants);
+        }
+
+        [Test]
+        public void EveryTestStartIsReachableFromTheMenu()
+        {
+            // trang menu chứa tối đa 14 dòng, dòng cuối là "Quay lại"
+            for (int c = 1; c <= Realms.All.Length; c++)
+            {
+                int n = GameFlow.TestStarts.Count(t => Realms.ChapterOf(t.Area, t.Flags) == c);
+                Assert.That(n, Is.InRange(1, 13), "chương " + c);
+            }
+        }
+
+        [Test]
         public void StoryDialogsAllExist()
         {
             var file = JsonUtility.FromJson<StoryFile>(AssetDatabase.LoadAssetAtPath<TextAsset>("Assets/_Project/Data/Story/chapter1.json").text);

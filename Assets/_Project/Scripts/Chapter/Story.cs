@@ -76,6 +76,13 @@ namespace SON.Chapter
         public static StoryDialog Dialog(string id) => File != null && id != null && s_dialogs.TryGetValue(id, out var d) ? d : null;
         public static StoryScene Scene(string id) => File != null && id != null && s_scenes.TryGetValue(id, out var s) ? s : null;
 
+        static int s_memories;
+        /// <summary>Số Mảnh Hồi Ức của cả hành trình, không tính tấm bia mở đầu.</summary>
+        public static int Memories { get { if (s_memories == 0 && File != null) while (s_texts.ContainsKey("stele" + (s_memories + 1))) s_memories++; return s_memories; } }
+        public static int MemoriesRead { get { int n = 0; for (int i = 1; i <= Memories; i++) if (WorldState.Has("stele_" + i)) n++; return n; } }
+        /// <summary>Đọc đủ thì mở đường tới kết thúc thật.</summary>
+        public static void CheckMemories() { if (Memories > 0 && MemoriesRead == Memories) WorldState.Set("memory_all"); }
+
         public static StoryShot[] Ending(string realm)
         {
             if (File.endings != null) foreach (var e in s_file.endings) if (e.id == realm) return e.shots;

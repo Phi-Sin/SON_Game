@@ -903,6 +903,24 @@ MonoBehaviour:
   - key: lep_loi_end_l8
     clips:
     - {fileID: 8300000, guid: ede267385e450144399648da18ac7032, type: 3}
+  - key: lep_true2_l0
+    clips:
+    - {fileID: 8300000, guid: abba59806c7b035438709700376eed12, type: 3}
+  - key: lep_true_l0
+    clips:
+    - {fileID: 8300000, guid: 35aa3edbb2123b8499f6dcb80dd125b1, type: 3}
+  - key: lep_true_l1
+    clips:
+    - {fileID: 8300000, guid: f882ffcd409588a458383b181672d262, type: 3}
+  - key: lep_true_l2
+    clips:
+    - {fileID: 8300000, guid: 43fe9de515a1f384784e797927624d48, type: 3}
+  - key: lep_true_l3
+    clips:
+    - {fileID: 8300000, guid: 622edd072a7d64b41ab4efd1761a289d, type: 3}
+  - key: lep_true_l4
+    clips:
+    - {fileID: 8300000, guid: f1b189eebf552cd40b1157efd00196f0, type: 3}
   - key: loi_flower_l0
     clips:
     - {fileID: 8300000, guid: 64ecef202b6384543a1b4cd8b409dbb9, type: 3}
@@ -1422,6 +1440,12 @@ MonoBehaviour:
   - key: music_wasteland_combat
     clips:
     - {fileID: 8300000, guid: 2f8cfddd7f707a7499705d4951b53d0f, type: 3}
+  - key: mutant_done_l0
+    clips:
+    - {fileID: 8300000, guid: 775585fa72f432e4999b1a086837aa21, type: 3}
+  - key: mutant_done_l1
+    clips:
+    - {fileID: 8300000, guid: 281097a082a7930498e1ed1178cbfef6, type: 3}
   - key: ngoaio_after_l0
     clips:
     - {fileID: 8300000, guid: 67ae874e26b44464781e8c13f5a84f5d, type: 3}
@@ -2009,6 +2033,75 @@ MonoBehaviour:
   - key: shrine_warp
     clips:
     - {fileID: 8300000, guid: 7ac0bf51a2644f84a868a726103c1101, type: 3}
+  - key: siege1_call_l0
+    clips:
+    - {fileID: 8300000, guid: c35032b5700b0a3408093dac5d97e9a0, type: 3}
+  - key: siege1_call_l1
+    clips:
+    - {fileID: 8300000, guid: aa6614c8e79b98d4da7b65371a2ee914, type: 3}
+  - key: siege1_call_l2
+    clips:
+    - {fileID: 8300000, guid: f1817220dbbec424dbea5f2a5b692108, type: 3}
+  - key: siege1_call_l3
+    clips:
+    - {fileID: 8300000, guid: 1e36588886a98b243a671d2ebba80ab7, type: 3}
+  - key: siege1_call_l4
+    clips:
+    - {fileID: 8300000, guid: ea6b376c6ca385c40bef488a2c44cdca, type: 3}
+  - key: siege1_end_l0
+    clips:
+    - {fileID: 8300000, guid: c96fc8e22040e39448c1d6edf5b41451, type: 3}
+  - key: siege1_end_l1
+    clips:
+    - {fileID: 8300000, guid: cf74975f031d20e428fca9ce087621a1, type: 3}
+  - key: siege1_end_l2
+    clips:
+    - {fileID: 8300000, guid: 46717155dda94f54daa6cfec7070cf0c, type: 3}
+  - key: siege1_end_l3
+    clips:
+    - {fileID: 8300000, guid: c30efa9dc8c7c3b4bb9c73e342071334, type: 3}
+  - key: siege1_end_l4
+    clips:
+    - {fileID: 8300000, guid: 0335f45acd0abc241a2b3ca679bb7208, type: 3}
+  - key: siege1_oru_l0
+    clips:
+    - {fileID: 8300000, guid: a8e733522a5fc4b498a3a3a695d9cb55, type: 3}
+  - key: siege1_oru_l1
+    clips:
+    - {fileID: 8300000, guid: d089f2d143a44a94d84223fbe8b96f50, type: 3}
+  - key: siege1_oru_l2
+    clips:
+    - {fileID: 8300000, guid: b922f74f5612e2340a89267fdb299c46, type: 3}
+  - key: siege2_call_l0
+    clips:
+    - {fileID: 8300000, guid: 8131cb74ec9092842af64870e0f5d051, type: 3}
+  - key: siege2_call_l1
+    clips:
+    - {fileID: 8300000, guid: 377acbae1db050e43af8a86e85bf6c54, type: 3}
+  - key: siege2_call_l2
+    clips:
+    - {fileID: 8300000, guid: 4f59c041d1444a340bdc9fd6b4ff5209, type: 3}
+  - key: siege2_call_l3
+    clips:
+    - {fileID: 8300000, guid: a15dcfabb3c0bbb4f81dba3068e26438, type: 3}
+  - key: siege2_call_l4
+    clips:
+    - {fileID: 8300000, guid: 3a8261b55b2edc241b1bd898c049142f, type: 3}
+  - key: siege2_end_l0
+    clips:
+    - {fileID: 8300000, guid: b24ccc1767078b14d96481baf223c838, type: 3}
+  - key: siege2_end_l1
+    clips:
+    - {fileID: 8300000, guid: 1a9a885946c074b458d6a23a68e5f988, type: 3}
+  - key: siege2_end_l2
+    clips:
+    - {fileID: 8300000, guid: 5fcf63fa8f6b2e444886fd83c4bb519d, type: 3}
+  - key: siege2_end_l3
+    clips:
+    - {fileID: 8300000, guid: 1321cf0a08e228d4ea746ed509338664, type: 3}
+  - key: siege2_end_l4
+    clips:
+    - {fileID: 8300000, guid: bddb01c8cceb7db4e82cb8d3803358a4, type: 3}
   - key: siege_horn
     clips:
     - {fileID: 8300000, guid: 2f6e7788be12ad447944ca60c709530d, type: 3}
@@ -2549,6 +2642,12 @@ MonoBehaviour:
   - key: tip_samac2
     clips:
     - {fileID: 8300000, guid: fc378e5ce1e37af4f89b124cff80e51a, type: 3}
+  - key: tip_siege1_near
+    clips:
+    - {fileID: 8300000, guid: 39fa148d0de972441bcf4b2179e71c33, type: 3}
+  - key: tip_siege2_near
+    clips:
+    - {fileID: 8300000, guid: c53dedd3af3480343815f3e9ddd71276, type: 3}
   - key: tip_suonlua1
     clips:
     - {fileID: 8300000, guid: b67e9cfc871dffa45a306e574b8c48cc, type: 3}

@@ -86,6 +86,7 @@ namespace SON.Chapter
             BuildDialogue();
             BuildMenu();
             BuildCraft();
+            BuildMap();
             _fade = Img(_topLayer, "Fade", _white, new Color(0f, 0f, 0f, 0f));
             Stretch(_fade.rectTransform);
             _fade.enabled = false;
@@ -389,6 +390,7 @@ namespace SON.Chapter
             UpdateScene();
             UpdateMenu();
             UpdateCraft();
+            UpdateMap();
         }
 
         void LateUpdate()

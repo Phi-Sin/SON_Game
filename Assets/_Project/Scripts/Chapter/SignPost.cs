@@ -22,6 +22,7 @@ namespace SON.Chapter
             {
                 bool fresh = !string.IsNullOrEmpty(flag) && !WorldState.Has(flag);
                 WorldState.Set(flag);
+                Story.CheckMemories();
                 Refresh();
                 if (fresh) ChapterUI.Toast("Đã ghi lại ký ức vào Sổ Tay");
             });

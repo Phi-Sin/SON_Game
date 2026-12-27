@@ -20,6 +20,8 @@ namespace SON.Chapter
         public ResourceSO[] resources;
         public AbilityLoadoutSO startLoadout;
         public AudioLibrarySO audio;
+        public WorldMapSO map;
+        public SiegeTuningSO siege;
 
         [Header("Bình Nhựa Hoa")]
         public float flaskHeal = 40f;
