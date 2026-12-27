@@ -110,7 +110,7 @@ namespace SON.Chapter
                     hp = 2900f; slamAim = 0.88f; slamDamage = 31f; waveDamage = 18f; sweepDamage = 26f; clapDamage = 30f; breathDamage = 20f; shotDamage = 15f; diveDamage = 30f; geyserDamage = 20f; sweepSpeed = 46f;
                     phases = new[]
                     {
-                        new Phase { weakPoints = 5, weakHp = 145f, pace = 0.94f, stay = 1.8f, collapse = 8f, combos = new[] { C(B(Di, 4.4f), B(Re, 0.8f)), C(B(Sl, 1.5f), B(So, 2.2f), B(Re, 0.8f)), C(B(Sw, 2.4f), B(Ge, 2.4f), B(Re, 0.9f)), C(B(Ra, 1.2f), B(Sl, 2.2f), B(Re, 0.8f)) } },
+                        new Phase { weakPoints = 5, weakHp = 145f, pace = 0.94f, stay = 1.8f, collapse = 8f, combos = new[] { C(B(Di, 4.4f), B(Re, 0.8f)), C(B(Sl, 1.5f), B(So, 2.2f), B(Re, 0.8f)), C(B(Sw, 2.4f), B(Ge, 2.4f), B(Re, 0.9f)), C(B(Br, 3.6f), B(Ra, 1.6f), B(Re, 0.9f)), C(B(Ra, 1.2f), B(Sl, 2.2f), B(Re, 0.8f)) } },
                         new Phase { weakPoints = 7, weakHp = 145f, pace = 0.84f, stay = 1.5f, collapse = 7.5f, combos = new[] { C(B(Di, 3.8f), B(Ge, 2.2f), B(Re, 0.8f)), C(B(Sw, 1.5f), B(Se, 1.9f), B(Sl, 1.8f), B(Re, 0.8f)), C(B(St, 1.7f), B(Ge, 1.6f), B(So, 2f), B(Re, 0.8f)), C(B(Br, 2.6f), B(Ra, 1.6f), B(Cl, 2.2f), B(Re, 0.9f)) } },
                         new Phase { weakPoints = 9, weakHp = 140f, pace = 0.75f, stay = 1.3f, collapse = 7f, combos = new[] { C(B(Di, 3.4f), B(Di, 3.6f), B(Re, 0.9f)), C(B(Ge, 1.1f), B(Sw, 1.4f), B(Se, 1.8f), B(St, 2.2f), B(Re, 0.8f)), C(B(Sl, 0.9f), B(So, 1f), B(Cl, 1.9f), B(Ge, 2f), B(Re, 0.8f)), C(B(Ra, 0.8f), B(Br, 2.4f), B(Di, 3.8f), B(Re, 0.9f)) } },
                     };

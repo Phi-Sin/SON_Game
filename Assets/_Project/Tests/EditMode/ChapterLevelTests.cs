@@ -124,6 +124,16 @@ namespace SON.Tests
             Object.DestroyImmediate(t);
         }
 
+        /// <summary>Điểm yếu trên trán chỉ với tới được sau hơi thở (đầu còn cúi). Giai đoạn nào thiếu chiêu đó thì trận đấu kẹt vĩnh viễn.</summary>
+        [Test]
+        public void EveryBossPhaseLowersItsHead([Values("goblin", "vien", "ret", "megalo", "phuong", "honmang")] string boss)
+        {
+            string path = boss == "goblin" ? "Assets/_Project/Data/Enemies/Chapter1/ColossusTuning.asset" : $"Assets/_Project/Data/Enemies/Bosses/Colossus_{boss}.asset";
+            var t = AssetDatabase.LoadAssetAtPath<ColossusTuningSO>(path);
+            Assert.IsNotNull(t, path);
+            for (int i = 0; i < t.phases.Length; i++) Assert.IsTrue(t.phases[i].combos.Any(c => c.beats.Any(b => b.move == ColossusMove.Breath)), $"{boss} giai đoạn {i + 1}");
+        }
+
         [Test]
         public void EveryCreatureRoamsAndEveryCityAreaHasItsOwnMiniBoss()
         {

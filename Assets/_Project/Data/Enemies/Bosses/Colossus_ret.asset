@@ -64,6 +64,13 @@ MonoBehaviour:
       - move: 8
         next: 0.9
     - beats:
+      - move: 5
+        next: 3.6
+      - move: 6
+        next: 1.6
+      - move: 8
+        next: 0.9
+    - beats:
       - move: 6
         next: 1.2
       - move: 0

@@ -25,6 +25,13 @@ namespace SON.Chapter
         public void Configure(Rect r) => ring = r;
         public override bool Perfect => _on;
         public int Passed => _passed;
+        /// <summary>Khoảng cách tới đợt sóng gần nhất đang lao về phía x (máy chơi thử dùng để canh nhịp nhảy).</summary>
+        public float Incoming(float x)
+        {
+            float d = 999f;
+            foreach (Wave w in _w) if (w.live && (x - w.x) * w.dir > 0f) d = Mathf.Min(d, (x - w.x) * w.dir);
+            return d;
+        }
 
         protected override void OnBegin()
         {
