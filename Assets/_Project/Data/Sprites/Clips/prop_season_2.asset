@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_season_2
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1809419330, guid: 29bc0535d4907804692ff524292fc514, type: 3}
+  - {fileID: 1596073758, guid: 29bc0535d4907804692ff524292fc514, type: 3}
+  - {fileID: -1800961016, guid: 29bc0535d4907804692ff524292fc514, type: 3}
+  - {fileID: -1042145414, guid: 29bc0535d4907804692ff524292fc514, type: 3}
+  - {fileID: 489495254, guid: 29bc0535d4907804692ff524292fc514, type: 3}
+  - {fileID: -220171159, guid: 29bc0535d4907804692ff524292fc514, type: 3}
+  - {fileID: 162146484, guid: 29bc0535d4907804692ff524292fc514, type: 3}
+  - {fileID: -770481344, guid: 29bc0535d4907804692ff524292fc514, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/prop_season_2
+  hands: []

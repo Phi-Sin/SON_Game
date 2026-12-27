@@ -1,5 +1,7 @@
 // Tám khu của chương 1. Đơn vị ô = 2 u. Giới hạn: trước Bám Tường, bậc <= 2 ô, hố <= 3 ô (nhảy) hoặc <= 6 ô (nhảy + dash).
 import { Canvas, hash } from './canvas.mjs';
+import * as moc from './moc.mjs';
+const REGIONS = [moc], all = (key) => Object.assign({}, ...REGIONS.map((r) => r[key]));
 export function LongThan() {
   const c = new Canvas('LongThan', 176, 56, { theme: 'Than', backdrop: 'Than', title: 'Lòng Than', music: 'music_prologue', air: ' ', tint: '#ffd9c4', ambient: 0.7 });
   let [x, y] = c.run(3, 8, '@entry:id=start f5 @hint:text=move f9 u1 f3 u1 f4 @hint:text=jump f5 u2 f4 u2 f3 u2 f5 d2 f3 g3^ f5 g3^ f3 u2 f6 @hint:text=dash f3 g6^/5 f7 @prop:name=sword_stuck f6', { clear: 9 });
@@ -13,7 +15,7 @@ export function LongThan() {
 export function DatHoang() {
   const c = new Canvas('DatHoang', 200, 46, { theme: 'HoangMac', backdrop: 'DatHoang', title: 'Vùng Đất Hoang', music: 'music_wasteland', air: ' ', tint: '#dcd6ea', ambient: 0.86 });
   c.sol(0, 16, 6, 30);
-  c.run(6, 26, 'f4 @dew:id=dew_hoang f6', { clear: 14 }); c.sol(6, 16, 10, 10); // vách trái: chỉ lên được khi có Bám Tường
+  c.run(6, 26, 'f4 @dew:id=dew_hoang f6', { clear: 14 }); c.sol(6, 16, 10, 10); c.hole(-6, 26, 12, 14); c.e('exit', -3, 26, { to: 'DongCo', entry: 'start', w: 4, h: 12, need: 'kim_restored' }); // vách trái: chỉ lên được khi có Bám Tường
   c.run(16, 16, 'f8 @entry:id=start f8 @hint:text=look f6 u1 f7 u1 f8 @tree f9 d1 f10 @shrine:id=hub,big=1 f6 @npc:id=oru f12 u1 f6 @entry:id=from_boss f5 d2 f8 g4^ f7 u2 f5 u2 f8 d2 f6 @enemy:kind=vaybac f12 g5^ f6 @enemy:kind=vaybac f10 u2 f7 @enemy:kind=vaybac f8 d1 f10 @hint:text=gate f4 @gate:kind=steel,key=Hoa,id=gate_city f9 @entry:id=from_city f6 @exit:to=NgoaiO,entry=start,w=4,h=12 f6', { clear: 26 });
   { const g = c.ents.find((e) => e.id === 'gate_city').x / 2 | 0; c.sol(g - 2, 24, 60, 30); c.wall(g - 2, 10, 60, 14); }
   c.room('Vùng đất hoang', -90, 6, 400, 38); c.e('vista', 38, 16, { w: 40, h: 16, zoom: 0.22 });
@@ -137,14 +139,15 @@ const CAST = {
   NgoaiO: { g: ['coc', 'soi', 'nam', 'soi'], a: ['bo'], r: ['nam'], f: ['doi'], more: 3 }, XuongGiaKim: { g: ['soi', 'oc', 'bo'], a: ['bo', 'oc'], r: ['nam', 'oc'], f: ['doi'], more: 3 },
   ThuVien: { g: ['oc', 'nam', 'coc'], a: ['oc', 'bo'], r: ['nam'], f: ['doi'], more: 3 }, KhoVuKhi: { g: ['soi', 'bo', 'oc'], a: ['bo'], r: ['nam', 'oc'], f: ['doi'], more: 3 },
   DaiTanTich: { g: ['coc', 'soi', 'oc', 'nam'], a: ['bo', 'oc'], r: ['nam'], f: ['doi'], more: 2 }, LoPhanUng: { g: ['soi'], a: ['bo'], r: ['nam'], f: ['doi'], more: 0 },
+  ...all('CAST'),
 };
-const ROLE = { vaybac: 'g', ret: 'a', maygac: 'r', chim: 'f' }, PAL = { soi: 'doi', coc: 'soi', nam: 'coc', oc: 'nam', bo: 'soi', doi: 'doi' };
+const ROLE = { vaybac: 'g', ret: 'a', maygac: 'r', chim: 'f', g: 'g', a: 'a', r: 'r', f: 'f' }, FLY = ['doi', ...REGIONS.flatMap((r) => r.FLY)], PAL = { ...all('PAL'), soi: 'doi', coc: 'soi', nam: 'coc', oc: 'nam', bo: 'soi', doi: 'doi' };
 function cast(c) {
   const t = CAST[c.name], n = { g: 0, a: 0, r: 0, f: 0 }, zones = c.ents.filter((e) => e.t === 'zone'); let k = 0;
   for (const e of c.ents.filter((e) => e.t === 'enemy')) {
     if (e.kind === 'khien') { e.kind = 'kiemsi'; continue; } const r = ROLE[e.kind]; e.kind = t[r][n[r]++ % t[r].length]; if (!t.more || ++k % t.more) continue;
-    const pal = PAL[e.kind], fly = pal === 'doi' && e.kind !== 'doi', X = Math.floor(e.x / 2), Y = Math.round(e.y / 2);
-    for (const d of [3, -3, 2, -2]) { let ok = true; for (let i = Math.min(0, d); i <= Math.max(0, d) && ok; i++) ok = '. '.includes(c.at(X + i, Y)) && '. '.includes(c.at(X + i, Y + 1)) && (e.kind === 'doi' || '#-'.includes(c.at(X + i, Y - 1))); if (!ok) continue; c.e('enemy', X + d, Y + (fly ? 3 : 0), { kind: pal }); break; }
+    const pal = PAL[e.kind], fly = FLY.includes(pal) && !FLY.includes(e.kind), X = Math.floor(e.x / 2), Y = Math.round(e.y / 2);
+    for (const d of [3, -3, 2, -2]) { let ok = true; for (let i = Math.min(0, d); i <= Math.max(0, d) && ok; i++) ok = '. '.includes(c.at(X + i, Y)) && '. '.includes(c.at(X + i, Y + 1)) && (FLY.includes(e.kind) || '#-'.includes(c.at(X + i, Y - 1))); if (!ok) continue; c.e('enemy', X + d, Y + (fly ? 3 : 0), { kind: pal }); break; }
   }
   return c;
 }
@@ -157,8 +160,9 @@ const WILD = {
   NgoaiO: { hoa_gi: 3, da_den: 3, dong_thau: 2, tho: 1, co: 1, ca: 3 }, XuongGiaKim: { hoa_gi: 2, dong_thau: 4, da_den: 2, tho: 1 },
   ThuVien: { dia_y_bac: 3, da_den: 2, dong_thau: 1, co: 1 }, KhoVuKhi: { thep_co: 3, dia_y_bac: 1, da_den: 2, dong_thau: 1 },
   DaiTanTich: { dia_y_bac: 2, thep_co: 2, da_den: 3, hoa_gi: 1, tho: 1, co: 1, tom: 3 }, LoPhanUng: {},
+  ...all('WILD'),
 };
-const PLANTS = ['co_tro', 'hoa_gi', 'dia_y_bac'], CRITTERS = ['tho', 'co', 'ca', 'tom'];
+const PLANTS = ['co_tro', 'hoa_gi', 'dia_y_bac', ...REGIONS.flatMap((r) => r.PLANTS)], WATER = ['ca', 'tom', ...REGIONS.flatMap((r) => r.WATER)], CRITTERS = ['tho', 'co', ...WATER];
 function wild(c) {
   const hot = (x, y, r) => c.ents.some((e) => !['prop', 'lamp', 'hang', 'hint', 'vista', 'tree'].includes(e.t) && Math.abs(e.x / 2 - x) < r + (e.t === 'gearplat' || e.t === 'saw' ? Math.abs(e.dx || 0) / 2 : 0) && Math.abs(e.y / 2 - y) < 4);
   const zones = c.ents.filter((e) => e.t === 'zone' || e.t === 'trial' || e.t === 'press' || e.t === 'magnet');
@@ -168,7 +172,7 @@ function wild(c) {
   for (let y = -19; y < c.h - 20; y++) for (let x = -99; x < c.w - 100; x++) if (c.at(x, y) === '~' && c.at(x, y + 1) !== '~') { let n = 0; while (c.at(x + n, y) === '~') n++; if (n >= 3) pools.push([x + n / 2 - 0.5, y + 1]); x += n; }
   let k = 0;
   for (const [kind, n] of Object.entries(WILD[c.name])) {
-    k++; const water = kind === 'ca' || kind === 'tom';
+    k++; const water = WATER.includes(kind);
     const list = (water ? pools : floors.filter(([x, y, len]) => !hot(x, y, 3) && !inZone(x, y) && (kind !== 'tho' || len >= 14))).slice().sort((p, q) => p[0] - q[0] || p[1] - q[1]);
     if (list.length < n) throw new Error(`${c.name}: không đủ chỗ cho ${kind} (${list.length}/${n})`);
     for (let i = 0; i < n; i++) {
@@ -180,4 +184,5 @@ function wild(c) {
   }
   return c;
 }
-export const AREAS = [LongThan, DatHoang, NgoaiO, XuongGiaKim, ThuVien, KhoVuKhi, DaiTanTich, LoPhanUng].map((f) => () => wild(cast(f())));
+const chapter = (n, list) => list.map((f) => () => Object.assign(wild(cast(f())), { chapter: n }));
+export const AREAS = [...chapter(1, [LongThan, DatHoang, NgoaiO, XuongGiaKim, ThuVien, KhoVuKhi, DaiTanTich, LoPhanUng]), ...REGIONS.flatMap((r, i) => chapter(i + 2, r.AREAS))];

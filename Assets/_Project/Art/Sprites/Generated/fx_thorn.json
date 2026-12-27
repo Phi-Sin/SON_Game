@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "fx_thorn_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_thorn_1",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_thorn_2",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 64,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_thorn_3",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 64,
+    "h": 40
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_thorn.png",
+  "size": {
+   "w": 256,
+   "h": 40
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_thorn",
+   "fps": 16,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    37,
+    22
+   ]
+  }
+ }
+}

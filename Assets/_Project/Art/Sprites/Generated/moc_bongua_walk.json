@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "moc_bongua_walk_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 460,
+    "h": 320
+   }
+  },
+  {
+   "filename": "moc_bongua_walk_1",
+   "frame": {
+    "x": 460,
+    "y": 0,
+    "w": 460,
+    "h": 320
+   }
+  },
+  {
+   "filename": "moc_bongua_walk_2",
+   "frame": {
+    "x": 920,
+    "y": 0,
+    "w": 460,
+    "h": 320
+   }
+  },
+  {
+   "filename": "moc_bongua_walk_3",
+   "frame": {
+    "x": 1380,
+    "y": 0,
+    "w": 460,
+    "h": 320
+   }
+  },
+  {
+   "filename": "moc_bongua_walk_4",
+   "frame": {
+    "x": 1840,
+    "y": 0,
+    "w": 460,
+    "h": 320
+   }
+  },
+  {
+   "filename": "moc_bongua_walk_5",
+   "frame": {
+    "x": 2300,
+    "y": 0,
+    "w": 460,
+    "h": 320
+   }
+  },
+  {
+   "filename": "moc_bongua_walk_6",
+   "frame": {
+    "x": 2760,
+    "y": 0,
+    "w": 460,
+    "h": 320
+   }
+  },
+  {
+   "filename": "moc_bongua_walk_7",
+   "frame": {
+    "x": 3220,
+    "y": 0,
+    "w": 460,
+    "h": 320
+   }
+  }
+ ],
+ "meta": {
+  "image": "moc_bongua_walk.png",
+  "size": {
+   "w": 3680,
+   "h": 320
+  },
+  "pixelfx": {
+   "id": "son-art/moc_bongua_walk",
+   "fps": 13,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    180,
+    308
+   ]
+  }
+ }
+}

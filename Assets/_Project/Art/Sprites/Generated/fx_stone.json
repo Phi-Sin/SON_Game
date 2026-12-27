@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "fx_stone_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 48
+   }
+  },
+  {
+   "filename": "fx_stone_1",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 48
+   }
+  },
+  {
+   "filename": "fx_stone_2",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 64,
+    "h": 48
+   }
+  },
+  {
+   "filename": "fx_stone_3",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 64,
+    "h": 48
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_stone.png",
+  "size": {
+   "w": 256,
+   "h": 48
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_stone",
+   "fps": 14,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    33,
+    26
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: item_node_thep_nguyen_sinh
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -458602486, guid: 49cbe0aa64b52014c8d9c3ceb92a2d82, type: 3}
+  - {fileID: 107620203, guid: 49cbe0aa64b52014c8d9c3ceb92a2d82, type: 3}
+  - {fileID: -108860594, guid: 49cbe0aa64b52014c8d9c3ceb92a2d82, type: 3}
+  - {fileID: -2089835906, guid: 49cbe0aa64b52014c8d9c3ceb92a2d82, type: 3}
+  - {fileID: -1548414269, guid: 49cbe0aa64b52014c8d9c3ceb92a2d82, type: 3}
+  - {fileID: 2115819685, guid: 49cbe0aa64b52014c8d9c3ceb92a2d82, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/item_node_thep_nguyen_sinh
+  hands: []

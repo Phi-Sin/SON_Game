@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_bala_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 839779548, guid: 171e3e20b1b66dc46a1d53550e96c16d, type: 3}
+  - {fileID: 640736160, guid: 171e3e20b1b66dc46a1d53550e96c16d, type: 3}
+  - {fileID: 1079062823, guid: 171e3e20b1b66dc46a1d53550e96c16d, type: 3}
+  - {fileID: 1877718152, guid: 171e3e20b1b66dc46a1d53550e96c16d, type: 3}
+  - {fileID: -1534318467, guid: 171e3e20b1b66dc46a1d53550e96c16d, type: 3}
+  - {fileID: -1985441709, guid: 171e3e20b1b66dc46a1d53550e96c16d, type: 3}
+  - {fileID: 168100024, guid: 171e3e20b1b66dc46a1d53550e96c16d, type: 3}
+  - {fileID: 1116003959, guid: 171e3e20b1b66dc46a1d53550e96c16d, type: 3}
+  - {fileID: 49631358, guid: 171e3e20b1b66dc46a1d53550e96c16d, type: 3}
+  - {fileID: 967615112, guid: 171e3e20b1b66dc46a1d53550e96c16d, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/npc_bala_idle
+  hands: []

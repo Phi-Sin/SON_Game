@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "moc_buom_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 400,
+    "h": 340
+   }
+  },
+  {
+   "filename": "moc_buom_attack_1",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 400,
+    "h": 340
+   }
+  },
+  {
+   "filename": "moc_buom_attack_2",
+   "frame": {
+    "x": 800,
+    "y": 0,
+    "w": 400,
+    "h": 340
+   }
+  },
+  {
+   "filename": "moc_buom_attack_3",
+   "frame": {
+    "x": 1200,
+    "y": 0,
+    "w": 400,
+    "h": 340
+   }
+  }
+ ],
+ "meta": {
+  "image": "moc_buom_attack.png",
+  "size": {
+   "w": 1600,
+   "h": 340
+  },
+  "pixelfx": {
+   "id": "son-art/moc_buom_attack",
+   "fps": 16,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    200,
+    170
+   ]
+  }
+ }
+}

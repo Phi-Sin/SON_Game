@@ -1,6 +1,7 @@
 // Biểu tượng nguyên liệu (24x24), cây đá mọc ngoài bản đồ (48x48) và thú lành. Gốc (0,0) = giữa đáy.
 import { Cel, ramp, add, pol, lerp } from '../lib/raster.mjs';
 import { STEEL, DARK, BRASS, RUST, VERD, HOT, INK, gear, grime } from '../lib/metal.mjs';
+import { regionNodes } from '../lib/regions.mjs';
 const TAU = Math.PI * 2, S = Math.sin, C = Math.cos;
 const cell = (w, h, ox = w / 2, oy = h - 4) => ({ w, h, ox: Math.round(ox), oy: Math.round(oy) });
 const P = {}; const def = (n, q, frames, fps, draw, loop = true) => { P[n] = { cell: q, fps, loop, make: () => Array.from({ length: frames }, (_, i) => { const c = new Cel(q.w, q.h, q.ox, q.oy); draw(c, i / frames, i); c.outline(INK); return c; }) }; };
@@ -32,9 +33,10 @@ const T = {
   coral: (c, k) => { for (const [a, l] of [[125, 13], [90, 17], [58, 14]]) { const e = add([0, 0], pol(a, l)); c.limb([0, 0], e, 2, 1.4, k); c.limb(pol(a, l * 0.55), add(pol(a, l * 0.55), pol(a + 40, 5)), 1.4, 1, k); } },
 };
 const I = {
-  kim_ore: ['ore', STEEL], goblin_heart: ['heart', HOT],
+  kim_ore: ['ore', STEEL], goblin_heart: ['heart', HOT], tim_vien: ['heart', MOSS], tim_ret: ['heart', AMB], tim_ca: ['heart', SEA], tim_phuong: ['heart', LAVA],
   nanh_than: ['fang', COAL], sung_da: ['horn', STONE], da_reu: ['hide', MOSS], tui_bao_tu: ['sac', SPORE], mang_den: ['wing', LAMP], vo_pha_le: ['shell', CRY],
   gac_re: ['antler', WOOD], cang_lo: ['claw', LAVA], long_muc: ['feather', INKY], manh_giap_rong: ['plate', STEEL], vay_ngoc: ['scale', JADE],
+  gai_go: ['fang', WOOD], kim_ong: ['fang', AMB], to_re: ['sac', PEARL], canh_hoa_nuot: ['scale', PINK], nga_re: ['antler', MOSS], hai_la: ['claw', JADE], phan_nguyet: ['wing', SEA],
   co_tro: ['grass', ASH], hoa_gi: ['flower', RUST], dia_y_bac: ['lichen', PEARL], da_den: ['stone', STONE], dong_thau: ['ingot', BRASS], thep_co: ['ingot', STEEL],
   ca_mu_cong: ['fish', ASH], tom_kinh: ['shrimp', CRY], da_mem: ['hide', FUR], long_vu: ['feather', PEARL],
   lan_dem: ['flower', VIO], duong_xi_bac: ['grass', PEARL], nhua_hoa_thach: ['drop', AMB], sat_re: ['ingot', MOSS], ca_la: ['fish', MOSS],
@@ -66,4 +68,5 @@ const F = cell(32, 28, 16, 14);
 const ca = (c, t, k, eye) => { const w = S(t * TAU) * 2.4; c.poly([[-6, 0], [-12, 5 + w], [-10, w * 0.5], [-12, -5 + w]], k, { round: 2 }); c.poly([[-7, 0], [-1, 5], [6, 4], [10, 0], [6, -4], [-1, -5]], k, { round: 5 }); c.poly([[-2, 4], [1, 8], [4, 4]], k, { round: 2 }); if (eye) c.dot(6, 1, INK); else c.line([5, 1], [7, 1], k[1]); };
 def('ca_jump', F, 4, 12, (c, t) => ca(c, t, ASH, false));
 def('tom_jump', F, 4, 12, (c, t) => { let a = [7, 3]; for (let i = 0; i < 7; i++) { const n = add(a, pol(185 + i * (22 + S(t * TAU) * 7), 3)); c.limb(a, n, 3 - i * 0.28, 2.8 - i * 0.3, CRY, { glow: 1 }); a = n; } c.line([8, 4], [13, 8], CRY[4]); c.line([8, 3], [14, 4], CRY[4]); c.dot(8, 4, INK); });
+regionNodes(def, N, F);
 export const CELL = cell(24, 24); export const CLIPS = P; export const PREVIEW = 3;

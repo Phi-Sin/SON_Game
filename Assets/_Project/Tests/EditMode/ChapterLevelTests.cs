@@ -3,6 +3,7 @@ using System.Linq;
 using NUnit.Framework;
 using SON.Chapter;
 using SON.EditorTools.Chapter;
+using SON.Traversal;
 using UnityEditor;
 using UnityEngine;
 
@@ -25,14 +26,35 @@ namespace SON.Tests
         [TestCase("KhoVuKhi", true)]
         [TestCase("DaiTanTich", true)]
         [TestCase("LoPhanUng", true)]
+        [TestCase("DongCo", true)]
+        [TestCase("LongCay", true)]
         public void EverythingIsReachableAndNothingTrapsThePlayer(string area, bool wall)
         {
             ChapterReach.Handicap = true;
             ChapterReach.Check(area, wall, out List<string> missing, out float exit);
-            if (!wall) missing.RemoveAll(m => m.StartsWith("dew:dew_hoang")); // phần thưởng để quay lại sau khi có Bám Tường
+            if (!wall) missing.RemoveAll(m => m.StartsWith("dew:dew_hoang") || area == "DatHoang" && ChapterReach.Load(area).ents.Any(e => e.to == "DongCo" && m.StartsWith("exit:" + e.id))); // phần thưởng để quay lại sau khi có Bám Tường
             Assert.IsEmpty(missing, "không tới được");
             Assert.Greater(exit, 0f, "không có đường ra");
             Assert.IsEmpty(ChapterReach.Traps(area, wall), "hố kẹt");
+        }
+
+        /// <summary>Khu có bệ ấn: với kỹ năng lúc mới vào phải tới được bệ và không kẹt trên đường tới đó; có kỹ năng rồi thì tới được mọi thứ.</summary>
+        [TestCase("BiaRung", "ab_vine", Ability.VineGrapple)]
+        [TestCase("RungGia", "ab_bloom", Ability.BloomJump)]
+        [TestCase("ReCo", "ab_moc", Ability.None)]
+        public void AltarOpensTheRestOfTheArea(string area, string altar, Ability gift)
+        {
+            ChapterReach.Handicap = true;
+            Ability before = ChapterReach.AbilityAt(area), after = before | gift;
+            ChapterReach.Check(area, before, out List<string> early, out float shut);
+            Assert.IsFalse(early.Any(m => m.StartsWith("ability:" + altar)), "chưa có kỹ năng thì phải tới được bệ ấn");
+            if (gift != Ability.None) Assert.Less(shut, 0f, "không cần kỹ năng mới vẫn ra được");
+            ChapterReach.Check(area, after, out List<string> missing, out float exit);
+            Assert.IsEmpty(missing, "không tới được");
+            Assert.Greater(exit, 0f, "không có đường ra");
+            LevelEnt a = ChapterReach.Load(area).ents.First(e => e.id == altar);
+            Assert.IsEmpty(ChapterReach.Traps(area, before, new Vector2(a.x, a.y)), "hố kẹt trước bệ ấn");
+            Assert.IsEmpty(ChapterReach.Traps(area, after), "hố kẹt");
         }
 
         [Test]
@@ -51,11 +73,12 @@ namespace SON.Tests
         }
 
         /// <summary>Boss: đứng được đủ cao để với tới vai, sườn và trán của nó.</summary>
-        [Test]
-        public void BossArenaPlatformsReachTheShoulders()
+        [TestCase("LoPhanUng")]
+        [TestCase("LongCay")]
+        public void BossArenaPlatformsReachTheShoulders(string arena)
         {
             ChapterReach.Handicap = true;
-            LevelFile l = ChapterReach.Load("LoPhanUng");
+            LevelFile l = ChapterReach.Load(arena);
             LevelEnt boss = l.ents.First(e => e.t == "boss"), start = l.ents.First(e => e.id == "start");
             ChapterReach.Route r = new ChapterReach.Route(l, true).Flood(new Vector2(start.x, start.y));
             foreach (float dx in new[] { -13f, 13f }) Assert.IsTrue(r.SetGoal(new Rect(boss.x + dx - 4f, boss.y + 15.5f, 8f, 7f)), $"vai {dx}");
@@ -88,12 +111,12 @@ namespace SON.Tests
                 foreach (LevelEnt e in ChapterReach.Load(area).ents.Where(e => e.t == "enemy" || e.t == "zone"))
                     foreach (string kind in e.t == "enemy" ? new[] { e.kind } : e.waves.Split('+', '|'))
                     {
-                        var d = AssetDatabase.LoadAssetAtPath<SON.Enemies.EnemyDefinitionSO>($"Assets/_Project/Data/Enemies/Chapter1/Enemy_{kind}.asset");
+                        var d = AssetDatabase.LoadAssetAtPath<SON.Enemies.EnemyDefinitionSO>(ChapterContentBuilder.DataPath(kind));
                         Assert.IsNotNull(d, $"{area}: thiếu loài {kind}");
                         Assert.IsTrue(d.roams, kind);
                         if (e.t == "zone" && ChapterContentBuilder.IsMini(kind)) minis.Add(kind);
                     }
-            Assert.AreEqual(5, minis.Count);
+            Assert.AreEqual(5 + 3 * (Realms.All.Length - 1), minis.Count);
         }
 
         [Test]

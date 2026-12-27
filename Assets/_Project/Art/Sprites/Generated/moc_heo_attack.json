@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "moc_heo_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 440,
+    "h": 290
+   }
+  },
+  {
+   "filename": "moc_heo_attack_1",
+   "frame": {
+    "x": 440,
+    "y": 0,
+    "w": 440,
+    "h": 290
+   }
+  },
+  {
+   "filename": "moc_heo_attack_2",
+   "frame": {
+    "x": 880,
+    "y": 0,
+    "w": 440,
+    "h": 290
+   }
+  },
+  {
+   "filename": "moc_heo_attack_3",
+   "frame": {
+    "x": 1320,
+    "y": 0,
+    "w": 440,
+    "h": 290
+   }
+  },
+  {
+   "filename": "moc_heo_attack_4",
+   "frame": {
+    "x": 1760,
+    "y": 0,
+    "w": 440,
+    "h": 290
+   }
+  },
+  {
+   "filename": "moc_heo_attack_5",
+   "frame": {
+    "x": 2200,
+    "y": 0,
+    "w": 440,
+    "h": 290
+   }
+  }
+ ],
+ "meta": {
+  "image": "moc_heo_attack.png",
+  "size": {
+   "w": 2640,
+   "h": 290
+  },
+  "pixelfx": {
+   "id": "son-art/moc_heo_attack",
+   "fps": 16,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    190,
+    276
+   ]
+  }
+ }
+}

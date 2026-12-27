@@ -47,6 +47,27 @@ MonoBehaviour:
   - kind: ran
     prefab: {fileID: 3143211453162399438, guid: dd712d6c7b6a46c46be978e38d21eff2, type: 3}
     weakPrefab: {fileID: 0}
+  - kind: nhim
+    prefab: {fileID: 5119079875518121636, guid: 2a24c9ee97db62940b7d16e7de630117, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: ong
+    prefab: {fileID: 3152475883322000921, guid: 09d6856e7642322448547ae73446df03, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: nhen
+    prefab: {fileID: 7271844050800730017, guid: 78214ab8b5e503245a04f7f4d762a438, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: hoa
+    prefab: {fileID: 9081988850147655321, guid: d0a1078d587949941a5e392fedfae7b2, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: heo
+    prefab: {fileID: 5563137996096175678, guid: db7364da15bf132449db0bbee688ef7d, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: bongua
+    prefab: {fileID: 5330336221178014311, guid: 21dde71476ef9444cb64b74339de168f, type: 3}
+    weakPrefab: {fileID: 0}
+  - kind: buom
+    prefab: {fileID: 2018254565347200163, guid: d66198800db0eda4595bc037db45522c, type: 3}
+    weakPrefab: {fileID: 0}
   ore: {fileID: 11400000, guid: 4aeeefda7594c05409f3a68b75e735ca, type: 2}
   goblinHeart: {fileID: 11400000, guid: ed2b731182c22f944ae896590ccdcdd2, type: 2}
   resources:
@@ -73,6 +94,14 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 6f2ae1477aaba684ba5a15a478ea2bb3, type: 2}
   - {fileID: 11400000, guid: 75b98b706d7046f4392ee886f5c90163, type: 2}
   - {fileID: 11400000, guid: 8e51beda376fab84098a63a803d3c655, type: 2}
+  - {fileID: 11400000, guid: ef2af75df362c3942bf257e73cf6c71e, type: 2}
+  - {fileID: 11400000, guid: d5946879cc87cb44ab4fc1fbce9cfd13, type: 2}
+  - {fileID: 11400000, guid: 21e21884fe192584f92ef4664fca21e0, type: 2}
+  - {fileID: 11400000, guid: 8d9f930215ba06f40b519fb2e9e910ac, type: 2}
+  - {fileID: 11400000, guid: ad41f0f94f4053a498146911513583e5, type: 2}
+  - {fileID: 11400000, guid: 69b8d3d9a9a3e5649a8ac18c8b2619c6, type: 2}
+  - {fileID: 11400000, guid: 7edbcbd6c9d3e93458aa926b3e03639d, type: 2}
+  - {fileID: 11400000, guid: 2e9336029fb5c1d478661c3dc090ef24, type: 2}
   - {fileID: 11400000, guid: 842383c60ddbe5149864723d4080443f, type: 2}
   - {fileID: 11400000, guid: 4da5578e887ae6a46906326f4d4af465, type: 2}
   - {fileID: 11400000, guid: 6bb04774388d65e458940809a21f6eb7, type: 2}

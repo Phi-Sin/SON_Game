@@ -10,6 +10,7 @@ const C = (f0, tract, breath, rate, fx = '') => ({ f0, tract, breath, rate, fx }
 export const CAST = {
   SON: C(172, 0.97, 0.16, 1.0), 'Lão Oru': C(104, 0.9, 0.3, 0.84), Kiem: C(128, 0.92, 0.12, 1.02), 'Lép': C(330, 1.3, 0.18, 1.2, 'spark'), 'Ông Vùi': C(92, 0.88, 0.42, 0.8, 'ghost'), Mien: C(224, 1.12, 0.16, 1.08),
   'Bà Đong': C(178, 1.04, 0.36, 0.84), 'Rỉ': C(286, 1.22, 0.1, 1.14, 'metal'), 'Tích Tắc': C(196, 1.06, 0.06, 1.06, 'metal'), 'Cô Mực': C(212, 1.1, 0.24, 0.92), 'Hạc Giấy': C(300, 1.24, 0.34, 1.02, 'ghost'), 'Khiên Già': C(98, 0.87, 0.2, 0.86, 'metal'),
+  'Cụ Rêu': C(88, 0.86, 0.34, 0.72, 'stone'), 'Đom Đóm Út': C(342, 1.32, 0.2, 1.16, 'spark'), 'Bé Hạt': C(312, 1.28, 0.14, 1.06), 'Sáo Tre': C(166, 1.02, 0.3, 0.96), 'Bà Lá': C(206, 1.08, 0.46, 0.84, 'ghost'), 'Cự Viên': C(58, 0.74, 0.3, 0.7, 'giant'),
   'Vô Danh': C(134, 0.94, 0.46, 0.88, 'ghost'), 'Đồng': C(296, 1.24, 0.12, 1.12, 'metal'), 'Thạch': C(84, 0.84, 0.16, 0.76, 'stone'), 'Tiếng Vọng': C(110, 0.92, 0.5, 0.8, 'ghost'), 'Thép Con': C(350, 1.32, 0.1, 1.1, 'metal'), 'Goblin Thép': C(62, 0.76, 0.2, 0.74, 'giant'), kể: C(158, 0.98, 0.26, 0.86, 'far'),
 };
 const say = { son: 'son', bacterian: 'bác tê ri an', kiem: 'kiêm', oru: 'ô ru', mien: 'miên', lep: 'lép', ok: 'ô kê', t: 'tê', r: 'rờ', q: 'quy', f: 'ép', j: 'chây', k: 'ca' };
@@ -137,7 +138,7 @@ export function lines() {
     const j = JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8')); for (const n of j.npcs || []) names[n.id] = n.name;
     for (const d of j.dialogs || []) d.lines.forEach((l, i) => out.push({ key: `${d.id}_l${i}`.toLowerCase(), text: l.text, who: names[l.face] || l.who }));
     for (const t of j.tips || []) out.push({ key: `tip_${t.id}`.toLowerCase(), text: t.text, who: 'Lép' });
-    for (const s of [...(j.intro || []), ...(j.ending || [])]) out.push({ key: `intro_${s.shot}`.toLowerCase(), text: s.text, who: 'kể' });
+    for (const s of [...(j.intro || []), ...(j.ending || []), ...(j.endings || []).flatMap((e) => e.shots)]) out.push({ key: `intro_${s.shot}`.toLowerCase(), text: s.text, who: 'kể' });
   }
   return out.filter((l) => parse(l.text).some((u) => !u.rest));
 }

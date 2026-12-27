@@ -49,7 +49,7 @@ namespace SON.Chapter
             CoreLeft = "Lõi Mộc vẫn còn ở phía sau", EndText = "Lõi Mộc đã trở về. Khu rừng nhớ lại bốn mùa của nó.",
         };
 
-        public static readonly Realm[] All = { Kim };
+        public static readonly Realm[] All = { Kim, Moc };
 
         /// <summary>Vùng chứa khu; khu lạ thì coi như vùng đầu.</summary>
         public static Realm Of(string area)

@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "prop_relic_shard_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "prop_relic_shard_1",
+   "frame": {
+    "x": 88,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "prop_relic_shard_2",
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "prop_relic_shard_3",
+   "frame": {
+    "x": 264,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "prop_relic_shard_4",
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  },
+  {
+   "filename": "prop_relic_shard_5",
+   "frame": {
+    "x": 440,
+    "y": 0,
+    "w": 88,
+    "h": 96
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_relic_shard.png",
+  "size": {
+   "w": 528,
+   "h": 96
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_relic_shard",
+   "fps": 8,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    45,
+    90
+   ]
+  }
+ }
+}

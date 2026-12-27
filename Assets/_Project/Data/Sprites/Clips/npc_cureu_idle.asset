@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_cureu_idle
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -457006896, guid: 0ba30f4aeb8970846813553486906553, type: 3}
+  - {fileID: 1750824930, guid: 0ba30f4aeb8970846813553486906553, type: 3}
+  - {fileID: -1278347436, guid: 0ba30f4aeb8970846813553486906553, type: 3}
+  - {fileID: 1096987267, guid: 0ba30f4aeb8970846813553486906553, type: 3}
+  - {fileID: -1237326645, guid: 0ba30f4aeb8970846813553486906553, type: 3}
+  - {fileID: 1823106628, guid: 0ba30f4aeb8970846813553486906553, type: 3}
+  - {fileID: -492019898, guid: 0ba30f4aeb8970846813553486906553, type: 3}
+  - {fileID: -168997041, guid: 0ba30f4aeb8970846813553486906553, type: 3}
+  - {fileID: -914630040, guid: 0ba30f4aeb8970846813553486906553, type: 3}
+  - {fileID: -1420408619, guid: 0ba30f4aeb8970846813553486906553, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/npc_cureu_idle
+  hands: []

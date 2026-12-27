@@ -479,6 +479,46 @@ MonoBehaviour:
       - item: {fileID: 11400000, guid: 4aeeefda7594c05409f3a68b75e735ca, type: 2}
         count: 1
       keep: {fileID: 0}
+  - area: DongCo
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 74e2a84ae69e01242bcf1f42681ded9b, type: 2}
+        count: 2
+      - item: {fileID: 11400000, guid: 4da5578e887ae6a46906326f4d4af465, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: BiaRung
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 6bb04774388d65e458940809a21f6eb7, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 874fc36f66ea170428bb8a203edb412e, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: RungGia
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 6bb04774388d65e458940809a21f6eb7, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 874fc36f66ea170428bb8a203edb412e, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: ReCo
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 6bb04774388d65e458940809a21f6eb7, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 874fc36f66ea170428bb8a203edb412e, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: LongCay
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 6bb04774388d65e458940809a21f6eb7, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 874fc36f66ea170428bb8a203edb412e, type: 2}
+        count: 1
+      keep: {fileID: 0}
   tools:
   - id: cao
     displayName: "Cao H\u1ED3i M\xE1u"

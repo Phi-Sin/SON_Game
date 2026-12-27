@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "prop_weight_2_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 144,
+    "h": 184
+   }
+  },
+  {
+   "filename": "prop_weight_2_1",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 144,
+    "h": 184
+   }
+  },
+  {
+   "filename": "prop_weight_2_2",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 144,
+    "h": 184
+   }
+  },
+  {
+   "filename": "prop_weight_2_3",
+   "frame": {
+    "x": 432,
+    "y": 0,
+    "w": 144,
+    "h": 184
+   }
+  },
+  {
+   "filename": "prop_weight_2_4",
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 144,
+    "h": 184
+   }
+  },
+  {
+   "filename": "prop_weight_2_5",
+   "frame": {
+    "x": 720,
+    "y": 0,
+    "w": 144,
+    "h": 184
+   }
+  },
+  {
+   "filename": "prop_weight_2_6",
+   "frame": {
+    "x": 864,
+    "y": 0,
+    "w": 144,
+    "h": 184
+   }
+  },
+  {
+   "filename": "prop_weight_2_7",
+   "frame": {
+    "x": 1008,
+    "y": 0,
+    "w": 144,
+    "h": 184
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_weight_2.png",
+  "size": {
+   "w": 1152,
+   "h": 184
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_weight_2",
+   "fps": 7,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    73,
+    178
+   ]
+  }
+ }
+}

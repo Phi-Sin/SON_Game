@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: moc_nhim_walk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 2095367823, guid: c82320a6b1403a74f88aac4e7e3a3cbf, type: 3}
+  - {fileID: 1324214171, guid: c82320a6b1403a74f88aac4e7e3a3cbf, type: 3}
+  - {fileID: -807208176, guid: c82320a6b1403a74f88aac4e7e3a3cbf, type: 3}
+  - {fileID: -1576289878, guid: c82320a6b1403a74f88aac4e7e3a3cbf, type: 3}
+  - {fileID: 1843928504, guid: c82320a6b1403a74f88aac4e7e3a3cbf, type: 3}
+  - {fileID: 1569062575, guid: c82320a6b1403a74f88aac4e7e3a3cbf, type: 3}
+  - {fileID: 1414540117, guid: c82320a6b1403a74f88aac4e7e3a3cbf, type: 3}
+  - {fileID: 1012889516, guid: c82320a6b1403a74f88aac4e7e3a3cbf, type: 3}
+  fps: 13
+  loop: 1
+  source: son-art/moc_nhim_walk
+  hands: []

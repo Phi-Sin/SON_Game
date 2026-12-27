@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_core_moc
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 590749737, guid: ce97ad9a05678834eb6a36cdcc1f2df2, type: 3}
+  - {fileID: -808403776, guid: ce97ad9a05678834eb6a36cdcc1f2df2, type: 3}
+  - {fileID: -90697071, guid: ce97ad9a05678834eb6a36cdcc1f2df2, type: 3}
+  - {fileID: -1885182803, guid: ce97ad9a05678834eb6a36cdcc1f2df2, type: 3}
+  - {fileID: -311877242, guid: ce97ad9a05678834eb6a36cdcc1f2df2, type: 3}
+  - {fileID: 1611946366, guid: ce97ad9a05678834eb6a36cdcc1f2df2, type: 3}
+  - {fileID: 931822936, guid: ce97ad9a05678834eb6a36cdcc1f2df2, type: 3}
+  - {fileID: 727804081, guid: ce97ad9a05678834eb6a36cdcc1f2df2, type: 3}
+  fps: 9
+  loop: 1
+  source: son-sprites/prop_core_moc
+  hands: []

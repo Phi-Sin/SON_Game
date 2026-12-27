@@ -6,6 +6,9 @@ const here = path.dirname(fileURLToPath(import.meta.url)), OUT = path.resolve(he
 const F = (x, y, k, s, o = 4) => fbm((x / N) * k, (y / N) * k, s, o, k, k), R = (x, y, k, s, o = 4) => ridge((x / N) * k, (y / N) * k, s, o, k, k), W = (x, y, k, s, j) => worley((x / N) * k, (y / N) * k, s, k, k, j);
 /** Đá tự nhiên: khối lớn chồng khối nhỏ, thớ nghiêng. */
 const rock = (k, s, { strata = 0.25, crack = 0.5, big = 5 } = {}) => (x, y) => { const wx = x + (F(x, y, 6, s + 3, 3) - 0.5) * 120, wy = y + (F(x, y, 6, s + 4, 3) - 0.5) * 120, a = W(wx, wy * 1, big, s, 0.9), b = W(wx + 40, wy, k, s + 1, 0.9), c = W(wx, wy + 30, k * 3, s + 2, 0.9), st = R(x, y, 7, s + 6, 3); const h = 0.2 + a.id * 0.2 + (a.ax * (a.id - 0.5) + a.ay * 0.35) * 0.35 + clamp(a.e * 3) * 0.16 + b.id * 0.12 + (b.ay * 0.3 + b.ax * (b.id - 0.5)) * 0.2 + clamp(b.e * 3.4) * 0.12 * crack * 2 + clamp(c.e * 3) * 0.05 + (st - 0.6) * strata * 0.6 + (F(x, y, 48, s + 8, 3) - 0.5) * 0.1; return { h: clamp(h), v: (a.id - 0.5) * 0.3 + (b.id - 0.5) * 0.35 + (F(x, y, 24, s + 11, 4) - 0.5) * 0.5, gap: clamp(1 - b.e * 9) }; };
+/** Thớ gỗ: rễ lớn chạy ngang bện nhau, khe sâu giữa các rễ. */
+const grain = (s) => (x, y) => { const wy = y + (F(x, y, 4, s + 1, 3) - 0.5) * 150 + Math.sin((x / N) * TAU2 * 2) * 26, row = mod(wy, N) / N * 9, i = Math.floor(row), v = row - i, bulge = Math.sqrt(Math.max(0, 1 - Math.pow(v * 2 - 1, 2))), f = F(x * 1, wy * 4, 6, s + 5, 3), g = R(x, wy * 3, 5, s + 8, 3), id = noise(i * 3.7, s, 2); return { h: clamp(0.12 + bulge * 0.62 + (f - 0.5) * 0.18 + (g - 0.5) * 0.12), v: (id - 0.5) * 0.35 + (f - 0.5) * 0.5 + (v < 0.5 ? 0.14 : -0.08), gap: clamp((0.32 - bulge) * 2.6) }; };
+const TAU2 = Math.PI * 2;
 /** Tường khối xây: hàng cao thấp khác nhau, khối dài ngắn khác nhau, sứt mẻ. */
 function ashlar(seed, { rows = 13, wide = [1.1, 2.6], gap = 3, rough = 1, chip = 1, plate = 0 } = {}) {
   const r = new Rng(seed), hs = Array.from({ length: rows }, () => r.r(0.7, 1.35)), T = hs.reduce((a, b) => a + b), ys = [0]; for (const h of hs) ys.push(ys[ys.length - 1] + Math.round((h / T) * N)); ys[rows] = N;
@@ -23,6 +26,12 @@ export const THEMES = {
   Xuong: () => paint(ashlar(9, { rows: 11, plate: 0.34, wide: [1.3, 3] }), ramp(0x3a2c28, 0x60493c, 0x8a6a50, 0xb4906c), { plate: ramp(0x2c2e34, 0x4c4e54, 0x767470, 0xa8a090), rust: rustC, rustAt: 0.46 }),
   ThuVien: () => paint(ashlar(15, { rows: 9, wide: [1.4, 2.8], rough: 0.5, chip: 0.7 }), ramp(0x342e4c, 0x564c70, 0x7c7094, 0xaaa0b8)),
   KhoVuKhi: () => paint(ashlar(19, { rows: 12, plate: 0.45, wide: [1.2, 2.6], rough: 0.7 }), ramp(0x36222a, 0x5a383c, 0x84544e, 0xb0806c), { plate: ramp(0x26222c, 0x44404c, 0x6c6468, 0x9c9088), rust: rustC, rustAt: 0.4 }),
+  // vùng Mộc: đất cỏ khô, đất rừng rêu phủ, thớ gỗ rễ cây
+  DongCo: () => paint(rock(8, 33, { strata: 0.35 }), ramp(0x3a3226, 0x64563a, 0x927e50, 0xc4aa70), { moss: ramp(0x4a4020, 0x7c6c30, 0xb49c4c), mossAt: 0.4 }),
+  DongCo_R: () => paint(rock(8, 33, { strata: 0.35 }), ramp(0x3e3828, 0x6c5e3e, 0x9c8656, 0xceb47c), { moss: mossG, mossAt: 0.56 }),
+  Rung: () => paint(rock(7, 43, { strata: 0.2 }), ramp(0x242a2c, 0x40494a, 0x666c62, 0x949680), { moss: ramp(0x26361f, 0x46562a, 0x7a7e3e), mossAt: 0.5 }),
+  Rung_R: () => paint(rock(7, 43, { strata: 0.2 }), ramp(0x2a342c, 0x4a5a44, 0x748060, 0xaab284), { moss: ramp(0x1f4a26, 0x3f7e2c, 0x86b83e), mossAt: 0.62 }),
+  ReCay: () => paint(grain(7), ramp(0x2a1c12, 0x523820, 0x845e34, 0xbc9254), { moss: ramp(0x243418, 0x445c24, 0x7c8c38), mossAt: 0.38 }),
   DaiTanTich: () => paint(ashlar(25, { rows: 8, wide: [1.2, 2.4], rough: 1.3, chip: 1.4, gap: 4 }), ramp(0x24403f, 0x406460, 0x688a7c, 0x9cb498), { moss: ramp(0x1f4a30, 0x3c7a3c, 0x7eac4c), mossAt: 0.5 }),
 };
 const a = process.argv.slice(2), pi = a.indexOf('--preview'), prev = pi >= 0 ? a.splice(pi, 2)[1] : null, dry = a.includes('--dry'), want = a.filter((x) => !x.startsWith('--'));

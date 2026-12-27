@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "item_node_bui_sao_dat_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_bui_sao_dat_1",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_bui_sao_dat_2",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_bui_sao_dat_3",
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_bui_sao_dat_4",
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_bui_sao_dat_5",
+   "frame": {
+    "x": 560,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_bui_sao_dat_6",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  },
+  {
+   "filename": "item_node_bui_sao_dat_7",
+   "frame": {
+    "x": 784,
+    "y": 0,
+    "w": 112,
+    "h": 96
+   }
+  }
+ ],
+ "meta": {
+  "image": "item_node_bui_sao_dat.png",
+  "size": {
+   "w": 896,
+   "h": 96
+  },
+  "pixelfx": {
+   "id": "son-sprites/item_node_bui_sao_dat",
+   "fps": 7,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    57,
+    90
+   ]
+  }
+ }
+}

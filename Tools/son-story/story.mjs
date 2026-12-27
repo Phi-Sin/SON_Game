@@ -238,7 +238,7 @@ export const dialogs = {
   boss_end: [['Goblin Thép', 'LÕI... Ở...'], [S, 'Xong rồi. Nghỉ đi.']],
 };
 
-const npc = (id, name, voice, talks) => ({ id, name, voice, talks });
+export const npc = (id, name, voice, talks) => ({ id, name, voice, talks });
 export const npcs = [
   npc('oru', O, 0.72, [
     { need: 'kim_restored', unless: 'oru_end', dialog: 'oru_5', set: 'oru_end' },
@@ -281,7 +281,7 @@ export const npcs = [
     { unless: 'thepcon_ask', dialog: 'thepcon_1', set: 'thepcon_ask' }, { unless: 'kim_restored', dialog: 'thepcon_2' }, { unless: 'thepcon_done', dialog: 'thepcon_3', set: 'thepcon_done', gift: 'kim_ore 5' }, { dialog: 'thepcon_4' }]),
 ];
 
-const st = (text, done, hint) => ({ text, done, hint });
+export const st = (text, done, hint) => ({ text, done, hint });
 export const quests = [
   { id: 'MQ-01', title: 'Đóa Hoa Trong Tro Tàn', start: '', steps: [
     st('Tìm đường lên mặt đất', 'visit_DatHoang', 'Ánh sáng ở trên cao, phía bên phải. Cứ đi về phía nào ấm dần lên ấy.'),
@@ -326,7 +326,7 @@ export const quests = [
 
 export const quizzes = [{ id: 'hac', title: 'Câu đố của Hạc Giấy', question: 'Ta nằm trong thư viện mà không nằm trên giá. Đốt giấy đi ta vẫn còn, miễn là có một người nhớ. Ta là gì?', options: ['Tro', 'Công thức', 'Mực', 'Im lặng'], right: 1, ok: 'hac_ok', bad: 'hac_bad', set: 'hac_done', gift: 'suong 1,nhua 2' }];
 
-const tip = (id, text, o = {}) => ({ id, text, need: '', unless: '', area: '', when: '', wait: 4, repeat: false, ...o });
+export const tip = (id, text, o = {}) => ({ id, text, need: '', unless: '', area: '', when: '', wait: 4, repeat: false, ...o });
 export const tips = [
   tip('low1', 'SON, cậu chảy máu nhiều quá! Bấm {R} uống bình hoa đi!', { when: 'low', repeat: true }),
   tip('died1', 'Cậu dậy rồi! Tớ đếm tới một nghìn lẻ ba đấy. Lần này mình đi chậm hơn nhé.', { when: 'died' }),
@@ -352,11 +352,11 @@ export const tips = [
   tip('long3', 'Mắt cậu có mỏi không? Gần đây có đài hoa thì ghé ngồi một lát nhé.', { when: 'long', wait: 1500, repeat: true }),
 ];
 
-const b = (act, o = {}) => ({ act, ...o });
-const look = (who, x, y, t, k = 0) => b('look', { who, x, y, t, k }), say = (key) => b('say', { key }), wait = (t) => b('wait', { t }), back = (t = 0.8) => b('back', { t }), swarm = (key, x, y, k, text, t) => b('swarm', { key, x, y, k, text, t }),
+export const b = (act, o = {}) => ({ act, ...o });
+export const look = (who, x, y, t, k = 0) => b('look', { who, x, y, t, k }), say = (key) => b('say', { key }), wait = (t) => b('wait', { t }), back = (t = 0.8) => b('back', { t }), swarm = (key, x, y, k, text, t) => b('swarm', { key, x, y, k, text, t }),
   fx = (key, who, x, y) => b('fx', { key, who, x, y }), shake = (k) => b('shake', { k }), sound = (key) => b('sound', { key }), qte = (key, text) => b('qte', { key, text }), flag = (key) => b('flag', { key }), boss = (key) => b('boss', { key }), title = (text) => b('title', { text }), dash = (k) => b('dash', { k }), strike = b('strike'), jump = b('jump'), face = b('face');
-const wonder = (shape, x, y, size, color, dialog, o = {}) => [face, look('', x, y - size * 0.35, 1.8, o.zoom ?? 0.25), swarm(shape, x, y, size, color, 3.2), say(dialog), wait(1.2), b('disperse', { t: 1.2 }), back()];
-const meet = (id, dialog, shape, color) => [face, look(id, 0, 3, 1.3, -0.15), swarm(shape, 0, 4, 4, color, 1.6), b('reveal', { who: id }), flag(id + '_here'), b('disperse', { t: 0.7 }), say(dialog), back(0.5)];
+export const wonder = (shape, x, y, size, color, dialog, o = {}) => [face, look('', x, y - size * 0.35, 1.8, o.zoom ?? 0.25), swarm(shape, x, y, size, color, 3.2), say(dialog), wait(1.2), b('disperse', { t: 1.2 }), back()];
+export const meet = (id, dialog, shape, color) => [face, look(id, 0, 3, 1.3, -0.15), swarm(shape, 0, 4, 4, color, 1.6), b('reveal', { who: id }), flag(id + '_here'), b('disperse', { t: 0.7 }), say(dialog), back(0.5)];
 export const scenes = {
   lep: [face, look('lep', -1, 1.5, 1.4, -0.3), sound('lep_chirp'), wait(0.5), say('lep_1'), fx('react_condense', 'lep', 0, 1.5), flag('lep_met'), back(0.6)],
   wonder_than: wonder('flower', 6, 13, 8, '#ff9a4c', 'than_flower'),

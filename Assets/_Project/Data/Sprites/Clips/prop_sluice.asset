@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_sluice
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 2112630853, guid: 8149a599b43bb104aa7341b2d129b51f, type: 3}
+  - {fileID: -192398629, guid: 8149a599b43bb104aa7341b2d129b51f, type: 3}
+  - {fileID: -933380877, guid: 8149a599b43bb104aa7341b2d129b51f, type: 3}
+  - {fileID: 1471693980, guid: 8149a599b43bb104aa7341b2d129b51f, type: 3}
+  - {fileID: 571621343, guid: 8149a599b43bb104aa7341b2d129b51f, type: 3}
+  - {fileID: -1383332321, guid: 8149a599b43bb104aa7341b2d129b51f, type: 3}
+  - {fileID: 748686350, guid: 8149a599b43bb104aa7341b2d129b51f, type: 3}
+  - {fileID: -347380334, guid: 8149a599b43bb104aa7341b2d129b51f, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/prop_sluice
+  hands: []

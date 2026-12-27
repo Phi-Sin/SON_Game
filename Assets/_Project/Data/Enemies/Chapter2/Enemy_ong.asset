@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78c8cf0712af5124b8b5944abcc817de, type: 3}
+  m_Name: Enemy_ong
+  m_EditorClassIdentifier: SON.Gameplay::SON.Enemies.EnemyDefinitionSO
+  displayName: "Ong K\xE9n"
+  element: 2
+  maxArmor: 10
+  maxHp: 42
+  size: {x: 1.8, y: 1.9}
+  moveSpeed: 6
+  patrolRadius: 0
+  patrolSpeed: 2.6
+  aggroRange: 18
+  aggroHeight: 13
+  leashRange: 0
+  roams: 1
+  hearRange: 9
+  alertTime: 0.35
+  loseTime: 2.5
+  searchTime: 4
+  callRange: 18
+  jumpHeight: 4.4
+  jumpGap: 5
+  dropDepth: 12
+  flying: 1
+  hoverHeight: 5.5
+  attacks:
+  - displayName: "Ch\xEDch"
+    kind: 1
+    triggerRange: 9
+    telegraph: 0.5
+    active: 0.36
+    recovery: 0.75
+    damage: 12
+    knockback: 1.2
+    reach: {x: 2, y: 1.9}
+    lungeDistance: 11
+    vfx: {fileID: 0}
+    vfxOffset: {x: 0.54, y: 0.532}
+    minPhase: 1
+    leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
+  - displayName: "Ph\xF3ng Kim"
+    kind: 3
+    triggerRange: 16
+    telegraph: 0.6
+    active: 0.3
+    recovery: 0.7
+    damage: 8
+    knockback: 0.8
+    reach: {x: 16, y: 9}
+    lungeDistance: 0
+    vfx: {fileID: 0}
+    vfxOffset: {x: 0.54, y: 0.532}
+    minPhase: 1
+    leapHeight: 0
+    shotSpeed: 14
+    shots: 1
+    shotSpread: 0
+    muzzle: {x: 0.7, y: 0.6}
+    shotVfx: {fileID: 11400000, guid: 1facb3fbe98a2574dbd0455558e3536d, type: 2}
+    shotImpact: {fileID: 11400000, guid: 7461027057e647b41b9fbba7aef7eb34, type: 2}
+  attackCooldown: 1.1
+  contactDamage: 5
+  flinchTime: 0.2
+  drops:
+  - resource: {fileID: 11400000, guid: d5946879cc87cb44ab4fc1fbce9cfd13, type: 2}
+    count: 1
+    chance: 0.1
+  alert: {fileID: 11400000, guid: e121c799842a0d3469543bbe96701442, type: 2}
+  death: {fileID: 11400000, guid: 39931ec70cfde584ca0fe46edbd3438d, type: 2}
+  frontShell: 0
+  shellBreakTime: 5
+  blockVfx: {fileID: 11400000, guid: 21f2e17a76a332e40a272f652c7d3870, type: 2}
+  shellBreakVfx: {fileID: 11400000, guid: 3d1848172fa9549488e2e92992145f70, type: 2}
+  secondElement: 0
+  shiftInterval: 8
+  shiftTime: 1
+  shiftVfx: {fileID: 0}

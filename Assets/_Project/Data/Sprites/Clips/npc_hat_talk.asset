@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: npc_hat_talk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 692471381, guid: 41dbf9f54b90f624a89421decd8ee7b7, type: 3}
+  - {fileID: 647874419, guid: 41dbf9f54b90f624a89421decd8ee7b7, type: 3}
+  - {fileID: 917807517, guid: 41dbf9f54b90f624a89421decd8ee7b7, type: 3}
+  - {fileID: 1124992295, guid: 41dbf9f54b90f624a89421decd8ee7b7, type: 3}
+  - {fileID: -334343491, guid: 41dbf9f54b90f624a89421decd8ee7b7, type: 3}
+  - {fileID: -1860324297, guid: 41dbf9f54b90f624a89421decd8ee7b7, type: 3}
+  - {fileID: -655477416, guid: 41dbf9f54b90f624a89421decd8ee7b7, type: 3}
+  - {fileID: -1561381861, guid: 41dbf9f54b90f624a89421decd8ee7b7, type: 3}
+  fps: 10
+  loop: 1
+  source: son-sprites/npc_hat_talk
+  hands: []

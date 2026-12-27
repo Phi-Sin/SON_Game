@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78c8cf0712af5124b8b5944abcc817de, type: 3}
+  m_Name: Enemy_nhen
+  m_EditorClassIdentifier: SON.Gameplay::SON.Enemies.EnemyDefinitionSO
+  displayName: "Nh\u1EC7n R\u1EC5"
+  element: 2
+  maxArmor: 24
+  maxHp: 70
+  size: {x: 3, y: 1.9}
+  moveSpeed: 5.6
+  patrolRadius: 0
+  patrolSpeed: 2
+  aggroRange: 16
+  aggroHeight: 9
+  leashRange: 0
+  roams: 1
+  hearRange: 8
+  alertTime: 0.35
+  loseTime: 2.5
+  searchTime: 4
+  callRange: 10
+  jumpHeight: 6
+  jumpGap: 9
+  dropDepth: 12
+  flying: 0
+  hoverHeight: 4.5
+  attacks:
+  - displayName: "V\u1ED3 M\u1ED3i"
+    kind: 2
+    triggerRange: 12
+    telegraph: 0.5
+    active: 0.24
+    recovery: 0.8
+    damage: 14
+    knockback: 1.3
+    reach: {x: 3.4, y: 2.2}
+    lungeDistance: 0
+    vfx: {fileID: 0}
+    vfxOffset: {x: 0.90000004, y: 0.532}
+    minPhase: 1
+    leapHeight: 5
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
+  - displayName: "\u0110\xE2m R\u1EC5"
+    kind: 0
+    triggerRange: 1.8
+    telegraph: 0.4
+    active: 0.24
+    recovery: 0.6
+    damage: 11
+    knockback: 1
+    reach: {x: 3.2, y: 2.4}
+    lungeDistance: 0
+    vfx: {fileID: 11400000, guid: 2eb28c70d42b9ea43bb9f656d4a5d1ca, type: 2}
+    vfxOffset: {x: 0.90000004, y: 0.532}
+    minPhase: 1
+    leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
+  attackCooldown: 1
+  contactDamage: 5
+  flinchTime: 0.2
+  drops:
+  - resource: {fileID: 11400000, guid: 21e21884fe192584f92ef4664fca21e0, type: 2}
+    count: 1
+    chance: 0.1
+  alert: {fileID: 11400000, guid: e121c799842a0d3469543bbe96701442, type: 2}
+  death: {fileID: 11400000, guid: 39931ec70cfde584ca0fe46edbd3438d, type: 2}
+  frontShell: 0
+  shellBreakTime: 5
+  blockVfx: {fileID: 11400000, guid: 21f2e17a76a332e40a272f652c7d3870, type: 2}
+  shellBreakVfx: {fileID: 11400000, guid: 3d1848172fa9549488e2e92992145f70, type: 2}
+  secondElement: 0
+  shiftInterval: 8
+  shiftTime: 1
+  shiftVfx: {fileID: 0}

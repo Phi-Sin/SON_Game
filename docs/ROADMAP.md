@@ -221,7 +221,7 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 - [ ] P7-05 (**chờ Phi chơi thử**, 23/12/2026) Chương 1 chơi được từ menu tới hết chương trên nhánh `feat/P7-05-chapter1`: 8 khu, boss Goblin Thép, lưu game, menu chờ, cutscene. Thời lượng đo bằng máy (thuộc đường, không chết) 19 phút; người chơi lần đầu ước 55–70 phút, chưa đo trên người. Mục tiêu gốc: Thung Lũng Lõi + Vùng Kim 12–15 phòng, 3–4 Đài Hoa Nhụy; 4 loại quái Kim + Boss **Goblin Thép Khổng Lồ** (spec §2.3; bản thử Ký Sinh Thiết Lân chuyển sang làm khung cho Cự Rết Lòng Núi của Thổ); NPC Oru + Kiem; MQ-01, MQ-02 + 2 nhiệm vụ phụ
 - [x] P7-06 Nhạc nền động 3 lớp cho Hub + Kim; SFX Phá Giáp / Trung tính / Hấp thụ (xem P4-13). Còn chờ Phi nghe thử
 - [ ] P7-07 Hiệu năng: 60 FPS GTX 1060, < 150 batches, VRAM < 512 MB
-- [ ] P7-08 Vùng Mộc (Rừng Nguyên Sinh Cổ Thụ) + quái Mộc (cây ăn thịt, côn trùng, bò sát) + Boss **Cự Viên Cổ Thụ**; NPC Mien + Vườn Giả Kim; Đột Kích #1 (MQ-04)
+- [ ] P7-08 (**chờ Phi chơi thử**, 27/12/2026) Vùng Mộc (Rừng Nguyên Sinh Cổ Thụ) + quái Mộc (cây ăn thịt, côn trùng, bò sát) + Boss **Cự Viên Cổ Thụ**; NPC Mien + Vườn Giả Kim; Đột Kích #1 (MQ-04). Đã có trên nhánh `feat/P7-08-moc`: 5 khu (Đồng Cỏ Lớn, Bìa Rừng, Rừng Già, Rễ Cổ Thụ, Lồng Cây), 4 loài quái nhỏ, 3 mini boss, boss Cự Viên Cổ Thụ, Móc Dây Leo, Nhảy Kép, thử thách leo mầm cây, 5 NPC, 5 nhiệm vụ; máy chơi thử đi hết từ Đồng Cỏ tới lúc rừng hồi sinh. **Chưa có**: Vườn Giả Kim nâng cấp được và Đột Kích #1 (chờ P4-11)
 - [ ] P7-09 Demo: build Windows, playtest 5–10 người, sửa lỗi, trang Steam / itch.io (trailer, ảnh chụp)
 
 **Xong khi:** demo 1.5–2 giờ được người ngoài chơi hết không cần hướng dẫn.

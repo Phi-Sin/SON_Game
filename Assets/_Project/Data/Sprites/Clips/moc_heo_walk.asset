@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: moc_heo_walk
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1331404915, guid: 34d0a9bc7f825b24d8e6ab3a16f84410, type: 3}
+  - {fileID: -483865215, guid: 34d0a9bc7f825b24d8e6ab3a16f84410, type: 3}
+  - {fileID: -1556427065, guid: 34d0a9bc7f825b24d8e6ab3a16f84410, type: 3}
+  - {fileID: -1740214202, guid: 34d0a9bc7f825b24d8e6ab3a16f84410, type: 3}
+  - {fileID: -1880604545, guid: 34d0a9bc7f825b24d8e6ab3a16f84410, type: 3}
+  - {fileID: 1914430498, guid: 34d0a9bc7f825b24d8e6ab3a16f84410, type: 3}
+  - {fileID: -903585819, guid: 34d0a9bc7f825b24d8e6ab3a16f84410, type: 3}
+  - {fileID: 1429815814, guid: 34d0a9bc7f825b24d8e6ab3a16f84410, type: 3}
+  - {fileID: -1373759294, guid: 34d0a9bc7f825b24d8e6ab3a16f84410, type: 3}
+  - {fileID: -828484668, guid: 34d0a9bc7f825b24d8e6ab3a16f84410, type: 3}
+  fps: 13
+  loop: 1
+  source: son-art/moc_heo_walk
+  hands: []

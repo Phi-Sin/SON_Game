@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "moc_nhim_attack_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "moc_nhim_attack_1",
+   "frame": {
+    "x": 150,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "moc_nhim_attack_2",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "moc_nhim_attack_3",
+   "frame": {
+    "x": 450,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "moc_nhim_attack_4",
+   "frame": {
+    "x": 600,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  },
+  {
+   "filename": "moc_nhim_attack_5",
+   "frame": {
+    "x": 750,
+    "y": 0,
+    "w": 150,
+    "h": 110
+   }
+  }
+ ],
+ "meta": {
+  "image": "moc_nhim_attack.png",
+  "size": {
+   "w": 900,
+   "h": 110
+  },
+  "pixelfx": {
+   "id": "son-art/moc_nhim_attack",
+   "fps": 16,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    72,
+    102
+   ]
+  }
+ }
+}

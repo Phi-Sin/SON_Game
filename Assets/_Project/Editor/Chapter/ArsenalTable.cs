@@ -296,6 +296,9 @@ namespace SON.EditorTools.Chapter
                 new ShrineCost { area = "NgoaiO", recipe = R("da_den 2, dong_thau 1") }, new ShrineCost { area = "XuongGiaKim", recipe = R("da_den 2, dong_thau 1") },
                 new ShrineCost { area = "ThuVien", recipe = R("da_den 2, kim_ore 1") }, new ShrineCost { area = "KhoVuKhi", recipe = R("da_den 2, thep_co 1") },
                 new ShrineCost { area = "DaiTanTich", recipe = R("da_den 3") }, new ShrineCost { area = "LoPhanUng", recipe = R("da_den 2, kim_ore 1") },
+                new ShrineCost { area = "DongCo", recipe = R("da_den 2, duong_xi_bac 1") }, new ShrineCost { area = "BiaRung", recipe = R("nhua_hoa_thach 1, sat_re 1") },
+                new ShrineCost { area = "RungGia", recipe = R("nhua_hoa_thach 1, sat_re 1") }, new ShrineCost { area = "ReCo", recipe = R("nhua_hoa_thach 1, sat_re 1") },
+                new ShrineCost { area = "LongCay", recipe = R("nhua_hoa_thach 1, sat_re 1") },
             };
             c.toolMax = 3;
             c.tools = new[]

@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "prop_sluice_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 192
+   }
+  },
+  {
+   "filename": "prop_sluice_1",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 160,
+    "h": 192
+   }
+  },
+  {
+   "filename": "prop_sluice_2",
+   "frame": {
+    "x": 320,
+    "y": 0,
+    "w": 160,
+    "h": 192
+   }
+  },
+  {
+   "filename": "prop_sluice_3",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 160,
+    "h": 192
+   }
+  },
+  {
+   "filename": "prop_sluice_4",
+   "frame": {
+    "x": 640,
+    "y": 0,
+    "w": 160,
+    "h": 192
+   }
+  },
+  {
+   "filename": "prop_sluice_5",
+   "frame": {
+    "x": 800,
+    "y": 0,
+    "w": 160,
+    "h": 192
+   }
+  },
+  {
+   "filename": "prop_sluice_6",
+   "frame": {
+    "x": 960,
+    "y": 0,
+    "w": 160,
+    "h": 192
+   }
+  },
+  {
+   "filename": "prop_sluice_7",
+   "frame": {
+    "x": 1120,
+    "y": 0,
+    "w": 160,
+    "h": 192
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_sluice.png",
+  "size": {
+   "w": 1280,
+   "h": 192
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_sluice",
+   "fps": 7,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    81,
+    186
+   ]
+  }
+ }
+}

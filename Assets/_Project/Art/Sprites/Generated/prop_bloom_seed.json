@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "prop_bloom_seed_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_bloom_seed_1",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 128,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_bloom_seed_2",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 128,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_bloom_seed_3",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 128,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_bloom_seed_4",
+   "frame": {
+    "x": 512,
+    "y": 0,
+    "w": 128,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_bloom_seed_5",
+   "frame": {
+    "x": 640,
+    "y": 0,
+    "w": 128,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_bloom_seed_6",
+   "frame": {
+    "x": 768,
+    "y": 0,
+    "w": 128,
+    "h": 144
+   }
+  },
+  {
+   "filename": "prop_bloom_seed_7",
+   "frame": {
+    "x": 896,
+    "y": 0,
+    "w": 128,
+    "h": 144
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_bloom_seed.png",
+  "size": {
+   "w": 1024,
+   "h": 144
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_bloom_seed",
+   "fps": 8,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    65,
+    134
+   ]
+  }
+ }
+}

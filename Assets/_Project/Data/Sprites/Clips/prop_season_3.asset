@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_season_3
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1010299587, guid: 31663727d08a64e45b32d16cd1cdf0ce, type: 3}
+  - {fileID: -1372856553, guid: 31663727d08a64e45b32d16cd1cdf0ce, type: 3}
+  - {fileID: 341910296, guid: 31663727d08a64e45b32d16cd1cdf0ce, type: 3}
+  - {fileID: 1849440681, guid: 31663727d08a64e45b32d16cd1cdf0ce, type: 3}
+  - {fileID: 963611813, guid: 31663727d08a64e45b32d16cd1cdf0ce, type: 3}
+  - {fileID: 1284483908, guid: 31663727d08a64e45b32d16cd1cdf0ce, type: 3}
+  - {fileID: -267052091, guid: 31663727d08a64e45b32d16cd1cdf0ce, type: 3}
+  - {fileID: 1929625664, guid: 31663727d08a64e45b32d16cd1cdf0ce, type: 3}
+  fps: 7
+  loop: 1
+  source: son-sprites/prop_season_3
+  hands: []

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: item_node_sen_mua
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 899296865, guid: ae12173464b4c8a4ab2bddf6406b3b75, type: 3}
+  - {fileID: -1018476568, guid: ae12173464b4c8a4ab2bddf6406b3b75, type: 3}
+  - {fileID: 1582380690, guid: ae12173464b4c8a4ab2bddf6406b3b75, type: 3}
+  - {fileID: -947219545, guid: ae12173464b4c8a4ab2bddf6406b3b75, type: 3}
+  - {fileID: -186791600, guid: ae12173464b4c8a4ab2bddf6406b3b75, type: 3}
+  - {fileID: 1239955476, guid: ae12173464b4c8a4ab2bddf6406b3b75, type: 3}
+  fps: 6
+  loop: 1
+  source: son-sprites/item_node_sen_mua
+  hands: []

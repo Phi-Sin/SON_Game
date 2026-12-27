@@ -443,15 +443,15 @@ namespace SON.EditorTools.Chapter
                     break;
                 }
                 case "plant": Gather(e.kind, "item_node_" + e.kind, 1, 0, id, e.x, e.y, new Color(1f, 0.85f, 0.6f, 0.3f)); break;
-                case "mineral": Gather(e.kind, "item_node_" + e.kind, e.kind == "da_den" ? 2 : 1, e.kind == "thep_co" ? 5 : 3, id, e.x, e.y, new Color(1f, 0.75f, 0.85f, 0.3f)); break;
+                case "mineral": Gather(e.kind, "item_node_" + e.kind, e.kind == "da_den" ? 2 : 1, e.kind == "thep_co" || e.kind == "sat_re" ? 5 : 3, id, e.x, e.y, new Color(1f, 0.75f, 0.85f, 0.3f)); break;
                 case "critter":
                 {
                     bool rabbit = e.kind == "tho", bird = e.kind == "co";
                     var g = Obj("Critter_" + e.kind, s_actors, e.x, e.y);
-                    string rest = rabbit ? "item_tho_idle" : bird ? "item_co_idle" : e.kind == "ca" ? "item_ca_jump" : "item_tom_jump", run = rabbit ? "item_tho_run" : bird ? "item_co_fly" : rest;
+                    string rest = rabbit ? "item_tho_idle" : bird ? "item_co_idle" : e.kind == "ca" ? "item_ca_jump" : e.kind == "tom" ? "item_tom_jump" : $"item_{e.kind}_jump", run = rabbit ? "item_tho_run" : bird ? "item_co_fly" : rest;
                     SpriteActor a = Actor(g.transform, "Sprite", rest, e.x, e.y, 0f, SortOrder.Actors);
                     g.AddComponent<Wildlife>().Configure(rabbit ? WildlifeKind.Hopper : bird ? WildlifeKind.Wader : WildlifeKind.Fish,
-                        Item(rabbit ? "da_mem" : bird ? "long_vu" : e.kind == "ca" ? "ca_mu_cong" : "tom_kinh"), "node_" + id, a, SpriteSheets.Clip(rest), SpriteSheets.Clip(run),
+                        Item(rabbit ? "da_mem" : bird ? "long_vu" : e.kind == "ca" ? "ca_mu_cong" : e.kind == "tom" ? "tom_kinh" : e.kind), "node_" + id, a, SpriteSheets.Clip(rest), SpriteSheets.Clip(run),
                         rabbit ? new Vector2(1.8f, 1.5f) : bird ? new Vector2(2.4f, 3f) : new Vector2(1.8f, 1.6f), Hash(e.x, e.y, 6) * 4f);
                     break;
                 }
@@ -606,6 +606,7 @@ namespace SON.EditorTools.Chapter
                     break;
                 }
                 case "tree": break; // cây do AreaDecor trồng
+                case "stop": break; // mốc của thử thách do bệ ấn dựng
                 case "vista": Obj("Vista", s_actors, e.x, e.y).AddComponent<VistaZoneTrigger>().Configure(new Rect(e.x - e.w * 0.5f, e.y, e.w, e.h), Mathf.Max(0.25f, e.zoom)); break;
                 case "prop": break; // công trình và vật thể dọc đường do PropScatter rải
                 case "lamp": s_scatter.Put(Hash(e.x, e.y, 4) < 0.6f ? "lamp_0" : "lamp_1", e.x, e.y - 0.15f, 0.8f, SortOrder.Props + 1); break;

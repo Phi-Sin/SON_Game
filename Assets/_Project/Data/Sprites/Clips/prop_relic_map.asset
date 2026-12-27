@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_relic_map
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -619358468, guid: bad822c9ab0758f4f99e62c47b0b8e4b, type: 3}
+  - {fileID: 1409602337, guid: bad822c9ab0758f4f99e62c47b0b8e4b, type: 3}
+  - {fileID: -1923581134, guid: bad822c9ab0758f4f99e62c47b0b8e4b, type: 3}
+  - {fileID: 1445997245, guid: bad822c9ab0758f4f99e62c47b0b8e4b, type: 3}
+  - {fileID: 1418093950, guid: bad822c9ab0758f4f99e62c47b0b8e4b, type: 3}
+  - {fileID: 1556151880, guid: bad822c9ab0758f4f99e62c47b0b8e4b, type: 3}
+  fps: 8
+  loop: 1
+  source: son-sprites/prop_relic_map
+  hands: []

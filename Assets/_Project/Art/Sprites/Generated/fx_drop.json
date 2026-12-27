@@ -1,0 +1,57 @@
+{
+ "frames": [
+  {
+   "filename": "fx_drop_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_drop_1",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_drop_2",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 64,
+    "h": 40
+   }
+  },
+  {
+   "filename": "fx_drop_3",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 64,
+    "h": 40
+   }
+  }
+ ],
+ "meta": {
+  "image": "fx_drop.png",
+  "size": {
+   "w": 256,
+   "h": 40
+  },
+  "pixelfx": {
+   "id": "son-sprites/fx_drop",
+   "fps": 14,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    37,
+    22
+   ]
+  }
+ }
+}

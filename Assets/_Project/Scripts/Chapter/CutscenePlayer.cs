@@ -140,6 +140,10 @@ namespace SON.Chapter
         // ---------- vẽ ----------
 
         const int Than = 0, Barren = 1, Alive = 2, CityDead = 3, CityAlive = 4;
+        /// <summary>Vùng sau vùng Kim: bốn bộ nền liền nhau, gồm nơi gay go nhất (tàn, hồi sinh) rồi nơi mở đầu (tàn, hồi sinh). Cảnh của chúng mang đuôi tên vùng: "light_moc", "valley_moc".</summary>
+        static readonly string[] Regions = { "_moc", "_tho", "_thuy", "_hoa" };
+        static int Region(string shot) { for (int i = 0; i < Regions.Length; i++) if (shot.EndsWith(Regions[i], System.StringComparison.Ordinal)) return i; return -1; }
+        static readonly string[] Cores = { "prop_core_moc", "prop_core_tho", "prop_core_thuy", "prop_core_hoa" };
 
         void Set(RawImage[] layers, int set, float scroll, float alpha, float rise = 0f)
         {
@@ -194,6 +198,8 @@ namespace SON.Chapter
             Set(_b, 0, 0f, 0f);
             float slow = t * 0.02f;
             Sprite glow = SpriteBankSO.Frame("fx_glow");
+            int region = Region(shot), first = 5 + region * 4;
+            if (region >= 0) shot = shot.StartsWith("light", System.StringComparison.Ordinal) ? "light" : "valley";
             switch (shot)
             {
                 case "petals":
@@ -265,11 +271,11 @@ namespace SON.Chapter
                 case "light":
                 {
                     float k = Mathf.Clamp01((t - 1.6f) / 3f);
-                    Set(_a, CityDead, slow, 1f);
-                    Set(_b, CityAlive, slow, k);
+                    Set(_a, region < 0 ? CityDead : first, slow, 1f);
+                    Set(_b, region < 0 ? CityAlive : first + 1, slow, k);
                     float up = Mathf.Clamp01(t / 2f);
                     Put(glow, 0f, -200f + up * 380f, 4f + up * 12f, new Color(0.85f, 0.95f, 1f, 0.8f * (1f - k * 0.7f)));
-                    Put(Anim("prop_core_kim", t), 0f, -260f + up * 380f, 5f, new Color(1f, 1f, 1f, 1f - k));
+                    Put(Anim(region < 0 ? "prop_core_kim" : Cores[region], t), 0f, -260f + up * 380f, 5f, new Color(1f, 1f, 1f, 1f - k));
                     for (int i = 0; i < 24; i++)
                     {
                         float q = Mathf.Repeat(t * (0.15f + R(i, 1f) * 0.2f) + R(i, 2f), 1f);
@@ -280,8 +286,8 @@ namespace SON.Chapter
                 default: // valley
                 {
                     float k = Mathf.Clamp01((t - 1f) / 3f);
-                    Set(_a, Barren, slow, 1f);
-                    Set(_b, Alive, slow, k);
+                    Set(_a, region < 0 ? Barren : first + 2, slow, 1f);
+                    Set(_b, region < 0 ? Alive : first + 3, slow, k);
                     Put(Anim("fx_tree_alive", t), 520f, -330f, 3f, new Color(1f, 1f, 1f, k));
                     Put(Anim("son_idle", t), -180f, -330f, 4f, Color.white);
                     for (int i = 0; i < 12; i++) Put(Anim("fx_flower_big", t + i * 0.3f), -900f + i * 160f, -330f - R(i, 1f) * 20f, 2f + R(i, 2f), new Color(1f, 1f, 1f, Mathf.Clamp01(k * 3f - R(i, 3f) * 2f)));

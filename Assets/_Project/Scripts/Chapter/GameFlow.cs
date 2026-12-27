@@ -45,6 +45,14 @@ namespace SON.Chapter
         const string Armory = Library + "visit_KhoVuKhi|elite_down|ab_kim|gate_kho1|gate_kho2|hammer|";
         const string Ruins = Armory + "visit_DaiTanTich|gate_boss|";
 
+        const Ability Wall = Ability.Dash | Ability.WallCling, Vine = Wall | Ability.VineGrapple, Bloom = Vine | Ability.BloomJump;
+        const int HoaKimMoc = HoaKim | 1 << (int)ElementType.Moc;
+        const string West = Ruins + "visit_LoPhanUng|boss_goblin|core_kim|kim_restored|own_goblin_heart|oru_end|chapter1_done|" + WorldState.Inlay + "|";
+        const string Forest = West + "visit_DongCo|mien_moc1|gate_gai|";
+        const string OldWood = Forest + "visit_BiaRung|ab_vine|";
+        const string Roots = OldWood + "visit_RungGia|ab_bloom|";
+        const string Heartwood = Roots + "visit_ReCo|ab_moc|gate_re|seed_1|seed_2|";
+
         public static readonly TestStart[] TestStarts =
         {
             new TestStart("Lòng Than (mở đầu)", "LongThan", "start", Ability.Dash, Hoa, ""),
@@ -57,6 +65,12 @@ namespace SON.Chapter
             new TestStart("Boss Goblin Thép", "LoPhanUng", "start", Ability.Dash | Ability.WallCling, HoaKim, Ruins, 4, 16),
             new TestStart("Đất Hoang đã hồi sinh", "DatHoang", "from_boss", Ability.Dash | Ability.WallCling, HoaKim, Ruins + "visit_LoPhanUng|boss_goblin|core_kim|kim_restored|" + WorldState.Inlay, 4, 20),
             new TestStart("Thử hết vũ khí và chế tạo", "DatHoang", "from_boss", Ability.Dash | Ability.WallCling, 0b111110, Ruins + "visit_LoPhanUng|boss_goblin|core_kim|kim_restored|own_goblin_heart|" + WorldState.Inlay, 4, 20, true),
+            new TestStart("Đồng Cỏ Lớn (chương 2)", "DongCo", "start", Wall, HoaKim, West, 5, 20),
+            new TestStart("Bìa Rừng", "BiaRung", "start", Wall, HoaKim, Forest, 5, 20),
+            new TestStart("Rừng Già", "RungGia", "start", Vine, HoaKim, OldWood, 5, 22),
+            new TestStart("Rễ Cổ Thụ", "ReCo", "start", Bloom, HoaKim, Roots, 5, 24),
+            new TestStart("Boss Cự Viên Cổ Thụ", "LongCay", "start", Bloom, HoaKimMoc, Heartwood, 6, 26),
+            new TestStart("Đồng Cỏ đã hồi sinh", "DongCo", "from_boss", Bloom, HoaKimMoc, Heartwood + "visit_LongCay|bala_here|boss_vien|core_moc|moc_restored|own_tim_vien", 6, 30),
         };
 
         static GameFlow s_flow;
@@ -416,6 +430,14 @@ namespace SON.Chapter
             if (t.Ore > 0) { d.itemIds.Add(ChapterContentSO.Current.ore.id); d.itemCounts.Add(t.Ore); }
             foreach (string f in t.Flags.Split('|')) WorldState.Set(f);
             if (t.Arsenal) FillArsenal(d);
+            else if (WorldState.Has(WorldState.Inlay))
+            {
+                // như người chơi đi từ đầu: vũ khí xa vẫn mang Kim từ trước lúc mở khảm, hai món đã rèn lên theo số vùng đã qua
+                d.Upgrade();
+                int tier = Mathf.Clamp(1 + System.Array.FindAll(Realms.All, r => WorldState.Has(r.RestoredFlag)).Length, 1, Tiers.Max);
+                d.Weapon(d.melee).tier = d.Weapon(d.ranged).tier = tier;
+                d.Weapon(d.ranged).element = (int)ElementType.Kim;
+            }
             ApplyData();
         }
 

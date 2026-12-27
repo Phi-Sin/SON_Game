@@ -1,0 +1,66 @@
+{
+ "frames": [
+  {
+   "filename": "moc_hoa_wind_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_wind_1",
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_wind_2",
+   "frame": {
+    "x": 340,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_wind_3",
+   "frame": {
+    "x": 510,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_wind_4",
+   "frame": {
+    "x": 680,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  }
+ ],
+ "meta": {
+  "image": "moc_hoa_wind.png",
+  "size": {
+   "w": 850,
+   "h": 150
+  },
+  "pixelfx": {
+   "id": "son-art/moc_hoa_wind",
+   "fps": 10,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    78,
+    142
+   ]
+  }
+ }
+}

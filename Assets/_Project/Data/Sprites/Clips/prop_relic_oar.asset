@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_relic_oar
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1197517906, guid: 5374d124772dd38439b335eb3902de41, type: 3}
+  - {fileID: 733793470, guid: 5374d124772dd38439b335eb3902de41, type: 3}
+  - {fileID: -1651025470, guid: 5374d124772dd38439b335eb3902de41, type: 3}
+  - {fileID: -233767933, guid: 5374d124772dd38439b335eb3902de41, type: 3}
+  - {fileID: -1359508179, guid: 5374d124772dd38439b335eb3902de41, type: 3}
+  - {fileID: -231428196, guid: 5374d124772dd38439b335eb3902de41, type: 3}
+  fps: 8
+  loop: 1
+  source: son-sprites/prop_relic_oar
+  hands: []

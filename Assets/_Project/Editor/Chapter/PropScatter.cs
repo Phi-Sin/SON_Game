@@ -26,6 +26,9 @@ namespace SON.EditorTools.Chapter
             "ThuVien" => new Density { big = 17f, mid = 10f, small = 9f, glow = 14f, hang = 12f, wheel = 0f, birds = 0f },
             "KhoVuKhi" => new Density { big = 20f, mid = 9f, small = 12f, glow = 13f, hang = 11f, wheel = 50f, birds = 0f },
             "DaiTanTich" => new Density { big = 20f, mid = 13f, small = 15f, glow = 9f, hang = 15f, wheel = 0f, birds = 40f },
+            "DongCo" => new Density { big = 22f, mid = 12f, small = 11f, glow = 14f, hang = 0f, wheel = 0f, birds = 26f },
+            "Rung" => new Density { big = 15f, mid = 10f, small = 9f, glow = 9f, hang = 14f, wheel = 0f, birds = 34f },
+            "ReCay" => new Density { big = 17f, mid = 10f, small = 10f, glow = 9f, hang = 12f, wheel = 0f, birds = 0f },
             _ => new Density { big = 26f, mid = 16f, small = 17f, glow = 11f, hang = 22f, wheel = 0f, birds = 0f },
         };
 

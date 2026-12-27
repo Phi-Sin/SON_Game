@@ -1,0 +1,30 @@
+{
+ "frames": [
+  {
+   "filename": "prop_gate_rock_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 288
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_gate_rock.png",
+  "size": {
+   "w": 160,
+   "h": 288
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_gate_rock",
+   "fps": 1,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    81,
+    282
+   ]
+  }
+ }
+}

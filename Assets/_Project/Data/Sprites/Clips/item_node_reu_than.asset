@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: item_node_reu_than
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 1050572210, guid: c3cf0c125283194488340e5533234e59, type: 3}
+  - {fileID: -2023082701, guid: c3cf0c125283194488340e5533234e59, type: 3}
+  - {fileID: -488908986, guid: c3cf0c125283194488340e5533234e59, type: 3}
+  - {fileID: -1735644913, guid: c3cf0c125283194488340e5533234e59, type: 3}
+  - {fileID: 1767227328, guid: c3cf0c125283194488340e5533234e59, type: 3}
+  - {fileID: -296698832, guid: c3cf0c125283194488340e5533234e59, type: 3}
+  fps: 5
+  loop: 1
+  source: son-sprites/item_node_reu_than
+  hands: []

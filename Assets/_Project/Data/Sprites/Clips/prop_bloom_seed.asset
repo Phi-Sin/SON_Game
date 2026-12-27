@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_bloom_seed
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: -1836617689, guid: 5577bc34e59cdd548a95c57c5d2c61c2, type: 3}
+  - {fileID: 1326970963, guid: 5577bc34e59cdd548a95c57c5d2c61c2, type: 3}
+  - {fileID: 1181713301, guid: 5577bc34e59cdd548a95c57c5d2c61c2, type: 3}
+  - {fileID: -114289701, guid: 5577bc34e59cdd548a95c57c5d2c61c2, type: 3}
+  - {fileID: -942656621, guid: 5577bc34e59cdd548a95c57c5d2c61c2, type: 3}
+  - {fileID: 1007911568, guid: 5577bc34e59cdd548a95c57c5d2c61c2, type: 3}
+  - {fileID: 1316482092, guid: 5577bc34e59cdd548a95c57c5d2c61c2, type: 3}
+  - {fileID: 322337397, guid: 5577bc34e59cdd548a95c57c5d2c61c2, type: 3}
+  fps: 8
+  loop: 1
+  source: son-sprites/prop_bloom_seed
+  hands: []

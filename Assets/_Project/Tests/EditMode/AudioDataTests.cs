@@ -64,7 +64,7 @@ namespace SON.Tests
                 for (int i = 0; i < d.lines.Length; i++)
                     if (d.lines[i].text.Any(char.IsLetter) && _lib.Get(ChapterUI.VoiceKey(d.id, i)) == null) missing.Add(ChapterUI.VoiceKey(d.id, i));
             foreach (StoryTip t in f.tips) if (_lib.Get("tip_" + t.id.ToLowerInvariant()) == null) missing.Add("tip_" + t.id);
-            foreach (StoryShot s in f.intro.Concat(f.ending)) if (_lib.Get("intro_" + s.shot) == null) missing.Add("intro_" + s.shot);
+            foreach (StoryShot s in f.intro.Concat(f.ending).Concat(f.endings.SelectMany(e => e.shots))) if (_lib.Get("intro_" + s.shot) == null) missing.Add("intro_" + s.shot);
             Assert.That(missing, Is.Empty, "Chạy lại: node Tools/son-audio/build.mjs voice");
         }
     }

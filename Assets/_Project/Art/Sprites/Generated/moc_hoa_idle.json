@@ -1,0 +1,93 @@
+{
+ "frames": [
+  {
+   "filename": "moc_hoa_idle_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_idle_1",
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_idle_2",
+   "frame": {
+    "x": 340,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_idle_3",
+   "frame": {
+    "x": 510,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_idle_4",
+   "frame": {
+    "x": 680,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_idle_5",
+   "frame": {
+    "x": 850,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_idle_6",
+   "frame": {
+    "x": 1020,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  },
+  {
+   "filename": "moc_hoa_idle_7",
+   "frame": {
+    "x": 1190,
+    "y": 0,
+    "w": 170,
+    "h": 150
+   }
+  }
+ ],
+ "meta": {
+  "image": "moc_hoa_idle.png",
+  "size": {
+   "w": 1360,
+   "h": 150
+  },
+  "pixelfx": {
+   "id": "son-art/moc_hoa_idle",
+   "fps": 8,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    78,
+    142
+   ]
+  }
+ }
+}

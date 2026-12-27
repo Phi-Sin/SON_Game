@@ -43,11 +43,19 @@ namespace SON.EditorTools.Chapter
             ("da_mem", "Da Mềm", ResourceKind.Hide, "Thỏ Tro"),
             ("long_vu", "Lông Vũ", ResourceKind.Hide, "Cò Gỉ"),
             // vùng Mộc
-            ("lan_dem", "Lan Đêm", ResourceKind.Plant, "Vùng Mộc"),
-            ("duong_xi_bac", "Dương Xỉ Bạc", ResourceKind.Plant, "Vùng Mộc"),
-            ("nhua_hoa_thach", "Nhựa Hóa Thạch", ResourceKind.Stone, "Vùng Mộc"),
-            ("sat_re", "Sắt Rễ", ResourceKind.Metal, "Vùng Mộc"),
-            ("ca_la", "Cá Lá", ResourceKind.Aquatic, "Vùng Mộc"),
+            ("gai_go", "Gai Gỗ", ResourceKind.Monster, "Nhím Gai"),
+            ("kim_ong", "Kim Ong", ResourceKind.Monster, "Ong Kén"),
+            ("to_re", "Tơ Rễ", ResourceKind.Monster, "Nhện Rễ"),
+            ("canh_hoa_nuot", "Cánh Hoa Nuốt", ResourceKind.Monster, "Hoa Nuốt"),
+            ("nga_re", "Ngà Rễ", ResourceKind.Trophy, "Heo Rừng Rễ, Đồng Cỏ Lớn"),
+            ("hai_la", "Hái Lá", ResourceKind.Trophy, "Bọ Ngựa Lá, Rừng Già"),
+            ("phan_nguyet", "Phấn Nguyệt", ResourceKind.Trophy, "Bướm Nguyệt, Rễ Cổ Thụ"),
+            ("tim_vien", "Tim Cự Viên", ResourceKind.Trophy, "Cự Viên Cổ Thụ, Lòng Cây"),
+            ("lan_dem", "Lan Đêm", ResourceKind.Plant, "Rừng Già, Rễ Cổ Thụ"),
+            ("duong_xi_bac", "Dương Xỉ Bạc", ResourceKind.Plant, "Đồng Cỏ Lớn, Bìa Rừng"),
+            ("nhua_hoa_thach", "Nhựa Hóa Thạch", ResourceKind.Stone, "Bìa Rừng, Rừng Già, Rễ Cổ Thụ"),
+            ("sat_re", "Sắt Rễ", ResourceKind.Metal, "Mọi khu của vùng Mộc"),
+            ("ca_la", "Cá Lá", ResourceKind.Aquatic, "Đầm lầy ở Bìa Rừng và Rừng Già"),
             // vùng Thổ
             ("xuong_rong_hoa", "Xương Rồng Hoa", ResourceKind.Plant, "Vùng Thổ"),
             ("co_cat", "Cỏ Cát", ResourceKind.Plant, "Vùng Thổ"),
@@ -79,7 +87,9 @@ namespace SON.EditorTools.Chapter
         public static string DropOf(string enemy) => enemy switch
         {
             "soi" => "nanh_than", "bo" => "sung_da", "coc" => "da_reu", "nam" => "tui_bao_tu", "doi" => "mang_den", "oc" => "vo_pha_le",
-            "huou" => "gac_re", "cua" => "cang_lo", "cu" => "long_muc", "kiemsi" => "manh_giap_rong", "ran" => "vay_ngoc", _ => null,
+            "huou" => "gac_re", "cua" => "cang_lo", "cu" => "long_muc", "kiemsi" => "manh_giap_rong", "ran" => "vay_ngoc",
+            "nhim" => "gai_go", "ong" => "kim_ong", "nhen" => "to_re", "hoa" => "canh_hoa_nuot", "heo" => "nga_re", "bongua" => "hai_la", "buom" => "phan_nguyet",
+            _ => null,
         };
 
         public static ResourceSO Get(string id)

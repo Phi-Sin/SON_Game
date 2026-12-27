@@ -42,13 +42,26 @@ Các chuyện nối nhau: lá thư của Rỉ gửi cho An, chính là Vô Danh.
 
 Luật của nút bấm nhanh: game chậm lại, có 1,35 giây để bấm. Hụt thì mất 12% máu rồi được bấm lại, tối đa ba lần, không bao giờ chết vì QTE. Giữ Esc để bỏ qua phân cảnh; hội thoại và nút bấm nhanh thì không bỏ qua được.
 
+## Ai ở đâu (chương 2, vùng Mộc)
+
+| Khu | NPC | Việc nhờ |
+| --- | --- | --- |
+| Đồng Cỏ Lớn | Mien | nhiệm vụ chính: tìm vườn cũ của mẹ, trả Lõi Mộc |
+| | Sáo Tre | 2 Dương Xỉ Bạc để tìm lại nốt nhạc bay mất |
+| Bìa Rừng | Bé Hạt | dọn khoảng đất trống phía tây để hạt nảy mầm |
+| | Đom Đóm Út | chiếc đèn của chị cả trong hốc cao, gặp lại ở Rễ Cổ Thụ |
+| Rừng Già | Cụ Rêu | câu đố bốn mùa: gọi mùa theo đúng thứ tự |
+| Rễ Cổ Thụ, Lồng Cây | Bà Lá | người canh rễ, kể vì sao Cự Viên quên mùa |
+
+Phân cảnh: đồng cỏ thở (Đồng Cỏ Lớn), cây đổ có nút bấm nhanh (Bìa Rừng), đàn nai ánh sáng (Rừng Già), đàn bướm dưới rễ (Rễ Cổ Thụ), gặp Bà Lá, bốn cảnh của Cự Viên, cảnh kết khi rừng xanh lại.
+Lời ở `Tools/son-story/moc.mjs`, bản đồ ở `Tools/son-levels/moc.mjs`, NPC ở `Tools/son-sprites/lib/folk-moc.mjs`.
+
 ## Thiết kế sẵn cho vùng chưa dựng
 
 Tên và việc nhờ có thể đổi khi dựng khu thật.
 
 | Vùng | NPC nhiều nhiệm vụ | NPC một nhiệm vụ | Hiện tượng lạ | Câu đố | QTE của boss |
 | --- | --- | --- | --- | --- | --- |
-| Mộc | Mien (theo SON sang vườn cũ của mẹ) | Cụ Rêu, cây cổ thụ quên mùa; Đom Đóm Út lạc đàn | cả rừng thở cùng một nhịp | gieo hạt đúng thứ tự mùa | giằng dây leo khỏi tay Cự Viên |
 | Thổ | Thạch (gặp lại ở nhà) | Bà Gốm vá bình; Chuột Đào Hầm mất bản đồ | thành phố cát dựng lên trong một phút rồi tan | đặt đá đúng trọng lượng | bám lưng Cự Rết lúc nó chui đất |
 | Thủy | Lưu, người lái đò không còn sông | Ngọc Trai câm chỉ gật và lắc; Người Gác Đèn | mưa rơi ngược lên trời | dẫn dòng nước qua ba cửa | thoát hàm Megalodon |
 | Hỏa | Nhật, con của người thắp lửa đầu tiên | Tro Bay kể chuyện ma; Thợ Pháo | phượng hoàng than nở trong miệng núi lửa | giữ ba ngọn lửa không tắt | nhảy theo nhịp cánh Hỏa Phượng |

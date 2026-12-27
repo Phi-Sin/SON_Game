@@ -18,10 +18,8 @@ namespace SON.EditorTools.Chapter
     /// Quái của chương 1 (số liệu + prefab có hình), tài nguyên và <c>Resources/Chapter1</c>. Chạy lại không ghi đè số liệu
     /// đã chỉnh tay trong asset; muốn về mặc định thì dùng menu "Rebuild Enemy Data".
     /// </summary>
-    public static class ChapterContentBuilder
+    public static partial class ChapterContentBuilder
     {
-        const string EnemyDir = "Assets/_Project/Data/Enemies/Chapter1";
-        const string PrefabDir = "Assets/_Project/Prefabs/Enemies/Chapter1";
         /// <summary>Khả năng một quái nhỏ rơi món riêng của loài (Phi chốt 10%).</summary>
         public const float DropChance = 0.1f;
         public const string ContentPath = "Assets/_Project/Resources/Chapter1.asset";
@@ -58,13 +56,14 @@ namespace SON.EditorTools.Chapter
 
         static void Fill(EnemyDefinitionSO d, string kind, bool weak)
         {
-            d.element = ElementType.Kim;
+            d.element = LookOf(kind).element;
             d.aggroHeight = 9f;
             d.contactDamage = 5f;
             d.flinchTime = 0.2f;
             d.attackCooldown = 0.9f;
             d.roams = true;
             d.patrolRadius = 0f; d.leashRange = 0f;
+            if (BeastOf(kind) is Beast beast) { beast.Fill(d); return; }
             void Body(string n, float armor, float hp, float w, float h) { d.displayName = n; d.maxArmor = armor; d.maxHp = hp; d.size = new Vector2(w, h); }
             void Move(float run, float walk, float see, float hear) { d.moveSpeed = run; d.patrolSpeed = walk; d.aggroRange = see; d.hearRange = hear; }
             void Mini() { d.aggroHeight = 16f; d.contactDamage = 9f; d.flinchTime = 0f; d.loseTime = 6f; d.searchTime = 7f; d.callRange = 16f; d.jumpGap = 6f; }
@@ -131,12 +130,13 @@ namespace SON.EditorTools.Chapter
         }
 
         /// <summary>Quái bay: lúc đặt vào bản đồ phải nâng lên khỏi sàn.</summary>
-        public static bool Flying(string kind) => kind == "doi" || kind == "cu";
+        public static bool Flying(string kind) => kind == "doi" || kind == "cu" || BeastOf(kind) is { Fly: true };
         static readonly string[] Minis = { "huou", "cua", "cu", "kiemsi", "ran" };
-        public static bool IsMini(string kind) => System.Array.IndexOf(Minis, kind) >= 0;
+        public static bool IsMini(string kind) => System.Array.IndexOf(Minis, kind) >= 0 || BeastOf(kind) is { Mini: true };
         /// <summary>Câu báo khi mini boss xuất hiện trong phòng khóa.</summary>
         public static string MiniTitle(string waves)
         {
+            foreach (string k in waves.Split('+', '|')) if (BeastOf(k) is { Mini: true } b) return b.Title;
             foreach (string k in Minis)
                 if (System.Array.IndexOf(waves.Split('+', '|'), k) >= 0)
                     return k switch { "huou" => "Hươu Rễ đang canh khu phố", "cua" => "Cua Lò bò ra khỏi lò nung", "cu" => "Cú Thư Viện mở mắt", "ran" => "Mãng Xà Ngọc trườn khỏi đống đổ nát", _ => "Kẻ canh kho đã tỉnh giấc" };
@@ -145,22 +145,23 @@ namespace SON.EditorTools.Chapter
 
         static EnemyDefinitionSO Definition(string kind, bool weak, bool overwrite, ResourceSO[] items)
         {
-            var d = Ensure<EnemyDefinitionSO>($"{EnemyDir}/Enemy_{kind}{(weak ? "_weak" : "")}.asset", out bool created);
+            var d = Ensure<EnemyDefinitionSO>(DataPath(kind, weak), out bool created);
             if (created || overwrite) Fill(d, kind, weak);
             // quái nhỏ: 10% ra một món của loài; mini boss chỉ đánh một lần nên chắc chắn rơi
             ResourceSO own = System.Array.Find(items, r => r.id == ItemTable.DropOf(kind));
             if (own == null) throw new System.InvalidOperationException($"Quái '{kind}' chưa có món rơi");
             d.drops = new[] { new EnemyDrop { resource = own, count = 1, chance = IsMini(kind) ? 0f : DropChance } };
+            RealmLook look = LookOf(kind);
             for (int i = 0; i < d.attacks.Length; i++)
             {
-                d.attacks[i].vfx = d.attacks[i].kind == EnemyAttackKind.Swipe ? PixelfxImporter.LoadClip("kim_slash") : null;
+                d.attacks[i].vfx = d.attacks[i].kind == EnemyAttackKind.Swipe ? PixelfxImporter.LoadClip(look.slash) : null;
                 d.attacks[i].vfxOffset = new Vector2(d.size.x * 0.3f, d.size.y * 0.28f);
-                if (d.attacks[i].kind == EnemyAttackKind.Shoot) { d.attacks[i].shotVfx = SpriteSheets.Clip("fx_bolt"); d.attacks[i].shotImpact = SpriteSheets.Clip("fx_bolt_hit"); }
+                if (d.attacks[i].kind == EnemyAttackKind.Shoot) { d.attacks[i].shotVfx = SpriteSheets.Clip(look.shot); d.attacks[i].shotImpact = look.hit != null ? PixelfxImporter.LoadClip(look.hit) : SpriteSheets.Clip("fx_bolt_hit"); }
             }
             d.alert = PixelfxImporter.LoadClip("enemy_alert");
             d.death = PixelfxImporter.LoadClip("enemy_poof");
             d.blockVfx = PixelfxImporter.LoadClip("guard_block");
-            d.shellBreakVfx = PixelfxImporter.LoadClip("shatter_kim");
+            d.shellBreakVfx = PixelfxImporter.LoadClip(look.shatter);
             EditorUtility.SetDirty(d);
             return d;
         }
@@ -179,15 +180,16 @@ namespace SON.EditorTools.Chapter
 
         static GameObject Prefab(string kind, bool weak, EnemyDefinitionSO def, CombatTuningSO tuning)
         {
-            WorldManifestImporter.EnsureFolder(PrefabDir);
-            string path = $"{PrefabDir}/{kind}{(weak ? "_weak" : "")}.prefab";
+            string dir = Folder("Prefabs", kind), pre = RealmOf(kind);
+            WorldManifestImporter.EnsureFolder(dir);
+            string path = $"{dir}/{kind}{(weak ? "_weak" : "")}.prefab";
             var root = new GameObject(Path.GetFileNameWithoutExtension(path));
             try
             {
                 var visual = new GameObject("Visual").transform;
                 visual.SetParent(root.transform, false);
                 bool fly = def.flying;
-                var idle = SpriteSheets.Clip($"kim_{kind}_idle");
+                var idle = SpriteSheets.Clip($"{pre}_{kind}_idle");
                 SpriteRenderer body = Sprite(visual, "Sprite", idle.frames[0], new Vector3(0f, fly ? def.size.y * 0.5f : 0f, 0f), SortOrder.Actors);
                 var actor = body.gameObject.AddComponent<SpriteActor>();
                 actor.Configure(idle);
@@ -199,10 +201,10 @@ namespace SON.EditorTools.Chapter
                 so.FindProperty("visual").objectReferenceValue = visual;
                 so.FindProperty("startFacing").intValue = -1;
                 so.ApplyModifiedPropertiesWithoutUndo();
-                root.AddComponent<EnemySpriteView>().Configure(actor, idle, fly ? idle : SpriteSheets.Clip($"kim_{kind}_walk"), SpriteSheets.Clip($"kim_{kind}_wind"), SpriteSheets.Clip($"kim_{kind}_attack"), SpriteSheets.Clip($"kim_{kind}_hurt"));
+                root.AddComponent<EnemySpriteView>().Configure(actor, idle, fly ? idle : SpriteSheets.Clip($"{pre}_{kind}_walk"), SpriteSheets.Clip($"{pre}_{kind}_wind"), SpriteSheets.Clip($"{pre}_{kind}_attack"), SpriteSheets.Clip($"{pre}_{kind}_hurt"));
                 if (def.frontShell) root.AddComponent<EnemyShell>();
 
-                float w = IsMini(kind) ? 6f : Mathf.Clamp(def.size.x * 1.1f, 2.4f, 4f), y = def.size.y + (kind == "huou" ? 3.6f : IsMini(kind) ? 2f : 1f);
+                float w = IsMini(kind) ? 6f : Mathf.Clamp(def.size.x * 1.1f, 2.4f, 4f), y = def.size.y + (kind == "huou" ? 3.6f : IsMini(kind) ? 2f : 1f) + (BeastOf(kind)?.Bar ?? 0f);
                 Sprite dot = SpriteSheets.Clip("fx_dot").frames[0];
                 SpriteRenderer Line(string n, float yy, float ww, float h, Color c, int o)
                 {
@@ -228,6 +230,7 @@ namespace SON.EditorTools.Chapter
 
             var c = Ensure<ChapterContentSO>(ContentPath, out _);
             string[] kinds = { "soi", "bo", "coc", "nam", "doi", "oc", "huou", "cua", "cu", "kiemsi", "ran" };
+            kinds = System.Linq.Enumerable.ToArray(System.Linq.Enumerable.Concat(kinds, RegionKinds));
             c.enemies = new ChapterContentSO.EnemyEntry[kinds.Length];
             for (int i = 0; i < kinds.Length; i++)
             {

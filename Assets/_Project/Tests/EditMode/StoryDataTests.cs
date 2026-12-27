@@ -91,7 +91,8 @@ namespace SON.Tests
         [Test]
         public void EveryQuestStepCanBeFinishedAndHasAHint()
         {
-            var flags = new HashSet<string> { "hammer", "core_kim", "ab_kim", "ab_wall", Realms.Kim.BossFlag };
+            var flags = new HashSet<string> { "hammer", "core_kim", "ab_kim", "ab_wall" };
+            foreach (Realm r in Realms.All) { flags.Add(r.BossFlag); flags.Add(r.CoreFlag); flags.Add(r.RestoredFlag); }
             foreach (StoryNpc n in _f.npcs) foreach (StoryTalk t in n.talks) flags.Add(t.set);
             foreach (StoryQuiz q in _f.quizzes) flags.Add(q.set);
             foreach (string area in ChapterSceneBuilder.Areas)

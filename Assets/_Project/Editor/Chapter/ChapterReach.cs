@@ -242,7 +242,7 @@ namespace SON.EditorTools.Chapter
                 if (side != 0) dir *= side;
                 return new MotorInput
                 {
-                    MoveX = dir, MoveY = m.DropThru && i == 0 ? -1f : m.Climb, JumpPressed = (m.Jump || m.DropThru) && i == 0,
+                    MoveX = dir, MoveY = m.DropThru && i == 0 ? -1f : m.Climb, JumpPressed = (m.Jump || m.DropThru) && i == 0 || m.Again > 0 && i == m.Again,
                     JumpHeld = m.Jump && i < m.Hold, DashPressed = i == m.Dash, GrabHeld = m.Grab || m.Climb != 0 && !m.Glide || m.Glide && i > 24 || m.Regrab > 0 && i >= m.Regrab,
                 };
             }
@@ -251,6 +251,7 @@ namespace SON.EditorTools.Chapter
             bool Anchor(Vector2 c, out Vector2 best)
             {
                 best = default;
+                bool found = false; // không so lại min với bán kính: Mono tính float ở độ chính xác cao hơn nên phép so đó sai
                 float min = _tune.grappleRadius * 0.96f;
                 foreach (Vector2 a in _anchors)
                 {
@@ -258,9 +259,9 @@ namespace SON.EditorTools.Chapter
                     if (d >= min || a.y < c.y) continue;
                     bool clear = true;
                     for (float q = 0f; q < d && clear; q += 0.8f) { Vector2 s = Vector2.Lerp(c, a, q / d); clear = !Level.Solid(Mathf.FloorToInt(s.x / 2f), Mathf.FloorToInt(s.y / 2f)); }
-                    if (clear) { min = d; best = a; }
+                    if (clear) { min = d; best = a; found = true; }
                 }
-                return min < _tune.grappleRadius * 0.96f;
+                return found;
             }
 
             EnvironmentSample Env(Vector2 c)

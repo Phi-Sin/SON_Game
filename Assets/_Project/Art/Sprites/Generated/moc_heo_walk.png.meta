@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: 34d0a9bc7f825b24d8e6ab3a16f84410
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7171550456783380689
+    second: moc_heo_walk_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: moc_heo_walk_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 440
+        height: 290
+      alignment: 9
+      pivot: {x: 0.4318182, y: 0.048275862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4260d9afc2531d2419853d0887a44348
+      internalID: -1331404915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_heo_walk_001
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 290
+        width: 440
+        height: 290
+      alignment: 9
+      pivot: {x: 0.4318182, y: 0.048275862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fab7a0cec448dd1478684dba59a704be
+      internalID: -483865215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_heo_walk_002
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 290
+        width: 440
+        height: 290
+      alignment: 9
+      pivot: {x: 0.4318182, y: 0.048275862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ece17d6bf78cd649a8f86a039d65e71
+      internalID: -1556427065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_heo_walk_003
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 290
+        width: 440
+        height: 290
+      alignment: 9
+      pivot: {x: 0.4318182, y: 0.048275862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98b64078995e13246bc053e148d2bc6a
+      internalID: -1740214202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_heo_walk_004
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 290
+        width: 440
+        height: 290
+      alignment: 9
+      pivot: {x: 0.4318182, y: 0.048275862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b919f22a6bed154daa07b25b1d70fec
+      internalID: -1880604545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_heo_walk_005
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 290
+        width: 440
+        height: 290
+      alignment: 9
+      pivot: {x: 0.4318182, y: 0.048275862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca6bc98a17f229348a69c5eefee182f7
+      internalID: 1914430498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_heo_walk_006
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 290
+        width: 440
+        height: 290
+      alignment: 9
+      pivot: {x: 0.4318182, y: 0.048275862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4fe0cefac51bf8459e89429fc3a32ee
+      internalID: -903585819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_heo_walk_007
+      rect:
+        serializedVersion: 2
+        x: 3080
+        y: 290
+        width: 440
+        height: 290
+      alignment: 9
+      pivot: {x: 0.4318182, y: 0.048275862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be0de8a6e0cb0044d8dab4576685e9b4
+      internalID: 1429815814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_heo_walk_008
+      rect:
+        serializedVersion: 2
+        x: 3520
+        y: 290
+        width: 440
+        height: 290
+      alignment: 9
+      pivot: {x: 0.4318182, y: 0.048275862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59ef8e0c821c5ef40a1cd80734a7d7f4
+      internalID: -1373759294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moc_heo_walk_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 440
+        height: 290
+      alignment: 9
+      pivot: {x: 0.4318182, y: 0.048275862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91b818a31e97bb645b18ca6a9a3ddfa8
+      internalID: -828484668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 73c54e4e352248444b6b1de00674f975
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      moc_heo_walk_000: -1331404915
+      moc_heo_walk_001: -483865215
+      moc_heo_walk_002: -1556427065
+      moc_heo_walk_003: -1740214202
+      moc_heo_walk_004: -1880604545
+      moc_heo_walk_005: 1914430498
+      moc_heo_walk_006: -903585819
+      moc_heo_walk_007: 1429815814
+      moc_heo_walk_008: -1373759294
+      moc_heo_walk_009: -828484668
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 2c877bd716b09371c5e818df0c51e5fe
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

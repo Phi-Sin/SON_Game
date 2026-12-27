@@ -145,6 +145,28 @@ namespace SON.Chapter
                     float row = (i % 7) / 6f;
                     return new Vector2(side * u, Mathf.Lerp(-0.45f, 0.5f, row) + 0.14f * Mathf.Sin(u * Mathf.PI));
                 }
+                case "tree":
+                {
+                    if (i % 4 == 0) return new Vector2((0.05f + 0.1f * (1f - s) * (1f - s)) * (i % 8 == 0 ? 1f : -1f), Mathf.Lerp(-0.95f, 0.1f, s)); // thân
+                    if (i % 4 == 1) { float side = i % 8 == 1 ? 1f : -1f; return new Vector2(side * 0.62f * s, -0.05f + 0.5f * s); } // cành
+                    int blob = i % 3; // ba vòm lá
+                    return new Vector2((blob - 1) * 0.5f, blob == 1 ? 0.62f : 0.36f) + Polar(a * 3f, 0.38f * (i % 2 == 0 ? 1f : Mathf.Sqrt(s)));
+                }
+                case "deer":
+                {
+                    int part = i % 8;
+                    if (part < 2) return new Vector2(0.12f, 0.02f) + new Vector2(Mathf.Cos(a * 4f) * 0.46f, Mathf.Sin(a * 4f) * 0.2f); // thân
+                    if (part == 2) return new Vector2(Mathf.Lerp(-0.28f, -0.5f, s), Mathf.Lerp(0.1f, 0.5f, s)); // cổ
+                    if (part == 3) return new Vector2(-0.6f, 0.52f) + Polar(a * 8f, 0.1f); // đầu
+                    if (part < 6) { int leg = i / 8 % 4; return new Vector2(new[] { -0.26f, -0.12f, 0.36f, 0.5f }[leg] + 0.04f * Mathf.Sin(s * 4f), Mathf.Lerp(-0.1f, -0.92f, s)); }
+                    float bend = i % 16 < 8 ? -1f : 1f; // gạc xòe
+                    return new Vector2(-0.56f + bend * 0.34f * s, 0.62f + 0.42f * Mathf.Sqrt(s)) + (i % 5 == 0 ? new Vector2(0f, 0.14f * s) : Vector2.zero);
+                }
+                case "butterfly":
+                {
+                    float w = Mathf.Exp(Mathf.Cos(a)) - 2f * Mathf.Cos(4f * a) + Mathf.Pow(Mathf.Sin(a / 12f), 5f); // đường cong cánh bướm
+                    return i % 9 == 0 ? new Vector2(0f, Mathf.Lerp(-0.35f, 0.35f, s)) : new Vector2(Mathf.Sin(a) * w, Mathf.Cos(a) * w) * 0.3f * (i % 3 == 0 ? 0.6f : 1f);
+                }
                 case "army":
                 {
                     // năm người lính: vòng đầu, áo choàng hình thang, cây giáo
@@ -176,6 +198,9 @@ namespace SON.Chapter
                 case "whale": return new Vector2(p.x - t * 0.1f + 0.35f, p.y + 0.16f * Mathf.Max(0f, p.x + 0.2f) * Mathf.Sin(t * 1.7f - p.x * 1.4f) + 0.08f * Mathf.Sin(t * 0.8f));
                 case "crane": { float wing = p.y > 0.12f && Mathf.Abs(p.x) < 0.4f ? Mathf.Cos(t * 2.4f) : 1f; return new Vector2(p.x - t * 0.06f + 0.2f, p.y * wing + 0.05f * Mathf.Sin(t * 2.4f)); }
                 case "book": return new Vector2(p.x * (0.92f + 0.08f * Mathf.Sin(t * 1.3f)), p.y + 0.1f * Mathf.Abs(p.x) * Mathf.Sin(t * 1.3f));
+                case "tree": { float up = Mathf.SmoothStep(0f, 1f, t / 2.6f), sway = 0.05f * Mathf.Max(0f, p.y) * Mathf.Sin(t * 1.2f); return new Vector2(p.x * up + sway, Mathf.Lerp(-0.95f, p.y, up)); }
+                case "deer": return new Vector2(p.x - t * 0.05f + 0.12f, p.y + (p.y < -0.12f ? 0.05f * Mathf.Sin(t * 3f + p.x * 9f) * (-p.y) : 0.02f * Mathf.Sin(t * 1.5f)));
+                case "butterfly": return new Vector2(p.x * (0.45f + 0.55f * Mathf.Abs(Mathf.Cos(t * 2.2f))), p.y + 0.08f * Mathf.Sin(t * 1.6f));
                 case "army": return new Vector2(p.x, p.y + 0.01f * Mathf.Sin(t * 2f + s * 6f));
                 default: return new Vector2(Mathf.Repeat(p.x - t * (0.12f + 0.03f * Mathf.Round(p.y * 4f)) + 1.3f, 2.6f) - 1.3f, p.y + 0.06f * Mathf.Sin(t * 1.6f + p.x * 5f));
             }

@@ -1,0 +1,48 @@
+{
+ "frames": [
+  {
+   "filename": "moc_heo_hurt_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 440,
+    "h": 290
+   }
+  },
+  {
+   "filename": "moc_heo_hurt_1",
+   "frame": {
+    "x": 440,
+    "y": 0,
+    "w": 440,
+    "h": 290
+   }
+  },
+  {
+   "filename": "moc_heo_hurt_2",
+   "frame": {
+    "x": 880,
+    "y": 0,
+    "w": 440,
+    "h": 290
+   }
+  }
+ ],
+ "meta": {
+  "image": "moc_heo_hurt.png",
+  "size": {
+   "w": 1320,
+   "h": 290
+  },
+  "pixelfx": {
+   "id": "son-art/moc_heo_hurt",
+   "fps": 12,
+   "loop": false,
+   "ppu": 32,
+   "pivot": [
+    190,
+    276
+   ]
+  }
+ }
+}

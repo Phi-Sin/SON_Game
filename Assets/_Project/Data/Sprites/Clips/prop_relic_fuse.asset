@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 619146be52200834eb6b0d54826b72ac, type: 3}
+  m_Name: prop_relic_fuse
+  m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
+  frames:
+  - {fileID: 929857445, guid: 22d0054cd39e874429d8ba4293d0e902, type: 3}
+  - {fileID: 2039288954, guid: 22d0054cd39e874429d8ba4293d0e902, type: 3}
+  - {fileID: 498819409, guid: 22d0054cd39e874429d8ba4293d0e902, type: 3}
+  - {fileID: -924785417, guid: 22d0054cd39e874429d8ba4293d0e902, type: 3}
+  - {fileID: -237973166, guid: 22d0054cd39e874429d8ba4293d0e902, type: 3}
+  - {fileID: 17679893, guid: 22d0054cd39e874429d8ba4293d0e902, type: 3}
+  fps: 9
+  loop: 1
+  source: son-sprites/prop_relic_fuse
+  hands: []

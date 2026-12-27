@@ -1,6 +1,7 @@
 // Đạo cụ, bẫy và vật tương tác của chương 1. Gốc (0,0) = giữa đáy (đặt trên sàn); vật treo ghi rõ gốc ở đỉnh; bánh răng/cưa gốc ở tâm.
 import { Cel, hex, ramp, add, pol, rot, lerp, clamp } from '../lib/raster.mjs';
 import { STEEL, DARK, BRASS, RUST, VERD, HOT, INK, gear, rivet, grime, vnoise } from '../lib/metal.mjs';
+import { regionProps } from '../lib/regions.mjs';
 const TAU = Math.PI * 2, S = Math.sin, C = Math.cos;
 const STONE = ramp(0x1c1a28, 0x343244, 0x545064, 0x7a7486, 0xa8a0a8, 0xd4ccc4), WOOD = ramp(0x1c1210, 0x3a2418, 0x5e3c22, 0x86592e, 0xb07e44), PETAL = ramp(0x5c2240, 0x9a3c60, 0xd8628c, 0xf48cbf, 0xffd4e4), DEAD = ramp(0x120f18, 0x26202a, 0x3e343c, 0x5a4c50, 0x7c6c68), CRY = ramp(0x20405a, 0x3a7a96, 0x6cc0d0, 0xb4f0ee, 0xffffff), GLASS = ramp(0x14302f, 0x215650, 0x358878, 0x6fe0c2, 0xd8fff2), RED = ramp(0x2a0f14, 0x5a1e22, 0x943030, 0xd0583c);
 const cell = (w, h, ox = w / 2, oy = h - 4) => ({ w, h, ox: Math.round(ox), oy: Math.round(oy) });
@@ -65,4 +66,5 @@ def('mark_ask', cell(28, 32), 1, 1, (c) => { const Q = ramp(0x1c5a3c, 0x2f8a54, 
 def('ui_core', cell(28, 28, 14, 14), 1, 1, (c) => { c.ball([0, 0], 11, 11, BRASS); c.ball([0, 0], 7, 7, HOT, { bias: 0.15 }); });
 const fl = (full) => (c) => { c.poly([[-7, 1], [-8, 12], [-3, 18], [3, 18], [8, 12], [7, 1]], full ? PETAL : DARK, { round: 6, bias: 0.05 }); c.poly([[-3, 17], [-3, 22], [3, 22], [3, 17]], STEEL, { round: 2 }); c.ball([0, 24], 3, 2, WOOD); if (full) c.line([-5, 6], [-5, 11], PETAL[4]); }; def('ui_flask', cell(24, 32), 1, 1, fl(true)); def('ui_flask_empty', cell(24, 32), 1, 1, fl(false));
 def('ui_ore', cell(24, 24), 1, 1, (c) => c.poly([[-8, 2], [-9, 9], [-2, 17], [7, 13], [9, 4], [3, 0]], STEEL, { round: 6, bias: 0.12 }));
+regionProps(def, cell);
 export const CELL = cell(64, 64); export const CLIPS = P; export const PREVIEW = 1;
