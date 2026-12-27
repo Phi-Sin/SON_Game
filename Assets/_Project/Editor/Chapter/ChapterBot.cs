@@ -238,10 +238,40 @@ namespace SON.EditorTools.Chapter
                 } });
             }
             void Exit(string to = null) { LevelEnt e = l.ents.Last(x => x.t == "exit" && (to == null || x.to == to)); s_goals.Enqueue(new Goal { Name = "lối ra", Box = new Rect(e.x - 2f, e.y - 0.6f, 4f, 4f), Done = () => false }); }
+            LevelEnt big = l.ents.FirstOrDefault(e => e.t == "boss");
+            s_arena = big != null ? big.x - 114f : 0f;
+            void Arena(Realm r) => s_goals.Enqueue(new Goal { Name = "boss", Box = new Rect(big.x + 6f, big.y - 1f, 12f, 4f), Done = () => WorldState.Has(r.BossFlag) && UnityEngine.Object.FindAnyObjectByType<ColossusBoss>().StateName == "Gone", Fight = true });
+            // nền nứt: nhảy lên rồi dậm xuống
+            void Crack(string id) { LevelEnt e = E(id); s_goals.Enqueue(new Goal { Name = id, Box = new Rect(e.x - 1.6f, e.y - 0.6f, 3.2f, 3f), Done = () => WorldState.Has(id), Act = () => { if (s_moves.Count > 0) return; Push(new MotorInput { JumpPressed = true, JumpHeld = true }, 1); Push(new MotorInput { JumpHeld = true }, 22); Push(new MotorInput { MoveY = -1f, DashPressed = true }, 1); Push(new MotorInput { MoveY = -1f }, 40); } }); }
+            s_sockets = l.ents.Where(e => e.t == "socket").Select(e => new Vector2(e.x, e.y)).ToArray();
+            s_drops = l.ents.Where(e => e.t == "drop").Select(e => new Vector2(e.x, e.y)).OrderBy(e => e.y).ToArray();
+            s_moves.Clear();
+            s_socketAt = -99f;
             switch (area)
             {
+                case "HemNui":
+                    if (WorldState.Has(Realms.Tho.RestoredFlag)) { Use("thach", "thach_thoend"); Open("gate_thuy", ElementType.Tho); Exit("BoSuoi"); break; }
+                    Zone("zone_rua", "zone_HemNui_zone_rua"); Use("ab_slam", "ab_slam"); Crack("gate_nut"); Exit("SaMac"); break;
+                case "SaMac": Zone("zone_giun", "zone_SaMac_zone_giun"); Use("ab_pillar", "ab_pillar"); Exit("MoQuang"); break;
+                case "MoQuang": Zone("zone_da", "zone_MoQuang_zone_da"); Use("ab_tho", "ab_tho"); Open("gate_mo", ElementType.Tho); Exit("LongNui"); break;
+                case "LongNui": Arena(Realms.Tho); Get(Realms.Tho.CoreFlag); Exit("HemNui"); break;
+                case "BoSuoi":
+                    if (WorldState.Has(Realms.Thuy.RestoredFlag)) { Use("luu", "luu_thuyend"); Open("gate_hoa", ElementType.Thuy); Exit("RungChay"); break; }
+                    Use("ab_dive", "ab_dive"); Zone("zone_suoi", "zone_BoSuoi_zone_suoi"); Exit("ThacNuoc"); break;
+                case "ThacNuoc": Use("ab_bash", "ab_bash"); Zone("zone_thac", "zone_ThacNuoc_zone_thac"); Exit("DaySau"); break;
+                case "DaySau": Zone("zone_den", "zone_DaySau_zone_den"); Use("ab_thuy", "ab_thuy"); Open("gate_ngoc", ElementType.Thuy); Exit("ThanhPhoChim"); break;
+                case "ThanhPhoChim": Zone("zone_giao", "zone_ThanhPhoChim_zone_giao"); Arena(Realms.Thuy); Get(Realms.Thuy.CoreFlag); Exit("BoSuoi"); break;
+                case "RungChay":
+                    if (WorldState.Has(Realms.Hoa.RestoredFlag)) { Use("nhat", "nhat_hoaend"); Exit("HanhLang"); break; }
+                    Zone("zone_rong", "zone_RungChay_zone_rong"); Use("ab_glide", "ab_glide"); Exit("DongTro"); break;
+                case "DongTro": Get("relic_ember"); Zone("zone_te", "zone_DongTro_zone_te"); Exit("SuonLua"); break;
+                case "SuonLua": Zone("zone_dao", "zone_SuonLua_zone_dao"); Use("ab_hoa", "ab_hoa"); Open("gate_lua", ElementType.Hoa); Exit("MiengLua"); break;
+                case "MiengLua": Arena(Realms.Hoa); Get(Realms.Hoa.CoreFlag); Exit("RungChay"); break;
+                case "HanhLang": Crack("gate_loi"); Zone("zone_loi", "zone_HanhLang_zone_loi"); Exit("TamLoi"); break;
+                case "TamLoi": Arena(Realms.Loi); Get(Realms.Loi.CoreFlag); Exit("DatHoang"); break;
                 case "LongThan": Use("stele_0", "stele_0"); Exit(); break;
                 case "DatHoang":
+                    if (WorldState.Has(Realms.Loi.RestoredFlag)) { Use("lep", "lep_loiend"); break; }
                     if (WorldState.Has(WorldState.Restored)) { if (!WorldState.Has("oru_end")) Use("oru", "oru_end"); Exit("DongCo"); }
                     else { Use("oru", "oru_met"); Open("gate_city", ElementType.Hoa); Exit("NgoaiO"); }
                     break;
@@ -253,7 +283,7 @@ namespace SON.EditorTools.Chapter
                 case "KhoVuKhi": Get("hammer"); Zone("zone_elite", "elite_down"); Use("ab_kim", "ab_kim"); Use("stele_3", "stele_3"); Open("gate_kho1", ElementType.Kim); Open("gate_kho2", ElementType.Kim); Exit(); break;
                 case "DaiTanTich": Get("dew_trial"); Open("gate_boss", ElementType.Kim); Exit(); break;
                 case "DongCo":
-                    if (WorldState.Has(Realms.Moc.RestoredFlag)) break;
+                    if (WorldState.Has(Realms.Moc.RestoredFlag)) { Open("gate_tho", ElementType.Moc); Exit("HemNui"); break; }
                     Zone("zone_heo", "zone_DongCo_zone_heo"); Open("gate_gai", ElementType.Kim); Use("stele_4", "stele_4"); Exit("BiaRung"); break;
                 case "BiaRung": Zone("zone_bia", "zone_BiaRung_zone_bia"); Use("stele_5", "stele_5"); Use("ab_vine", "ab_vine"); Get("ut_lantern"); Exit("RungGia"); break;
                 case "RungGia": Zone("zone_gia", "zone_RungGia_zone_gia"); Use("ab_bloom", "ab_bloom"); Get("dew_gia"); Use("stele_6", "stele_6"); Exit("ReCo"); break;
@@ -280,6 +310,56 @@ namespace SON.EditorTools.Chapter
                     GameFlow.ApplyWeapon();
                 }
             }
+        }
+
+        static float s_arena, s_socketAt;
+        static Vector2[] s_sockets = Array.Empty<Vector2>(), s_drops = Array.Empty<Vector2>();
+        static readonly Queue<(MotorInput input, int steps)> s_moves = new Queue<(MotorInput, int)>();
+        static int s_moved;
+        static void Push(MotorInput m, int steps) => s_moves.Enqueue((m, steps));
+
+        /// <summary>Dựng cột ở bệ hổ phách và bật qua các giọt nước: bản đồ đường đi chỉ coi chúng là bệ đứng, phần bấm nút nằm ở đây.</summary>
+        static bool Gear(PlayerHealth p, PlayerMotor motor, OriMovementController ctl, Vector2 at, out MotorInput m)
+        {
+            m = default;
+            if (s_moves.Count > 0)
+            {
+                (MotorInput input, int steps) = s_moves.Peek();
+                m = input;
+                if (++s_moved >= steps) { s_moves.Dequeue(); s_moved = 0; }
+                s_busy = false;
+                return true;
+            }
+            bool up = s_goal.Box.center.y > at.y + 3f;
+            if (motor.Grounded && (s_able & Ability.AmberPillar) != 0 && Time.time > s_socketAt + 9f)
+                foreach (Vector2 k in s_sockets)
+                {
+                    float d = k.x - at.x;
+                    if (Mathf.Abs(d) > 5f || Mathf.Abs(k.y - at.y) > 0.8f) continue;
+                    s_busy = false;
+                    if (Mathf.Abs(d) > 0.5f) { m.MoveX = Mathf.Sign(d) * Mathf.Clamp(Mathf.Abs(d), 0.35f, 1f); return true; }
+                    s_socketAt = Time.time;
+                    Push(MotorInput.None, 12);
+                    Push(new MotorInput { MoveY = -1f, DashPressed = true }, 1);
+                    Push(MotorInput.None, 45);
+                    return true;
+                }
+            if (up && s_drops.Length > 0 && (s_able & Ability.TidalBash) != 0)
+            {
+                if (ctl.Bash.IsAiming)
+                {
+                    Vector2 t = ctl.Bash.Target.Position, next = t + new Vector2(6f, 10f);
+                    foreach (Vector2 q in s_drops) if (q.y > t.y + 3f) { next = q + Vector2.up * 2f; break; }
+                    Vector2 aim = (next - p.Center).normalized;
+                    s_busy = false;
+                    m.MoveX = aim.x; m.MoveY = aim.y;
+                    m.BashHeld = ++s_moved < 10;
+                    if (!m.BashHeld) s_moved = 0;
+                    return true;
+                }
+                if (ctl.Bash.Candidate != null && !motor.Grounded && ctl.Bash.Candidate.Position.y > p.Center.y - 2f && motor.Velocity.y < 9f) { s_moved = 0; m.BashPressed = m.BashHeld = true; s_busy = false; return true; }
+            }
+            return false;
         }
 
         static int s_turn, s_swing;
@@ -343,7 +423,7 @@ namespace SON.EditorTools.Chapter
                 return null;
             }
             // mọi điểm còn lại đang ở quá tầm: đứng bệ giữa chờ nó cúi đầu
-            s_goal.Box = new Rect(109f, 21.5f, 10f, 3f);
+            s_goal.Box = new Rect(s_arena + 109f, 21.5f, 10f, 3f);
             s_route.SetGoal(s_goal.Box);
             return null;
         }
@@ -376,13 +456,15 @@ namespace SON.EditorTools.Chapter
                 Say($"  lặp một chỗ ở {at}, đi ra tìm đường lại");
             }
 
+            if (Gear(p, motor, ctl, at, out MotorInput gear)) return gear;
+
             if (s_busy)
             {
                 bool cling = motor.IsWallClinging;
                 if (!motor.Grounded && !cling) s_left = true;
-                bool end = s_step >= s_steps ? motor.Grounded || cling : s_step > 3 && s_left && (motor.Grounded || cling && s_macro.Climb == 0);
+                bool end = s_step >= s_steps ? motor.Grounded || cling || motor.IsSwimming : s_step > 3 && s_left && (motor.Grounded || cling && s_macro.Climb == 0);
                 if (!end && s_step < s_macro.Steps) return Hang(ChapterReach.Route.InputAt(s_macro, s_step++, s_side), ctl);
-                if (!end && !motor.Grounded && !cling) return new MotorInput { GrabHeld = s_macro.Grab };
+                if (!end && !motor.Grounded && !cling && !motor.IsSwimming) return new MotorInput { GrabHeld = s_macro.Grab };
                 s_busy = false;
             }
 
@@ -419,13 +501,13 @@ namespace SON.EditorTools.Chapter
             if (s_last != null) { if (!s_last.IsAlive) s_kills++; s_last = null; }
 
             if (motor.Grounded && s_goal.Box.Contains(at)) return MotorInput.None;
-            if (!motor.Grounded && !motor.IsWallClinging) return MotorInput.None;
-            s_side = motor.IsWallClinging ? motor.WallSide : 0;
+            if (!motor.Grounded && !motor.IsWallClinging && !motor.IsSwimming) return MotorInput.None;
+            s_side = motor.IsWallClinging ? motor.WallSide : motor.IsSwimming ? ChapterReach.Wet : 0;
             if (!s_route.Best(at, s_side, Moving(), out s_macro, out s_steps, out float rest))
             {
                 // ngoài bản đồ đã dò: buông tường, hoặc nhích qua lại cho tới chỗ có đường
                 if (++s_stuck % 1200 == 0) Say($"  chờ đường ở {at} tới {s_goal.Name}");
-                if (s_side != 0) return MotorInput.None;
+                if (motor.IsWallClinging) return MotorInput.None;
                 return new MotorInput { MoveX = s_stuck % 240 < 40 ? (s_stuck / 240 % 2 == 0 ? 1 : -1) : 0 };
             }
             if (rest < s_rest - 0.5f) { s_rest = rest; s_progress = Time.time; }

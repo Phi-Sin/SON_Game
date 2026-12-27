@@ -178,6 +178,76 @@ namespace SON.Tests
             Assert.AreEqual(1f, TimeScaleService.SlowMotion, "trả lại tốc độ game");
         }
 
+        /// <summary>Mọi phân cảnh của bốn vùng sau chạy được từ đầu tới cuối, bấm trúng hết QTE, xong thì trả điều khiển.</summary>
+        [UnityTest]
+        public IEnumerator EverySceneOfTheRegionPlaysToTheEnd([Values("tho", "thuy", "hoa", "loi")] string realm)
+        {
+            string[] ids = realm == "tho" ? new[] { "wonder_tho", "wonder_samac", "wonder_moquang", "danger_tho", "meet_thach_home", "meet_chuot", "weights_done", "power_ab_slam", "power_ab_pillar", "power_ab_tho", "ret_wake", "ret_phase2", "ret_phase3", "ret_finish" }
+                : realm == "thuy" ? new[] { "wonder_thuy", "wonder_thac", "wonder_daysau", "danger_thuy", "meet_luu", "sluices_done", "power_ab_dive", "power_ab_bash", "power_ab_thuy", "megalo_wake", "megalo_phase2", "megalo_phase3", "megalo_finish" }
+                : realm == "hoa" ? new[] { "wonder_hoa", "wonder_suonlua", "danger_hoa", "meet_nhat", "braziers_done", "power_ab_glide", "power_ab_hoa", "phuong_wake", "phuong_phase2", "phuong_phase3", "phuong_finish" }
+                : new[] { "wonder_loi", "before_core", "five_petals", "honmang_wake", "honmang_phase2", "honmang_phase3", "honmang_finish" };
+            Realm r = Realms.All.First(q => q.Id == realm);
+            yield return Go(r.Areas.Last());
+            GameFlow.SkipCutscenes = false;
+            PlayerHealth p = PlayerHealth.Current;
+            Time.captureDeltaTime = 0.06f;
+            foreach (string id in ids)
+            {
+                Assert.IsTrue(Story.File.scenes.Any(s => s.id == id), "thiếu phân cảnh " + id);
+                p.Vitals.RestoreAll();
+                StoryDirector.Play(id, p.transform, null);
+                Assert.IsTrue(StoryDirector.Playing, id + " không chạy");
+                float end = Time.realtimeSinceStartup + 40f;
+                while (StoryDirector.Playing)
+                {
+                    if (ChapterUI.Talking) ChapterUI.Advance();
+                    if (Qte.Current != null) Qte.Current.Press();
+                    if (Time.realtimeSinceStartup > end) { Time.captureDeltaTime = 0f; Assert.Fail("phân cảnh bị kẹt: " + id); }
+                    yield return null;
+                }
+                Assert.IsFalse(p.IsDead, id);
+                Assert.AreEqual(1f, TimeScaleService.SlowMotion, id + " chưa trả lại tốc độ game");
+            }
+            Time.captureDeltaTime = 0f;
+        }
+
+        /// <summary>Ba câu đố của ba vùng: đánh đúng thứ tự (hoặc đủ nhanh) thì mở.</summary>
+        [UnityTest]
+        public IEnumerator RegionPuzzleOpens([Values("MoQuang", "ThacNuoc", "DongTro")] string area)
+        {
+            yield return Go(area);
+            string done = area == "MoQuang" ? "weights" : area == "ThacNuoc" ? "sluices" : "braziers", ask = area == "MoQuang" ? "thach_weigh" : area == "ThacNuoc" ? "trai_ask" : "tro_ask";
+            PuzzleChime[] all = PuzzleChime.All.Where(c => c.Done == done).OrderBy(c => c.Order).ToArray();
+            Assert.AreEqual(3, all.Length);
+            var hit = new Rect(0f, 0f, 1f, 1f);
+            foreach (PuzzleChime c in all) c.Struck(ElementType.Hoa, hit);
+            Assert.IsFalse(WorldState.Has(done), "chưa ai nhờ thì chưa mở");
+            WorldState.Set(ask);
+            yield return new WaitForSeconds(0.7f);
+            foreach (PuzzleChime c in all) c.Struck(ElementType.Hoa, hit);
+            Assert.IsTrue(WorldState.Has(done));
+        }
+
+        /// <summary>Lặn: hết hơi thì mất máu, chạm bong bóng thì thở lại.</summary>
+        [UnityTest]
+        public IEnumerator DivingNeedsAir()
+        {
+            yield return Go("DaySau");
+            PlayerHealth p = PlayerHealth.Current;
+            AirBubble b = AirBubble.All.OrderBy(q => q.transform.position.y).First();
+            Vector2 at = b.transform.position;
+            Put(at + new Vector2(0f, 9f));
+            yield return new WaitForSeconds(0.4f);
+            Assert.IsNotNull(BreathMeter.Current, "khu có nước sâu phải có đồng hồ dưỡng khí");
+            BreathMeter.Current.Set(0f);
+            float hp = p.Vitals.Hp;
+            yield return new WaitForSeconds(0.5f);
+            Assert.Less(p.Vitals.Hp, hp, "hết hơi thì mất máu");
+            Put(at + Vector2.down);
+            yield return new WaitForSeconds(0.4f);
+            Assert.Greater(BreathMeter.Current.Air, 0.6f, "chạm bong bóng thì thở lại");
+        }
+
         [UnityTest]
         public IEnumerator BellsMustRingInOrder()
         {

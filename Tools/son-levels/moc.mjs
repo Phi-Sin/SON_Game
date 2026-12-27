@@ -4,8 +4,10 @@ import { Canvas } from './canvas.mjs';
 /** Mắt neo dây leo ở giữa hố, cao `up` ô trên miệng hố. */
 const bud = (c, x, y, up = 5) => c.e('anchor', x, y + up);
 export function DongCo() {
-  const c = new Canvas('DongCo', 310, 70, { theme: 'DongCo', backdrop: 'MocDong', title: 'Đồng Cỏ Lớn', music: 'music_moc_field', air: ' ', tint: '#eef0cc', ambient: 0.84 });
+  const c = new Canvas('DongCo', 340, 70, { theme: 'DongCo', backdrop: 'MocDong', title: 'Đồng Cỏ Lớn', music: 'music_moc_field', air: ' ', tint: '#eef0cc', ambient: 0.84 });
   let [x, y] = c.run(302, 32, 'f4 @entry:id=start f5 @sign:text=sign_dongco f6 @npc:id=mien f5 @entry:id=from_boss f7 u1 f7 @event:id=wonder_moc,w=12,h=9 f8 u1 f8 @enemy:kind=g f10 d2 f7 g4^ f7 @enemy:kind=g f8 u2 f5 u2 f9 @shrine:id=dongco f9 @npc:id=sao f9 d1 f8 d2 f6 @enemy:kind=f>1^5 f7 g5^ f7 @enemy:kind=r f10', { dir: -1, clear: 28 });
+  // phía đông: lối sang hẻm núi, vách đá chỉ hệ Mộc phá được, mở khi rừng đã hồi sinh
+  c.run(303, 32, 'f6 @gate:kind=rock,key=Moc,id=gate_tho f8 @exit:to=HemNui,entry=start,w=4,h=12,need=moc_restored f5', { clear: 28 });
   // hố sụt: đồng cỏ rỗng ruột, bên dưới là hang của bầy heo
   const wx = x - 7, yt = y; c.hole(wx, yt, 8, 28); c.hole(wx, 8, 8, yt - 8, '.'); for (let q = 0; q < 6; q++) if (yt - 2 - q * 4 > 10) c.plat(wx + (q % 2 ? 4 : 0), yt - 2 - q * 4, 4);
   c.air = '.'; [x, y] = c.run(wx - 1, 8, 'f8 @enemy:kind=g f8 g4^ f6 u2 f7 @enemy:kind=a f8 @ore:kind=sat_re,n=2 f6 d2 f6 @zone:id=zone_heo,w=26,h=12,waves=nhim+nhen|ong+ong+nhim|heo>10 f22 @gate:kind=thorn,key=Kim,id=gate_gai f8 @stele:id=stele_4,text=stele4 f6', { dir: -1, clear: 11 });

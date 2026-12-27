@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "C\xE1 Hang Tr\u1EAFng"
   kind: 5
   icon: {fileID: 1215180501, guid: 4932c7051a1ed864db259761d8bb9237, type: 3}
-  source: "V\xF9ng Th\u1ED5"
+  source: "H\u1ED3 ng\u1EA7m \u1EDF M\u1ECF Qu\u1EB7ng v\xE0 L\xF2ng N\xFAi"
   color: {r: 0.5, g: 0.88, b: 1, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
   idleTint: {r: 0.5, g: 0.88, b: 1, a: 1}

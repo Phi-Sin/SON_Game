@@ -5,7 +5,7 @@ const chime = (kind, order, x, y, o) => ['chime', x, y, { id: `${o.done}_${order
 const bells = { done: 'bells', need: 'tictac_ask', text: 'bells_done' }, sun = { done: 'sun', need: 'dongcon_ask', text: 'sun_done', time: 7 };
 export const STORY = {
   LongThan: [npc('lep', 30, 9, { done: 'lep_met' }), ev('lep', 27, 9, 7), npc('vui', 151, 21), ev('wonder_than', 165, 41)],
-  DatHoang: [ev('wonder_hoang', 53, 12), npc('mien', 69, 13, { done: 'visit_DongCo' }), npc('thepcon', 99, 12, { need: 'kim_restored|thepcon_ask' })],
+  DatHoang: [ev('wonder_hoang', 53, 12), npc('mien', 69, 13, { done: 'visit_DongCo' }), npc('thepcon', 99, 12, { need: 'kim_restored|thepcon_ask' }), npc('lep', 105, 13, { need: 'loi_restored' })],
   NgoaiO: [npc('badong', 8, 9), relic('pearl', 'relic_pearl', 53, 11, 'item.pearl'), ev('danger_ngoaio', 122, 13, 7), npc('rii', 134, 11), relic('wheel', 'relic_wheel', 157, 29, 'item.wheel'), ev('wonder_ngoaio', 148, 11)],
   XuongGiaKim: [ev('wonder_xuong', 41, 67, 8), npc('tictac', 99, 11), chime('chime', 1, 81, 11, bells), chime('chime', 2, 86, 11, bells), chime('chime', 0, 91, 11, bells)],
   ThuVien: [relic('page_1', 'relic_page', 104, 11, 'item.page'), relic('page_2', 'relic_page', 88, 23, 'item.page'), ev('wonder_thuvien', 116, 37), npc('muc', 65, 41), relic('page_3', 'relic_page', 10, 41, 'item.page'), npc('hac', 65, 134, { need: 'hac_here' }), ev('meet_hac', 61, 134, 10)],

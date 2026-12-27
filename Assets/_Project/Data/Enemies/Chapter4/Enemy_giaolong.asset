@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78c8cf0712af5124b8b5944abcc817de, type: 3}
+  m_Name: Enemy_giaolong
+  m_EditorClassIdentifier: SON.Gameplay::SON.Enemies.EnemyDefinitionSO
+  displayName: Giao Long Non
+  element: 4
+  maxArmor: 170
+  maxHp: 640
+  size: {x: 5, y: 5.2}
+  moveSpeed: 7
+  patrolRadius: 0
+  patrolSpeed: 2
+  aggroRange: 30
+  aggroHeight: 16
+  leashRange: 0
+  roams: 1
+  hearRange: 12
+  alertTime: 0.35
+  loseTime: 6
+  searchTime: 7
+  callRange: 16
+  jumpHeight: 4.4
+  jumpGap: 10
+  dropDepth: 12
+  flying: 0
+  hoverHeight: 4.5
+  attacks:
+  - displayName: "Lao S\xF3ng"
+    kind: 1
+    triggerRange: 14
+    telegraph: 0.5
+    active: 0.36
+    recovery: 0.75
+    damage: 23
+    knockback: 1.2
+    reach: {x: 5.4, y: 4.4}
+    lungeDistance: 15
+    vfx: {fileID: 0}
+    vfxOffset: {x: 1.5, y: 1.456}
+    minPhase: 1
+    leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
+  - displayName: "Vu\u1ED1t Ng\u1ECDc"
+    kind: 0
+    triggerRange: 4.4
+    telegraph: 0.4
+    active: 0.24
+    recovery: 0.5
+    damage: 21
+    knockback: 1
+    reach: {x: 6.4, y: 5.4}
+    lungeDistance: 0
+    vfx: {fileID: 11400000, guid: 35817241707ab374aa1e706546639459, type: 2}
+    vfxOffset: {x: 1.5, y: 1.456}
+    minPhase: 1
+    leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
+  - displayName: "Th\u1EDF N\u01B0\u1EDBc"
+    kind: 3
+    triggerRange: 25
+    telegraph: 0.6
+    active: 0.3
+    recovery: 0.7
+    damage: 16
+    knockback: 0.8
+    reach: {x: 25, y: 9}
+    lungeDistance: 0
+    vfx: {fileID: 0}
+    vfxOffset: {x: 1.5, y: 1.456}
+    minPhase: 1
+    leapHeight: 0
+    shotSpeed: 16
+    shots: 5
+    shotSpread: 9
+    muzzle: {x: 1.8, y: 3.8}
+    shotVfx: {fileID: 11400000, guid: 296d247278a903449b47da406d488b86, type: 2}
+    shotImpact: {fileID: 11400000, guid: 29faeb0eb2140784f929cfff44040036, type: 2}
+  attackCooldown: 0.6
+  contactDamage: 10
+  flinchTime: 0
+  drops:
+  - resource: {fileID: 11400000, guid: cb06d27e047dec2499ad14c6206bd398, type: 2}
+    count: 1
+    chance: 0
+  alert: {fileID: 11400000, guid: e121c799842a0d3469543bbe96701442, type: 2}
+  death: {fileID: 11400000, guid: 39931ec70cfde584ca0fe46edbd3438d, type: 2}
+  frontShell: 0
+  shellBreakTime: 5
+  blockVfx: {fileID: 11400000, guid: 21f2e17a76a332e40a272f652c7d3870, type: 2}
+  shellBreakVfx: {fileID: 11400000, guid: 5051485070b6f57478b86bc39e1cfab5, type: 2}
+  secondElement: 0
+  shiftInterval: 8
+  shiftTime: 1
+  shiftVfx: {fileID: 0}

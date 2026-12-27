@@ -1,0 +1,30 @@
+{
+ "frames": [
+  {
+   "filename": "prop_bubble_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_bubble.png",
+  "size": {
+   "w": 112,
+   "h": 112
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_bubble",
+   "fps": 1,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    57,
+    58
+   ]
+  }
+ }
+}

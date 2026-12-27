@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 464a04bea9a2e3747a28613dac092971, type: 3}
+  m_Name: Colossus_megalo
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.ColossusTuningSO
+  id:
+    name: "Megalodon Th\xE0nh Ch\xECm"
+    flag: boss_megalo
+    element: 4
+    rainElement: 4
+    scene: megalo
+    fightMusic: music_thuy_boss
+    afterMusic: music_thuy_deep
+    boltClip: fx_bolt
+    burnVfx: shatter_thuy
+    heart: tim_ca
+    drop: san_ho_thep
+    armorLabel: "Da c\xE1 tr\u01A1n tu\u1ED9t"
+    weakHint: "B\u1EBB c\xE1c ng\u1EA1nh san h\xF4 m\u1ECDc tr\xEAn ng\u01B0\u1EDDi n\xF3"
+    openHint: "N\xF3 m\u1EAFc c\u1EA1n r\u1ED3i! L\xF5i n\u01B0\u1EDBc \u0111ang h\u1EDF, x\u1EA3 h\u1EBFt \u0111\xF2n \u0111i"
+    downTitle: "Megalodon \u0111\xE3 l\u1EB7ng"
+    rewardTitle: "Nh\u1EADn Tim Megalodon"
+    cycle: 0
+    geyserVfx: thuy_ult
+    spark: {r: 0.6, g: 0.95, b: 1, a: 1}
+    glow: {r: 0.4, g: 0.9, b: 1, a: 1}
+  hp: 4200
+  thresholds:
+  - 0.66
+  - 0.33
+  phases:
+  - weakPoints: 5
+    weakHp: 210
+    pace: 0.92
+    stay: 1.7
+    collapse: 8
+    combos:
+    - beats:
+      - move: 5
+        next: 3.4
+      - move: 0
+        next: 2.2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 11
+        next: 4.2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 6
+        next: 1.2
+      - move: 2
+        next: 2.4
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 10
+        next: 1.8
+      - move: 4
+        next: 2.4
+      - move: 8
+        next: 0.9
+  - weakPoints: 7
+    weakHp: 210
+    pace: 0.82
+    stay: 1.45
+    collapse: 7.5
+    combos:
+    - beats:
+      - move: 11
+        next: 3.6
+      - move: 6
+        next: 1.2
+      - move: 0
+        next: 2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 5
+        next: 2.4
+      - move: 10
+        next: 1.8
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 2
+        next: 1.4
+      - move: 3
+        next: 1.6
+      - move: 4
+        next: 2.2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 7
+        next: 1
+      - move: 9
+        next: 2
+      - move: 10
+        next: 2
+      - move: 8
+        next: 0.9
+  - weakPoints: 9
+    weakHp: 200
+    pace: 0.73
+    stay: 1.25
+    collapse: 7
+    combos:
+    - beats:
+      - move: 11
+        next: 3.2
+      - move: 5
+        next: 2.4
+      - move: 11
+        next: 3.6
+      - move: 8
+        next: 0.9
+    - beats:
+      - move: 6
+        next: 0.6
+      - move: 0
+        next: 1
+      - move: 1
+        next: 1
+      - move: 10
+        next: 2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 9
+        next: 1.3
+      - move: 2
+        next: 1.4
+      - move: 3
+        next: 1.8
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 4
+        next: 1.6
+      - move: 7
+        next: 0.9
+      - move: 5
+        next: 2.6
+      - move: 8
+        next: 0.9
+  slamAim: 0.84
+  slamLock: 0.3
+  slamFall: 0.12
+  slamSize: {x: 10.5, y: 10}
+  slamDamage: 36
+  waveDamage: 22
+  waveSpeed: 14
+  sweepWind: 1.35
+  sweepSpeed: 48
+  sweepHeight: 6.5
+  sweepWidth: 9
+  sweepDamage: 30
+  clapWind: 1.05
+  clapDamage: 35
+  clapSize: {x: 16, y: 13}
+  breathWind: 1.15
+  breathSpeed: 30
+  breathHeight: 3.4
+  breathDamage: 25
+  breathTired: 3.2
+  rainCount: 12
+  boltFans: 2
+  stompWind: 0.9
+  stompHeight: 9
+  geysers: 5
+  geyserWarn: 0.75
+  geyserGap: 0.17
+  geyserStep: 6.5
+  geyserHeight: 13
+  geyserDamage: 24
+  diveWait: 1.5
+  diveDamage: 36
+  rainGap: 0.16
+  shotDamage: 18
+  rainSpeed: 15
+  boltSpeed: 14

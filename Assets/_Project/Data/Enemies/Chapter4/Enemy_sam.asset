@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78c8cf0712af5124b8b5944abcc817de, type: 3}
+  m_Name: Enemy_sam
+  m_EditorClassIdentifier: SON.Gameplay::SON.Enemies.EnemyDefinitionSO
+  displayName: "Sam Gi\xE1p"
+  element: 4
+  maxArmor: 84
+  maxHp: 118
+  size: {x: 3, y: 1.8}
+  moveSpeed: 4.2
+  patrolRadius: 0
+  patrolSpeed: 1.6
+  aggroRange: 15
+  aggroHeight: 9
+  leashRange: 0
+  roams: 1
+  hearRange: 7
+  alertTime: 0.35
+  loseTime: 2.5
+  searchTime: 4
+  callRange: 10
+  jumpHeight: 4.4
+  jumpGap: 6
+  dropDepth: 12
+  flying: 0
+  hoverHeight: 4.5
+  attacks:
+  - displayName: "H\xFAc Mai"
+    kind: 1
+    triggerRange: 8
+    telegraph: 0.5
+    active: 0.36
+    recovery: 0.75
+    damage: 18
+    knockback: 1.2
+    reach: {x: 3, y: 2}
+    lungeDistance: 9
+    vfx: {fileID: 0}
+    vfxOffset: {x: 0.90000004, y: 0.504}
+    minPhase: 1
+    leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
+  - displayName: "Qu\u1EA5t \u0110u\xF4i"
+    kind: 0
+    triggerRange: 2.2
+    telegraph: 0.45
+    active: 0.24
+    recovery: 0.6
+    damage: 16
+    knockback: 1
+    reach: {x: 4, y: 2.6}
+    lungeDistance: 0
+    vfx: {fileID: 11400000, guid: 35817241707ab374aa1e706546639459, type: 2}
+    vfxOffset: {x: 0.90000004, y: 0.504}
+    minPhase: 1
+    leapHeight: 0
+    shotSpeed: 0
+    shots: 0
+    shotSpread: 0
+    muzzle: {x: 0, y: 0}
+    shotVfx: {fileID: 0}
+    shotImpact: {fileID: 0}
+  attackCooldown: 1
+  contactDamage: 10
+  flinchTime: 0.2
+  drops:
+  - resource: {fileID: 11400000, guid: 40209e5c1c4961240b5560228fbd83da, type: 2}
+    count: 1
+    chance: 0.1
+  alert: {fileID: 11400000, guid: e121c799842a0d3469543bbe96701442, type: 2}
+  death: {fileID: 11400000, guid: 39931ec70cfde584ca0fe46edbd3438d, type: 2}
+  frontShell: 0
+  shellBreakTime: 5
+  blockVfx: {fileID: 11400000, guid: 21f2e17a76a332e40a272f652c7d3870, type: 2}
+  shellBreakVfx: {fileID: 11400000, guid: 5051485070b6f57478b86bc39e1cfab5, type: 2}
+  secondElement: 0
+  shiftInterval: 8
+  shiftTime: 1
+  shiftVfx: {fileID: 0}

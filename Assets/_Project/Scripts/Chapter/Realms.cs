@@ -49,7 +49,40 @@ namespace SON.Chapter
             CoreLeft = "Lõi Mộc vẫn còn ở phía sau", EndText = "Lõi Mộc đã trở về. Khu rừng nhớ lại bốn mùa của nó.",
         };
 
-        public static readonly Realm[] All = { Kim, Moc };
+        public static readonly Realm Tho = new Realm
+        {
+            Id = "tho", Chapter = 3, Title = "Dãy Núi Vạn Động", Subtitle = "Chương 3", Element = ElementType.Tho,
+            Areas = new[] { "HemNui", "SaMac", "MoQuang", "LongNui" },
+            BossFlag = "boss_ret", CoreFlag = "core_tho", RestoredFlag = "tho_restored", EndDialog = "thach_tho_end",
+            CoreLeft = "Lõi Thổ vẫn còn ở phía sau", EndText = "Lõi Thổ đã trở về. Ngọn núi thôi run, và đứng thẳng lại.",
+        };
+
+        public static readonly Realm Thuy = new Realm
+        {
+            Id = "thuy", Chapter = 4, Title = "Dòng Sông Quên Biển", Subtitle = "Chương 4", Element = ElementType.Thuy,
+            Areas = new[] { "BoSuoi", "ThacNuoc", "DaySau", "ThanhPhoChim" },
+            BossFlag = "boss_megalo", CoreFlag = "core_thuy", RestoredFlag = "thuy_restored", EndDialog = "luu_thuy_end",
+            CoreLeft = "Lõi Thủy vẫn còn ở phía sau", EndText = "Lõi Thủy đã trở về. Dòng sông nhớ ra đường ra biển.",
+        };
+
+        public static readonly Realm Hoa = new Realm
+        {
+            Id = "hoa", Chapter = 5, Title = "Ngọn Núi Giữ Lửa", Subtitle = "Chương 5", Element = ElementType.Hoa,
+            Areas = new[] { "RungChay", "DongTro", "SuonLua", "MiengLua" },
+            BossFlag = "boss_phuong", CoreFlag = "core_hoa", RestoredFlag = "hoa_restored", EndDialog = "nhat_hoa_end",
+            CoreLeft = "Lõi Hỏa vẫn còn ở phía sau", EndText = "Lõi Hỏa đã trở về. Ngọn lửa cũ học lại cách sưởi ấm.",
+        };
+
+        /// <summary>Tâm Địa Cầu: không phải cánh hoa thứ sáu, nên không tính vào <see cref="Petals"/>.</summary>
+        public static readonly Realm Loi = new Realm
+        {
+            Id = "loi", Chapter = 6, Title = "Tâm Địa Cầu", Subtitle = "Chương cuối", Element = ElementType.None,
+            Areas = new[] { "HanhLang", "TamLoi" },
+            BossFlag = "boss_honmang", CoreFlag = "core_loi", RestoredFlag = "loi_restored", EndDialog = "lep_loi_end",
+            CoreLeft = "Lõi Địa Cầu vẫn còn ở phía sau", EndText = "Năm cánh hoa đã nở cùng lúc. Trái Đất thở lại.",
+        };
+
+        public static readonly Realm[] All = { Kim, Moc, Tho, Thuy, Hoa, Loi };
 
         /// <summary>Vùng chứa khu; khu lạ thì coi như vùng đầu.</summary>
         public static Realm Of(string area)
@@ -79,7 +112,7 @@ namespace SON.Chapter
         /// <summary>Số cánh hoa đã sáng lại (0..5).</summary>
         public static int Petals
         {
-            get { int n = 0; foreach (Realm r in All) if (WorldState.Has(r.RestoredFlag)) n++; return n; }
+            get { int n = 0; foreach (Realm r in All) if (r.Element != ElementType.None && WorldState.Has(r.RestoredFlag)) n++; return n; }
         }
     }
 }

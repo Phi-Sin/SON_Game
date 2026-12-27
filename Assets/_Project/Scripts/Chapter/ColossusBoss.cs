@@ -119,7 +119,7 @@ namespace SON.Chapter
             _clang = Time.time + 0.6f;
             VfxPool.Play(SpriteBankSO.Fx("guard_block"), area.center);
             AudioDirector.Play("boss_clang");
-            CombatFeed.Push(new FeedEntry { Position = area.center + Vector2.up * 1.5f, Kind = FeedKind.Blocked, Label = Id.armorLabel, Element = Id.element, Time = Time.time });
+            CombatFeed.Push(new FeedEntry { Position = area.center + Vector2.up * 1.5f, Kind = FeedKind.Blocked, Label = Id.armorLabel, Element = Element, Time = Time.time });
         }
 
         void OnCoreHit(CombatTarget t, HitReport r)
@@ -262,8 +262,21 @@ namespace SON.Chapter
             if (_s == S.Fight && _left <= 0) Collapse();
         }
 
+        /// <summary>Hệ hiện tại của boss: cố định, trừ boss đổi hệ mỗi lần đứng dậy.</summary>
+        public ElementType Element => _cycled ? _element : Id.element;
+        ElementType _element;
+        bool _cycled;
+
         void Grow()
         {
+            if (Id.cycle)
+            {
+                // Kim, Mộc, Thổ, Thủy, Hỏa rồi quay lại: người chơi phải đổi hệ khắc theo
+                _element = _cycled ? (ElementType)(1 + (int)_element % 5) : Id.element;
+                _cycled = true;
+                core.SetElement(_element);
+                ChapterUI.Toast("Giáp Hỗn Mang chuyển sang hệ " + Elements.DisplayName(_element));
+            }
             _left = Mathf.Min(P.weakPoints, weak.Length);
             for (int i = 0; i < weak.Length; i++) if (i < _left) weak[i].Grow(Tuning(), P.weakHp); else weak[i].Close(true);
             AudioDirector.Play("boss_weak_grow");
@@ -340,7 +353,7 @@ namespace SON.Chapter
                 _bolt = 0.55f * P.pace;
                 Vector2 m = (Vector2)head.position + new Vector2(0f, 5f), d = p.Center - m;
                 float ang = Mathf.Atan2(d.y, d.x) * Mathf.Rad2Deg;
-                for (int i = -2; i <= 2; i++) EnemyProjectile.Fire(m, ang + i * 12f, tuning.boltSpeed, tuning.shotDamage, Id.element, 0.7f, _boltFx, _boltHit, Player.WorldLayers.WorldMask);
+                for (int i = -2; i <= 2; i++) EnemyProjectile.Fire(m, ang + i * 12f, tuning.boltSpeed, tuning.shotDamage, Element, 0.7f, _boltFx, _boltHit, Player.WorldLayers.WorldMask);
                 AudioDirector.Play("boss_shoot");
             }
         }
@@ -430,7 +443,7 @@ namespace SON.Chapter
                     AudioDirector.Play("boss_shoot", 0.8f);
                     Dust(x, 3);
                 }
-                if (!_col[i].hit && new Rect(x - 1.9f, _floor, 3.8f, tuning.geyserHeight).Overlaps(p.Hurtbox)) _col[i].hit = p.TakeHit(tuning.geyserDamage, Id.element, new Vector2(x, _floor), 1.4f);
+                if (!_col[i].hit && new Rect(x - 1.9f, _floor, 3.8f, tuning.geyserHeight).Overlaps(p.Hurtbox)) _col[i].hit = p.TakeHit(tuning.geyserDamage, Element, new Vector2(x, _floor), 1.4f);
                 if (t > warn + 0.32f) _col[i].live = false;
             }
         }
@@ -477,7 +490,7 @@ namespace SON.Chapter
             float up = Mathf.Clamp01((_dive - 0.8f - wait) / 0.28f);
             _sink = Mathf.Lerp(-40f, 0f, up * (2f - up));
             if (was < 0.8f + wait) { AudioDirector.Play("boss_roar"); ScreenShake.Kick(1.2f); Dust(_cx - 6f, 9); Dust(_cx + 6f, 9); VfxPool.Play(_geyser, new Vector3(_cx, _floor, 0f)); }
-            if (!_diveHit && up < 1f && new Rect(_cx - 8f, _floor, 16f, 18f).Overlaps(p.Hurtbox)) _diveHit = p.TakeHit(tuning.diveDamage, Id.element, new Vector2(_cx, _floor), 1.8f);
+            if (!_diveHit && up < 1f && new Rect(_cx - 8f, _floor, 16f, 18f).Overlaps(p.Hurtbox)) _diveHit = p.TakeHit(tuning.diveDamage, Element, new Vector2(_cx, _floor), 1.8f);
             if (_dive > 0.8f + wait + 0.6f) _dive = -1f;
         }
 
@@ -520,7 +533,7 @@ namespace SON.Chapter
         void Strike(PlayerHealth p, Arm a, Rect box, float damage, float knock, float fromX)
         {
             if (a.hit || !box.Overlaps(p.Hurtbox)) return;
-            if (p.TakeHit(damage, Id.element, new Vector2(fromX, p.Center.y), knock)) a.hit = true;
+            if (p.TakeHit(damage, Element, new Vector2(fromX, p.Center.y), knock)) a.hit = true;
         }
 
         void TickArm(int i, PlayerHealth p, float dt)

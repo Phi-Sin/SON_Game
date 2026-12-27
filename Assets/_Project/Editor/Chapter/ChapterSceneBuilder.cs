@@ -37,6 +37,10 @@ namespace SON.EditorTools.Chapter
         }
 
         [MenuItem("SON/Chapter 2/Build Areas (Mộc)")] static void BuildMoc() => BuildRealm(Realms.Moc);
+        [MenuItem("SON/Chapter 3/Build Areas (Thổ)")] static void BuildTho() => BuildRealm(Realms.Tho);
+        [MenuItem("SON/Chapter 4/Build Areas (Thủy)")] static void BuildThuy() => BuildRealm(Realms.Thuy);
+        [MenuItem("SON/Chapter 5/Build Areas (Hỏa)")] static void BuildHoa() => BuildRealm(Realms.Hoa);
+        [MenuItem("SON/Chapter 6/Build Areas (Tâm Địa Cầu)")] static void BuildLoi() => BuildRealm(Realms.Loi);
         public static void BuildRealm(Realm r) { foreach (string a in r.Areas) Debug.Log("[SON] " + BuildArea(a)); }
 
         [MenuItem("SON/Chapter 1/Build All (1-4)")]
@@ -255,9 +259,10 @@ namespace SON.EditorTools.Chapter
                         var g = Obj("Toxic", s_hazards, x * T, y * T);
                         float top = (y + 1) * T;
                         g.AddComponent<HazardZone>().Configure(new Rect(x * T + 0.2f, (y - d + 1) * T, n * T - 0.4f, d * T - 0.9f), true);
-                        AreaArtBuilder.Pool(g.transform, s_root, x * T, top - 0.55f, n * T, d * T - 0.3f, 5, -1f, 2.2f);
-                        Glow(g.transform, (x + n * 0.5f) * T, top, 12f + n * 1.5f, new Color(0.35f, 0.9f, 0.3f, 0.32f));
-                        Light((x + n * 0.5f) * T, top, 9f + n, Green, 0.34f);
+                        AreaArtBuilder.Pool(g.transform, s_root, x * T, top - 0.55f, n * T, d * T - 0.3f, s_realm.Id == "tho" ? 8 : s_realm.Id == "thuy" ? 7 : s_realm.Id == "hoa" || s_realm.Id == "loi" ? 3 : 5, -1f, 2.2f);
+                        Color pool = s_realm.Id == "tho" ? new Color(0.95f, 0.7f, 0.3f) : s_realm.Id == "thuy" ? new Color(0.3f, 0.5f, 0.9f) : s_realm.Id == "hoa" || s_realm.Id == "loi" ? new Color(1f, 0.45f, 0.15f) : new Color(0.35f, 0.9f, 0.3f);
+                        Glow(g.transform, (x + n * 0.5f) * T, top, 12f + n * 1.5f, new Color(pool.r, pool.g, pool.b, 0.32f));
+                        Light((x + n * 0.5f) * T, top, 9f + n, s_realm.Id == "kim" || s_realm.Id == "moc" ? Green : pool, 0.34f);
                         x += n;
                     }
                 }
@@ -494,6 +499,7 @@ namespace SON.EditorTools.Chapter
                 {
                     var g = Obj("Water", s_hazards, e.x, e.y);
                     g.AddComponent<WaterVolume>().Configure(new Rect(e.x, e.y, e.w * T, e.h * T), new Vector2(e.dx, e.dy));
+                    if (s_realm.Chapter >= 4 && s_actors.GetComponentInChildren<BreathMeter>() == null) Obj("BreathMeter", s_actors, 0f, 0f).AddComponent<BreathMeter>();
                     if (string.IsNullOrEmpty(e.kind)) AreaArtBuilder.Pool(g.transform, s_root, e.x, e.y + e.h * T - 0.3f, e.w * T, e.h * T, s_realm.Id == "thuy" ? 7 : 1, -1f, 1.6f);
                     break;
                 }
@@ -504,6 +510,60 @@ namespace SON.EditorTools.Chapter
                     for (float yy = 2f; yy < e.h * T; yy += 6f) { SpriteRenderer b = Still(g.transform, "Heat", "fx_beam", e.x, e.y + yy, 1f, SortOrder.Glow, true); b.transform.localScale = new Vector3(e.w * 0.6f, 1.5f, 1f); b.color = new Color(1f, 0.6f, 0.3f, 0.16f); }
                     AreaArtBuilder.Rise(g.transform, new Rect(e.x - e.w, e.y, e.w * T, e.h * T));
                     Light(e.x, e.y + 3f, 14f, Fire, 0.5f);
+                    break;
+                }
+                case "gust":
+                {
+                    var g = Obj("Gust", s_hazards, e.x, e.y);
+                    Color c = s_realm.Id == "thuy" ? new Color(0.62f, 0.8f, 0.95f) : s_realm.Id == "hoa" ? new Color(1f, 0.6f, 0.36f) : new Color(0.96f, 0.76f, 0.44f);
+                    var st = new SpriteRenderer[34];
+                    for (int i = 0; i < st.Length; i++)
+                    {
+                        st[i] = Still(g.transform, "Streak", "fx_glow", e.x, e.y, -0.6f, SortOrder.Foreground + 1, true);
+                        st[i].transform.localScale = new Vector3(3.2f + (i % 5) * 0.7f, 0.1f + (i % 3) * 0.05f, 1f);
+                        if (s_realm.Id == "thuy") st[i].transform.localRotation = Quaternion.Euler(0f, 0f, e.dx < 0f ? 24f : -24f);
+                        st[i].enabled = false;
+                    }
+                    SpriteRenderer veil = Still(g.transform, "Veil", "fx_glow", e.x, e.y, -0.5f, SortOrder.Foreground, false);
+                    veil.transform.localScale = new Vector3(60f, 40f, 1f);
+                    veil.enabled = false;
+                    g.AddComponent<GustZone>().Configure(new Rect(e.x - e.w, e.y - 2f, e.w * T, e.h * T), e.dx, e.period > 0f ? e.period : 9f, e.time > 0f ? e.time : 4f, st, veil, c);
+                    break;
+                }
+                case "dark":
+                {
+                    var g = Obj("Dark_" + e.id, s_hazards, e.x, e.y);
+                    var r = new Rect(e.x, e.y, e.w * T, e.h * T);
+                    g.AddComponent<DarkZone>().Configure(r, e.done, e.z > 0f ? e.z : 0.93f, s_realm.Id == "thuy" ? new Color(0.01f, 0.03f, 0.07f) : new Color(0.03f, 0.02f, 0.03f));
+                    // đèn trong hang vẫn thấy từ xa: đốm sáng nằm trên lớp tối
+                    foreach (LevelEnt q in s_l.ents)
+                        if ((q.t == "lamp" || q.t == "hang" || q.t == "shrine" || q.t == "ability" || q.t == "stele") && r.Contains(new Vector2(q.x, q.y + 0.5f)))
+                            Glow(g.transform, q.x, q.y + (q.t == "hang" ? 0.6f : 2.6f), q.t == "shrine" || q.t == "ability" ? 13f : 7f, new Color(1f, 0.8f, 0.45f, 0.5f), 0.14f, SortOrder.Foreground - 1);
+                    break;
+                }
+                case "bubble":
+                {
+                    var g = Obj("AirBubble", s_actors, e.x, e.y);
+                    SpriteRenderer v = Still(g.transform, "View", "prop_bubble", e.x, e.y, -0.1f, SortOrder.Actors);
+                    Glow(g.transform, e.x, e.y, 6f, new Color(0.5f, 0.9f, 1f, 0.4f), 0.15f);
+                    Light(e.x, e.y, 9f, Blue, 0.35f);
+                    g.AddComponent<AirBubble>().Configure(v);
+                    break;
+                }
+                case "drop":
+                {
+                    SpriteActor a = Actor(s_actors, "BashDrop", "prop_bash_drop", e.x, e.y, 0f, SortOrder.Actors, false, Hash(e.x, e.y, 3));
+                    a.gameObject.AddComponent<BashTarget>();
+                    Glow(s_actors, e.x, e.y, 8f, new Color(0.45f, 0.85f, 1f, 0.5f), 0.15f);
+                    Light(e.x, e.y, 9f, Blue, 0.4f);
+                    break;
+                }
+                case "socket":
+                {
+                    var g = Obj("AmberSocket", s_actors, e.x, e.y);
+                    Still(g.transform, "Plate", "prop_amber_socket", e.x, e.y, 0.2f, SortOrder.Actors - 2);
+                    Glow(g.transform, e.x, e.y + 0.6f, 8f, new Color(1f, 0.76f, 0.34f, 0.5f), 0.12f);
+                    Light(e.x, e.y + 1f, 9f, Warm, 0.35f);
                     break;
                 }
                 case "relic":

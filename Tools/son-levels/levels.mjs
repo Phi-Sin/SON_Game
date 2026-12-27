@@ -1,7 +1,7 @@
 // Tám khu của chương 1. Đơn vị ô = 2 u. Giới hạn: trước Bám Tường, bậc <= 2 ô, hố <= 3 ô (nhảy) hoặc <= 6 ô (nhảy + dash).
 import { Canvas, hash } from './canvas.mjs';
-import * as moc from './moc.mjs';
-const REGIONS = [moc], all = (key) => Object.assign({}, ...REGIONS.map((r) => r[key]));
+import * as moc from './moc.mjs'; import * as tho from './tho.mjs'; import * as thuy from './thuy.mjs'; import * as hoa from './hoa.mjs'; import * as loi from './loi.mjs';
+const REGIONS = [moc, tho, thuy, hoa, loi], all = (key) => Object.assign({}, ...REGIONS.map((r) => r[key]));
 export function LongThan() {
   const c = new Canvas('LongThan', 176, 56, { theme: 'Than', backdrop: 'Than', title: 'Lòng Than', music: 'music_prologue', air: ' ', tint: '#ffd9c4', ambient: 0.7 });
   let [x, y] = c.run(3, 8, '@entry:id=start f5 @hint:text=move f9 u1 f3 u1 f4 @hint:text=jump f5 u2 f4 u2 f3 u2 f5 d2 f3 g3^ f5 g3^ f3 u2 f6 @hint:text=dash f3 g6^/5 f7 @prop:name=sword_stuck f6', { clear: 9 });

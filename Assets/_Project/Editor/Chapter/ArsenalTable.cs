@@ -299,6 +299,13 @@ namespace SON.EditorTools.Chapter
                 new ShrineCost { area = "DongCo", recipe = R("da_den 2, duong_xi_bac 1") }, new ShrineCost { area = "BiaRung", recipe = R("nhua_hoa_thach 1, sat_re 1") },
                 new ShrineCost { area = "RungGia", recipe = R("nhua_hoa_thach 1, sat_re 1") }, new ShrineCost { area = "ReCo", recipe = R("nhua_hoa_thach 1, sat_re 1") },
                 new ShrineCost { area = "LongCay", recipe = R("nhua_hoa_thach 1, sat_re 1") },
+                new ShrineCost { area = "HemNui", recipe = R("ho_phach 1, quang_sau 1") }, new ShrineCost { area = "SaMac", recipe = R("ho_phach 1, quang_sau 1") },
+                new ShrineCost { area = "MoQuang", recipe = R("quang_sau 2") }, new ShrineCost { area = "LongNui", recipe = R("quang_sau 2") },
+                new ShrineCost { area = "BoSuoi", recipe = R("san_ho_thep 1, sen_mua 1") }, new ShrineCost { area = "ThacNuoc", recipe = R("san_ho_thep 1, sen_mua 1") },
+                new ShrineCost { area = "DaySau", recipe = R("san_ho_thep 2") }, new ShrineCost { area = "ThanhPhoChim", recipe = R("san_ho_thep 2") },
+                new ShrineCost { area = "RungChay", recipe = R("than_loi_do 1, reu_than 1") }, new ShrineCost { area = "DongTro", recipe = R("than_loi_do 1, reu_than 1") },
+                new ShrineCost { area = "SuonLua", recipe = R("than_loi_do 2") }, new ShrineCost { area = "MiengLua", recipe = R("than_loi_do 2") },
+                new ShrineCost { area = "HanhLang", recipe = R("thep_nguyen_sinh 1") }, new ShrineCost { area = "TamLoi", recipe = R("thep_nguyen_sinh 1") },
             };
             c.toolMax = 3;
             c.tools = new[]

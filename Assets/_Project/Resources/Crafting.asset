@@ -519,6 +519,102 @@ MonoBehaviour:
       - item: {fileID: 11400000, guid: 874fc36f66ea170428bb8a203edb412e, type: 2}
         count: 1
       keep: {fileID: 0}
+  - area: HemNui
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: d17cde28f6556184ea07cc8683ebc9d9, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: ce719f80b743da645a766eee776eb975, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: SaMac
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: d17cde28f6556184ea07cc8683ebc9d9, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: ce719f80b743da645a766eee776eb975, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: MoQuang
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: ce719f80b743da645a766eee776eb975, type: 2}
+        count: 2
+      keep: {fileID: 0}
+  - area: LongNui
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: ce719f80b743da645a766eee776eb975, type: 2}
+        count: 2
+      keep: {fileID: 0}
+  - area: BoSuoi
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 9c8f1195260940d4e98904bc10f8a7bd, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 2715a45cd5d9e6644b486bdaa1495611, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: ThacNuoc
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 9c8f1195260940d4e98904bc10f8a7bd, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 2715a45cd5d9e6644b486bdaa1495611, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: DaySau
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 9c8f1195260940d4e98904bc10f8a7bd, type: 2}
+        count: 2
+      keep: {fileID: 0}
+  - area: ThanhPhoChim
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 9c8f1195260940d4e98904bc10f8a7bd, type: 2}
+        count: 2
+      keep: {fileID: 0}
+  - area: RungChay
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 235861e7d031c404dbd87acb6ab9c7ae, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 74a8afd82dbf4ba4387f4acbe43f6b66, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: DongTro
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 235861e7d031c404dbd87acb6ab9c7ae, type: 2}
+        count: 1
+      - item: {fileID: 11400000, guid: 74a8afd82dbf4ba4387f4acbe43f6b66, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: SuonLua
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 235861e7d031c404dbd87acb6ab9c7ae, type: 2}
+        count: 2
+      keep: {fileID: 0}
+  - area: MiengLua
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 235861e7d031c404dbd87acb6ab9c7ae, type: 2}
+        count: 2
+      keep: {fileID: 0}
+  - area: HanhLang
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 9d0524bd018160243a23daab47565570, type: 2}
+        count: 1
+      keep: {fileID: 0}
+  - area: TamLoi
+    recipe:
+      costs:
+      - item: {fileID: 11400000, guid: 9d0524bd018160243a23daab47565570, type: 2}
+        count: 1
+      keep: {fileID: 0}
   tools:
   - id: cao
     displayName: "Cao H\u1ED3i M\xE1u"

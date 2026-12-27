@@ -1,0 +1,196 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 464a04bea9a2e3747a28613dac092971, type: 3}
+  m_Name: Colossus_phuong
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.ColossusTuningSO
+  id:
+    name: "H\u1ECFa Ph\u01B0\u1EE3ng"
+    flag: boss_phuong
+    element: 5
+    rainElement: 5
+    scene: phuong
+    fightMusic: music_hoa_boss
+    afterMusic: music_hoa_volcano
+    boltClip: fx_bolt
+    burnVfx: hoa_impact
+    heart: tim_phuong
+    drop: than_loi_do
+    armorLabel: "L\xF4ng l\u1EEDa h\u1EA5t v\u0103ng \u0111\xF2n \u0111\xE1nh"
+    weakHint: "D\u1EADp c\xE1c h\xF2n than \u0111en b\xE1m tr\xEAn l\xF4ng n\xF3"
+    openHint: "L\u1EEDa n\xF3 t\u1EAFt r\u1ED3i! Tim ph\u01B0\u1EE3ng \u0111ang h\u1EDF, x\u1EA3 h\u1EBFt \u0111\xF2n \u0111i"
+    downTitle: "H\u1ECFa Ph\u01B0\u1EE3ng \u0111\xE3 kh\xE9p c\xE1nh"
+    rewardTitle: "Nh\u1EADn Tim H\u1ECFa Ph\u01B0\u1EE3ng"
+    cycle: 0
+    geyserVfx: hoa_ult
+    spark: {r: 1, g: 0.7, b: 0.3, a: 1}
+    glow: {r: 1, g: 0.56, b: 0.2, a: 1}
+  hp: 5800
+  thresholds:
+  - 0.66
+  - 0.33
+  phases:
+  - weakPoints: 5
+    weakHp: 290
+    pace: 0.9
+    stay: 1.6
+    collapse: 8
+    combos:
+    - beats:
+      - move: 2
+        next: 1.6
+      - move: 3
+        next: 2.2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 6
+        next: 1
+      - move: 9
+        next: 2.2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 7
+        next: 1.2
+      - move: 0
+        next: 2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 5
+        next: 3
+      - move: 10
+        next: 2.2
+      - move: 8
+        next: 0.9
+  - weakPoints: 7
+    weakHp: 290
+    pace: 0.8
+    stay: 1.35
+    collapse: 7.5
+    combos:
+    - beats:
+      - move: 9
+        next: 1.4
+      - move: 9
+        next: 1.6
+      - move: 6
+        next: 1.6
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 2
+        next: 1.3
+      - move: 3
+        next: 1.5
+      - move: 10
+        next: 2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 7
+        next: 0.8
+      - move: 4
+        next: 1.9
+      - move: 0
+        next: 1.8
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 11
+        next: 3.6
+      - move: 5
+        next: 2.6
+      - move: 8
+        next: 0.9
+  - weakPoints: 9
+    weakHp: 275
+    pace: 0.71
+    stay: 1.2
+    collapse: 7
+    combos:
+    - beats:
+      - move: 6
+        next: 0.5
+      - move: 2
+        next: 1.2
+      - move: 3
+        next: 1.4
+      - move: 9
+        next: 2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 11
+        next: 3.2
+      - move: 10
+        next: 1.2
+      - move: 4
+        next: 2
+      - move: 8
+        next: 0.9
+    - beats:
+      - move: 7
+        next: 0.7
+      - move: 0
+        next: 0.8
+      - move: 1
+        next: 0.9
+      - move: 7
+        next: 1.4
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 5
+        next: 2
+      - move: 9
+        next: 1.4
+      - move: 10
+        next: 2.2
+      - move: 8
+        next: 0.9
+  slamAim: 0.8
+  slamLock: 0.3
+  slamFall: 0.12
+  slamSize: {x: 10.5, y: 10}
+  slamDamage: 41
+  waveDamage: 25
+  waveSpeed: 14
+  sweepWind: 1.35
+  sweepSpeed: 50
+  sweepHeight: 6.5
+  sweepWidth: 9
+  sweepDamage: 35
+  clapWind: 1.05
+  clapDamage: 40
+  clapSize: {x: 16, y: 13}
+  breathWind: 1.15
+  breathSpeed: 30
+  breathHeight: 3.4
+  breathDamage: 28
+  breathTired: 3.2
+  rainCount: 14
+  boltFans: 3
+  stompWind: 0.9
+  stompHeight: 9
+  geysers: 5
+  geyserWarn: 0.75
+  geyserGap: 0.17
+  geyserStep: 6.5
+  geyserHeight: 13
+  geyserDamage: 28
+  diveWait: 1.5
+  diveDamage: 38
+  rainGap: 0.16
+  shotDamage: 20
+  rainSpeed: 15
+  boltSpeed: 14

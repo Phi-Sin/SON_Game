@@ -129,6 +129,22 @@ namespace SON.Chapter
                     float x = Mathf.Lerp(-1f, 0.8f, Mathf.Repeat(k * 2f, 1f)), b = 0.36f * Mathf.Sqrt(Mathf.Clamp01(1f - Mathf.Pow((x + 0.35f) / (x < -0.35f ? 0.65f : 1.2f), 2f)));
                     return new Vector2(x, i % 4 == 0 ? Mathf.Lerp(-b, b, s) : k < 0.5f ? b : -b);
                 }
+                case "city": // thành phố cát: bảy tòa tháp cao thấp, đỉnh nhọn
+                {
+                    int tower = i % 7;
+                    float h = 0.55f + 0.42f * Mathf.Abs(Mathf.Sin(tower * 2.3f + 0.7f)), x = (tower - 3) * 0.29f, w = 0.1f;
+                    if (i % 5 == 0) return new Vector2(x + Mathf.Lerp(-w, w, s), -0.6f + h + (1f - Mathf.Abs(s * 2f - 1f)) * 0.22f);
+                    return new Vector2(x + (i % 2 == 0 ? -w : w), -0.6f + s * h);
+                }
+                case "rain": return new Vector2(Mathf.Repeat(i * 0.61803f, 1f) * 2f - 1f, s * 2f - 1f);
+                case "phoenix": // đầu, thân, hai cánh dang và ba dải đuôi
+                {
+                    int part = i % 8;
+                    if (part == 0) return new Vector2(0f, 0.34f) + Polar(a * 3f, 0.09f);
+                    if (part == 1) return new Vector2(0.05f * Mathf.Sin(i), Mathf.Lerp(0.26f, -0.16f, s));
+                    if (part < 6) { float q = part % 2 == 0 ? 1f : -1f; return new Vector2(q * Mathf.Lerp(0.06f, 1f, s), 0.12f + 0.5f * Mathf.Sin(s * 2.4f) - (part > 3 ? 0.26f * s : 0f)); }
+                    return new Vector2((i % 3 - 1) * 0.3f * s, Mathf.Lerp(-0.16f, -0.95f, s) + 0.06f * Mathf.Sin(s * 9f));
+                }
                 case "crane":
                 {
                     int part = i % 6;
@@ -196,6 +212,9 @@ namespace SON.Chapter
                 case "gear": return Turn(p, t * 0.45f);
                 case "sun": return Turn(p * (1f + 0.05f * Mathf.Sin(t * 2f)), t * 0.1f);
                 case "whale": return new Vector2(p.x - t * 0.1f + 0.35f, p.y + 0.16f * Mathf.Max(0f, p.x + 0.2f) * Mathf.Sin(t * 1.7f - p.x * 1.4f) + 0.08f * Mathf.Sin(t * 0.8f));
+                case "city": { float up = Mathf.SmoothStep(0f, 1f, t / 2.2f); return new Vector2(p.x, Mathf.Lerp(-0.7f, p.y, up)); }
+                case "rain": return new Vector2(p.x, Mathf.Repeat(p.y + 1f + t * (0.4f + 0.3f * Mathf.Abs(p.x)), 2f) - 1f); // rơi ngược lên trời
+                case "phoenix": { float wing = Mathf.Abs(p.x) > 0.12f && p.y > -0.2f ? Mathf.Abs(p.x) * 0.34f * Mathf.Sin(t * 2.6f) : 0f; return new Vector2(p.x, p.y + wing + 0.05f * Mathf.Sin(t * 1.3f)); }
                 case "crane": { float wing = p.y > 0.12f && Mathf.Abs(p.x) < 0.4f ? Mathf.Cos(t * 2.4f) : 1f; return new Vector2(p.x - t * 0.06f + 0.2f, p.y * wing + 0.05f * Mathf.Sin(t * 2.4f)); }
                 case "book": return new Vector2(p.x * (0.92f + 0.08f * Mathf.Sin(t * 1.3f)), p.y + 0.1f * Mathf.Abs(p.x) * Mathf.Sin(t * 1.3f));
                 case "tree": { float up = Mathf.SmoothStep(0f, 1f, t / 2.6f), sway = 0.05f * Mathf.Max(0f, p.y) * Mathf.Sin(t * 1.2f); return new Vector2(p.x * up + sway, Mathf.Lerp(-0.95f, p.y, up)); }

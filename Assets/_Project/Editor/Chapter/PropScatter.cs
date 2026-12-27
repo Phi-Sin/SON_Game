@@ -29,6 +29,13 @@ namespace SON.EditorTools.Chapter
             "DongCo" => new Density { big = 22f, mid = 12f, small = 11f, glow = 14f, hang = 0f, wheel = 0f, birds = 26f },
             "Rung" => new Density { big = 15f, mid = 10f, small = 9f, glow = 9f, hang = 14f, wheel = 0f, birds = 34f },
             "ReCay" => new Density { big = 17f, mid = 10f, small = 10f, glow = 9f, hang = 12f, wheel = 0f, birds = 0f },
+            "HemNui" => new Density { big = 20f, mid = 12f, small = 11f, glow = 15f, hang = 0f, wheel = 0f, birds = 30f },
+            "MoQuang" => new Density { big = 17f, mid = 10f, small = 10f, glow = 8f, hang = 12f, wheel = 44f, birds = 0f },
+            "ThacNuoc" => new Density { big = 19f, mid = 11f, small = 10f, glow = 12f, hang = 0f, wheel = 60f, birds = 32f },
+            "ThanhPhoChim" => new Density { big = 16f, mid = 10f, small = 9f, glow = 8f, hang = 13f, wheel = 0f, birds = 0f },
+            "TroNui" => new Density { big = 19f, mid = 11f, small = 11f, glow = 11f, hang = 0f, wheel = 0f, birds = 40f },
+            "MiengLua" => new Density { big = 17f, mid = 10f, small = 10f, glow = 9f, hang = 13f, wheel = 0f, birds = 0f },
+            "TamDia" => new Density { big = 18f, mid = 11f, small = 10f, glow = 8f, hang = 13f, wheel = 0f, birds = 0f },
             _ => new Density { big = 26f, mid = 16f, small = 17f, glow = 11f, hang = 22f, wheel = 0f, birds = 0f },
         };
 

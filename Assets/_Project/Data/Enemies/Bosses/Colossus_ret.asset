@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 464a04bea9a2e3747a28613dac092971, type: 3}
+  m_Name: Colossus_ret
+  m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.ColossusTuningSO
+  id:
+    name: "C\u1EF1 R\u1EBFt L\xF2ng N\xFAi"
+    flag: boss_ret
+    element: 3
+    rainElement: 3
+    scene: ret
+    fightMusic: music_tho_boss
+    afterMusic: music_tho_cave
+    boltClip: fx_thorn
+    burnVfx: shatter_tho
+    heart: tim_ret
+    drop: quang_sau
+    armorLabel: "\u0110\u1ED1t gi\xE1p qu\xE1 c\u1EE9ng"
+    weakHint: "\u0110\u1EADp v\u1EE1 c\xE1c kh\u1EDBp h\u1ED5 ph\xE1ch tr\xEAn m\xECnh n\xF3"
+    openHint: "N\xF3 g\u1EE5c r\u1ED3i! L\xF5i \u0111\u1EA5t \u0111ang h\u1EDF, x\u1EA3 h\u1EBFt \u0111\xF2n \u0111i"
+    downTitle: "C\u1EF1 R\u1EBFt \u0111\xE3 n\u1EB1m y\xEAn"
+    rewardTitle: "Nh\u1EADn Tim C\u1EF1 R\u1EBFt"
+    cycle: 0
+    geyserVfx: tho_ult
+    spark: {r: 1, g: 0.8, b: 0.4, a: 1}
+    glow: {r: 1, g: 0.76, b: 0.32, a: 1}
+  hp: 2900
+  thresholds:
+  - 0.66
+  - 0.33
+  phases:
+  - weakPoints: 5
+    weakHp: 145
+    pace: 0.94
+    stay: 1.8
+    collapse: 8
+    combos:
+    - beats:
+      - move: 11
+        next: 4.4
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 0
+        next: 1.5
+      - move: 1
+        next: 2.2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 2
+        next: 2.4
+      - move: 10
+        next: 2.4
+      - move: 8
+        next: 0.9
+    - beats:
+      - move: 6
+        next: 1.2
+      - move: 0
+        next: 2.2
+      - move: 8
+        next: 0.8
+  - weakPoints: 7
+    weakHp: 145
+    pace: 0.84
+    stay: 1.5
+    collapse: 7.5
+    combos:
+    - beats:
+      - move: 11
+        next: 3.8
+      - move: 10
+        next: 2.2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 2
+        next: 1.5
+      - move: 3
+        next: 1.9
+      - move: 0
+        next: 1.8
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 9
+        next: 1.7
+      - move: 10
+        next: 1.6
+      - move: 1
+        next: 2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 5
+        next: 2.6
+      - move: 6
+        next: 1.6
+      - move: 4
+        next: 2.2
+      - move: 8
+        next: 0.9
+  - weakPoints: 9
+    weakHp: 140
+    pace: 0.75
+    stay: 1.3
+    collapse: 7
+    combos:
+    - beats:
+      - move: 11
+        next: 3.4
+      - move: 11
+        next: 3.6
+      - move: 8
+        next: 0.9
+    - beats:
+      - move: 10
+        next: 1.1
+      - move: 2
+        next: 1.4
+      - move: 3
+        next: 1.8
+      - move: 9
+        next: 2.2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 0
+        next: 0.9
+      - move: 1
+        next: 1
+      - move: 4
+        next: 1.9
+      - move: 10
+        next: 2
+      - move: 8
+        next: 0.8
+    - beats:
+      - move: 6
+        next: 0.8
+      - move: 5
+        next: 2.4
+      - move: 11
+        next: 3.8
+      - move: 8
+        next: 0.9
+  slamAim: 0.88
+  slamLock: 0.3
+  slamFall: 0.12
+  slamSize: {x: 10.5, y: 10}
+  slamDamage: 31
+  waveDamage: 18
+  waveSpeed: 14
+  sweepWind: 1.35
+  sweepSpeed: 46
+  sweepHeight: 6.5
+  sweepWidth: 9
+  sweepDamage: 26
+  clapWind: 1.05
+  clapDamage: 30
+  clapSize: {x: 16, y: 13}
+  breathWind: 1.15
+  breathSpeed: 30
+  breathHeight: 3.4
+  breathDamage: 20
+  breathTired: 3.2
+  rainCount: 9
+  boltFans: 2
+  stompWind: 0.9
+  stompHeight: 9
+  geysers: 5
+  geyserWarn: 0.75
+  geyserGap: 0.17
+  geyserStep: 6.5
+  geyserHeight: 13
+  geyserDamage: 20
+  diveWait: 1.5
+  diveDamage: 30
+  rainGap: 0.16
+  shotDamage: 15
+  rainSpeed: 15
+  boltSpeed: 14

@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Rong S\xE1ng"
   kind: 2
   icon: {fileID: -892900663, guid: c7cafde36af8c3144bff567d66345a6f, type: 3}
-  source: "V\xF9ng Th\u1EE7y"
+  source: "\u0110\xE1y S\xE2u, Th\xE0nh Ph\u1ED1 Ch\xECm"
   color: {r: 0.66, g: 0.92, b: 0.5, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
   idleTint: {r: 0.66, g: 0.92, b: 0.5, a: 1}

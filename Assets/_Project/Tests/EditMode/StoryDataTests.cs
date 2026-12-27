@@ -29,9 +29,17 @@ namespace SON.Tests
         {
             foreach (string area in ChapterSceneBuilder.Areas)
             {
-                int n = ChapterReach.Load(area).ents.Where(e => e.t == "npc").Select(e => e.id).Distinct().Count();
+                // vùng mới tính theo cả vùng (test dưới); khu của Kim và Mộc thì khu nào cũng phải có người
+                if (System.Array.IndexOf(Realms.Kim.Areas, area) < 0 && System.Array.IndexOf(Realms.Moc.Areas, area) < 0) continue;
+                int n = ChapterReach.Load(area).ents.Where(e => e.t == "npc" && (area != "DatHoang" || e.id != "lep")).Select(e => e.id).Distinct().Count();
                 Assert.That(n, Is.InRange(2, 3), area);
             }
+        }
+
+        [Test]
+        public void EveryRegionHasAtLeastThreeCharacters()
+        {
+            foreach (Realm r in Realms.All) Assert.GreaterOrEqual(r.Areas.SelectMany(a => ChapterReach.Load(a).ents).Where(e => e.t == "npc").Select(e => e.id).Distinct().Count(), 3, r.Id);
         }
 
         [Test]
@@ -103,7 +111,7 @@ namespace SON.Tests
             foreach (StoryQuest q in _f.quests)
                 foreach (StoryStep s in q.steps)
                 {
-                    Assert.IsTrue(flags.Contains(s.done), $"{q.id}: không gì bật cờ '{s.done}'");
+                    foreach (string f in s.done.Split('|')) Assert.IsTrue(flags.Contains(f), $"{q.id}: không gì bật cờ '{f}'");
                     Assert.IsNotEmpty(s.hint, $"{q.id}: {s.text}");
                 }
         }

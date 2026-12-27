@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Th\u1EE7y Tinh Dung Nham"
   kind: 3
   icon: {fileID: -1711216599, guid: 86c1102bbbacfee4d844d8299427246f, type: 3}
-  source: "V\xF9ng H\u1ECFa"
+  source: "S\u01B0\u1EDDn L\u1EEDa, Mi\u1EC7ng L\u1EEDa"
   color: {r: 0.82, g: 0.78, b: 0.9, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
   idleTint: {r: 0.82, g: 0.78, b: 0.9, a: 1}

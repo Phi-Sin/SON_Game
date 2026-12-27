@@ -53,6 +53,16 @@ namespace SON.Chapter
         const string Roots = OldWood + "visit_RungGia|ab_bloom|";
         const string Heartwood = Roots + "visit_ReCo|ab_moc|gate_re|seed_1|seed_2|";
 
+        const Ability Slam = Bloom | Ability.SeismicSlam, Pillar = Slam | Ability.AmberPillar, Dive = Pillar | Ability.HydroDash, Bash = Dive | Ability.TidalBash, Glide = Bash | Ability.ThermalGlide, Solar = Glide | Ability.SolarAwakening;
+        const int NoThuy = HoaKimMoc | 1 << (int)ElementType.Tho, AllFive = 0b111110;
+        const string North = Heartwood + "visit_LongCay|bala_here|boss_vien|core_moc|moc_restored|own_tim_vien|mien_mocend|chapter2_done|gate_tho|";
+        const string Desert = North + "visit_HemNui|ab_slam|gate_nut|", Mine = Desert + "visit_SaMac|ab_pillar|", Mountain = Mine + "visit_MoQuang|ab_tho|gate_mo|";
+        const string River = Mountain + "visit_LongNui|boss_ret|core_tho|tho_restored|own_tim_ret|thach_thoend|chapter3_done|gate_thuy|";
+        const string Falls = River + "visit_BoSuoi|ab_dive|", Deep = Falls + "visit_ThacNuoc|ab_bash|", Sunken = Deep + "visit_DaySau|ab_thuy|gate_ngoc|";
+        const string Burnt = Sunken + "visit_ThanhPhoChim|boss_megalo|core_thuy|thuy_restored|own_tim_ca|luu_thuyend|chapter4_done|gate_hoa|";
+        const string Ash = Burnt + "visit_RungChay|ab_glide|", Slope = Ash + "visit_DongTro|", Crater = Slope + "visit_SuonLua|ab_hoa|gate_lua|";
+        const string Abyss = Crater + "visit_MiengLua|boss_phuong|core_hoa|hoa_restored|own_tim_phuong|nhat_hoaend|chapter5_done|";
+
         public static readonly TestStart[] TestStarts =
         {
             new TestStart("Lòng Than (mở đầu)", "LongThan", "start", Ability.Dash, Hoa, ""),
@@ -71,6 +81,20 @@ namespace SON.Chapter
             new TestStart("Rễ Cổ Thụ", "ReCo", "start", Bloom, HoaKim, Roots, 5, 24),
             new TestStart("Boss Cự Viên Cổ Thụ", "LongCay", "start", Bloom, HoaKimMoc, Heartwood, 6, 26),
             new TestStart("Đồng Cỏ đã hồi sinh", "DongCo", "from_boss", Bloom, HoaKimMoc, Heartwood + "visit_LongCay|bala_here|boss_vien|core_moc|moc_restored|own_tim_vien", 6, 30),
+            new TestStart("Hẻm Núi (chương 3)", "HemNui", "start", Bloom, HoaKimMoc, North, 7, 30),
+            new TestStart("Sa Mạc", "SaMac", "start", Slam, HoaKimMoc, Desert, 7, 30),
+            new TestStart("Mỏ Quặng", "MoQuang", "start", Pillar, HoaKimMoc, Mine, 7, 32),
+            new TestStart("Boss Cự Rết Lòng Núi", "LongNui", "start", Pillar, NoThuy, Mountain, 7, 34),
+            new TestStart("Bờ Suối (chương 4)", "BoSuoi", "start", Pillar, NoThuy, River, 8, 34),
+            new TestStart("Thác Nước", "ThacNuoc", "start", Dive, NoThuy, Falls, 8, 34),
+            new TestStart("Đáy Sâu", "DaySau", "start", Bash, NoThuy, Deep, 8, 36),
+            new TestStart("Boss Megalodon", "ThanhPhoChim", "start", Bash, AllFive, Sunken, 8, 38),
+            new TestStart("Rừng Cháy (chương 5)", "RungChay", "start", Bash, AllFive, Burnt, 9, 38),
+            new TestStart("Đồng Tro", "DongTro", "start", Glide, AllFive, Ash, 9, 38),
+            new TestStart("Sườn Lửa", "SuonLua", "start", Glide, AllFive, Slope, 9, 40),
+            new TestStart("Boss Hỏa Phượng", "MiengLua", "start", Solar, AllFive, Crater, 9, 42),
+            new TestStart("Hành Lang Vực Sâu (chương cuối)", "HanhLang", "start", Solar, AllFive, Abyss, 10, 44),
+            new TestStart("Boss Hỗn Mang Lõi", "TamLoi", "start", Solar, AllFive, Abyss + "visit_HanhLang|", 10, 46),
         };
 
         static GameFlow s_flow;

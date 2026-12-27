@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Sen M\u01B0a"
   kind: 2
   icon: {fileID: -1244666314, guid: 0336c9dd0712a58499977c8eeeaa5ed6, type: 3}
-  source: "V\xF9ng Th\u1EE7y"
+  source: "B\u1EDD Su\u1ED1i, Th\xE1c N\u01B0\u1EDBc"
   color: {r: 0.66, g: 0.92, b: 0.5, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
   idleTint: {r: 0.66, g: 0.92, b: 0.5, a: 1}

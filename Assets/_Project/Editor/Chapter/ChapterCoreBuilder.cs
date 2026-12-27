@@ -88,7 +88,7 @@ namespace SON.EditorTools.Chapter
             var audio = Child("Audio");
             On<AudioDirector>(audio);
             var cut = On<CutscenePlayer>(Child("Cutscene"));
-            cut.Configure(new[] { "Than", "DatHoang", "DatHoang1", "ThanhPho", "ThanhPho_R", "MocRung", "MocRung_R", "MocDong", "MocDong_R" }.SelectMany(t => SpriteSheets.Layers.Select(l => SpriteSheets.BackdropTex(t, l))).ToArray());
+            cut.Configure(new[] { "Than", "DatHoang", "DatHoang1", "ThanhPho", "ThanhPho_R", "MocRung", "MocRung_R", "MocDong", "MocDong_R", "Hall_MoQuang", "Hall_MoQuang", "ThoHem", "ThoHem_R", "Hall_ThanhPhoChim", "Hall_ThanhPhoChim", "ThuyThac", "ThuyThac_R", "Hall_MiengLua", "Hall_MiengLua", "HoaTro", "HoaTro_R" }.SelectMany(t => SpriteSheets.Layers.Select(l => SpriteSheets.BackdropTex(t, l))).ToArray());
             const string tuning = "Assets/_Project/Resources/StoryTuning.asset";
             if (AssetDatabase.LoadAssetAtPath<StoryTuningSO>(tuning) == null) AssetDatabase.CreateAsset(ScriptableObject.CreateInstance<StoryTuningSO>(), tuning);
             var story = Child("Story");

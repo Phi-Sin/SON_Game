@@ -137,7 +137,7 @@ namespace SON.Chapter
         {
             // bước cuối xong là cả nhiệm vụ xong, kể cả khi người chơi đi tắt qua bước giữa
             if (WorldState.Has(q.steps[q.steps.Length - 1].done)) return -1;
-            for (int i = 0; i < q.steps.Length; i++) if (!WorldState.Has(q.steps[i].done)) return i;
+            for (int i = 0; i < q.steps.Length; i++) if (!Match(q.steps[i].done, null)) return i;
             return -1;
         }
 

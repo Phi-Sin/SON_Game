@@ -42,6 +42,10 @@ const I = {
   lan_dem: ['flower', VIO], duong_xi_bac: ['grass', PEARL], nhua_hoa_thach: ['drop', AMB], sat_re: ['ingot', MOSS], ca_la: ['fish', MOSS],
   xuong_rong_hoa: ['flower', PINK], co_cat: ['grass', SAND], ho_phach: ['drop', LAMP], quang_sau: ['ore', AMB], ca_hang_trang: ['fish', PEARL],
   sen_mua: ['flower', SEA], rong_sang: ['grass', JADE], ngoc_bien_sau: ['shell', PEARL], san_ho_thep: ['coral', PINK], sua_kinh: ['jelly', SEA],
+  nga_bocap: ['fang', RUST], vay_tete: ['scale', SAND], long_kenken: ['feather', RUST], gai_xuongrong: ['fang', MOSS], mai_rua: ['shell', SAND], rang_giun: ['claw', PEARL], loi_da: ['stone', AMB],
+  duoi_sam: ['horn', SEA], vay_cachuon: ['wing', CRY], gai_cau: ['fang', VIO], cang_tomtit: ['claw', PINK], muc_bachtuoc: ['sac', INKY], den_vuc: ['drop', SEA], vay_giaolong: ['scale', SEA],
+  da_kydong: ['hide', LAVA], duoi_caotro: ['feather', ASH], phan_ngai: ['wing', LAVA], tui_phao: ['sac', LAVA], sung_tegiac: ['horn', COAL], riu_daophu: ['plate', LAVA], nanh_rong: ['fang', LAVA],
+  manh_tan_linh: ['crystal', VIO], giap_ve_binh: ['plate', CORE],
   hoa_tan_lua: ['flower', LAVA], reu_than: ['lichen', COAL], than_loi_do: ['ore', LAVA], thuy_tinh_dung_nham: ['crystal', LAVA], ca_dung_nham: ['fish', LAVA],
   loi_dia_cau: ['crystal', CORE], bui_sao_dat: ['lichen', CORE], thep_nguyen_sinh: ['ingot', CORE],
 };

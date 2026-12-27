@@ -230,7 +230,7 @@
   },
   {
    "id": "hint.bloom",
-   "text": "Đang ở trên không, bấm {SPACE} lần nữa để nhảy kép"
+   "text": "Đang ở trên không, bấm {SPACE} lần nữa để nhảy tiếp"
   },
   {
    "id": "hint.seed",
@@ -242,7 +242,7 @@
   },
   {
    "id": "ability.BloomJump",
-   "text": "Nhảy Nở Hoa|Bấm {SPACE} lần thứ hai khi đang ở trên không. Một bông hoa nở dưới chân và đẩy SON lên."
+   "text": "Nhảy Nở Hoa|Đang ở trên không, bấm {SPACE} thêm tối đa hai lần. Mỗi lần một bông hoa nở dưới chân và đẩy SON lên."
   },
   {
    "id": "ability.Moc",
@@ -295,6 +295,298 @@
   {
    "id": "shrine.truocvien",
    "text": "Trước Lòng Cây"
+  },
+  {
+   "id": "sign_hemnui",
+   "text": "HẺM NÚI. Đi sát vách khi có gió. Gió ở đây không xấu tính, nó chỉ không nhìn thấy ai."
+  },
+  {
+   "id": "sign_samac",
+   "text": "SA MẠC NUỐT TIẾNG. Hãy nói nhỏ. Cát nghe được bước chân, và có thứ dưới cát nghe được cát."
+  },
+  {
+   "id": "sign_moquang",
+   "text": "MỎ QUẶNG SỐ 1. Hôm nay: 0 tai nạn. (Con số 0 được sơn lại rất nhiều lần.)"
+  },
+  {
+   "id": "stele8",
+   "text": "Mảnh Hồi Ức VIII: \"Người miền núi không xây nhà. Họ hỏi xin ngọn núi một chỗ, rồi đợi. Có khi đợi ba đời mới có câu trả lời. Câu trả lời luôn là: vào đi.\""
+  },
+  {
+   "id": "stele9",
+   "text": "Mảnh Hồi Ức IX: \"Tôi đã đo cơn đói của Bacterian. Nó không có đáy. Nhưng tôi cũng đo được một thứ nữa: chúng luôn chừa lại những chỗ có người đang hát.\""
+  },
+  {
+   "id": "stele10",
+   "text": "Mảnh Hồi Ức X: \"Muốn đất giữ lấy mình thì phải đứng yên lúc nó rung. Con trai tôi đứng được bốn giây. Tôi vỗ tay như thể nó vừa dời được một quả núi.\""
+  },
+  {
+   "id": "hint.slam",
+   "text": "Nền đá nứt kìa. Nhảy lên rồi giữ {S} và bấm {SHIFT} để dậm xuống cho nó vỡ"
+  },
+  {
+   "id": "hint.pillar",
+   "text": "Đứng lên bệ hổ phách, giữ {S} và bấm {SHIFT} để dựng cột đá nâng mình lên"
+  },
+  {
+   "id": "ability.SeismicSlam",
+   "text": "Dậm Địa Chấn|Đang ở trên không, giữ {S} và bấm {SHIFT} để lao thẳng xuống. Phá được nền đá nứt, hất văng quái xung quanh."
+  },
+  {
+   "id": "ability.AmberPillar",
+   "text": "Cột Hổ Phách|Đang đứng trên đất, giữ {S} và bấm {SHIFT} để dựng một cột đá dưới chân. Cột đứng được sáu giây, đứng trên đầu cột mà nhảy tiếp."
+  },
+  {
+   "id": "ability.Tho",
+   "text": "Nguyên tố Thổ|Thổ chặn được nước, khắc quái hệ Thủy. Vào đền phép, mở Chế tạo rồi bấm E để khảm Thổ cho vũ khí."
+  },
+  {
+   "id": "item.core_tho",
+   "text": "Lõi Thổ|Nặng bằng một ngọn núi, và nằm gọn trong lòng bàn tay. Nó đã thôi run."
+  },
+  {
+   "id": "item.relic_shard",
+   "text": "Mảnh Bình Gốm|Men màu trời chiều, cạnh vỡ còn sắc. Bà Gốm ở hang gió đang gom đủ ba mảnh."
+  },
+  {
+   "id": "item.relic_map1",
+   "text": "Nửa Tấm Bản Đồ|Vẽ bằng than, chỗ nào cũng ghi \"có lẽ\". Chuột Đào Hầm ở đầu hẻm núi đang tìm nó."
+  },
+  {
+   "id": "item.relic_map2",
+   "text": "Nửa Bản Đồ Còn Lại|Ở góc có hình trái tim bị gạch đi, rồi vẽ lại. Chuột Đào Hầm chắc sẽ mừng lắm."
+  },
+  {
+   "id": "exit.moc_restored",
+   "text": "Vách đá phía đông vẫn đóng chặt. Phải đưa Lõi Mộc về đồng cỏ trước đã."
+  },
+  {
+   "id": "exit.tho_restored",
+   "text": "Bên kia là tiếng nước, nhưng đất dưới chân còn run. Hãy đưa Lõi Thổ về trước."
+  },
+  {
+   "id": "shrine.hemnui",
+   "text": "Hẻm Núi"
+  },
+  {
+   "id": "shrine.hanggio",
+   "text": "Hang Gió"
+  },
+  {
+   "id": "shrine.samac",
+   "text": "Sa Mạc"
+  },
+  {
+   "id": "shrine.mieumo",
+   "text": "Miệng mộ cổ"
+  },
+  {
+   "id": "shrine.moquang",
+   "text": "Cửa Mỏ"
+  },
+  {
+   "id": "shrine.tangtoi",
+   "text": "Trên tầng tối"
+  },
+  {
+   "id": "shrine.truocret",
+   "text": "Trước Lòng Núi"
+  },
+  {
+   "id": "sign_bosuoi",
+   "text": "BỜ SUỐI. Bến đò Lưu. Khách đợi đò xin ngồi ghế. Ghế gãy thì xin đứng cạnh ghế."
+  },
+  {
+   "id": "sign_thacnuoc",
+   "text": "THÁC NƯỚC. Tiếng thác át mọi lời nói, nên ở đây người ta chỉ nói những điều quan trọng."
+  },
+  {
+   "id": "sign_daysau",
+   "text": "ĐÁY SÂU. Hít vào một hơi. Nhớ mặt trời trông thế nào. Rồi hãy đi."
+  },
+  {
+   "id": "stele11",
+   "text": "Mảnh Hồi Ức XI: \"Sông không chảy ra biển vì nó muốn tới biển. Nó chảy vì phía sau có nước khác đang đợi tới lượt.\""
+  },
+  {
+   "id": "stele12",
+   "text": "Mảnh Hồi Ức XII: \"Tôi hỏi người gác đèn có buồn không. Ông ấy bảo buồn thì có, nhưng tắt đèn thì không.\""
+  },
+  {
+   "id": "stele13",
+   "text": "Mảnh Hồi Ức XIII: \"Thành phố chìm trong một đêm. Có một con cá lớn đội mái vòm trên lưng cho tới sáng. Tôi viết điều này để có người biết mà cảm ơn nó.\""
+  },
+  {
+   "id": "hint.dive",
+   "text": "Lặn được rồi. {A}{D}{W}{S} để bơi, {SHIFT} để lao nhanh dưới nước. Hết hơi thì tìm bong bóng khí"
+  },
+  {
+   "id": "hint.bash",
+   "text": "Nhảy tới gần giọt nước lớn, giữ {L} rồi chọn hướng, thả ra để bật đi"
+  },
+  {
+   "id": "ability.HydroDash",
+   "text": "Lướt Thủy Triều|Lặn được dưới nước sâu. {A}{D}{W}{S} để bơi, {SHIFT} để lao đi như cá. Dưới nước phải canh hơi thở, chạm bong bóng khí để thở lại."
+  },
+  {
+   "id": "ability.TidalBash",
+   "text": "Dội Sóng|Gần giọt nước lớn, đạn hoặc quái bay, giữ {L} để dừng lại một nhịp, chọn hướng bằng {A}{D}{W}{S} rồi thả để bật đi."
+  },
+  {
+   "id": "ability.Thuy",
+   "text": "Nguyên tố Thủy|Thủy dập được lửa, khắc quái hệ Hỏa. Hơi thở dưới nước dài gấp đôi. Vào đền phép để khảm Thủy cho vũ khí."
+  },
+  {
+   "id": "item.core_thuy",
+   "text": "Lõi Thủy|Áp vào tai nghe được tiếng sóng. Áp vào ngực thì sóng nghe lại mình."
+  },
+  {
+   "id": "item.relic_oar",
+   "text": "Mái Chèo Cũ|Tay cầm mòn đúng hình một bàn tay. Lưu ở bến đò chỉ có hai tay không."
+  },
+  {
+   "id": "item.relic_wick",
+   "text": "Bấc Đèn Biển|Ướt sũng mà ngửi vẫn thấy mùi khói. Người Gác Đèn ở miệng vực đang cần nó."
+  },
+  {
+   "id": "exit.thuy_restored",
+   "text": "Bên kia nóng tới mức nước bốc hơi hết. Hãy đưa Lõi Thủy về bến đò trước."
+  },
+  {
+   "id": "shrine.bosuoi",
+   "text": "Bến Đò"
+  },
+  {
+   "id": "shrine.cuasuoi",
+   "text": "Cửa suối ngầm"
+  },
+  {
+   "id": "shrine.thacnuoc",
+   "text": "Chân Thác"
+  },
+  {
+   "id": "shrine.dinhthac",
+   "text": "Đỉnh Thác"
+  },
+  {
+   "id": "shrine.daysau",
+   "text": "Miệng Vực"
+  },
+  {
+   "id": "shrine.buongthuy",
+   "text": "Buồng ấn Thủy"
+  },
+  {
+   "id": "shrine.truocca",
+   "text": "Trước Thành Phố Chìm"
+  },
+  {
+   "id": "sign_rungchay",
+   "text": "RỪNG CHÁY. Cấm lửa. (Tấm biển đã cháy mất một nửa.)"
+  },
+  {
+   "id": "sign_dongtro",
+   "text": "ĐỒNG TRO. Đi khẽ. Mỗi nắm tro ở đây từng là một căn bếp."
+  },
+  {
+   "id": "sign_suonlua",
+   "text": "SƯỜN LỬA. Không có đường. Chỉ có hơi nóng, và người biết dựa vào nó."
+  },
+  {
+   "id": "stele14",
+   "text": "Mảnh Hồi Ức XIV: \"Người ta bảo con trai tôi làm bằng lửa thì nguy hiểm. Tôi bảo: các vị vẫn nấu cơm bằng gì đấy thôi.\""
+  },
+  {
+   "id": "stele15",
+   "text": "Mảnh Hồi Ức XV: \"Ngọn lửa đầu tiên do một người lạnh tay thắp lên, cho một người khác lạnh tay hơn. Từ đó tới giờ chưa ai nghĩ ra lý do nào hay hơn.\""
+  },
+  {
+   "id": "stele16",
+   "text": "Mảnh Hồi Ức XVI: \"Tôi không dạy nó cách cháy to. Cái đó thì lửa nào cũng biết. Tôi dạy nó cách cháy vừa đủ.\""
+  },
+  {
+   "id": "hint.glide",
+   "text": "Đang rơi, giữ {CTRL} để lượn. Gặp cột khí nóng thì nó nâng mình lên cao"
+  },
+  {
+   "id": "ability.ThermalGlide",
+   "text": "Lượn Nhiệt|Đang ở trên không, giữ {CTRL} để xòe cánh lửa mà lượn. Lượn vào cột khí nóng thì được nâng lên. Thả {CTRL} để rơi."
+  },
+  {
+   "id": "ability.Hoa",
+   "text": "Thức Tỉnh Mặt Trời|Ngọn lửa của SON hóa thành Chân Hỏa. Đang ở trên không, giữ {W} và bấm {SHIFT} để bùng nổ phóng thẳng lên trời."
+  },
+  {
+   "id": "item.core_hoa",
+   "text": "Lõi Hỏa|Ấm vừa đủ để cầm bằng hai tay. Nó không muốn cháy nữa, nó muốn sưởi."
+  },
+  {
+   "id": "item.relic_ember",
+   "text": "Hòn Than Đầu Tiên|Nguội từ lâu rồi mà cầm vẫn thấy ấm. Nhật ở rừng cháy kể về nó suốt."
+  },
+  {
+   "id": "item.relic_fuse",
+   "text": "Cuộn Ngòi Nổ|Buộc nơ cẩn thận, có mẩu giấy ghi \"để dành\". Thợ Pháo ở rừng cháy làm rơi."
+  },
+  {
+   "id": "exit.hoa_restored",
+   "text": "Lòng đất phía dưới đang gầm gừ. Phải đưa Lõi Hỏa về trước, có đủ năm cánh hoa mới xuống được."
+  },
+  {
+   "id": "shrine.rungchay",
+   "text": "Rừng Cháy"
+  },
+  {
+   "id": "shrine.bohoa",
+   "text": "Bờ hồ lửa"
+  },
+  {
+   "id": "shrine.dongtro",
+   "text": "Đồng Tro"
+  },
+  {
+   "id": "shrine.channui",
+   "text": "Chân Núi Lửa"
+  },
+  {
+   "id": "shrine.suonlua",
+   "text": "Sườn Lửa"
+  },
+  {
+   "id": "shrine.lungnui",
+   "text": "Lưng Núi"
+  },
+  {
+   "id": "shrine.truocphuong",
+   "text": "Trước Miệng Lửa"
+  },
+  {
+   "id": "sign_hanhlang",
+   "text": "HÀNH LANG VỰC SÂU. (Không có chữ nào khác. Chỉ có năm dấu bàn tay, và một dấu bé xíu ở giữa.)"
+  },
+  {
+   "id": "stele17",
+   "text": "Mảnh Hồi Ức XVII: \"Tôi gieo năm cánh hoa vào năm vùng đất, để chúng lớn lên cùng những người ở đó. Hạt thứ sáu tôi giữ lại trong túi áo. Nó lép. Tôi lại càng thương nó.\""
+  },
+  {
+   "id": "stele18",
+   "text": "Mảnh Hồi Ức XVIII: \"Bacterian không ác. Chúng đói. Chúng ta đã đốt cả hành tinh để không ai phải đói, trừ chính hành tinh. Con trai, nếu con đọc được dòng này: đừng thắng nó. Hãy cho nó ăn.\""
+  },
+  {
+   "id": "item.core_loi",
+   "text": "Trái Tim Trái Đất|Một nụ hoa khép kín. Ở giữa còn trống một chỗ, bé bằng đốm than."
+  },
+  {
+   "id": "shrine.hanhlang",
+   "text": "Hành Lang Vực Sâu"
+  },
+  {
+   "id": "shrine.giuahanhlang",
+   "text": "Giữa hành lang"
+  },
+  {
+   "id": "shrine.truochonmang",
+   "text": "Trước Tâm Lõi"
   }
  ],
  "dialogs": [
@@ -2399,6 +2691,1847 @@
      "text": "Nó cười kìa. SON, nó vừa cười."
     }
    ]
+  },
+  {
+   "id": "chuot_1",
+   "lines": [
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Đứng lại! Cậu đang giẫm lên... à không, chỗ đó chỉ là đất thôi. Cứ giẫm."
+    },
+    {
+     "who": "Lép",
+     "text": "Bạn đang tìm gì à?"
+    },
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Bản đồ của tôi! Ba mươi năm đào hầm, tôi vẽ hết vào một tấm giấy. Rồi gió thổi nó làm đôi. Không phải rách làm đôi đâu nhé. Thổi. Mỗi nửa một hướng."
+    },
+    {
+     "who": "SON",
+     "text": "Trên bản đồ có gì?"
+    },
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Đường về nhà. Tôi đào giỏi quá nên tôi không biết mình đang ở đâu nữa."
+    },
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Một nửa bay qua vực gai, nửa kia rơi xuống mỏ. Tôi sẽ đợi ở mỏ. Tôi biết đường tới mỏ, vì chỗ nào đào xuống mãi thì cũng ra mỏ."
+    }
+   ]
+  },
+  {
+   "id": "chuot_wait",
+   "lines": [
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Một nửa ở cái bệ treo bên kia vực gai. Nửa kia ở tầng tối của mỏ. Tôi ngửi thấy mùi than của chính tôi."
+    }
+   ]
+  },
+  {
+   "id": "chuot_2",
+   "lines": [
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Hai nửa! Để tôi ghép... Khoan. Sao nhà tôi lại nằm ngay dưới chân tôi thế này?"
+    },
+    {
+     "who": "Lép",
+     "text": "Vậy là bạn đứng trên nóc nhà mình suốt à?"
+    },
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Ba năm. Tôi đã gõ xuống sàn suốt ba năm và tự trả lời \"ai đấy\" bằng giọng của mình."
+    },
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Cầm lấy, chỗ quặng này tôi giấu cho ngày tìm được nhà. Và tôi nợ cậu một cái hầm. Loại hầm đẹp nhất."
+    }
+   ]
+  },
+  {
+   "id": "chuot_3",
+   "lines": [
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Tôi đang đào một cái cửa sổ. Dưới đất thì cửa sổ nhìn ra đất, nhưng mà là đất nhìn đẹp."
+    }
+   ]
+  },
+  {
+   "id": "chuot_meet",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Sàn nhà đang phồng lên kìa!"
+    },
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Bụp! Hầm đẹp nhất, như đã hứa. Đường tắt tới tận đây.",
+     "face": "chuot"
+    }
+   ]
+  },
+  {
+   "id": "chuot_4",
+   "lines": [
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Con rết ở trong kia ngày xưa là sếp của tôi đấy. Đội trưởng đội đào hầm. Nó đào chậm, vì nó đi vòng qua mọi tổ kiến."
+    },
+    {
+     "who": "SON",
+     "text": "Chuyện gì đã xảy ra với nó?"
+    },
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Lõi Thổ rơi trúng lưng nó. Từ đó nó nghe thấy mọi bước chân trên cả dãy núi, cùng một lúc. Cậu thử nghĩ xem cậu có ngủ được không."
+    },
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Khi nó lặn xuống, đừng nhìn nó. Nhìn đất. Đất gợn ở đâu thì nó lên ở đó."
+    }
+   ]
+  },
+  {
+   "id": "chuot_5",
+   "lines": [
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Sếp thích im lặng. Nên cậu đánh thì đánh, nhưng nhớ đừng hét."
+    }
+   ]
+  },
+  {
+   "id": "chuot_6",
+   "lines": [
+    {
+     "who": "Chuột Đào Hầm",
+     "text": "Sếp ngủ rồi. Lần đầu tiên sau mười hai năm. Tôi sẽ đứng đây suỵt bất cứ ai đi qua."
+    }
+   ]
+  },
+  {
+   "id": "gom_1",
+   "lines": [
+    {
+     "who": "Bà Gốm",
+     "text": "Nhấc chân cao lên một chút, cháu. Dưới sàn toàn là mảnh của bà."
+    },
+    {
+     "who": "Lép",
+     "text": "Bà vỡ ạ?!"
+    },
+    {
+     "who": "Bà Gốm",
+     "text": "Cái bình của bà vỡ. Bà thì mới chỉ rạn thôi."
+    },
+    {
+     "who": "Bà Gốm",
+     "text": "Ngày núi bắt đầu run, mọi thứ trên kệ đi xuống sàn cùng một lúc. Bà vá được hết. Chỉ còn một cái bình, thiếu ba mảnh, cát cuốn ra sa mạc mất rồi."
+    },
+    {
+     "who": "SON",
+     "text": "Cái bình đó quan trọng lắm sao?"
+    },
+    {
+     "who": "Bà Gốm",
+     "text": "Không. Nó méo. Nhưng nó là cái đầu tiên con gái bà nặn."
+    }
+   ]
+  },
+  {
+   "id": "gom_wait",
+   "lines": [
+    {
+     "who": "Bà Gốm",
+     "text": "Ba mảnh men màu trời chiều. Một mảnh mắc trên bệ đá, một mảnh ở trên vách, một mảnh dưới ngôi mộ cổ."
+    }
+   ]
+  },
+  {
+   "id": "gom_2",
+   "lines": [
+    {
+     "who": "Bà Gốm",
+     "text": "Để yên cho bà... Đấy. Khít rồi."
+    },
+    {
+     "who": "Lép",
+     "text": "Nhưng vẫn nhìn thấy vết nứt mà bà?"
+    },
+    {
+     "who": "Bà Gốm",
+     "text": "Bà tô vàng vào đấy. Chỗ nào từng vỡ mà lành lại được thì nên cho người ta nhìn thấy."
+    },
+    {
+     "who": "Bà Gốm",
+     "text": "Bình này không cắm hoa đâu, méo thế thì hoa đổ. Bà đựng nhựa hoa cho cháu. Cầm lấy, đi đường xa."
+    }
+   ]
+  },
+  {
+   "id": "gom_3",
+   "lines": [
+    {
+     "who": "Bà Gốm",
+     "text": "Đất sét nhớ dai lắm. Ấn tay vào một lần là nó giữ dấu tay cháu cả nghìn năm."
+    }
+   ]
+  },
+  {
+   "id": "gom_4",
+   "lines": [
+    {
+     "who": "Bà Gốm",
+     "text": "Núi thôi run rồi. Bà vừa đặt một cái bình lên kệ, rồi đứng nhìn nó cả buổi. Nó không rơi. Đẹp thật."
+    }
+   ]
+  },
+  {
+   "id": "thach_home1",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Cát đang tự xếp thành cửa kìa!"
+    },
+    {
+     "who": "Thạch",
+     "text": "Cháu... tới... trước ta. Ta... đã nói... mà.",
+     "face": "thach"
+    }
+   ]
+  },
+  {
+   "id": "thach_5",
+   "lines": [
+    {
+     "who": "Thạch",
+     "text": "Đây... là nhà ta. Ta... đi từ đại tàn tích... về đây. Mất... một mùa."
+    },
+    {
+     "who": "Lép",
+     "text": "Bọn cháu đi có mấy hôm!"
+    },
+    {
+     "who": "Thạch",
+     "text": "Vội... thì... không thấy đường."
+    },
+    {
+     "who": "SON",
+     "text": "Trong mỏ tối quá."
+    },
+    {
+     "who": "Thạch",
+     "text": "Đèn mỏ... chạy bằng... cân. Ba tảng đá. Nhẹ... trước. Nặng... sau. Đặt đúng... thì sáng."
+    },
+    {
+     "who": "Thạch",
+     "text": "Ta không tự làm được. Ta mà bước lên cân... thì cân... hỏng."
+    }
+   ]
+  },
+  {
+   "id": "thach_wait2",
+   "lines": [
+    {
+     "who": "Thạch",
+     "text": "Nhẹ nhất... có một chấm... hổ phách. Nặng nhất... có ba. Ta... đợi."
+    }
+   ]
+  },
+  {
+   "id": "weights_done",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Đèn sáng! Từng cái một, xuống tận dưới đáy luôn!"
+    },
+    {
+     "who": "Thạch",
+     "text": "Ngày xưa... mỗi ngọn đèn... là một người thợ. Họ... về... rồi."
+    }
+   ]
+  },
+  {
+   "id": "thach_6",
+   "lines": [
+    {
+     "who": "Thạch",
+     "text": "Sáng... rồi. Cháu cầm... cái này. Bình... của người thợ cuối cùng. Anh ấy... để lại... cho người thắp đèn."
+    },
+    {
+     "who": "Thạch",
+     "text": "Dưới kia có ấn Thổ. Nó sẽ rung. Cháu... đừng đánh nó. Nhảy... khi sóng tới. Đứng... khi sóng qua."
+    }
+   ]
+  },
+  {
+   "id": "thach_7",
+   "lines": [
+    {
+     "who": "Thạch",
+     "text": "Con rết... là bạn ta. Nó gãi lưng... cho núi. Ta nhớ... tiếng chân nó. Nhiều... chân lắm."
+    }
+   ]
+  },
+  {
+   "id": "thach_8",
+   "lines": [
+    {
+     "who": "Thạch",
+     "text": "Nó... nằm yên rồi à."
+    },
+    {
+     "who": "SON",
+     "text": "Nó chỉ ngủ thôi."
+    },
+    {
+     "who": "Thạch",
+     "text": "Tốt. Ta sẽ ngồi... cạnh nó. Ta... giỏi... việc đó."
+    },
+    {
+     "who": "Lép",
+     "text": "Ông ngồi bao lâu ạ?"
+    },
+    {
+     "who": "Thạch",
+     "text": "Không... lâu. Một... hai trăm năm."
+    }
+   ]
+  },
+  {
+   "id": "thach_tho_end",
+   "lines": [
+    {
+     "who": "Thạch",
+     "text": "Cháu nghe... không?"
+    },
+    {
+     "who": "Lép",
+     "text": "Cháu có nghe thấy gì đâu?"
+    },
+    {
+     "who": "Thạch",
+     "text": "Đúng. Im... lặng. Mười hai năm... ta mới được nghe lại... nó."
+    },
+    {
+     "who": "Thạch",
+     "text": "Có một dòng sông... phía tây. Nó từng chảy ngang chân ta... và kể chuyện biển. Lâu rồi... nó không kể nữa."
+    },
+    {
+     "who": "SON",
+     "text": "Chúng tôi sẽ đi tìm nó."
+    },
+    {
+     "who": "Thạch",
+     "text": "Đi... chậm thôi. À không. Cháu... cứ... vội đi. Ta... quen rồi."
+    }
+   ]
+  },
+  {
+   "id": "thach_9",
+   "lines": [
+    {
+     "who": "Thạch",
+     "text": "Màn nước ở bờ tây... Thổ thì chặn được nước. Cháu đi đi. Ta trông... núi."
+    }
+   ]
+  },
+  {
+   "id": "tho_city",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Cát đang mọc lên! Tháp kìa, cửa sổ kìa, có cả dây phơi quần áo!"
+    },
+    {
+     "who": "SON",
+     "text": "Một thành phố."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó dựng trong có một phút... rồi nó lại tan mất. Chắc cát đang nằm mơ."
+    }
+   ]
+  },
+  {
+   "id": "tho_whale",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Cá voi! Cá voi bằng cát, bơi dưới cồn cát!"
+    },
+    {
+     "who": "SON",
+     "text": "Ngày xưa ở đây là biển."
+    },
+    {
+     "who": "Lép",
+     "text": "Vậy là cát cũng nhớ. Cái gì cũng nhớ hết. Mình cũng nên nhớ gì đó, SON ạ."
+    }
+   ]
+  },
+  {
+   "id": "tho_lamps",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Bánh răng ánh sáng... Là cái thang máy của mỏ! Nó đang đưa mấy đốm sáng lên trên."
+    },
+    {
+     "who": "SON",
+     "text": "Ca cuối cùng đang về nhà."
+    },
+    {
+     "who": "Lép",
+     "text": "Chào các bác! Các bác về cẩn thận!"
+    }
+   ]
+  },
+  {
+   "id": "tho_rock",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Trên đầu! Đá lăn!"
+    }
+   ]
+  },
+  {
+   "id": "tho_after",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Đá ở đây lăn mà chẳng xin lỗi ai cả. Trừ bác Thạch."
+    }
+   ]
+  },
+  {
+   "id": "power_slam",
+   "lines": [
+    {
+     "who": "SON",
+     "text": "Chân tôi nặng quá."
+    },
+    {
+     "who": "Lép",
+     "text": "Nặng tốt hay nặng xấu?"
+    },
+    {
+     "who": "SON",
+     "text": "Như thể cả mặt đất đang đứng về phía tôi."
+    },
+    {
+     "who": "Lép",
+     "text": "Vậy là nặng tốt!"
+    }
+   ]
+  },
+  {
+   "id": "power_pillar",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Đất vừa nâng cậu lên! Như bố nâng con ấy!"
+    },
+    {
+     "who": "SON",
+     "text": "Nó bảo là cứ đứng lên vai nó."
+    }
+   ]
+  },
+  {
+   "id": "power_tho",
+   "lines": [
+    {
+     "who": "SON",
+     "text": "Nó rung, tôi đứng. Rồi nó thôi rung."
+    },
+    {
+     "who": "Lép",
+     "text": "Cánh hoa màu hổ phách! Cậu có mùi như mái nhà lúc trời mưa."
+    },
+    {
+     "who": "SON",
+     "text": "Mái nhà của ai?"
+    },
+    {
+     "who": "Lép",
+     "text": "Của mình. Tớ nghĩ thế. Bao giờ mình có mái nhà."
+    }
+   ]
+  },
+  {
+   "id": "ret_intro",
+   "lines": [
+    {
+     "who": "Cự Rết",
+     "text": "BƯỚC... CHÂN. BƯỚC CHÂN. BƯỚC CHÂN. BƯỚC CHÂN."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó bịt tai bằng hai chục cái chân kìa. SON, nó ồn trong đầu quá."
+    }
+   ]
+  },
+  {
+   "id": "ret_phase2",
+   "lines": [
+    {
+     "who": "Cự Rết",
+     "text": "IM. IM ĐI. TẤT CẢ... IM ĐI."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó sắp cuộn mình quét cả phòng đấy!"
+    }
+   ]
+  },
+  {
+   "id": "ret_phase3",
+   "lines": [
+    {
+     "who": "Cự Rết",
+     "text": "ĐÀO XUỐNG. XUỐNG NỮA. Ở DƯỚI... CHẮC LÀ YÊN."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó kéo cả mình xuống theo! Bám lấy lưng nó!"
+    }
+   ]
+  },
+  {
+   "id": "ret_end",
+   "lines": [
+    {
+     "who": "Cự Rết",
+     "text": "NGHE... NÀY."
+    },
+    {
+     "who": "SON",
+     "text": "Tôi không nghe thấy gì."
+    },
+    {
+     "who": "Cự Rết",
+     "text": "Đúng... rồi. Không... gì cả. Hay... quá."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó cuộn lại ngủ rồi. Suỵt."
+    }
+   ]
+  },
+  {
+   "id": "luu_1",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Đò đây. Đi đâu cũng được, miễn là đi xuôi."
+    },
+    {
+     "who": "Lép",
+     "text": "Nhưng... làm gì có sông ạ?"
+    },
+    {
+     "who": "Lưu",
+     "text": "Ừ. Tôi cũng thấy hơi cạn."
+    },
+    {
+     "who": "Lưu",
+     "text": "Ba đời nhà tôi chèo đò. Một sáng thức dậy, sông không chảy nữa. Nó đứng lại. Như người đi được nửa đường thì quên mất mình định đi đâu."
+    },
+    {
+     "who": "SON",
+     "text": "Anh vẫn đợi khách à?"
+    },
+    {
+     "who": "Lưu",
+     "text": "Tôi đợi sông. Khách thì có rồi, cậu đấy."
+    },
+    {
+     "who": "Lưu",
+     "text": "Chỉ có điều tôi đánh rơi mái chèo ở mé trên, chỗ bệ đá sau vũng nước rộng. Người lái đò không có mái chèo thì chỉ là người ngồi trong thuyền thôi."
+    }
+   ]
+  },
+  {
+   "id": "luu_wait",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Mái chèo ở trên bệ đá phía đông. Tôi với không tới. Tôi giỏi đường ngang, đường lên thì kém."
+    }
+   ]
+  },
+  {
+   "id": "luu_2",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Nó đây rồi. Cậu nhìn chỗ này, ông tôi mòn một nửa, bố tôi mòn một nửa. Phần tôi mới lõm được chút xíu."
+    },
+    {
+     "who": "Lưu",
+     "text": "Cậu nhận cho tôi chỗ san hô này. Khách đi đò thì trả tiền cho tôi, còn cậu trả lại nghề cho tôi, tôi phải trả lại cậu."
+    },
+    {
+     "who": "Lép",
+     "text": "Vậy sông chạy về đâu mất rồi ạ?"
+    },
+    {
+     "who": "Lưu",
+     "text": "Xuống. Cứ đi theo tiếng thác. Nước mà quên đường thì nó toàn đi xuống."
+    }
+   ]
+  },
+  {
+   "id": "luu_3",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Tôi đang tập chèo trên cạn. Tới giờ đi được hai gang tay."
+    }
+   ]
+  },
+  {
+   "id": "luu_meet",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Có con thuyền đang trôi... trong không khí!"
+    },
+    {
+     "who": "Lưu",
+     "text": "Bám sát mạn thuyền nhé. Tôi vừa chèo qua cái thác.",
+     "face": "luu"
+    }
+   ]
+  },
+  {
+   "id": "luu_4",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Tôi nghe thấy sông. Nó ở dưới này, nó cuộn quanh thành phố này mà ngủ."
+    },
+    {
+     "who": "SON",
+     "text": "Con cá phía trước giữ nó sao?"
+    },
+    {
+     "who": "Lưu",
+     "text": "Đừng gọi nó là quái. Đêm thành phố chìm, nó đội mái vòm lên lưng để dân có không khí mà thở. Ông tôi chở những người cuối cùng ra khỏi đây. Ông kể là nó nháy mắt chào."
+    },
+    {
+     "who": "Lưu",
+     "text": "Nó tưởng ngoài kia bão chưa tan. Chừng nào nó còn tưởng thế, nó sẽ còn giữ nước lại."
+    },
+    {
+     "who": "Lép",
+     "text": "Vậy mình phải bảo nó là trời tạnh rồi!"
+    }
+   ]
+  },
+  {
+   "id": "luu_5",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Nó há miệng ra thì nhìn vào mắt nó, đừng nhìn vào răng. Răng thì nhiều lắm, đếm không kịp."
+    }
+   ]
+  },
+  {
+   "id": "luu_6",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Nó nháy mắt với tôi. Đúng như ông kể."
+    }
+   ]
+  },
+  {
+   "id": "luu_thuy_end",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Cậu nghe kìa! Nó chảy rồi! Nó nhớ ra rồi!"
+    },
+    {
+     "who": "Lép",
+     "text": "Thuyền anh nổi lên rồi kìa! Khoan, dây buộc đâu ạ?"
+    },
+    {
+     "who": "Lưu",
+     "text": "Tôi có buộc bao giờ đâu. Mười hai năm nó có trôi đi đâu mất."
+    },
+    {
+     "who": "Lưu",
+     "text": "Lên đi, tôi chở. Khách đầu tiên thì không lấy tiền."
+    },
+    {
+     "who": "SON",
+     "text": "Chúng tôi phải đi về phía lửa."
+    },
+    {
+     "who": "Lưu",
+     "text": "Phía tây kia hả. Nóng lắm. Tôi chở được tới chỗ nước bắt đầu sôi thôi. Đoạn còn lại, cậu nhớ rằng sau lưng cậu có một dòng sông."
+    }
+   ]
+  },
+  {
+   "id": "luu_7",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Hôm nay chở được ba con vịt với một ông già kể chuyện ma. Nghề đang lên."
+    }
+   ]
+  },
+  {
+   "id": "trai_1",
+   "lines": [
+    {
+     "who": "Ngọc Trai",
+     "text": "..."
+    },
+    {
+     "who": "Lép",
+     "text": "Chào bạn! Bạn tên gì?"
+    },
+    {
+     "who": "Ngọc Trai",
+     "text": "...!"
+    },
+    {
+     "who": "Lép",
+     "text": "Bạn ấy chỉ gật thôi, SON. Bạn ấy có viên ngọc trong tay kìa."
+    },
+    {
+     "who": "Lép",
+     "text": "Bạn ấy chỉ vào ba cái cửa cống. Rồi lăn viên ngọc... sang bên phải. Rồi sang bên trái. Rồi dừng ở giữa."
+    },
+    {
+     "who": "Ngọc Trai",
+     "text": "...!!"
+    },
+    {
+     "who": "Lép",
+     "text": "Gật mạnh lắm! Tớ nghĩ là mình đoán đúng rồi. Hoặc là bạn ấy đang nhảy."
+    }
+   ]
+  },
+  {
+   "id": "trai_wait",
+   "lines": [
+    {
+     "who": "Ngọc Trai",
+     "text": "..."
+    },
+    {
+     "who": "Lép",
+     "text": "Viên ngọc lại lăn: phải, trái, rồi giữa. Bạn ấy kiên nhẫn ghê."
+    }
+   ]
+  },
+  {
+   "id": "sluices_done",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Nước chảy qua cả ba cửa! Thác đổ mạnh lên rồi!"
+    },
+    {
+     "who": "Ngọc Trai",
+     "text": "...!!!"
+    },
+    {
+     "who": "Lép",
+     "text": "Bạn ấy vỗ tay mà nước bắn hết vào tớ!"
+    }
+   ]
+  },
+  {
+   "id": "trai_2",
+   "lines": [
+    {
+     "who": "Ngọc Trai",
+     "text": "..."
+    },
+    {
+     "who": "Lép",
+     "text": "Bạn ấy đưa cho cậu cái bình. Bạn ấy chỉ lên trời, rồi chỉ xuống nước, rồi chỉ vào tim."
+    },
+    {
+     "who": "SON",
+     "text": "Tôi hiểu."
+    },
+    {
+     "who": "Lép",
+     "text": "Cậu hiểu á? Nghĩa là gì?"
+    },
+    {
+     "who": "SON",
+     "text": "Cảm ơn."
+    },
+    {
+     "who": "Ngọc Trai",
+     "text": "...!"
+    },
+    {
+     "who": "Lép",
+     "text": "Gật rồi! Sao cậu giỏi thế!"
+    }
+   ]
+  },
+  {
+   "id": "trai_3",
+   "lines": [
+    {
+     "who": "Ngọc Trai",
+     "text": "..."
+    },
+    {
+     "who": "Lép",
+     "text": "Bạn ấy đang nghe thác. Mình đứng nghe cùng một lúc đi."
+    }
+   ]
+  },
+  {
+   "id": "trai_4",
+   "lines": [
+    {
+     "who": "Ngọc Trai",
+     "text": "Chào."
+    },
+    {
+     "who": "Lép",
+     "text": "BẠN ẤY NÓI RỒI! SON! Bạn ấy vừa NÓI!"
+    },
+    {
+     "who": "Ngọc Trai",
+     "text": "..."
+    },
+    {
+     "who": "Lép",
+     "text": "Thôi, một chữ cũng được. Chữ đẹp mà."
+    }
+   ]
+  },
+  {
+   "id": "den_1",
+   "lines": [
+    {
+     "who": "Người Gác Đèn",
+     "text": "Ai đó? Nói to lên. Tôi gác đèn, nên tôi nhìn xa thì giỏi, nhìn gần thì chịu."
+    },
+    {
+     "who": "SON",
+     "text": "Tôi là SON."
+    },
+    {
+     "who": "Người Gác Đèn",
+     "text": "Con trai à. Tốt. Tôi cũng từng có một đứa ở ngoài khơi."
+    },
+    {
+     "who": "Người Gác Đèn",
+     "text": "Đèn này tắt đúng đêm nó về. Tôi đã thắp lại mỗi đêm từ đó, nhưng bấc thì hết rồi. Tôi thắp bằng... thói quen."
+    },
+    {
+     "who": "Lép",
+     "text": "Bấc đèn ở đâu ạ?"
+    },
+    {
+     "who": "Người Gác Đèn",
+     "text": "Rơi xuống hang ngập phía dưới. Ở đó tối, tôi biết chứ. Tại tôi mà nó tối."
+    }
+   ]
+  },
+  {
+   "id": "den_wait",
+   "lines": [
+    {
+     "who": "Người Gác Đèn",
+     "text": "Đáy hang ngập, chính giữa. Bơi từ bong bóng này sang bong bóng kia. Đừng vội mà cũng đừng ngắm cảnh."
+    }
+   ]
+  },
+  {
+   "id": "den_2",
+   "lines": [
+    {
+     "who": "Người Gác Đèn",
+     "text": "Bấc... Đưa đây. Tay tôi run, nhưng tay nào thắp đèn mà chẳng run."
+    },
+    {
+     "who": "Lép",
+     "text": "Sáng rồi! Sáng xuống tận đáy luôn!"
+    },
+    {
+     "who": "Người Gác Đèn",
+     "text": "Cậu có thấy thuyền nào không? ...Thôi, không cần trả lời. Đèn đâu phải để thấy thuyền. Đèn là để thuyền thấy."
+    },
+    {
+     "who": "Người Gác Đèn",
+     "text": "Cầm lấy viên ngọc này. Sóng đem tới, chắc là trả tiền đèn."
+    }
+   ]
+  },
+  {
+   "id": "den_3",
+   "lines": [
+    {
+     "who": "Người Gác Đèn",
+     "text": "Đêm qua có người nháy đèn lại với tôi. Ở tít dưới sâu. Chắc là cá. Nhưng tôi cứ chào."
+    }
+   ]
+  },
+  {
+   "id": "den_4",
+   "lines": [
+    {
+     "who": "Người Gác Đèn",
+     "text": "Con cá đó. Hóa ra nó nhìn thấy đèn của tôi suốt. Nó tưởng tôi giữ đèn cho nó."
+    },
+    {
+     "who": "Lép",
+     "text": "Thế ông trả lời sao ạ?"
+    },
+    {
+     "who": "Người Gác Đèn",
+     "text": "Tôi bảo: ừ."
+    }
+   ]
+  },
+  {
+   "id": "thuy_rain",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "SON... mưa đang rơi lên."
+    },
+    {
+     "who": "SON",
+     "text": "Nó đang về trời."
+    },
+    {
+     "who": "Lép",
+     "text": "Tớ mở miệng ra hứng mà chẳng được giọt nào. Phải trồng cây chuối mới uống được."
+    }
+   ]
+  },
+  {
+   "id": "thuy_falls",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Con hạc nước! Nó bay ngược dòng thác kìa!"
+    },
+    {
+     "who": "SON",
+     "text": "Nó bay về đầu nguồn."
+    },
+    {
+     "who": "Lép",
+     "text": "Tớ chúc nó đừng quên đường. Ở đây hay quên lắm."
+    }
+   ]
+  },
+  {
+   "id": "thuy_deep",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Cá voi! Lần này thì có nước thật rồi!"
+    },
+    {
+     "who": "SON",
+     "text": "Nó đang hát."
+    },
+    {
+     "who": "Lép",
+     "text": "Tớ nghe bằng bụng ấy. Nghe như \"về nhà ăn cơm\"."
+    }
+   ]
+  },
+  {
+   "id": "thuy_flood",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Cái gì ầm ầm thế? Đập vỡ rồi! Nước tới kìa!"
+    }
+   ]
+  },
+  {
+   "id": "thuy_after",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Ướt hết cả rồi. Tớ kêu xèo xèo luôn đây này. Đừng lo, tớ chưa tắt."
+    }
+   ]
+  },
+  {
+   "id": "power_dive",
+   "lines": [
+    {
+     "who": "SON",
+     "text": "Nước không đẩy tôi ra nữa."
+    },
+    {
+     "who": "Lép",
+     "text": "Cậu là lửa mà! Sao cậu không xèo?"
+    },
+    {
+     "who": "SON",
+     "text": "Nó bảo nó nhớ có một ngọn lửa từng sưởi cho nó."
+    }
+   ]
+  },
+  {
+   "id": "power_bash",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Cậu vừa đạp lên một giọt nước rồi bay đi!"
+    },
+    {
+     "who": "SON",
+     "text": "Tôi mượn sức nó. Nó đang định đi hướng kia sẵn rồi."
+    }
+   ]
+  },
+  {
+   "id": "power_thuy",
+   "lines": [
+    {
+     "who": "SON",
+     "text": "Đừng giữ. Cứ để nó đưa đi."
+    },
+    {
+     "who": "Lép",
+     "text": "Cánh hoa màu xanh biển! Bốn cánh rồi! Cậu có mùi như... như lúc tắm xong."
+    },
+    {
+     "who": "SON",
+     "text": "Thơm à?"
+    },
+    {
+     "who": "Lép",
+     "text": "Ừ! Trước đó cậu có mùi khét."
+    }
+   ]
+  },
+  {
+   "id": "megalo_intro",
+   "lines": [
+    {
+     "who": "Megalodon",
+     "text": "BÃO... CHƯA... TAN. VÀO TRONG... ĐI."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó đang che cho mấy ngôi nhà trống kìa. Nó không biết là chẳng còn ai trong đó."
+    }
+   ]
+  },
+  {
+   "id": "megalo_phase2",
+   "lines": [
+    {
+     "who": "Megalodon",
+     "text": "NƯỚC... LẠI LÊN. GIỮ... LẤY... VÒM."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó há miệng kìa! Nhiều răng quá, SON ơi!"
+    }
+   ]
+  },
+  {
+   "id": "megalo_phase3",
+   "lines": [
+    {
+     "who": "Megalodon",
+     "text": "TA... CÒN... ĐỘI ĐƯỢC. TA... CÒN..."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó mệt lắm rồi mà nó không chịu buông!"
+    }
+   ]
+  },
+  {
+   "id": "megalo_end",
+   "lines": [
+    {
+     "who": "Megalodon",
+     "text": "TRỜI... SÁNG... CHƯA?"
+    },
+    {
+     "who": "SON",
+     "text": "Sáng rồi. Mọi người về bờ hết rồi."
+    },
+    {
+     "who": "Megalodon",
+     "text": "Tốt... Lưng ta... mỏi quá."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó nháy mắt kìa, SON! Nháy lại đi, nhanh lên!"
+    }
+   ]
+  },
+  {
+   "id": "nhat_1",
+   "lines": [
+    {
+     "who": "Nhật",
+     "text": "Dừng ở đó. Cậu là lửa."
+    },
+    {
+     "who": "SON",
+     "text": "Tôi là SON."
+    },
+    {
+     "who": "Nhật",
+     "text": "Ừ, nhưng mà cậu là lửa. Tôi nhìn ra ngay. Bà tổ của tôi là người đầu tiên thắp được nó."
+    },
+    {
+     "who": "Lép",
+     "text": "Người đầu tiên luôn á? Của cả thế giới?"
+    },
+    {
+     "who": "Nhật",
+     "text": "Bà bị lạnh tay. Em bà lạnh hơn. Thế là bà cọ hai cái que vào nhau suốt một đêm. Chuyện chỉ có vậy thôi."
+    },
+    {
+     "who": "Nhật",
+     "text": "Ngọn lửa đó lớn lên, mọc cánh, rồi thành Hỏa Phượng. Giờ nó đốt mọi thứ. Nó đốt cả nhà tôi, mà nhà tôi là nhà nó."
+    },
+    {
+     "who": "Nhật",
+     "text": "Bà để lại một hòn than. Hòn than đầu tiên. Tôi làm rơi nó ngoài đồng tro lúc bỏ chạy. Tôi chưa bao giờ nói chuyện này với ai."
+    }
+   ]
+  },
+  {
+   "id": "nhat_wait",
+   "lines": [
+    {
+     "who": "Nhật",
+     "text": "Ở đồng tro có một mỏm đá treo trên hồ lửa. Khí nóng nâng cậu lên được. Tôi thì... tôi sợ lửa. Buồn cười nhỉ. Con cháu nhà thắp lửa đấy."
+    }
+   ]
+  },
+  {
+   "id": "nhat_2",
+   "lines": [
+    {
+     "who": "Nhật",
+     "text": "Nó đây. Bé thế này thôi à? Hồi nhỏ tôi nhớ nó to bằng cái đầu tôi."
+    },
+    {
+     "who": "Lép",
+     "text": "Hồi đó đầu bạn bé hơn mà."
+    },
+    {
+     "who": "Nhật",
+     "text": "Nó còn ấm, SON ạ. Mấy nghìn năm rồi mà vẫn ấm."
+    },
+    {
+     "who": "Nhật",
+     "text": "Cậu cầm đi. Cầm thật ấy. Lõi của nó là một mẩu tim đất, bà tôi bảo thế. Tôi chỉ cần giữ câu chuyện là đủ."
+    }
+   ]
+  },
+  {
+   "id": "nhat_3",
+   "lines": [
+    {
+     "who": "Nhật",
+     "text": "Tôi sẽ đi lên miệng lửa. Tôi sẽ đi chậm, và tôi sẽ run suốt dọc đường. Nhưng tôi sẽ đi."
+    }
+   ]
+  },
+  {
+   "id": "nhat_meet",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Có ai đang tới. Đi mà run bần bật ấy."
+    },
+    {
+     "who": "Nhật",
+     "text": "Tôi... tới rồi. Đừng nhìn đầu gối của tôi.",
+     "face": "nhat"
+    }
+   ]
+  },
+  {
+   "id": "nhat_4",
+   "lines": [
+    {
+     "who": "Nhật",
+     "text": "Nó ở trong đó. Hồi bé tôi được nó ru ngủ. Nó khép cánh lại quanh cái nôi, và cả mùa đông tôi không biết lạnh là gì."
+    },
+    {
+     "who": "SON",
+     "text": "Vì sao nó đốt mọi thứ?"
+    },
+    {
+     "who": "Nhật",
+     "text": "Bacterian ăn hết hơi ấm. Người ta kêu lạnh. Nó nghe thấy, nên nó cháy to hơn. Người ta kêu nóng, kêu đau, nhưng nó chỉ còn nghe được chữ lạnh."
+    },
+    {
+     "who": "Nhật",
+     "text": "Nó sợ nếu nó nhỏ lại thì tất cả chúng tôi sẽ chết cóng. Cậu là lửa. Cậu bảo nó đi. Lửa nhỏ thì vẫn là lửa."
+    }
+   ]
+  },
+  {
+   "id": "nhat_5",
+   "lines": [
+    {
+     "who": "Nhật",
+     "text": "Nó vỗ cánh theo nhịp ru. Một, hai, nghỉ. Một, hai, nghỉ. Nhảy vào nhịp nghỉ ấy."
+    }
+   ]
+  },
+  {
+   "id": "nhat_6",
+   "lines": [
+    {
+     "who": "Nhật",
+     "text": "Tôi hết run rồi. Cậu xem này, tay tôi đứng yên."
+    }
+   ]
+  },
+  {
+   "id": "nhat_hoa_end",
+   "lines": [
+    {
+     "who": "Nhật",
+     "text": "Nó đậu trên mái nhà tôi. Bé bằng con gà. Nó sưởi vừa đúng một căn phòng."
+    },
+    {
+     "who": "Lép",
+     "text": "Bằng con gà thôi á? Cho tớ xem với!"
+    },
+    {
+     "who": "Nhật",
+     "text": "Nó mổ đấy. Yêu mới mổ."
+    },
+    {
+     "who": "Nhật",
+     "text": "SON này. Năm cánh hoa của cậu sáng hết rồi. Lúc nãy đất dưới chân tôi thở một cái, như thể có gì đó rất to vừa nhận ra là cậu đang tới."
+    },
+    {
+     "who": "SON",
+     "text": "Tôi biết. Tôi cũng nghe thấy."
+    },
+    {
+     "who": "Nhật",
+     "text": "Lối xuống ở phía tây khu rừng. Nếu lạnh thì nghĩ tới bà tổ của tôi. Hai cái que, một đêm."
+    }
+   ]
+  },
+  {
+   "id": "nhat_7",
+   "lines": [
+    {
+     "who": "Nhật",
+     "text": "Tôi đang tập nhóm bếp. Hôm nay cháy có một góc áo. Tiến bộ rồi."
+    }
+   ]
+  },
+  {
+   "id": "phao_1",
+   "lines": [
+    {
+     "who": "Thợ Pháo",
+     "text": "Đừng hắt hơi! ...Được rồi, giờ thì hắt đi. Chào hai cậu, tôi làm pháo hoa."
+    },
+    {
+     "who": "Lép",
+     "text": "Pháo hoa! Loại nổ đùng đùng á?"
+    },
+    {
+     "who": "Thợ Pháo",
+     "text": "Loại nở. Nổ thì ai cũng làm được. Tôi có quả pháo cuối cùng, để dành cho ngày trời hết khói. Nhưng cuộn ngòi thì rơi mất, trên cái bệ đá sau hồ lửa rộng."
+    },
+    {
+     "who": "SON",
+     "text": "Trời hết khói thì anh bắn à?"
+    },
+    {
+     "who": "Thợ Pháo",
+     "text": "Tôi hứa với cả xóm thế. Xóm không còn ai, nhưng lời hứa thì vẫn còn nguyên."
+    }
+   ]
+  },
+  {
+   "id": "phao_wait",
+   "lines": [
+    {
+     "who": "Thợ Pháo",
+     "text": "Cuộn ngòi buộc nơ đỏ. Tôi buộc nơ cho mọi thứ dễ cháy. Để nhớ mà cẩn thận."
+    }
+   ]
+  },
+  {
+   "id": "phao_2",
+   "lines": [
+    {
+     "who": "Thợ Pháo",
+     "text": "Nơ vẫn còn! Khô ráo! Cậu tuyệt vời!"
+    },
+    {
+     "who": "Thợ Pháo",
+     "text": "Tôi sẽ lắp nó ngay. À, cầm mấy cái này. Đồ bỏ đi của tôi, nhưng quái giẫm vào thì nó không nghĩ là đồ bỏ đi đâu."
+    }
+   ]
+  },
+  {
+   "id": "phao_3",
+   "lines": [
+    {
+     "who": "Thợ Pháo",
+     "text": "Tôi ngồi canh trời. Hôm nào thấy đúng một ngôi sao là tôi bắn."
+    }
+   ]
+  },
+  {
+   "id": "phao_4",
+   "lines": [
+    {
+     "who": "Thợ Pháo",
+     "text": "Cậu thấy không? Cậu có thấy không?! Nó nở kín cả trời! Tôi khóc tới mức suýt dập tắt quả thứ hai!"
+    },
+    {
+     "who": "Lép",
+     "text": "Hóa ra có quả thứ hai!"
+    },
+    {
+     "who": "Thợ Pháo",
+     "text": "Luôn luôn có quả thứ hai."
+    }
+   ]
+  },
+  {
+   "id": "tro_1",
+   "lines": [
+    {
+     "who": "Tro Bay",
+     "text": "Uuuu... Ta là hồn ma của đồng tro... Hãy run sợ..."
+    },
+    {
+     "who": "Lép",
+     "text": "Chào ông ạ!"
+    },
+    {
+     "who": "Tro Bay",
+     "text": "Cháu không run à? Dạo này chẳng ai run cho ông cả."
+    },
+    {
+     "who": "Tro Bay",
+     "text": "Ông kể chuyện ma ngày xưa. Bọn trẻ ngồi quanh ba đống lửa, ông kể tới đoạn hay thì cả ba cùng phụt sáng. Hồi đó ông chỉ có mỗi nghề ấy."
+    },
+    {
+     "who": "Tro Bay",
+     "text": "Giờ lửa tắt hết. Mà kể chuyện ma trong bóng tối thì tối quá, ông tự sợ. Cháu thắp cả ba lên giúp ông với. Phải nhanh, gió ở đây tính hay thổi phù một cái."
+    }
+   ]
+  },
+  {
+   "id": "tro_wait",
+   "lines": [
+    {
+     "who": "Tro Bay",
+     "text": "Đánh vào chậu lửa là nó cháy. Cả ba phải cùng sáng thì mới ra không khí. Chạy nhanh lên, một ngọn cháy chừng tám giây thôi."
+    }
+   ]
+  },
+  {
+   "id": "braziers_done",
+   "lines": [
+    {
+     "who": "Tro Bay",
+     "text": "VÀ RỒI... CÁNH CỬA... MỞ RA!"
+    },
+    {
+     "who": "Lép",
+     "text": "Á!"
+    },
+    {
+     "who": "Tro Bay",
+     "text": "Kêu rồi! Có đứa kêu rồi! Ôi, ông hạnh phúc quá."
+    }
+   ]
+  },
+  {
+   "id": "tro_2",
+   "lines": [
+    {
+     "who": "Tro Bay",
+     "text": "Chuyện này ông chưa kể ai. Ngày xưa có một người đàn bà gieo một bông hoa xuống tận đáy Trái Đất. Bà gieo cả một hạt thứ sáu, bé tí, lép kẹp, không ai biết để làm gì."
+    },
+    {
+     "who": "Lép",
+     "text": "...Hạt lép ạ?"
+    },
+    {
+     "who": "Tro Bay",
+     "text": "Người ta hỏi, bà bảo: hoa thì có cánh, nhưng cánh phải mọc quanh một cái gì đó chứ."
+    },
+    {
+     "who": "Lép",
+     "text": "SON... Chuyện này không giống chuyện ma lắm."
+    },
+    {
+     "who": "Tro Bay",
+     "text": "Chuyện ma hay là chuyện làm người ta nổi da gà. Cầm lấy cái bình này. Ông uống không được, uống vào nó cứ rơi qua người ông."
+    }
+   ]
+  },
+  {
+   "id": "tro_3",
+   "lines": [
+    {
+     "who": "Tro Bay",
+     "text": "Tối nay ông kể chuyện \"Con than biết đi\". Có thật đấy, nó đang đứng trước mặt ông này."
+    }
+   ]
+  },
+  {
+   "id": "tro_4",
+   "lines": [
+    {
+     "who": "Tro Bay",
+     "text": "Ông lên tận đây xem phượng ngủ. Ông định kể cho nó nghe một chuyện ma. Chuyện nhẹ thôi."
+    }
+   ]
+  },
+  {
+   "id": "hoa_phoenix",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Một con chim lửa! Nó nở ra từ khói kìa!"
+    },
+    {
+     "who": "SON",
+     "text": "Nó đang tìm ai đó."
+    },
+    {
+     "who": "Lép",
+     "text": "Cái bóng của nó che lên mấy căn nhà cháy. Như kiểu nó đang ấp ấy."
+    }
+   ]
+  },
+  {
+   "id": "hoa_book",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Cuốn sách bằng tàn lửa! Trang nào cũng vẽ một cái bếp."
+    },
+    {
+     "who": "SON",
+     "text": "Mỗi trang là một nhà."
+    },
+    {
+     "who": "Lép",
+     "text": "Trang cuối trống. Chắc là để dành cho mình."
+    }
+   ]
+  },
+  {
+   "id": "hoa_fall",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Cây cháy đổ kìa! Nó đổ dây chuyền luôn!"
+    }
+   ]
+  },
+  {
+   "id": "hoa_after",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Tớ là than mà tớ còn thấy nóng. Khu rừng này quá đáng thật."
+    }
+   ]
+  },
+  {
+   "id": "power_glide",
+   "lines": [
+    {
+     "who": "SON",
+     "text": "Lưng tôi vừa mọc ra cái gì đó."
+    },
+    {
+     "who": "Lép",
+     "text": "Cánh! Cánh bằng lửa! Hơi nóng nâng cậu lên kìa!"
+    },
+    {
+     "who": "SON",
+     "text": "Nó bảo đừng vùng vẫy. Cứ dang tay ra."
+    }
+   ]
+  },
+  {
+   "id": "power_hoa",
+   "lines": [
+    {
+     "who": "SON",
+     "text": "Lửa trong tôi không còn gào nữa. Nó hát."
+    },
+    {
+     "who": "Lép",
+     "text": "Cánh hoa thứ năm! Năm cánh đủ rồi! Cậu có mùi như bếp nhà ai lúc năm giờ chiều."
+    },
+    {
+     "who": "SON",
+     "text": "Tôi thích mùi đó."
+    },
+    {
+     "who": "Lép",
+     "text": "Tớ cũng thế. Tớ thích từ trước khi tớ biết nó là mùi gì."
+    }
+   ]
+  },
+  {
+   "id": "phuong_intro",
+   "lines": [
+    {
+     "who": "Hỏa Phượng",
+     "text": "LẠNH... AI... ĐANG... LẠNH?"
+    },
+    {
+     "who": "Nhật",
+     "text": "Con không lạnh nữa! Mẹ phượng ơi, con không lạnh!",
+     "face": "nhat"
+    },
+    {
+     "who": "Lép",
+     "text": "Nó không nghe thấy. Lửa của nó kêu to quá."
+    }
+   ]
+  },
+  {
+   "id": "phuong_phase2",
+   "lines": [
+    {
+     "who": "Hỏa Phượng",
+     "text": "TA... CHÁY... THÊM... CHO."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó vỗ cánh rồi! Một, hai, nghỉ! Nhảy theo nhịp đi!"
+    }
+   ]
+  },
+  {
+   "id": "phuong_phase3",
+   "lines": [
+    {
+     "who": "Hỏa Phượng",
+     "text": "ĐỪNG... TẮT. TA... KHÔNG ĐƯỢC... TẮT."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó sợ kìa, SON. Nó sợ hệt như tớ hồi đầu."
+    }
+   ]
+  },
+  {
+   "id": "phuong_end",
+   "lines": [
+    {
+     "who": "Hỏa Phượng",
+     "text": "NẾU TA... NHỎ LẠI... CÁC CON... CÓ LẠNH KHÔNG?"
+    },
+    {
+     "who": "SON",
+     "text": "Lửa nhỏ thì người ta mới ngồi lại gần được."
+    },
+    {
+     "who": "Hỏa Phượng",
+     "text": "...À. Ta... quên mất. Ngồi... gần."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó bé lại rồi. Bé xíu. Ấm ghê."
+    }
+   ]
+  },
+  {
+   "id": "mien_loi",
+   "lines": [
+    {
+     "who": "Mien",
+     "text": "Tôi đi cùng rễ cây xuống được tới đây thôi. Cả khu rừng gửi cho cậu một câu: cứ thở đều."
+    }
+   ]
+  },
+  {
+   "id": "thach_loi",
+   "lines": [
+    {
+     "who": "Thạch",
+     "text": "Ta... chạy đấy. Lần đầu... trong đời. Đừng... kể ai. Cháu... đứng vững nhé."
+    }
+   ]
+  },
+  {
+   "id": "luu_loi",
+   "lines": [
+    {
+     "who": "Lưu",
+     "text": "Sông nào rồi cũng xuống tới đây cả. Lúc về, cậu cứ xuôi theo tôi. Tôi đợi. Tôi quen đợi rồi."
+    }
+   ]
+  },
+  {
+   "id": "nhat_loi",
+   "lines": [
+    {
+     "who": "Nhật",
+     "text": "Con phượng nằm trong áo tôi này, nó đòi đi. Hai cái que, một đêm. Cậu nhớ chưa?"
+    }
+   ]
+  },
+  {
+   "id": "oru_loi",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Cậu về rồi. Em gái ta gieo một bông hoa xuống đáy Trái Đất, và ta cứ tưởng nó gieo cho Trái Đất."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Nó gieo cho cậu đấy. Để cậu có chỗ mà về."
+    }
+   ]
+  },
+  {
+   "id": "loi_flower",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Năm bông hoa ánh sáng... Mỗi bông một màu. Chúng nó xoay quanh một chỗ trống kìa."
+    },
+    {
+     "who": "SON",
+     "text": "Thiếu nhụy hoa."
+    },
+    {
+     "who": "Lép",
+     "text": "Ừ... Bé nhỉ, chỗ trống ấy. Bé bằng tớ."
+    }
+   ]
+  },
+  {
+   "id": "lep_core",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "SON này. Dừng lại chút được không?"
+    },
+    {
+     "who": "Lép",
+     "text": "Tớ nghĩ ra rồi. Hạt thứ sáu ấy. Cái hạt lép trong túi áo ấy."
+    },
+    {
+     "who": "SON",
+     "text": "Là cậu."
+    },
+    {
+     "who": "Lép",
+     "text": "Tớ cứ tưởng tớ là đốm than rơi ra lúc cậu nở. Hóa ra tớ là chỗ mà mấy cánh hoa phải mọc quanh."
+    },
+    {
+     "who": "Lép",
+     "text": "Tớ sợ lắm. Bé Hạt bảo nứt ra thì hơi nhột. Nhưng tớ không sợ nhột. Tớ sợ... xong rồi thì cậu đi một mình."
+    },
+    {
+     "who": "SON",
+     "text": "Tôi chưa bao giờ đi một mình."
+    },
+    {
+     "who": "Lép",
+     "text": "...Ừ. Ừ nhỉ. Vậy đi thôi. Đi nhanh kẻo tớ đổi ý."
+    }
+   ]
+  },
+  {
+   "id": "honmang_intro",
+   "lines": [
+    {
+     "who": "Hỗn Mang Lõi",
+     "text": "ĐÓI."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó mặc giáp của cả năm vùng. Nó ăn mà chẳng no được cái gì cả."
+    },
+    {
+     "who": "SON",
+     "text": "Giáp nó đổi màu thì mình đổi vũ khí."
+    }
+   ]
+  },
+  {
+   "id": "honmang_phase2",
+   "lines": [
+    {
+     "who": "Hỗn Mang Lõi",
+     "text": "NỮA. NỮA. NỮA."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó bắt chước con vượn! Rồi con rết! Mình đánh mấy con này rồi, mình biết hết!"
+    }
+   ]
+  },
+  {
+   "id": "honmang_phase3",
+   "lines": [
+    {
+     "who": "Hỗn Mang Lõi",
+     "text": "KHÔNG... ĐẦY. KHÔNG BAO GIỜ... ĐẦY."
+    },
+    {
+     "who": "Lép",
+     "text": "Mẹ cậu bảo đừng thắng nó. SON... tớ biết phải làm gì rồi."
+    }
+   ]
+  },
+  {
+   "id": "honmang_end",
+   "lines": [
+    {
+     "who": "Hỗn Mang Lõi",
+     "text": "CÁI... GÌ... ĐÂY?"
+    },
+    {
+     "who": "SON",
+     "text": "Một bông hoa. Cho ngươi."
+    },
+    {
+     "who": "Hỗn Mang Lõi",
+     "text": "KHÔNG... ĂN... ĐƯỢC."
+    },
+    {
+     "who": "Lép",
+     "text": "Không phải để ăn đâu. Để ngửi thôi. Thử đi, thơm lắm."
+    },
+    {
+     "who": "Hỗn Mang Lõi",
+     "text": "..."
+    },
+    {
+     "who": "Hỗn Mang Lõi",
+     "text": "À... Hết... đói... rồi."
+    },
+    {
+     "who": "Lép",
+     "text": "Nó tan ra thành phấn hoa kìa..."
+    }
+   ]
+  },
+  {
+   "id": "five_petals",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Đấy. Chỗ của tớ."
+    },
+    {
+     "who": "SON",
+     "text": "Cậu có chắc không?"
+    },
+    {
+     "who": "Lép",
+     "text": "Không. Nhưng tớ có mặt."
+    },
+    {
+     "who": "Lép",
+     "text": "Nứt rồi này... Nhột thật! Ha ha! Bé Hạt nói đúng!"
+    },
+    {
+     "who": "Lép",
+     "text": "SON ơi, tớ thấy hết! Mien đang tưới cây! Bác Thạch vừa bước một bước! Anh Lưu chở vịt!"
+    },
+    {
+     "who": "Lép",
+     "text": "Tớ để lại đây một nửa thôi nhé. Trong này chật, mà nửa kia thì đã hứa đi với cậu rồi."
+    },
+    {
+     "who": "SON",
+     "text": "...Cảm ơn cậu, Lép."
+    },
+    {
+     "who": "Lép",
+     "text": "Tớ hết lép rồi! À mà cứ gọi tớ là Lép. Tớ quen rồi."
+    }
+   ]
+  },
+  {
+   "id": "lep_loi_end",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Cậu về rồi! Tớ mọc lên ở đây trước, đợi cậu nãy giờ. Tớ có HAI cái lá này, thấy không?"
+    },
+    {
+     "who": "SON",
+     "text": "Cái thứ hai mọc lệch."
+    },
+    {
+     "who": "Lép",
+     "text": "Lệch mới đẹp!"
+    },
+    {
+     "who": "Lép",
+     "text": "Mọi người bảo Trái Đất thở lại rồi. Tớ biết, vì tớ đang nằm trong ngực nó mà. Nó thở nhột lắm."
+    },
+    {
+     "who": "Lép",
+     "text": "Giờ mình đi đâu?"
+    },
+    {
+     "who": "SON",
+     "text": "Về nhà."
+    },
+    {
+     "who": "Lép",
+     "text": "Nhà ở đâu?"
+    },
+    {
+     "who": "SON",
+     "text": "Ở chỗ có mùi bếp lúc năm giờ chiều."
+    },
+    {
+     "who": "Lép",
+     "text": "À! Tớ ngửi thấy rồi. Lối này!"
+    }
+   ]
+  },
+  {
+   "id": "lep_loi2",
+   "lines": [
+    {
+     "who": "Lép",
+     "text": "Tớ vẫn ở đây mà. Cả ở kia nữa. Và ở dưới đó nữa. Tớ nhiều lắm."
+    }
+   ]
   }
  ],
  "npcs": [
@@ -2407,6 +4540,10 @@
    "name": "Lão Oru",
    "voice": 0.72,
    "talks": [
+    {
+     "need": "loi_restored",
+     "dialog": "oru_loi"
+    },
     {
      "need": "kim_restored",
      "unless": "oru_end",
@@ -2498,7 +4635,18 @@
    "id": "lep",
    "name": "Lép",
    "voice": 1.65,
-   "talks": []
+   "talks": [
+    {
+     "need": "loi_restored",
+     "unless": "lep_loiend",
+     "dialog": "lep_loi_end",
+     "set": "lep_loiend"
+    },
+    {
+     "need": "lep_loiend",
+     "dialog": "lep_loi2"
+    }
+   ]
   },
   {
    "id": "vui",
@@ -2531,6 +4679,10 @@
    "name": "Mien",
    "voice": 1.22,
    "talks": [
+    {
+     "need": "visit_HanhLang|mien_mocend",
+     "dialog": "mien_loi"
+    },
     {
      "need": "moc_restored",
      "unless": "mien_mocend",
@@ -2840,6 +4992,45 @@
    "voice": 0.5,
    "talks": [
     {
+     "need": "visit_HanhLang|thach_thoend",
+     "dialog": "thach_loi"
+    },
+    {
+     "need": "weights",
+     "unless": "thach_lamp",
+     "dialog": "thach_6",
+     "set": "thach_lamp",
+     "gift": "suong 2,ho_phach 3"
+    },
+    {
+     "need": "tho_restored",
+     "unless": "thach_thoend",
+     "dialog": "thach_tho_end",
+     "set": "thach_thoend"
+    },
+    {
+     "need": "thach_thoend",
+     "dialog": "thach_9"
+    },
+    {
+     "need": "boss_ret",
+     "dialog": "thach_8"
+    },
+    {
+     "need": "thach_home",
+     "unless": "thach_weigh",
+     "dialog": "thach_5",
+     "set": "thach_weigh"
+    },
+    {
+     "need": "thach_lamp",
+     "dialog": "thach_7"
+    },
+    {
+     "need": "thach_weigh",
+     "dialog": "thach_wait2"
+    },
+    {
      "unless": "thach_ask|zone_DaiTanTich_zone_ran",
      "dialog": "thach_1",
      "set": "thach_ask"
@@ -3063,6 +5254,308 @@
     {
      "dialog": "bala_1",
      "set": "bala_met"
+    }
+   ]
+  },
+  {
+   "id": "chuot",
+   "name": "Chuột Đào Hầm",
+   "voice": 1.4,
+   "talks": [
+    {
+     "need": "relic_map1|relic_map2",
+     "unless": "chuot_done",
+     "dialog": "chuot_2",
+     "set": "chuot_done",
+     "gift": "quang_sau 4,cuong 1"
+    },
+    {
+     "need": "tho_restored|chuot_done",
+     "dialog": "chuot_3"
+    },
+    {
+     "need": "boss_ret",
+     "dialog": "chuot_6"
+    },
+    {
+     "need": "chuot_here",
+     "unless": "chuot_told",
+     "dialog": "chuot_4",
+     "set": "chuot_told"
+    },
+    {
+     "need": "chuot_told",
+     "dialog": "chuot_5"
+    },
+    {
+     "unless": "chuot_ask",
+     "dialog": "chuot_1",
+     "set": "chuot_ask"
+    },
+    {
+     "unless": "chuot_done",
+     "dialog": "chuot_wait"
+    },
+    {
+     "dialog": "chuot_3"
+    }
+   ]
+  },
+  {
+   "id": "bagom",
+   "name": "Bà Gốm",
+   "voice": 0.86,
+   "talks": [
+    {
+     "need": "tho_restored|gom_done",
+     "dialog": "gom_4"
+    },
+    {
+     "unless": "gom_ask",
+     "dialog": "gom_1",
+     "set": "gom_ask"
+    },
+    {
+     "need": "relic_shard1|relic_shard2|relic_shard3",
+     "unless": "gom_done",
+     "dialog": "gom_2",
+     "set": "gom_done",
+     "gift": "flask 1"
+    },
+    {
+     "unless": "gom_done",
+     "dialog": "gom_wait"
+    },
+    {
+     "dialog": "gom_3"
+    }
+   ]
+  },
+  {
+   "id": "luu",
+   "name": "Lưu",
+   "voice": 1.06,
+   "talks": [
+    {
+     "need": "relic_oar",
+     "unless": "luu_done",
+     "dialog": "luu_2",
+     "set": "luu_done",
+     "gift": "san_ho_thep 4,cao 2"
+    },
+    {
+     "need": "visit_HanhLang|luu_thuyend",
+     "dialog": "luu_loi"
+    },
+    {
+     "need": "thuy_restored",
+     "unless": "luu_thuyend",
+     "dialog": "luu_thuy_end",
+     "set": "luu_thuyend"
+    },
+    {
+     "need": "luu_thuyend|luu_done",
+     "dialog": "luu_7"
+    },
+    {
+     "need": "boss_megalo",
+     "dialog": "luu_6"
+    },
+    {
+     "need": "luu_here",
+     "unless": "luu_told",
+     "dialog": "luu_4",
+     "set": "luu_told"
+    },
+    {
+     "need": "luu_told",
+     "dialog": "luu_5"
+    },
+    {
+     "unless": "luu_ask",
+     "dialog": "luu_1",
+     "set": "luu_ask"
+    },
+    {
+     "unless": "luu_done",
+     "dialog": "luu_wait"
+    },
+    {
+     "dialog": "luu_3"
+    }
+   ]
+  },
+  {
+   "id": "ngoctrai",
+   "name": "Ngọc Trai",
+   "voice": 1.6,
+   "talks": [
+    {
+     "need": "thuy_restored|trai_done",
+     "dialog": "trai_4"
+    },
+    {
+     "unless": "trai_ask",
+     "dialog": "trai_1",
+     "set": "trai_ask"
+    },
+    {
+     "need": "sluices",
+     "unless": "trai_done",
+     "dialog": "trai_2",
+     "set": "trai_done",
+     "gift": "flask 1"
+    },
+    {
+     "unless": "trai_done",
+     "dialog": "trai_wait"
+    },
+    {
+     "dialog": "trai_3"
+    }
+   ]
+  },
+  {
+   "id": "gacden",
+   "name": "Người Gác Đèn",
+   "voice": 0.74,
+   "talks": [
+    {
+     "need": "relic_wick",
+     "unless": "den_done",
+     "dialog": "den_2",
+     "set": "den_done",
+     "gift": "ngoc_bien_sau 2,suong 2"
+    },
+    {
+     "need": "boss_megalo|den_done",
+     "dialog": "den_4"
+    },
+    {
+     "unless": "den_ask",
+     "dialog": "den_1",
+     "set": "den_ask"
+    },
+    {
+     "unless": "den_done",
+     "dialog": "den_wait"
+    },
+    {
+     "dialog": "den_3"
+    }
+   ]
+  },
+  {
+   "id": "nhat",
+   "name": "Nhật",
+   "voice": 1.12,
+   "talks": [
+    {
+     "need": "relic_ember",
+     "unless": "nhat_done",
+     "dialog": "nhat_2",
+     "set": "nhat_done",
+     "gift": "loi_dia_cau 1,than_loi_do 2"
+    },
+    {
+     "need": "visit_HanhLang|nhat_hoaend",
+     "dialog": "nhat_loi"
+    },
+    {
+     "need": "hoa_restored",
+     "unless": "nhat_hoaend",
+     "dialog": "nhat_hoa_end",
+     "set": "nhat_hoaend"
+    },
+    {
+     "need": "nhat_hoaend|nhat_done",
+     "dialog": "nhat_7"
+    },
+    {
+     "need": "boss_phuong",
+     "dialog": "nhat_6"
+    },
+    {
+     "need": "nhat_here",
+     "unless": "nhat_told",
+     "dialog": "nhat_4",
+     "set": "nhat_told"
+    },
+    {
+     "need": "nhat_told",
+     "dialog": "nhat_5"
+    },
+    {
+     "unless": "nhat_ask",
+     "dialog": "nhat_1",
+     "set": "nhat_ask"
+    },
+    {
+     "unless": "nhat_done",
+     "dialog": "nhat_wait"
+    },
+    {
+     "dialog": "nhat_3"
+    }
+   ]
+  },
+  {
+   "id": "trobay",
+   "name": "Tro Bay",
+   "voice": 0.8,
+   "talks": [
+    {
+     "need": "boss_phuong|tro_done",
+     "dialog": "tro_4"
+    },
+    {
+     "unless": "tro_ask",
+     "dialog": "tro_1",
+     "set": "tro_ask"
+    },
+    {
+     "need": "braziers",
+     "unless": "tro_done",
+     "dialog": "tro_2",
+     "set": "tro_done",
+     "gift": "flask 1"
+    },
+    {
+     "unless": "tro_done",
+     "dialog": "tro_wait"
+    },
+    {
+     "dialog": "tro_3"
+    }
+   ]
+  },
+  {
+   "id": "thophao",
+   "name": "Thợ Pháo",
+   "voice": 1.02,
+   "talks": [
+    {
+     "need": "hoa_restored|phao_done",
+     "dialog": "phao_4"
+    },
+    {
+     "unless": "phao_ask",
+     "dialog": "phao_1",
+     "set": "phao_ask"
+    },
+    {
+     "need": "relic_fuse",
+     "unless": "phao_done",
+     "dialog": "phao_2",
+     "set": "phao_done",
+     "gift": "gai 3,cuong 2"
+    },
+    {
+     "unless": "phao_done",
+     "dialog": "phao_wait"
+    },
+    {
+     "dialog": "phao_3"
     }
    ]
   }
@@ -3573,6 +6066,376 @@
      "hint": "Cụ đứng ngay cạnh mấy tảng đá thôi."
     }
    ]
+  },
+  {
+   "id": "MQ-05",
+   "title": "Dãy Núi Vạn Động",
+   "start": "moc_restored",
+   "steps": [
+    {
+     "text": "Phá vách đá phía đông Đồng Cỏ Lớn",
+     "done": "visit_HemNui",
+     "hint": "Vách đá ở ngay bên phải chỗ Mien đứng. Đánh bằng hệ Mộc thì nó nứt ra."
+    },
+    {
+     "text": "Nhận sức nặng của núi",
+     "done": "ab_slam",
+     "hint": "Qua vực gai rồi đi mãi về phía đông. Gió lên thì đứng sát vách, gió lặng thì chạy."
+    },
+    {
+     "text": "Dậm vỡ nền đá nứt, tìm lối ra sa mạc",
+     "done": "visit_SaMac",
+     "hint": "Nhảy lên, giữ {S} rồi bấm {SHIFT}. Rơi xuống hang gió thì đi về bên phải."
+    },
+    {
+     "text": "Tìm bệ hổ phách",
+     "done": "ab_pillar",
+     "hint": "Qua mấy vũng cát lún. Đừng đứng lên cát sẫm màu, nó nuốt đấy."
+    },
+    {
+     "text": "Vào mỏ qua ngôi mộ cổ",
+     "done": "visit_MoQuang",
+     "hint": "Vách cao thì tìm bệ hổ phách, giữ {S} bấm {SHIFT} để dựng cột rồi nhảy lên."
+    },
+    {
+     "text": "Đứng vững trước ấn Thổ",
+     "done": "ab_tho",
+     "hint": "Xuống tận đáy mỏ. Sóng tới thì nhảy, sóng qua thì đứng."
+    },
+    {
+     "text": "Đưa Cự Rết vào giấc ngủ",
+     "done": "boss_ret",
+     "hint": "Màn nước ở đáy mỏ, Thổ chặn được. Nó lặn thì nhìn đất gợn mà tránh."
+    },
+    {
+     "text": "Lấy Lõi Thổ",
+     "done": "core_tho",
+     "hint": "Buồng ngay phía sau nó."
+    },
+    {
+     "text": "Đưa Lõi về hẻm núi",
+     "done": "tho_restored",
+     "hint": "Đi tiếp về bên phải, có ánh sáng đưa mình về."
+    },
+    {
+     "text": "Nói chuyện với Thạch",
+     "done": "thach_thoend",
+     "hint": "Bác ấy đứng ở đầu hẻm núi. Bác ấy bảo sẽ đợi, mà bác ấy đợi thì giỏi lắm."
+    }
+   ]
+  },
+  {
+   "id": "SQ-21",
+   "title": "Bản Đồ Của Có Lẽ",
+   "giver": "Chuột Đào Hầm",
+   "start": "chuot_ask",
+   "steps": [
+    {
+     "text": "Tìm nửa bản đồ bên kia vực gai",
+     "done": "relic_map1",
+     "hint": "Cái bệ đá treo ngay sau hố gai rộng. Nhảy ba bước là tới."
+    },
+    {
+     "text": "Tìm nửa bản đồ ở tầng tối của mỏ",
+     "done": "relic_map2",
+     "hint": "Tầng giữa của Mỏ Quặng, chỗ tối nhất."
+    },
+    {
+     "text": "Trả bản đồ cho Chuột Đào Hầm",
+     "done": "chuot_done",
+     "hint": "Bạn ấy ngồi ngay trong tầng tối, tự nói chuyện một mình."
+    }
+   ]
+  },
+  {
+   "id": "SQ-22",
+   "title": "Cái Bình Méo",
+   "giver": "Bà Gốm",
+   "start": "gom_ask",
+   "steps": [
+    {
+     "text": "Tìm ba mảnh gốm ngoài sa mạc",
+     "done": "relic_shard1|relic_shard2|relic_shard3",
+     "hint": "Một trên bệ đá sau cồn cát, một trên vách bệ hổ phách, một dưới mộ cổ."
+    },
+    {
+     "text": "Đem về cho Bà Gốm",
+     "done": "gom_done",
+     "hint": "Bà ở hang gió, dưới nền đá nứt của hẻm núi."
+    }
+   ]
+  },
+  {
+   "id": "SQ-23",
+   "title": "Ngọn Đèn Của Người Thợ",
+   "giver": "Thạch",
+   "start": "thach_weigh",
+   "steps": [
+    {
+     "text": "Đánh ba tảng đá theo thứ tự nhẹ tới nặng",
+     "done": "weights",
+     "hint": "Đếm chấm hổ phách: một, hai, ba."
+    },
+    {
+     "text": "Báo cho Thạch",
+     "done": "thach_lamp",
+     "hint": "Bác ấy ở ngay cửa mỏ."
+    }
+   ]
+  },
+  {
+   "id": "MQ-06",
+   "title": "Dòng Sông Quên Biển",
+   "start": "tho_restored",
+   "steps": [
+    {
+     "text": "Qua màn nước ở bờ tây hẻm núi",
+     "done": "visit_BoSuoi",
+     "hint": "Ngay bên trái chỗ bác Thạch đứng. Đánh bằng hệ Thổ thì nước rẽ ra."
+    },
+    {
+     "text": "Học cách thở của nước",
+     "done": "ab_dive",
+     "hint": "Đi về phía đông. Mưa tạt mạnh lắm, chờ nó ngớt rồi hãy nhảy."
+    },
+    {
+     "text": "Lặn qua suối ngầm",
+     "done": "visit_ThacNuoc",
+     "hint": "Bấm {SHIFT} dưới nước là lao nhanh. Hết hơi thì chạm vào bong bóng."
+    },
+    {
+     "text": "Tìm giọt nước biết bật",
+     "done": "ab_bash",
+     "hint": "Ngay dưới chân thác, qua cái hồ sâu."
+    },
+    {
+     "text": "Bật qua từng giọt nước lên đỉnh thác, rồi xuống đáy sâu",
+     "done": "visit_DaySau",
+     "hint": "Giữ {L} gần giọt nước, chọn hướng lên trên rồi thả. Tới đỉnh thì nhảy xuống cột nước."
+    },
+    {
+     "text": "Bơi thuận dòng để hiểu hệ Thủy",
+     "done": "ab_thuy",
+     "hint": "Hồ tròn ở cuối đáy sâu. Cứ theo mấy đốm sáng, đừng cưỡng lại dòng."
+    },
+    {
+     "text": "Báo cho Megalodon là trời đã tạnh",
+     "done": "boss_megalo",
+     "hint": "Màn lửa ở đáy sâu, Thủy dập được. Qua đó là thành phố chìm."
+    },
+    {
+     "text": "Lấy Lõi Thủy",
+     "done": "core_thuy",
+     "hint": "Buồng ngay phía sau nó."
+    },
+    {
+     "text": "Đưa Lõi về bến đò",
+     "done": "thuy_restored",
+     "hint": "Đi tiếp về bên phải."
+    },
+    {
+     "text": "Nói chuyện với Lưu",
+     "done": "luu_thuyend",
+     "hint": "Anh ấy ở bến đò chứ còn ở đâu nữa."
+    }
+   ]
+  },
+  {
+   "id": "SQ-24",
+   "title": "Mái Chèo Ba Đời",
+   "giver": "Lưu",
+   "start": "luu_ask",
+   "steps": [
+    {
+     "text": "Tìm mái chèo trên bệ đá phía đông",
+     "done": "relic_oar",
+     "hint": "Sau vũng nước rộng nhất, bệ đá treo ngay trên đầu."
+    },
+    {
+     "text": "Trả mái chèo cho Lưu",
+     "done": "luu_done",
+     "hint": "Anh ấy ngồi trong con thuyền không có sông."
+    }
+   ]
+  },
+  {
+   "id": "SQ-25",
+   "title": "Ba Cửa Nước",
+   "giver": "Ngọc Trai",
+   "start": "trai_ask",
+   "steps": [
+    {
+     "text": "Mở ba cửa cống đúng thứ tự",
+     "done": "sluices",
+     "hint": "Bên phải trước, rồi bên trái, rồi ở giữa."
+    },
+    {
+     "text": "Quay lại gặp Ngọc Trai",
+     "done": "trai_done",
+     "hint": "Bạn ấy đứng ngay cạnh cống, gật liên tục."
+    }
+   ]
+  },
+  {
+   "id": "SQ-26",
+   "title": "Đèn Để Thuyền Thấy",
+   "giver": "Người Gác Đèn",
+   "start": "den_ask",
+   "steps": [
+    {
+     "text": "Lặn xuống hang ngập tìm bấc đèn",
+     "done": "relic_wick",
+     "hint": "Đáy hang, chính giữa. Nhớ canh hơi thở nhé."
+    },
+    {
+     "text": "Trả bấc cho Người Gác Đèn",
+     "done": "den_done",
+     "hint": "Ông ấy ở miệng vực, chỗ mình vừa vào."
+    }
+   ]
+  },
+  {
+   "id": "MQ-07",
+   "title": "Ngọn Núi Giữ Lửa",
+   "start": "thuy_restored",
+   "steps": [
+    {
+     "text": "Dập màn lửa ở bờ tây bến đò",
+     "done": "visit_RungChay",
+     "hint": "Bên trái chỗ anh Lưu. Đánh bằng hệ Thủy thì lửa tắt."
+    },
+    {
+     "text": "Học cách dựa vào hơi nóng",
+     "done": "ab_glide",
+     "hint": "Đi về phía đông. Hồ lửa rộng thì đu hai nụ hoa liền nhau."
+    },
+    {
+     "text": "Lượn qua hồ lửa",
+     "done": "visit_DongTro",
+     "hint": "Nhảy ra rồi giữ {CTRL}. Vào cột khí nóng là nó nâng mình lên."
+    },
+    {
+     "text": "Băng qua đồng tro tới chân núi",
+     "done": "visit_SuonLua",
+     "hint": "Gió thổi ngược đấy. Chờ nó nghỉ rồi hãy lượn."
+    },
+    {
+     "text": "Mang lửa lên núi trước khi nó tắt",
+     "done": "ab_hoa",
+     "hint": "Buồng ấn ở lưng núi. Chạy theo mấy đốm sáng, đừng dừng lại."
+    },
+    {
+     "text": "Bảo Hỏa Phượng rằng lửa nhỏ vẫn là lửa",
+     "done": "boss_phuong",
+     "hint": "Cửa thép thì Hỏa nung chảy được. Lên ống khói cuối là tới miệng lửa."
+    },
+    {
+     "text": "Lấy Lõi Hỏa",
+     "done": "core_hoa",
+     "hint": "Buồng ngay phía sau nó."
+    },
+    {
+     "text": "Đưa Lõi về khu rừng",
+     "done": "hoa_restored",
+     "hint": "Đi tiếp về bên phải."
+    },
+    {
+     "text": "Nói chuyện với Nhật",
+     "done": "nhat_hoaend",
+     "hint": "Bạn ấy ở đầu khu rừng, chắc đang nhóm bếp."
+    }
+   ]
+  },
+  {
+   "id": "SQ-27",
+   "title": "Hòn Than Đầu Tiên",
+   "giver": "Nhật",
+   "start": "nhat_ask",
+   "steps": [
+    {
+     "text": "Tìm hòn than trên mỏm đá treo ở đồng tro",
+     "done": "relic_ember",
+     "hint": "Hồ lửa thứ hai của đồng tro. Lượn trong cột khí cho cao rồi rẽ sang phải."
+    },
+    {
+     "text": "Trả hòn than cho Nhật",
+     "done": "nhat_done",
+     "hint": "Bạn ấy đứng ở đầu rừng cháy."
+    }
+   ]
+  },
+  {
+   "id": "SQ-28",
+   "title": "Quả Pháo Cuối Cùng",
+   "giver": "Thợ Pháo",
+   "start": "phao_ask",
+   "steps": [
+    {
+     "text": "Tìm cuộn ngòi nổ trên bệ đá",
+     "done": "relic_fuse",
+     "hint": "Qua hồ lửa có hai nụ hoa, nhìn lên trên đầu."
+    },
+    {
+     "text": "Trả ngòi cho Thợ Pháo",
+     "done": "phao_done",
+     "hint": "Anh ấy đứng cạnh ngôi đền ở rừng cháy."
+    }
+   ]
+  },
+  {
+   "id": "SQ-29",
+   "title": "Ba Đống Lửa Kể Chuyện",
+   "giver": "Tro Bay",
+   "start": "tro_ask",
+   "steps": [
+    {
+     "text": "Thắp cả ba chậu lửa cùng lúc",
+     "done": "braziers",
+     "hint": "Đánh cái đầu, lướt sang cái thứ hai, rồi cái thứ ba. Đừng dừng lại ngắm."
+    },
+    {
+     "text": "Nghe Tro Bay kể chuyện",
+     "done": "tro_done",
+     "hint": "Ông ấy đứng ngay cạnh ba chậu lửa."
+    }
+   ]
+  },
+  {
+   "id": "MQ-08",
+   "title": "Tâm Địa Cầu",
+   "start": "hoa_restored",
+   "steps": [
+    {
+     "text": "Đi xuống lòng đất từ phía tây Rừng Cháy",
+     "done": "visit_HanhLang",
+     "hint": "Bên trái chỗ Nhật đứng. Đủ năm cánh hoa rồi, cửa sẽ mở."
+    },
+    {
+     "text": "Đi hết hành lang, dùng lại mọi thứ mình đã học",
+     "done": "visit_TamLoi",
+     "hint": "Đu dây, dậm nền nứt, dựng cột, lặn, rồi lượn. Mình làm được hết mà."
+    },
+    {
+     "text": "Cho Hỗn Mang Lõi thứ nó cần",
+     "done": "boss_honmang",
+     "hint": "Mỗi lần nó đứng dậy là đổi một hệ. Nhìn chữ hiện lên rồi đổi vũ khí khắc nó."
+    },
+    {
+     "text": "Chạm vào Trái Tim Trái Đất",
+     "done": "core_loi",
+     "hint": "Buồng ngay phía sau."
+    },
+    {
+     "text": "Mang bông hoa trở về mặt đất",
+     "done": "loi_restored",
+     "hint": "Đi về phía ánh sáng, bên phải."
+    },
+    {
+     "text": "Tìm Lép ở vùng đất hoang ngày xưa",
+     "done": "lep_loiend",
+     "hint": "Tớ ở ngay đầu Vùng Đất Hoang này!"
+    }
+   ]
   }
  ],
  "tips": [
@@ -3868,7 +6731,7 @@
   },
   {
    "id": "runggia2",
-   "text": "Nhảy rồi nhảy nữa! Tớ đếm hộ cậu: một, hai. Hết. Phải chạm đất mới đếm lại được.",
+   "text": "Nhảy, rồi nhảy nữa, rồi nữa! Tớ đếm hộ cậu: ba là hết. Phải chạm đất mới đếm lại được.",
    "need": "ab_bloom",
    "unless": "",
    "area": "RungGia",
@@ -3924,6 +6787,316 @@
    "area": "LongCay",
    "when": "",
    "wait": 6,
+   "repeat": false
+  },
+  {
+   "id": "dongco_east",
+   "text": "Phía đông có vách đá, cậu ngửi mà xem, mùi như gạch nung. Mộc phá được đá đấy.",
+   "need": "mien_mocend",
+   "unless": "visit_HemNui",
+   "area": "DongCo",
+   "when": "",
+   "wait": 10,
+   "repeat": false
+  },
+  {
+   "id": "hemnui1",
+   "text": "Gió ở đây có giờ giấc hẳn hoi. Nó thổi một lúc rồi nghỉ. Mình đi lúc nó nghỉ.",
+   "need": "",
+   "unless": "tho_restored",
+   "area": "HemNui",
+   "when": "",
+   "wait": 9,
+   "repeat": false
+  },
+  {
+   "id": "hemnui2",
+   "text": "Quái ở đây là hệ Thổ. Rễ cây thì xuyên được đá, dùng Mộc đi!",
+   "need": "",
+   "unless": "tho_restored",
+   "area": "HemNui",
+   "when": "",
+   "wait": 45,
+   "repeat": false
+  },
+  {
+   "id": "hemnui3",
+   "text": "Đứng trên núi mà không thấy núi run, lạ thật. Tớ lại thấy hơi nhớ.",
+   "need": "tho_restored",
+   "unless": "",
+   "area": "HemNui",
+   "when": "",
+   "wait": 6,
+   "repeat": false
+  },
+  {
+   "id": "samac1",
+   "text": "Cát sẫm màu là cát lún. Cát nhạt màu là cát ngoan.",
+   "need": "",
+   "unless": "",
+   "area": "SaMac",
+   "when": "",
+   "wait": 8,
+   "repeat": false
+  },
+  {
+   "id": "samac2",
+   "text": "Cột đá chỉ đứng được một lúc thôi. Lên tới nơi là nhảy ngay nhé!",
+   "need": "ab_pillar",
+   "unless": "",
+   "area": "SaMac",
+   "when": "",
+   "wait": 5,
+   "repeat": false
+  },
+  {
+   "id": "moquang1",
+   "text": "Tối quá. Tớ sáng hết cỡ rồi mà vẫn chỉ thấy mỗi cậu. Thôi, thế cũng được.",
+   "need": "",
+   "unless": "weights",
+   "area": "MoQuang",
+   "when": "",
+   "wait": 25,
+   "repeat": false
+  },
+  {
+   "id": "moquang2",
+   "text": "Dưới này có ai gõ. Cộc, cộc. Hay là tim tớ nhỉ?",
+   "need": "ab_tho",
+   "unless": "",
+   "area": "MoQuang",
+   "when": "",
+   "wait": 7,
+   "repeat": false
+  },
+  {
+   "id": "longnui1",
+   "text": "Nghe kìa, nhiều chân lắm. Tớ đếm tới bốn mươi rồi bị loạn.",
+   "need": "",
+   "unless": "boss_ret",
+   "area": "LongNui",
+   "when": "",
+   "wait": 3,
+   "repeat": false
+  },
+  {
+   "id": "ret_died",
+   "text": "Nó lặn xuống thì đừng đứng yên một chỗ. Đất gợn ở đâu là chạy khỏi chỗ đó.",
+   "need": "",
+   "unless": "boss_ret",
+   "area": "LongNui",
+   "when": "died",
+   "wait": 4,
+   "repeat": false
+  },
+  {
+   "id": "hemnui_west",
+   "text": "Nghe thấy tiếng nước không? Bên trái, sau màn nước ấy. Thổ chặn được nước.",
+   "need": "thach_thoend",
+   "unless": "visit_BoSuoi",
+   "area": "HemNui",
+   "when": "",
+   "wait": 10,
+   "repeat": false
+  },
+  {
+   "id": "bosuoi1",
+   "text": "Mưa. Tớ trốn vào tóc cậu nhé. Tớ là than, tớ không thích mưa lắm.",
+   "need": "",
+   "unless": "thuy_restored",
+   "area": "BoSuoi",
+   "when": "",
+   "wait": 8,
+   "repeat": false
+  },
+  {
+   "id": "bosuoi2",
+   "text": "Quái ở đây là hệ Thủy. Đất thì chặn nước, dùng Thổ đi!",
+   "need": "",
+   "unless": "thuy_restored",
+   "area": "BoSuoi",
+   "when": "",
+   "wait": 40,
+   "repeat": false
+  },
+  {
+   "id": "thacnuoc1",
+   "text": "Tớ phải nói to vì thác to quá! TỚ BẢO LÀ THÁC TO QUÁ!",
+   "need": "",
+   "unless": "",
+   "area": "ThacNuoc",
+   "when": "",
+   "wait": 9,
+   "repeat": false
+  },
+  {
+   "id": "thacnuoc2",
+   "text": "Mấy giọt nước kia không rơi. Nó đợi cậu đấy. Lại gần rồi giữ {L}.",
+   "need": "ab_bash",
+   "unless": "",
+   "area": "ThacNuoc",
+   "when": "",
+   "wait": 5,
+   "repeat": false
+  },
+  {
+   "id": "daysau1",
+   "text": "Mấy chấm sáng quanh đầu cậu là hơi thở đấy. Tắt hết thì tớ lo lắm.",
+   "need": "",
+   "unless": "",
+   "area": "DaySau",
+   "when": "",
+   "wait": 18,
+   "repeat": false
+  },
+  {
+   "id": "thanhpho1",
+   "text": "Bàn ghế vẫn còn nguyên. Có cái bát ăn dở nữa. Mình đi nhẹ thôi nhé.",
+   "need": "",
+   "unless": "boss_megalo",
+   "area": "ThanhPhoChim",
+   "when": "",
+   "wait": 6,
+   "repeat": false
+  },
+  {
+   "id": "megalo_died",
+   "text": "Cột nước phun lên từ chỗ sàn sáng. Nó lặn thì cứ chạy vòng quanh, đừng đứng lại.",
+   "need": "",
+   "unless": "boss_megalo",
+   "area": "ThanhPhoChim",
+   "when": "died",
+   "wait": 4,
+   "repeat": false
+  },
+  {
+   "id": "bosuoi_west",
+   "text": "Bên trái có màn lửa. Lửa mà cháy trên bờ sông thì láo thật. Dùng Thủy đi.",
+   "need": "luu_thuyend",
+   "unless": "visit_RungChay",
+   "area": "BoSuoi",
+   "when": "",
+   "wait": 10,
+   "repeat": false
+  },
+  {
+   "id": "rungchay1",
+   "text": "Mùi này tớ biết. Mùi của tớ. Nhưng mà nhiều quá.",
+   "need": "",
+   "unless": "hoa_restored",
+   "area": "RungChay",
+   "when": "",
+   "wait": 8,
+   "repeat": false
+  },
+  {
+   "id": "rungchay2",
+   "text": "Quái ở đây là hệ Hỏa. Nước dập lửa, dùng Thủy đi!",
+   "need": "",
+   "unless": "hoa_restored",
+   "area": "RungChay",
+   "when": "",
+   "wait": 40,
+   "repeat": false
+  },
+  {
+   "id": "dongtro1",
+   "text": "Có ông cụ nào vừa nói \"uuuu\" với tớ. Dễ thương ghê.",
+   "need": "",
+   "unless": "tro_ask",
+   "area": "DongTro",
+   "when": "",
+   "wait": 12,
+   "repeat": false
+  },
+  {
+   "id": "dongtro2",
+   "text": "Lượn thì đừng giữ mãi. Tới mỏm đá là thả {CTRL} ra cho rơi xuống.",
+   "need": "tro_ask",
+   "unless": "",
+   "area": "DongTro",
+   "when": "",
+   "wait": 40,
+   "repeat": false
+  },
+  {
+   "id": "suonlua1",
+   "text": "Cột khí này mạnh lắm! Giữ {CTRL} vào, mình thành cái diều luôn!",
+   "need": "",
+   "unless": "",
+   "area": "SuonLua",
+   "when": "",
+   "wait": 14,
+   "repeat": false
+  },
+  {
+   "id": "suonlua2",
+   "text": "Chuyện của ông Tro Bay ấy... Hạt thứ sáu. Tớ cứ nghĩ mãi.",
+   "need": "tro_done",
+   "unless": "",
+   "area": "SuonLua",
+   "when": "",
+   "wait": 45,
+   "repeat": false
+  },
+  {
+   "id": "mienglua1",
+   "text": "Một, hai, nghỉ. Cậu có nghe thấy không? Nó đang ru.",
+   "need": "",
+   "unless": "boss_phuong",
+   "area": "MiengLua",
+   "when": "",
+   "wait": 3,
+   "repeat": false
+  },
+  {
+   "id": "phuong_died",
+   "text": "Lông lửa rơi thì nhìn bóng trên sàn. Nó quét cánh hai lần liền nhau, đừng nhảy sớm.",
+   "need": "",
+   "unless": "boss_phuong",
+   "area": "MiengLua",
+   "when": "died",
+   "wait": 4,
+   "repeat": false
+  },
+  {
+   "id": "rungchay_west",
+   "text": "Lối xuống ở bên trái. Tớ... tớ cứ thấy như có ai gọi tên mình ở dưới đó.",
+   "need": "nhat_hoaend",
+   "unless": "visit_HanhLang",
+   "area": "RungChay",
+   "when": "",
+   "wait": 10,
+   "repeat": false
+  },
+  {
+   "id": "hanhlang1",
+   "text": "Mọi người tới hết rồi. Tớ đếm được bốn người, với một con phượng trong áo.",
+   "need": "",
+   "unless": "",
+   "area": "HanhLang",
+   "when": "",
+   "wait": 10,
+   "repeat": false
+  },
+  {
+   "id": "tamloi1",
+   "text": "Tim tớ với tim nó đập cùng nhịp. Lạ ghê.",
+   "need": "",
+   "unless": "boss_honmang",
+   "area": "TamLoi",
+   "when": "",
+   "wait": 3,
+   "repeat": false
+  },
+  {
+   "id": "honmang_died",
+   "text": "Kim khắc Mộc, Mộc khắc Thổ, Thổ khắc Thủy, Thủy khắc Hỏa, Hỏa khắc Kim. Khảm hai vũ khí hai hệ khác nhau rồi đổi qua đổi lại!",
+   "need": "",
+   "unless": "boss_honmang",
+   "area": "TamLoi",
+   "when": "died",
+   "wait": 4,
    "repeat": false
   }
  ],
@@ -5766,6 +8939,2891 @@
      "t": 0.6
     }
    ]
+  },
+  {
+   "id": "wonder_tho",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 4,
+     "y": 8,
+     "t": 1.8,
+     "k": 0.4
+    },
+    {
+     "act": "sound",
+     "key": "scene_rumble"
+    },
+    {
+     "act": "swarm",
+     "key": "city",
+     "x": 4,
+     "y": 11,
+     "k": 13,
+     "text": "#ffd890",
+     "t": 3.2
+    },
+    {
+     "act": "wait",
+     "t": 0.8
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "say",
+     "key": "tho_city"
+    },
+    {
+     "act": "wait",
+     "t": 1
+    },
+    {
+     "act": "disperse",
+     "t": 1.6
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "wonder_samac",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 4,
+     "y": 5.45,
+     "t": 1.8,
+     "k": 0.35
+    },
+    {
+     "act": "swarm",
+     "key": "whale",
+     "x": 4,
+     "y": 10,
+     "k": 13,
+     "text": "#ffcf80",
+     "t": 3.2
+    },
+    {
+     "act": "say",
+     "key": "tho_whale"
+    },
+    {
+     "act": "wait",
+     "t": 1.2
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "wonder_moquang",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 4,
+     "y": 5.550000000000001,
+     "t": 1.8,
+     "k": 0.15
+    },
+    {
+     "act": "swarm",
+     "key": "gear",
+     "x": 4,
+     "y": 8,
+     "k": 7,
+     "text": "#ffc860",
+     "t": 3.2
+    },
+    {
+     "act": "say",
+     "key": "tho_lamps"
+    },
+    {
+     "act": "wait",
+     "t": 1.2
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "danger_tho",
+   "beats": [
+    {
+     "act": "sound",
+     "key": "quake"
+    },
+    {
+     "act": "shake",
+     "k": 0.5
+    },
+    {
+     "act": "look",
+     "who": "son",
+     "x": 2,
+     "y": 9,
+     "t": 0.9,
+     "k": 0.1
+    },
+    {
+     "act": "shake",
+     "k": 0.7
+    },
+    {
+     "act": "say",
+     "key": "tho_rock"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Đá lăn xuống! Lướt!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "fx",
+     "key": "boss_slam",
+     "who": "",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "sound",
+     "key": "boss_slam"
+    },
+    {
+     "act": "shake",
+     "k": 1.2
+    },
+    {
+     "act": "wait",
+     "t": 0.35
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Tảng thứ hai! Nhảy!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "fx",
+     "key": "shatter_tho",
+     "who": "",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "shake",
+     "k": 0.8
+    },
+    {
+     "act": "wait",
+     "t": 0.8
+    },
+    {
+     "act": "say",
+     "key": "tho_after"
+    }
+   ]
+  },
+  {
+   "id": "meet_thach_home",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 5,
+     "t": 1.3,
+     "k": -0.1
+    },
+    {
+     "act": "swarm",
+     "key": "city",
+     "x": 0,
+     "y": 4,
+     "k": 4,
+     "text": "#e8c070",
+     "t": 1.6
+    },
+    {
+     "act": "flag",
+     "key": "thach_home"
+    },
+    {
+     "act": "disperse",
+     "t": 0.7
+    },
+    {
+     "act": "say",
+     "key": "thach_home1"
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "meet_chuot",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "chuot",
+     "x": 0,
+     "y": 3,
+     "t": 1.3,
+     "k": -0.15
+    },
+    {
+     "act": "swarm",
+     "key": "gear",
+     "x": 0,
+     "y": 4,
+     "k": 4,
+     "text": "#d8a860",
+     "t": 1.6
+    },
+    {
+     "act": "reveal",
+     "who": "chuot"
+    },
+    {
+     "act": "flag",
+     "key": "chuot_here"
+    },
+    {
+     "act": "disperse",
+     "t": 0.7
+    },
+    {
+     "act": "say",
+     "key": "chuot_meet"
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "weights_done",
+   "beats": [
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 5,
+     "t": 1.2,
+     "k": 0.2
+    },
+    {
+     "act": "sound",
+     "key": "gate_open"
+    },
+    {
+     "act": "swarm",
+     "key": "gear",
+     "x": 0,
+     "y": 8,
+     "k": 6,
+     "text": "#ffc860",
+     "t": 1.8
+    },
+    {
+     "act": "wait",
+     "t": 0.9
+    },
+    {
+     "act": "swarm",
+     "key": "sun",
+     "x": 0,
+     "y": 9,
+     "k": 7,
+     "text": "#ffe0a0",
+     "t": 1.8
+    },
+    {
+     "act": "say",
+     "key": "weights_done"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "power_ab_slam",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 4,
+     "t": 1.2,
+     "k": -0.25
+    },
+    {
+     "act": "swarm",
+     "key": "gear",
+     "x": 0,
+     "y": 6,
+     "k": 5,
+     "text": "#ffc870",
+     "t": 2
+    },
+    {
+     "act": "say",
+     "key": "power_slam"
+    },
+    {
+     "act": "shake",
+     "k": 0.8
+    },
+    {
+     "act": "fx",
+     "key": "slam_impact",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "sound",
+     "key": "son_slam"
+    },
+    {
+     "act": "disperse",
+     "t": 0.6
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "power_ab_pillar",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 4,
+     "t": 1.2,
+     "k": -0.25
+    },
+    {
+     "act": "fx",
+     "key": "pillar_rise",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "swarm",
+     "key": "city",
+     "x": 0,
+     "y": 6,
+     "k": 6,
+     "text": "#ffb850",
+     "t": 2
+    },
+    {
+     "act": "shake",
+     "k": 0.5
+    },
+    {
+     "act": "say",
+     "key": "power_pillar"
+    },
+    {
+     "act": "disperse",
+     "t": 0.7
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "power_ab_tho",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 4,
+     "t": 1.2,
+     "k": -0.25
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": 0,
+     "y": 6,
+     "k": 7,
+     "text": "#ffc040",
+     "t": 2.6
+    },
+    {
+     "act": "say",
+     "key": "power_tho"
+    },
+    {
+     "act": "shake",
+     "k": 0.8
+    },
+    {
+     "act": "fx",
+     "key": "tho_ult",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "disperse",
+     "t": 0.6
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "ret_wake",
+   "beats": [
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 18,
+     "t": 1.6,
+     "k": 0.1
+    },
+    {
+     "act": "sound",
+     "key": "scene_rumble"
+    },
+    {
+     "act": "shake",
+     "k": 0.6
+    },
+    {
+     "act": "wait",
+     "t": 1.9
+    },
+    {
+     "act": "title",
+     "text": "Cự Rết Lòng Núi|Kẻ nghe thấy mọi bước chân"
+    },
+    {
+     "act": "wait",
+     "t": 1.8
+    },
+    {
+     "act": "say",
+     "key": "ret_intro"
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    },
+    {
+     "act": "boss",
+     "key": "raise"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Càng nó bổ xuống! Lướt!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "boss",
+     "key": "drop"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Sóng đất! Nhảy!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "wait",
+     "t": 0.5
+    },
+    {
+     "act": "boss",
+     "key": "rest"
+    }
+   ]
+  },
+  {
+   "id": "ret_phase2",
+   "beats": [
+    {
+     "act": "look",
+     "who": "head",
+     "x": 0,
+     "y": -4,
+     "t": 1.1,
+     "k": 0
+    },
+    {
+     "act": "boss",
+     "key": "roar"
+    },
+    {
+     "act": "say",
+     "key": "ret_phase2"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Thân nó quét ngang! Nhảy!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "shake",
+     "k": 0.8
+    },
+    {
+     "act": "wait",
+     "t": 0.4
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Nó quét ngược lại! Lướt!"
+    },
+    {
+     "act": "dash",
+     "k": 0
+    },
+    {
+     "act": "wait",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "ret_phase3",
+   "beats": [
+    {
+     "act": "look",
+     "who": "head",
+     "x": 0,
+     "y": -4,
+     "t": 1.1,
+     "k": 0
+    },
+    {
+     "act": "boss",
+     "key": "roar"
+    },
+    {
+     "act": "say",
+     "key": "ret_phase3"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "sound",
+     "key": "quake"
+    },
+    {
+     "act": "shake",
+     "k": 1
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Nó đang chui xuống! Bám chặt lưng nó!"
+    },
+    {
+     "act": "fx",
+     "key": "shatter_tho",
+     "who": "son",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "shake",
+     "k": 1.1
+    },
+    {
+     "act": "wait",
+     "t": 0.35
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Đá quệt ngang người! Đừng buông!"
+    },
+    {
+     "act": "shake",
+     "k": 1.2
+    },
+    {
+     "act": "wait",
+     "t": 0.35
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Nó trồi lên! Nhảy khỏi lưng nó!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "wait",
+     "t": 0.4
+    },
+    {
+     "act": "boss",
+     "key": "rest"
+    }
+   ]
+  },
+  {
+   "id": "ret_finish",
+   "beats": [
+    {
+     "act": "look",
+     "who": "core",
+     "x": 0,
+     "y": 0,
+     "t": 1,
+     "k": -0.1
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Đốt giáp cuối cùng hở rồi! Chém!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "moc_ult",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "shake",
+     "k": 0.6
+    },
+    {
+     "act": "wait",
+     "t": 0.35
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Nhát nữa!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "shatter_tho",
+     "who": "core",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "shake",
+     "k": 0.8
+    },
+    {
+     "act": "wait",
+     "t": 0.35
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Rút Lõi ra khỏi lưng nó!"
+    },
+    {
+     "act": "fx",
+     "key": "react_bloom",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "shake",
+     "k": 1.2
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "say",
+     "key": "ret_end"
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "wonder_thuy",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 8,
+     "t": 1.8,
+     "k": 0.45
+    },
+    {
+     "act": "swarm",
+     "key": "rain",
+     "x": 0,
+     "y": 10,
+     "k": 14,
+     "text": "#a8e4ff",
+     "t": 3.4
+    },
+    {
+     "act": "wait",
+     "t": 0.8
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "say",
+     "key": "thuy_rain"
+    },
+    {
+     "act": "wait",
+     "t": 1.2
+    },
+    {
+     "act": "disperse",
+     "t": 1.6
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "wonder_thac",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 4,
+     "y": 6.15,
+     "t": 1.8,
+     "k": 0.3
+    },
+    {
+     "act": "swarm",
+     "key": "crane",
+     "x": 4,
+     "y": 10,
+     "k": 11,
+     "text": "#b8f0ff",
+     "t": 3.2
+    },
+    {
+     "act": "say",
+     "key": "thuy_falls"
+    },
+    {
+     "act": "wait",
+     "t": 1.2
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "wonder_daysau",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 4,
+     "y": 4.15,
+     "t": 1.8,
+     "k": 0.3
+    },
+    {
+     "act": "swarm",
+     "key": "whale",
+     "x": 4,
+     "y": 8,
+     "k": 11,
+     "text": "#80d8ff",
+     "t": 3.2
+    },
+    {
+     "act": "say",
+     "key": "thuy_deep"
+    },
+    {
+     "act": "wait",
+     "t": 1.2
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "danger_thuy",
+   "beats": [
+    {
+     "act": "sound",
+     "key": "scene_rumble"
+    },
+    {
+     "act": "shake",
+     "k": 0.5
+    },
+    {
+     "act": "look",
+     "who": "son",
+     "x": 6,
+     "y": 5,
+     "t": 0.9,
+     "k": 0.1
+    },
+    {
+     "act": "say",
+     "key": "thuy_flood"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Nước tràn tới! Nhảy!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "fx",
+     "key": "thuy_splash",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "sound",
+     "key": "water_splash"
+    },
+    {
+     "act": "shake",
+     "k": 0.9
+    },
+    {
+     "act": "wait",
+     "t": 0.4
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Khúc gỗ lao tới! Lướt!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "fx",
+     "key": "water_splash",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "shake",
+     "k": 0.7
+    },
+    {
+     "act": "wait",
+     "t": 0.3
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Bám lấy mỏm đá!"
+    },
+    {
+     "act": "sound",
+     "key": "water_splash"
+    },
+    {
+     "act": "wait",
+     "t": 0.7
+    },
+    {
+     "act": "say",
+     "key": "thuy_after"
+    }
+   ]
+  },
+  {
+   "id": "meet_luu",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "luu",
+     "x": 0,
+     "y": 3,
+     "t": 1.3,
+     "k": -0.15
+    },
+    {
+     "act": "swarm",
+     "key": "fish",
+     "x": 0,
+     "y": 4,
+     "k": 4,
+     "text": "#90e0ff",
+     "t": 1.6
+    },
+    {
+     "act": "reveal",
+     "who": "luu"
+    },
+    {
+     "act": "flag",
+     "key": "luu_here"
+    },
+    {
+     "act": "disperse",
+     "t": 0.7
+    },
+    {
+     "act": "say",
+     "key": "luu_meet"
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "sluices_done",
+   "beats": [
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 6,
+     "t": 1.2,
+     "k": 0.25
+    },
+    {
+     "act": "sound",
+     "key": "gate_open"
+    },
+    {
+     "act": "fx",
+     "key": "thuy_splash",
+     "who": "son",
+     "x": 0,
+     "y": 2
+    },
+    {
+     "act": "sound",
+     "key": "water_splash"
+    },
+    {
+     "act": "swarm",
+     "key": "rain",
+     "x": 0,
+     "y": 8,
+     "k": 8,
+     "text": "#90e0ff",
+     "t": 1.8
+    },
+    {
+     "act": "wait",
+     "t": 0.8
+    },
+    {
+     "act": "say",
+     "key": "sluices_done"
+    },
+    {
+     "act": "wait",
+     "t": 0.5
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "power_ab_dive",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 4,
+     "t": 1.2,
+     "k": -0.25
+    },
+    {
+     "act": "swarm",
+     "key": "fish",
+     "x": 0,
+     "y": 6,
+     "k": 6,
+     "text": "#80e0ff",
+     "t": 2.2
+    },
+    {
+     "act": "say",
+     "key": "power_dive"
+    },
+    {
+     "act": "fx",
+     "key": "hydro_dash",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "sound",
+     "key": "son_dive"
+    },
+    {
+     "act": "disperse",
+     "t": 0.7
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "power_ab_bash",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 4,
+     "t": 1.2,
+     "k": -0.25
+    },
+    {
+     "act": "swarm",
+     "key": "rain",
+     "x": 0,
+     "y": 6,
+     "k": 6,
+     "text": "#a0e8ff",
+     "t": 2
+    },
+    {
+     "act": "say",
+     "key": "power_bash"
+    },
+    {
+     "act": "fx",
+     "key": "thuy_splash",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "sound",
+     "key": "water_splash"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "disperse",
+     "t": 0.7
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "power_ab_thuy",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 4,
+     "t": 1.2,
+     "k": -0.25
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": 0,
+     "y": 6,
+     "k": 7,
+     "text": "#70d0ff",
+     "t": 2.6
+    },
+    {
+     "act": "say",
+     "key": "power_thuy"
+    },
+    {
+     "act": "shake",
+     "k": 0.5
+    },
+    {
+     "act": "fx",
+     "key": "thuy_ult",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "disperse",
+     "t": 0.6
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "megalo_wake",
+   "beats": [
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 18,
+     "t": 1.6,
+     "k": 0.1
+    },
+    {
+     "act": "sound",
+     "key": "scene_rumble"
+    },
+    {
+     "act": "wait",
+     "t": 1.9
+    },
+    {
+     "act": "title",
+     "text": "Megalodon Thành Chìm|Người đội mái vòm tới sáng"
+    },
+    {
+     "act": "wait",
+     "t": 1.8
+    },
+    {
+     "act": "say",
+     "key": "megalo_intro"
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    },
+    {
+     "act": "boss",
+     "key": "raise"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Vây nó bổ xuống! Lướt!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "boss",
+     "key": "drop"
+    },
+    {
+     "act": "sound",
+     "key": "water_splash"
+    },
+    {
+     "act": "wait",
+     "t": 0.7
+    },
+    {
+     "act": "boss",
+     "key": "rest"
+    }
+   ]
+  },
+  {
+   "id": "megalo_phase2",
+   "beats": [
+    {
+     "act": "look",
+     "who": "head",
+     "x": 0,
+     "y": -4,
+     "t": 1.1,
+     "k": 0
+    },
+    {
+     "act": "boss",
+     "key": "roar"
+    },
+    {
+     "act": "say",
+     "key": "megalo_phase2"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Hàm nó khép lại! Chống ra!"
+    },
+    {
+     "act": "shake",
+     "k": 1
+    },
+    {
+     "act": "wait",
+     "t": 0.3
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Đẩy nữa!"
+    },
+    {
+     "act": "shake",
+     "k": 1.2
+    },
+    {
+     "act": "wait",
+     "t": 0.3
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Hở rồi! Lướt ra ngoài!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "fx",
+     "key": "thuy_splash",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "wait",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "megalo_phase3",
+   "beats": [
+    {
+     "act": "look",
+     "who": "head",
+     "x": 0,
+     "y": -4,
+     "t": 1.1,
+     "k": 0
+    },
+    {
+     "act": "boss",
+     "key": "roar"
+    },
+    {
+     "act": "say",
+     "key": "megalo_phase3"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "sound",
+     "key": "water_splash"
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Sóng lớn! Nhảy!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "shake",
+     "k": 0.9
+    },
+    {
+     "act": "wait",
+     "t": 0.4
+    },
+    {
+     "act": "boss",
+     "key": "raise"
+    },
+    {
+     "act": "wait",
+     "t": 0.5
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Lướt!"
+    },
+    {
+     "act": "dash",
+     "k": 0
+    },
+    {
+     "act": "boss",
+     "key": "drop"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "boss",
+     "key": "rest"
+    }
+   ]
+  },
+  {
+   "id": "megalo_finish",
+   "beats": [
+    {
+     "act": "look",
+     "who": "core",
+     "x": 0,
+     "y": 0,
+     "t": 1,
+     "k": -0.1
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Ngạnh san hô cuối cùng! Chém!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "tho_ult",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "shake",
+     "k": 0.7
+    },
+    {
+     "act": "wait",
+     "t": 0.35
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Nhát nữa!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "shatter_thuy",
+     "who": "core",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "shake",
+     "k": 0.8
+    },
+    {
+     "act": "wait",
+     "t": 0.35
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Đỡ mái vòm giúp nó!"
+    },
+    {
+     "act": "fx",
+     "key": "react_condense",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "shake",
+     "k": 1.2
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "say",
+     "key": "megalo_end"
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "wonder_hoa",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 4,
+     "y": 9,
+     "t": 1.8,
+     "k": 0.45
+    },
+    {
+     "act": "sound",
+     "key": "scene_rumble"
+    },
+    {
+     "act": "swarm",
+     "key": "phoenix",
+     "x": 4,
+     "y": 12,
+     "k": 13,
+     "text": "#ffa050",
+     "t": 3.4
+    },
+    {
+     "act": "wait",
+     "t": 0.7
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "say",
+     "key": "hoa_phoenix"
+    },
+    {
+     "act": "wait",
+     "t": 1.2
+    },
+    {
+     "act": "disperse",
+     "t": 1.6
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "wonder_suonlua",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 4,
+     "y": 5.2,
+     "t": 1.8,
+     "k": 0.2
+    },
+    {
+     "act": "swarm",
+     "key": "book",
+     "x": 4,
+     "y": 8,
+     "k": 8,
+     "text": "#ffb060",
+     "t": 3.2
+    },
+    {
+     "act": "say",
+     "key": "hoa_book"
+    },
+    {
+     "act": "wait",
+     "t": 1.2
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "danger_hoa",
+   "beats": [
+    {
+     "act": "sound",
+     "key": "hazard_lava"
+    },
+    {
+     "act": "shake",
+     "k": 0.4
+    },
+    {
+     "act": "look",
+     "who": "son",
+     "x": 4,
+     "y": 8,
+     "t": 0.9,
+     "k": 0.1
+    },
+    {
+     "act": "say",
+     "key": "hoa_fall"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Cây cháy đổ! Lướt!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "fx",
+     "key": "boss_slam",
+     "who": "",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "sound",
+     "key": "boss_slam"
+    },
+    {
+     "act": "shake",
+     "k": 1
+    },
+    {
+     "act": "wait",
+     "t": 0.3
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Cây thứ hai! Lướt tiếp!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "fx",
+     "key": "hoa_impact",
+     "who": "",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "shake",
+     "k": 0.9
+    },
+    {
+     "act": "wait",
+     "t": 0.3
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Tàn lửa quét sàn! Nhảy!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "wait",
+     "t": 0.7
+    },
+    {
+     "act": "say",
+     "key": "hoa_after"
+    }
+   ]
+  },
+  {
+   "id": "meet_nhat",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "nhat",
+     "x": 0,
+     "y": 3,
+     "t": 1.3,
+     "k": -0.15
+    },
+    {
+     "act": "swarm",
+     "key": "sun",
+     "x": 0,
+     "y": 4,
+     "k": 4,
+     "text": "#ffb870",
+     "t": 1.6
+    },
+    {
+     "act": "reveal",
+     "who": "nhat"
+    },
+    {
+     "act": "flag",
+     "key": "nhat_here"
+    },
+    {
+     "act": "disperse",
+     "t": 0.7
+    },
+    {
+     "act": "say",
+     "key": "nhat_meet"
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "braziers_done",
+   "beats": [
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 6,
+     "t": 1.2,
+     "k": 0.25
+    },
+    {
+     "act": "swarm",
+     "key": "phoenix",
+     "x": 0,
+     "y": 9,
+     "k": 8,
+     "text": "#ff9040",
+     "t": 1.8
+    },
+    {
+     "act": "fx",
+     "key": "hoa_blast",
+     "who": "son",
+     "x": 0,
+     "y": 3
+    },
+    {
+     "act": "sound",
+     "key": "hit_hoa"
+    },
+    {
+     "act": "shake",
+     "k": 0.5
+    },
+    {
+     "act": "wait",
+     "t": 0.7
+    },
+    {
+     "act": "say",
+     "key": "braziers_done"
+    },
+    {
+     "act": "wait",
+     "t": 0.5
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "power_ab_glide",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 4,
+     "t": 1.2,
+     "k": -0.25
+    },
+    {
+     "act": "fx",
+     "key": "glide_open",
+     "who": "son",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "sound",
+     "key": "son_glide"
+    },
+    {
+     "act": "swarm",
+     "key": "butterfly",
+     "x": 0,
+     "y": 6,
+     "k": 6,
+     "text": "#ffa860",
+     "t": 2.2
+    },
+    {
+     "act": "say",
+     "key": "power_glide"
+    },
+    {
+     "act": "disperse",
+     "t": 0.7
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "power_ab_hoa",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 4,
+     "t": 1.2,
+     "k": -0.25
+    },
+    {
+     "act": "swarm",
+     "key": "sun",
+     "x": 0,
+     "y": 6,
+     "k": 7,
+     "text": "#ffb040",
+     "t": 2.6
+    },
+    {
+     "act": "say",
+     "key": "power_hoa"
+    },
+    {
+     "act": "shake",
+     "k": 0.8
+    },
+    {
+     "act": "fx",
+     "key": "solar_burst",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "fx",
+     "key": "hoa_ult",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "disperse",
+     "t": 0.6
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "phuong_wake",
+   "beats": [
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 20,
+     "t": 1.6,
+     "k": 0.1
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "swarm",
+     "key": "phoenix",
+     "x": 0,
+     "y": 16,
+     "k": 13,
+     "text": "#ff8c40",
+     "t": 1.8
+    },
+    {
+     "act": "wait",
+     "t": 1.9
+    },
+    {
+     "act": "title",
+     "text": "Hỏa Phượng|Ngọn lửa đầu tiên của loài người"
+    },
+    {
+     "act": "wait",
+     "t": 1.8
+    },
+    {
+     "act": "disperse",
+     "t": 0.6
+    },
+    {
+     "act": "say",
+     "key": "phuong_intro"
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    },
+    {
+     "act": "boss",
+     "key": "raise"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Cánh lửa quạt xuống! Lướt!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "boss",
+     "key": "drop"
+    },
+    {
+     "act": "wait",
+     "t": 0.7
+    },
+    {
+     "act": "boss",
+     "key": "rest"
+    }
+   ]
+  },
+  {
+   "id": "phuong_phase2",
+   "beats": [
+    {
+     "act": "look",
+     "who": "head",
+     "x": 0,
+     "y": -4,
+     "t": 1.1,
+     "k": 0
+    },
+    {
+     "act": "boss",
+     "key": "roar"
+    },
+    {
+     "act": "say",
+     "key": "phuong_phase2"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Một!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "fx",
+     "key": "hoa_slash",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "wait",
+     "t": 0.45
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Hai!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "fx",
+     "key": "hoa_slash",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "wait",
+     "t": 0.9
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Nghỉ! Lướt qua!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "wait",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "phuong_phase3",
+   "beats": [
+    {
+     "act": "look",
+     "who": "head",
+     "x": 0,
+     "y": -4,
+     "t": 1.1,
+     "k": 0
+    },
+    {
+     "act": "boss",
+     "key": "roar"
+    },
+    {
+     "act": "say",
+     "key": "phuong_phase3"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "sound",
+     "key": "hazard_lava"
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Gió lửa thổi bay! Bám vào sàn!"
+    },
+    {
+     "act": "fx",
+     "key": "hoa_blast",
+     "who": "son",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "shake",
+     "k": 1.1
+    },
+    {
+     "act": "wait",
+     "t": 0.35
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Một!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "wait",
+     "t": 0.45
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Hai!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "boss",
+     "key": "rest"
+    }
+   ]
+  },
+  {
+   "id": "phuong_finish",
+   "beats": [
+    {
+     "act": "look",
+     "who": "core",
+     "x": 0,
+     "y": 0,
+     "t": 1,
+     "k": -0.1
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Lớp than cuối cùng! Chém!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "thuy_ult",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "shake",
+     "k": 0.6
+    },
+    {
+     "act": "wait",
+     "t": 0.35
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Nhát nữa!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "shatter_hoa",
+     "who": "core",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "shake",
+     "k": 0.8
+    },
+    {
+     "act": "wait",
+     "t": 0.35
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Ôm lấy ngọn lửa!"
+    },
+    {
+     "act": "fx",
+     "key": "react_tempered",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "shake",
+     "k": 1.2
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "say",
+     "key": "phuong_end"
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "wonder_loi",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 4,
+     "y": 5.5,
+     "t": 1.8,
+     "k": 0.25
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": 4,
+     "y": 9,
+     "k": 10,
+     "text": "#ffd0f0",
+     "t": 3.2
+    },
+    {
+     "act": "say",
+     "key": "loi_flower"
+    },
+    {
+     "act": "wait",
+     "t": 1.2
+    },
+    {
+     "act": "disperse",
+     "t": 1.2
+    },
+    {
+     "act": "back",
+     "t": 0.8
+    }
+   ]
+  },
+  {
+   "id": "before_core",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 4,
+     "t": 1.4,
+     "k": -0.3
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "say",
+     "key": "lep_core"
+    },
+    {
+     "act": "back",
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "five_petals",
+   "beats": [
+    {
+     "act": "face"
+    },
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 6,
+     "t": 1.6,
+     "k": 0.2
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": -8,
+     "y": 9,
+     "k": 4,
+     "text": "#e0ecff",
+     "t": 2
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": -4,
+     "y": 13,
+     "k": 4,
+     "text": "#b0f080",
+     "t": 2
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": 0,
+     "y": 15,
+     "k": 4,
+     "text": "#ffc850",
+     "t": 2
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": 4,
+     "y": 13,
+     "k": 4,
+     "text": "#70d8ff",
+     "t": 2
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": 8,
+     "y": 9,
+     "k": 4,
+     "text": "#ff9050",
+     "t": 2
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "wait",
+     "t": 1.4
+    },
+    {
+     "act": "say",
+     "key": "five_petals"
+    },
+    {
+     "act": "swarm",
+     "key": "flower",
+     "x": 0,
+     "y": 9,
+     "k": 13,
+     "text": "#fff0d8",
+     "t": 2.4
+    },
+    {
+     "act": "fx",
+     "key": "react_bloom",
+     "who": "son",
+     "x": 0,
+     "y": 2
+    },
+    {
+     "act": "shake",
+     "k": 0.6
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "wait",
+     "t": 2.2
+    },
+    {
+     "act": "disperse",
+     "t": 2
+    },
+    {
+     "act": "back",
+     "t": 1
+    }
+   ]
+  },
+  {
+   "id": "honmang_wake",
+   "beats": [
+    {
+     "act": "look",
+     "who": "",
+     "x": 0,
+     "y": 20,
+     "t": 1.6,
+     "k": 0.1
+    },
+    {
+     "act": "sound",
+     "key": "scene_rumble"
+    },
+    {
+     "act": "shake",
+     "k": 0.8
+    },
+    {
+     "act": "wait",
+     "t": 1.9
+    },
+    {
+     "act": "title",
+     "text": "Hỗn Mang Lõi|Cơn đói mặc giáp của năm vùng đất"
+    },
+    {
+     "act": "wait",
+     "t": 1.8
+    },
+    {
+     "act": "say",
+     "key": "honmang_intro"
+    },
+    {
+     "act": "back",
+     "t": 0.5
+    },
+    {
+     "act": "boss",
+     "key": "raise"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Nắm đấm thép! Lướt!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "boss",
+     "key": "drop"
+    },
+    {
+     "act": "wait",
+     "t": 0.5
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Rễ đâm lên! Nhảy!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "wait",
+     "t": 0.5
+    },
+    {
+     "act": "boss",
+     "key": "rest"
+    }
+   ]
+  },
+  {
+   "id": "honmang_phase2",
+   "beats": [
+    {
+     "act": "look",
+     "who": "head",
+     "x": 0,
+     "y": -4,
+     "t": 1.1,
+     "k": 0
+    },
+    {
+     "act": "boss",
+     "key": "roar"
+    },
+    {
+     "act": "say",
+     "key": "honmang_phase2"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Dây leo quấn chân! Giằng ra!"
+    },
+    {
+     "act": "fx",
+     "key": "shatter_moc",
+     "who": "son",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "shake",
+     "k": 0.8
+    },
+    {
+     "act": "wait",
+     "t": 0.3
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Đất nuốt chân! Bám chặt!"
+    },
+    {
+     "act": "fx",
+     "key": "shatter_tho",
+     "who": "son",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "shake",
+     "k": 0.9
+    },
+    {
+     "act": "wait",
+     "t": 0.3
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Hàm nước khép lại! Lướt ra!"
+    },
+    {
+     "act": "dash",
+     "k": 1
+    },
+    {
+     "act": "fx",
+     "key": "thuy_splash",
+     "who": "son",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "wait",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "honmang_phase3",
+   "beats": [
+    {
+     "act": "look",
+     "who": "head",
+     "x": 0,
+     "y": -4,
+     "t": 1.1,
+     "k": 0
+    },
+    {
+     "act": "boss",
+     "key": "roar"
+    },
+    {
+     "act": "say",
+     "key": "honmang_phase3"
+    },
+    {
+     "act": "back",
+     "t": 0.4
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Cánh lửa! Một!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "wait",
+     "t": 0.45
+    },
+    {
+     "act": "qte",
+     "key": "SPACE",
+     "text": "Hai!"
+    },
+    {
+     "act": "jump"
+    },
+    {
+     "act": "wait",
+     "t": 0.5
+    },
+    {
+     "act": "qte",
+     "key": "SHIFT",
+     "text": "Nó giáng cả năm hệ xuống! Lướt!"
+    },
+    {
+     "act": "dash",
+     "k": 0
+    },
+    {
+     "act": "fx",
+     "key": "react_wildfire",
+     "who": "son",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "act": "shake",
+     "k": 1.3
+    },
+    {
+     "act": "wait",
+     "t": 0.5
+    },
+    {
+     "act": "boss",
+     "key": "rest"
+    }
+   ]
+  },
+  {
+   "id": "honmang_finish",
+   "beats": [
+    {
+     "act": "look",
+     "who": "core",
+     "x": 0,
+     "y": 0,
+     "t": 1,
+     "k": -0.1
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Kim!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "kim_ult",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "wait",
+     "t": 0.25
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Mộc!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "moc_ult",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "wait",
+     "t": 0.25
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Thổ!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "tho_ult",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "wait",
+     "t": 0.25
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Thủy!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "thuy_ult",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "wait",
+     "t": 0.25
+    },
+    {
+     "act": "qte",
+     "key": "J",
+     "text": "Hỏa!"
+    },
+    {
+     "act": "strike"
+    },
+    {
+     "act": "fx",
+     "key": "hoa_ult",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "shake",
+     "k": 1.3
+    },
+    {
+     "act": "wait",
+     "t": 0.5
+    },
+    {
+     "act": "qte",
+     "key": "MASH",
+     "text": "Đừng đánh nữa. Chìa bông hoa ra!"
+    },
+    {
+     "act": "fx",
+     "key": "react_bloom",
+     "who": "core",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "act": "sound",
+     "key": "scene_heart"
+    },
+    {
+     "act": "wait",
+     "t": 0.8
+    },
+    {
+     "act": "say",
+     "key": "honmang_end"
+    },
+    {
+     "act": "wait",
+     "t": 0.6
+    }
+   ]
   }
  ],
  "endings": [
@@ -5779,6 +11837,66 @@
     {
      "shot": "valley_moc",
      "text": "Trên đồng cỏ, có cô gái tóc dính lá ngồi khóc và cười cùng một lúc. Không cây nào bắt cô phải chọn."
+    }
+   ]
+  },
+  {
+   "id": "tho",
+   "shots": [
+    {
+     "shot": "light_tho",
+     "text": "Lõi Thổ chìm vào lòng núi. Dãy núi duỗi lưng, kêu răng rắc một lượt từ đầu tới cuối, rồi nằm yên."
+    },
+    {
+     "shot": "valley_tho",
+     "text": "Trong một cái hang, có bà cụ đặt chiếc bình méo lên kệ. Lần này nó ở lại trên đó."
+    }
+   ]
+  },
+  {
+   "id": "thuy",
+   "shots": [
+    {
+     "shot": "light_thuy",
+     "text": "Lõi Thủy tan vào dòng suối cạn. Con sông giật mình, xin lỗi vì đã ngủ quên, rồi chạy một mạch ra biển."
+    },
+    {
+     "shot": "valley_thuy",
+     "text": "Có một con đò trôi ngang ngọn hải đăng. Hai bên nháy đèn chào nhau, dù trời đang sáng."
+    }
+   ]
+  },
+  {
+   "id": "hoa",
+   "shots": [
+    {
+     "shot": "light_hoa",
+     "text": "Lõi Hỏa nằm lại giữa tro. Ngọn núi thở ra lần cuối, và lần đầu tiên sau mười hai năm, khói tan."
+    },
+    {
+     "shot": "valley_hoa",
+     "text": "Đêm đó có một bông pháo nở kín bầu trời. Người thợ già đứng dưới, giữ đúng lời hứa với một xóm không còn ai."
+    }
+   ]
+  },
+  {
+   "id": "loi",
+   "shots": [
+    {
+     "shot": "petals",
+     "text": "Kim, Mộc, Thổ, Thủy, Hỏa. Năm cánh hoa nở cùng một lúc, quanh một đốm than bé xíu không còn lép nữa."
+    },
+    {
+     "shot": "valley_moc",
+     "text": "Trên mặt đất, người ta ngẩng lên. Không ai nói gì. Rồi có một đứa trẻ hỏi: \"Mùi gì mà thơm thế?\""
+    },
+    {
+     "shot": "valley_thuy",
+     "text": "Bacterian không biến mất. Chúng nằm ngủ dưới lớp đất ấm, no lần đầu tiên, và làm cho cây lớn nhanh hơn một chút."
+    },
+    {
+     "shot": "light_hoa",
+     "text": "Còn người con trai của ngọn lửa thì đi về phía có khói bếp. Trên vai anh, có ai đó nói không ngừng."
     }
    ]
   }

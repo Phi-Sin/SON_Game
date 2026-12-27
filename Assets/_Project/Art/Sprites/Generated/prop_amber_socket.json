@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "prop_amber_socket_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 168,
+    "h": 80
+   }
+  },
+  {
+   "filename": "prop_amber_socket_1",
+   "frame": {
+    "x": 168,
+    "y": 0,
+    "w": 168,
+    "h": 80
+   }
+  },
+  {
+   "filename": "prop_amber_socket_2",
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 168,
+    "h": 80
+   }
+  },
+  {
+   "filename": "prop_amber_socket_3",
+   "frame": {
+    "x": 504,
+    "y": 0,
+    "w": 168,
+    "h": 80
+   }
+  },
+  {
+   "filename": "prop_amber_socket_4",
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 168,
+    "h": 80
+   }
+  },
+  {
+   "filename": "prop_amber_socket_5",
+   "frame": {
+    "x": 840,
+    "y": 0,
+    "w": 168,
+    "h": 80
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_amber_socket.png",
+  "size": {
+   "w": 1008,
+   "h": 80
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_amber_socket",
+   "fps": 7,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    85,
+    74
+   ]
+  }
+ }
+}

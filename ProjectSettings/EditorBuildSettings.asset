@@ -71,5 +71,47 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/Chapter2/Ch2_LongCay.unity
     guid: 8b3bf0a575177b9449a230a6c1c88a2b
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter3/Ch3_HemNui.unity
+    guid: ab3fad8d62c04a04e8431a1e5186b87a
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter3/Ch3_SaMac.unity
+    guid: ec2dbfa81253ceb49a1419c6d1d735c3
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter3/Ch3_MoQuang.unity
+    guid: e9604a8926c6b6641939c605ab667ba0
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter3/Ch3_LongNui.unity
+    guid: f6651ea6700a6f54899ba1ae63b85b7b
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter4/Ch4_BoSuoi.unity
+    guid: 4fab6697095a8ae4e8741e7d9ee17202
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter4/Ch4_ThacNuoc.unity
+    guid: 1aa3917b897baf74e897da295d5b6346
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter4/Ch4_DaySau.unity
+    guid: 6da65ecc8c66dc6409d8c62f896e8234
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter4/Ch4_ThanhPhoChim.unity
+    guid: 7fab6019476650e468682f36fd37c2e6
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter5/Ch5_RungChay.unity
+    guid: 450b45f95998b7141b691bbcd54962e0
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter5/Ch5_DongTro.unity
+    guid: 3e589c90dd1bfa842a989bf3ceca6368
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter5/Ch5_SuonLua.unity
+    guid: 1e075ca1941129a43b6ed04605c7e548
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter5/Ch5_MiengLua.unity
+    guid: 9cf2a53a7b2e0b84990e08b176acc8ff
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter6/Ch6_HanhLang.unity
+    guid: c12aa3516868ca149a8f7a21ab6e314e
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter6/Ch6_TamLoi.unity
+    guid: e48c389b24bbe99409649e9d92221baf
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

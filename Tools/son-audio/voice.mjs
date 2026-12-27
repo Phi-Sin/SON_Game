@@ -13,6 +13,10 @@ export const CAST = {
   'Cụ Rêu': C(88, 0.86, 0.34, 0.72, 'stone'), 'Đom Đóm Út': C(342, 1.32, 0.2, 1.16, 'spark'), 'Bé Hạt': C(312, 1.28, 0.14, 1.06), 'Sáo Tre': C(166, 1.02, 0.3, 0.96), 'Bà Lá': C(206, 1.08, 0.46, 0.84, 'ghost'), 'Cự Viên': C(58, 0.74, 0.3, 0.7, 'giant'),
   'Vô Danh': C(134, 0.94, 0.46, 0.88, 'ghost'), 'Đồng': C(296, 1.24, 0.12, 1.12, 'metal'), 'Thạch': C(84, 0.84, 0.16, 0.76, 'stone'), 'Tiếng Vọng': C(110, 0.92, 0.5, 0.8, 'ghost'), 'Thép Con': C(350, 1.32, 0.1, 1.1, 'metal'), 'Goblin Thép': C(62, 0.76, 0.2, 0.74, 'giant'), kể: C(158, 0.98, 0.26, 0.86, 'far'),
 };
+Object.assign(CAST, {
+  'Chuột Đào Hầm': C(262, 1.2, 0.14, 1.18), 'Bà Gốm': C(184, 1.04, 0.38, 0.82), 'Cự Rết': C(62, 0.78, 0.3, 0.7, 'stone'), 'Lưu': C(146, 0.98, 0.18, 0.94), 'Ngọc Trai': C(306, 1.26, 0.2, 0.96), 'Người Gác Đèn': C(98, 0.9, 0.4, 0.82), Megalodon: C(56, 0.76, 0.36, 0.66, 'ghost'),
+  'Nhật': C(188, 1.06, 0.2, 1.06), 'Tro Bay': C(118, 0.94, 0.5, 0.86, 'ghost'), 'Thợ Pháo': C(154, 1, 0.14, 1.12), 'Hỏa Phượng': C(204, 0.9, 0.44, 0.74, 'ghost'), 'Hỗn Mang Lõi': C(50, 0.74, 0.34, 0.62, 'metal'),
+});
 const say = { son: 'son', bacterian: 'bác tê ri an', kiem: 'kiêm', oru: 'ô ru', mien: 'miên', lep: 'lép', ok: 'ô kê', t: 'tê', r: 'rờ', q: 'quy', f: 'ép', j: 'chây', k: 'ca' };
 const SO = ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín', 'mười'];
 

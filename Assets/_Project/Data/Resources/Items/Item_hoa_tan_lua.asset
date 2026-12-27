@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "Hoa T\xE0n L\u1EEDa"
   kind: 2
   icon: {fileID: 57170946, guid: 400c3abb8b7c8af4fa0b288299cd325c, type: 3}
-  source: "V\xF9ng H\u1ECFa"
+  source: "R\u1EEBng Ch\xE1y, \u0110\u1ED3ng Tro"
   color: {r: 0.66, g: 0.92, b: 0.5, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
   idleTint: {r: 0.66, g: 0.92, b: 0.5, a: 1}

@@ -32,6 +32,12 @@ namespace SON.EditorTools.Chapter
             ("amb_city_alive", "Assets/_Project/Audio/Ambience/Amb_Kim_Restored.wav"),
             ("amb_moc", "Assets/_Project/Audio/Ambience/Amb_Moc.wav"),
             ("amb_moc_alive", "Assets/_Project/Audio/Ambience/Amb_Moc_Restored.wav"),
+            ("amb_tho", "Assets/_Project/Audio/Ambience/Amb_Tho.wav"),
+            ("amb_tho_alive", "Assets/_Project/Audio/Ambience/Amb_Tho_Restored.wav"),
+            ("amb_thuy", "Assets/_Project/Audio/Ambience/Amb_Thuy.wav"),
+            ("amb_thuy_alive", "Assets/_Project/Audio/Ambience/Amb_Thuy_Restored.wav"),
+            ("amb_hoa", "Assets/_Project/Audio/Ambience/Amb_Hoa.wav"),
+            ("amb_hoa_alive", "Assets/_Project/Audio/Ambience/Amb_Hoa_Restored.wav"),
             ("amb_cave", "Assets/_Project/Audio/Ambience/Amb_Hoa.wav"),
             // tiếng tít hội thoại, QTE và phân cảnh: bản tự tổng hợp, Phi thả file cùng khóa vào Source là thay ngay
             ("ui_talk", "Assets/_Project/Audio/UI/Talk_Blip.wav"),

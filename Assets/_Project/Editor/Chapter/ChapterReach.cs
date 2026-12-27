@@ -134,6 +134,8 @@ namespace SON.EditorTools.Chapter
                 if (glide)
                 {
                     m.Add(new Macro { Jump = true, D1 = d, D2 = d, Hold = 40, Glide = true, Again = twice ? 26 : 0, Dash = -1, Steps = 900 });
+                    // buông cánh giữa chừng để rơi xuống mỏm đá nhỏ
+                    foreach (int let in new[] { 70, 105, 140, 180, 230 }) m.Add(new Macro { Jump = true, D1 = d, D2 = d, Hold = 40, Glide = true, Let = let, Dash = -1, Steps = 600 });
                     foreach (int turn in new[] { 60, 120, 200, 300 }) m.Add(new Macro { Jump = true, D1 = 0, D2 = d, Turn = turn, Hold = 40, Glide = true, Dash = -1, Steps = 900 });
                 }
                 if (!wall) continue;
@@ -166,7 +168,11 @@ namespace SON.EditorTools.Chapter
 
         internal struct NodeData { public Vector2 P; public float T; public int Side; }
 
-        static long Key(Vector2 p, int side) => ((long)(side + 1) << 48) | ((long)Mathf.RoundToInt(p.x) << 24) | (uint)Mathf.RoundToInt(p.y * (side == 0 ? 2f : 1f));
+        /// <summary>Thế "đang bơi": dưới nước chỗ nào cũng dừng được nên chỉ cần lưới thưa.</summary>
+        internal const int Wet = 2;
+        const float WetGrid = 2f;
+
+        static long Key(Vector2 p, int side) => side == Wet ? ((long)(Wet + 1) << 48) | ((long)Mathf.RoundToInt(p.x / WetGrid) << 24) | (uint)Mathf.RoundToInt(p.y / WetGrid) : ((long)(side + 1) << 48) | ((long)Mathf.RoundToInt(p.x) << 24) | (uint)Mathf.RoundToInt(p.y * (side == 0 ? 2f : 1f));
 
         /// <summary>Bản đồ di chuyển của một khu: dò mọi chỗ đứng tới được, rồi chỉ ra hành động tốt nhất để tới một đích.</summary>
         /// <summary>Dò với nhân vật yếu hơn thật một chút, để tìm bước nhảy quá sát sao.</summary>
@@ -208,6 +214,10 @@ namespace SON.EditorTools.Chapter
                 {
                     if (e.t == "anchor") _anchors.Add(new Vector2(e.x, e.y));
                     else if (e.t == "water") _env.Add((new Rect(e.x, e.y, e.w * 2f, e.h * 2f), new Vector2(e.dx, e.dy), true));
+                    // cột hổ phách dựng trên bệ đá: đứng được trên đầu cột, cao 5 u
+                    else if (e.t == "socket" && ab.HasFlag(Ability.AmberPillar)) _all.Add(new Rect(e.x - 1f, e.y + 4.6f, 2f, 0.4f));
+                    // bật bóng nước: coi như đứng ngay chỗ giọt nước rồi nhảy tiếp, thấp hơn cú bật thật
+                    else if (e.t == "drop" && ab.HasFlag(Ability.TidalBash)) _all.Add(new Rect(e.x - 1f, e.y - 1.4f, 2f, 0.4f));
                     else if (e.t == "stop" && l.theme == "ReCay") _all.Add(new Rect(e.x - 2.8f, e.y - 0.4f, 5.6f, 0.4f));
                     else if (e.t == "seed") for (int k = 0; k < Mathf.Max(1, e.n); k++) { Vector2 at = ChapterSceneBuilder.SeedLeaf(e, k); _all.Add(new Rect(at.x - 2.8f, at.y - 0.4f, 5.6f, 0.4f)); }
                     else if (e.t == "updraft") _env.Add((new Rect(e.x - e.w, e.y, e.w * 2f, e.h * 2f), new Vector2(0f, 40f), false));
@@ -234,16 +244,16 @@ namespace SON.EditorTools.Chapter
                 if (ab.HasFlag(Ability.HydroDash) && _env.Exists(v => v.water)) _macros.AddRange(SwimMacros);
             }
 
-            internal IReadOnlyList<Macro> For(int side) => side == 0 ? (IReadOnlyList<Macro>)_macros : ClingMacros;
+            internal IReadOnlyList<Macro> For(int side) => side == 0 || side == Wet ? (IReadOnlyList<Macro>)_macros : ClingMacros;
 
             internal static MotorInput InputAt(in Macro m, int i, int side)
             {
                 int dir = m.Turn > 0 && i >= m.Turn ? m.D2 : m.D1;
-                if (side != 0) dir *= side;
+                if (side != 0 && side != Wet) dir *= side;
                 return new MotorInput
                 {
                     MoveX = dir, MoveY = m.DropThru && i == 0 ? -1f : m.Climb, JumpPressed = (m.Jump || m.DropThru) && i == 0 || m.Again > 0 && i == m.Again,
-                    JumpHeld = m.Jump && i < m.Hold, DashPressed = i == m.Dash, GrabHeld = m.Grab || m.Climb != 0 && !m.Glide || m.Glide && i > 24 || m.Regrab > 0 && i >= m.Regrab,
+                    JumpHeld = m.Jump && i < m.Hold, DashPressed = i == m.Dash, GrabHeld = m.Grab || m.Climb != 0 && !m.Glide || m.Glide && i > 24 && (m.Let == 0 || i < m.Let) || m.Regrab > 0 && i >= m.Regrab,
                 };
             }
 
@@ -278,6 +288,7 @@ namespace SON.EditorTools.Chapter
 
             void Run(Vector2 from, int side, in Macro m)
             {
+                if (side == Wet) side = 0;
                 _body.P = from;
                 _body.Dead = false;
                 _body.Drop = 0f;
@@ -322,7 +333,7 @@ namespace SON.EditorTools.Chapter
                     if (grounded && (left || m.Walk && i % 8 == 7)) _reach(_body.P, cost + (m.Dash >= 0 ? 0.6f : 0f), 0, i + 1);
                     if (grounded && left && i > 2) return;
                     // đang bơi: mỗi nhịp là một chỗ dừng được
-                    if (_motor.IsSwimming && i % 20 == 19) { _reach(_body.P, cost, 0, i + 1); if (m.Steps < 100) return; }
+                    if (_motor.IsSwimming && i % 20 == 19) { _reach(_body.P, cost, Wet, i + 1); if (m.Steps < 100) return; }
                 }
             }
 
@@ -366,7 +377,7 @@ namespace SON.EditorTools.Chapter
                 _value = new Dictionary<long, float>();
                 _visits.Clear();
                 var open = new SortedSet<(float t, long key)>();
-                foreach (var n in Nodes) if (n.Value.Side == 0 && goal.Contains(n.Value.P)) { _value[n.Key] = 0f; open.Add((0f, n.Key)); }
+                foreach (var n in Nodes) if ((n.Value.Side == 0 || n.Value.Side == Wet) && goal.Contains(n.Value.P)) { _value[n.Key] = 0f; open.Add((0f, n.Key)); }
                 bool any = open.Count > 0;
                 while (open.Count > 0)
                 {
@@ -434,14 +445,28 @@ namespace SON.EditorTools.Chapter
         public static List<string> Traps(string area, Ability wall, Vector2? goal = null)
         {
             LevelFile l = Load(area);
-            LevelEnt s = l.ents.First(e => e.t == "entry" && e.id == "start"), x = l.ents.Last(e => e.t == "exit");
-            Route r = new Route(l, wall).Flood(new Vector2(s.x, s.y));
+            LevelEnt x = l.ents.Last(e => e.t == "exit");
+            Route r = Explore(area, wall);
             Vector2 g = goal ?? new Vector2(x.x, x.y);
             r.SetGoal(new Rect(g.x - 3f, g.y - 1f, 6f, 5f));
             var found = new List<Vector2>();
             foreach (var n in r.Nodes)
-                if (n.Value.Side == 0 && !r.HasValue(n.Key) && !found.Any(v => Vector2.Distance(v, n.Value.P) < 8f)) found.Add(n.Value.P);
+                if ((n.Value.Side == 0 || n.Value.Side == Wet) && !r.HasValue(n.Key) && !found.Any(v => Vector2.Distance(v, n.Value.P) < 8f)) found.Add(n.Value.P);
             return found.OrderBy(v => v.x).Select(v => $"{v.x:0},{v.y:0}").ToList();
+        }
+
+        static string s_seen;
+        static Route s_route;
+        /// <summary>Dò từ lối vào. Giữ lại lần dò cuối vì kiểm "tới được" và kiểm "hố kẹt" luôn đi liền nhau trên cùng một khu.</summary>
+        static Route Explore(string area, Ability ab)
+        {
+            string key = $"{area}|{ab}|{Handicap}|" + AssetDatabase.LoadAssetAtPath<TextAsset>(ChapterSceneBuilder.LevelPath(area)).text;
+            if (key == s_seen) return s_route;
+            LevelFile l = Load(area);
+            LevelEnt s = l.ents.First(e => e.t == "entry" && e.id == "start");
+            s_route = new Route(l, ab).Flood(new Vector2(s.x, s.y));
+            s_seen = key;
+            return s_route;
         }
 
         public static LevelFile Load(string area) => JsonUtility.FromJson<LevelFile>(AssetDatabase.LoadAssetAtPath<TextAsset>(ChapterSceneBuilder.LevelPath(area)).text);
@@ -466,14 +491,14 @@ namespace SON.EditorTools.Chapter
         public static string Check(string area, Ability wall, out List<string> missing, out float exitTime)
         {
             LevelFile l = Load(area);
-            Dictionary<long, NodeData> f = Flood(l, "start", wall);
+            Dictionary<long, NodeData> f = Explore(area, wall).Nodes;
             missing = new List<string>();
             exitTime = -1f;
             var sb = new StringBuilder();
             NodeData[] nodes = f.Values.ToArray();
             foreach (LevelEnt e in l.ents)
             {
-                if (!Targets.Contains(e.t) || ChapterContentBuilder.Flying(e.kind)) continue;
+                if (!Targets.Contains(e.t) || e.kind == "crack" || ChapterContentBuilder.Flying(e.kind)) continue;
                 float t = float.PositiveInfinity;
                 float rx = e.t == "ore" || e.t == "dew" || e.t == "relic" || e.t == "plant" || e.t == "mineral" ? 1.8f : 3f, ry = e.t == "ore" ? 3.6f : 4f;
                 foreach (NodeData n in nodes) if (Mathf.Abs(n.P.x - e.x) < rx && n.P.y > e.y - ry && n.P.y < e.y + 2.5f && n.T < t) t = n.T;

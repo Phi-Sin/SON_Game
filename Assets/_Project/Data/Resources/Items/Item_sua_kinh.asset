@@ -16,7 +16,7 @@ MonoBehaviour:
   displayName: "S\u1EE9a K\xEDnh"
   kind: 5
   icon: {fileID: -1874341939, guid: 9c2aa19c6b022704db025a4e305459e1, type: 3}
-  source: "V\xF9ng Th\u1EE7y"
+  source: "B\u1EDD Su\u1ED1i, \u0110\xE1y S\xE2u"
   color: {r: 0.5, g: 0.88, b: 1, a: 1}
   idle: {fileID: 11400000, guid: 78ef79957d825b544ab3f61d31288103, type: 2}
   idleTint: {r: 0.5, g: 0.88, b: 1, a: 1}
