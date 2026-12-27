@@ -14,7 +14,7 @@ namespace SON.Chapter
         PlayerCombat _combat;
         PlayerHealth _health;
         PlayerStateMachine _machine;
-        bool _grounded = true;
+        bool _grounded = true, _wet;
         float _walked, _lastX;
 
         void Awake()
@@ -56,7 +56,11 @@ namespace SON.Chapter
             }
         }
 
-        void OnAttack(int step, ElementType element) => AudioDirector.Play(element == ElementType.Kim ? "son_attack_kim" : "son_attack", 0.85f);
+        void OnAttack(int step, ElementType element) => AudioDirector.Play(element switch
+        {
+            ElementType.Kim => "son_attack_kim", ElementType.Moc => "son_attack_moc", ElementType.Tho => "son_attack_tho",
+            ElementType.Thuy => "son_attack_thuy", ElementType.Hoa => "son_attack_hoa", _ => "son_attack",
+        }, 0.85f);
         void OnCast(bool ultimate) => AudioDirector.Play(ultimate ? "son_ultimate" : "son_skill");
         void OnReaction(SynergyReaction r, Vector3 at) => AudioDirector.Play("son_reaction");
         void OnSwap(int slot) => AudioDirector.Play("son_swap", 0.7f);
@@ -67,6 +71,9 @@ namespace SON.Chapter
 
         void Update()
         {
+            bool wet = _c.Motor != null && _c.Motor.Environment.InWater;
+            if (wet != _wet) { _wet = wet; AudioDirector.Play(wet ? "son_dive" : "water_splash", 0.8f); }
+            AudioDirector.Underwater = wet && _c.Motor.Environment.WaterSurfaceY > transform.position.y + 3.4f;
             bool g = _c.Motor != null && _c.Motor.Grounded;
             if (g && !_grounded) AudioDirector.Play("son_land", 0.6f);
             _grounded = g;

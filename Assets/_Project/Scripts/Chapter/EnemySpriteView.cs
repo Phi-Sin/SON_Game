@@ -52,7 +52,7 @@ namespace SON.Chapter
             _t.Shattered -= OnShatter;
         }
 
-        void OnHit(CombatTarget t, HitReport r) => AudioDirector.PlayAt(r.Blocked ? "enemy_block" : r.Killed ? "enemy_death" : t.Armor.IsBroken ? "enemy_hit" : "enemy_hit_armor", t.Center);
+        void OnHit(CombatTarget t, HitReport r) => AudioDirector.PlayAt(r.Blocked ? "enemy_block" : r.Killed ? "enemy_death" : r.Outcome.ArmorHeal > 0f ? "enemy_absorb" : t.Armor.IsBroken ? "enemy_hit" : "enemy_hit_armor", t.Center);
         void OnShatter(CombatTarget t) => AudioDirector.PlayAt("enemy_shatter", t.Center);
 
         void Hear(EnemyState now)
@@ -70,6 +70,7 @@ namespace SON.Chapter
             float dt = Time.deltaTime;
             bool alive = _t.IsAlive;
             Hear(_c.State);
+            if (alive && _c.Hunting) AudioDirector.Threat();
             _fade = Mathf.MoveTowards(_fade, alive ? 1f : 0f, dt * (alive ? 8f : 5f));
             _appear = Mathf.MoveTowards(_appear, 1f, dt * 3f);
             SpriteRenderer r = actor.Renderer;

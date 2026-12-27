@@ -109,22 +109,23 @@ namespace SON.Chapter
         public static void QteResult(bool ok) { if (s_ui == null) return; s_ui._qteFlash = 1f; s_ui._qteGood = ok; }
 
         /// <summary>Lép nói nhỏ bên góc màn hình, không khóa điều khiển.</summary>
-        public static void Whisper(string text)
+        public static void Whisper(string text, string voice = null)
         {
             ChapterUI u = s_ui;
             if (u == null || string.IsNullOrEmpty(text)) return;
             if (u._whisperRun != null) u.StopCoroutine(u._whisperRun);
-            u._whisperRun = u.StartCoroutine(u.WhisperRoutine(Story.Keys(text)));
+            u._whisperRun = u.StartCoroutine(u.WhisperRoutine(Story.Keys(text), voice));
         }
 
         public static bool Whispering => s_ui != null && s_ui._whisperRun != null;
-        public static void HushWhisper() { if (s_ui == null) return; if (s_ui._whisperRun != null) s_ui.StopCoroutine(s_ui._whisperRun); s_ui._whisperRun = null; s_ui._whisperHold = 0f; }
+        public static void HushWhisper() { if (s_ui == null) return; if (s_ui._whisperRun != null) { s_ui.StopCoroutine(s_ui._whisperRun); AudioDirector.Hush(); } s_ui._whisperRun = null; s_ui._whisperHold = 0f; }
 
-        System.Collections.IEnumerator WhisperRoutine(string text)
+        System.Collections.IEnumerator WhisperRoutine(string text, string voice)
         {
             _whisperHold = 1f;
             StoryNpc lep = Story.Npc("lep");
-            yield return Type(_whisperText, text, _whisperFace, lep != null ? lep.voice : 1.6f, 0.6f);
+            yield return Type(_whisperText, text, _whisperFace, lep != null ? lep.voice : 1.6f, AudioDirector.Speak(voice) > 0f ? 0.2f : 0.6f);
+            while (AudioDirector.Speaking) yield return null;
             yield return new WaitForSecondsRealtime(StoryTuningSO.Current.whisperHold);
             _whisperHold = 0f;
             _whisperRun = null;

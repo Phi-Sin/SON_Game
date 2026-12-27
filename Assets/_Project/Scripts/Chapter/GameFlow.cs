@@ -371,6 +371,7 @@ namespace SON.Chapter
         void Begin(Area area, bool title = true)
         {
             bool restored = WorldState.Has(WorldState.Restored);
+            AudioDirector.Restored = restored;
             AudioDirector.PlayMusic(restored && !string.IsNullOrEmpty(area.restoredMusic) ? area.restoredMusic : area.music);
             AudioDirector.PlayAmbience(restored && !string.IsNullOrEmpty(area.restoredAmbience) ? area.restoredAmbience : area.ambience);
             _mode = Mode.Playing;

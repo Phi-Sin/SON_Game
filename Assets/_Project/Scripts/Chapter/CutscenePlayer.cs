@@ -102,7 +102,7 @@ namespace SON.Chapter
             {
                 float t = 0f, leave = -1f;
                 string s = shots[i].text;
-                AudioDirector.Play("intro_" + shots[i].shot);
+                float spoken = AudioDirector.Speak("intro_" + shots[i].shot);
                 while (true)
                 {
                     float dt = Mathf.Min(0.05f, Time.unscaledDeltaTime);
@@ -120,7 +120,7 @@ namespace SON.Chapter
                             if (n < s.Length) t = 0.6f + s.Length / 34f + 0.05f;
                             else leave = 0f;
                         }
-                        else if (t > Mathf.Max(shotTime, s.Length / 34f + 3.2f)) leave = 0f;
+                        else if (t > Mathf.Max(shotTime, s.Length / 34f + 3.2f, spoken + 1f)) leave = 0f;
                     }
                     _hold = GameInput.SkipHeld ? _hold + dt : 0f;
                     _skipBar.rectTransform.sizeDelta = new Vector2(180f * Mathf.Clamp01(_hold / 0.8f), 4f);
@@ -129,6 +129,7 @@ namespace SON.Chapter
                     yield return null;
                 }
             }
+            AudioDirector.Hush();
             _black.color = Color.black;
             _text.text = "";
             // che màn hình tới khi khu mới nạp xong: ChapterUI đang giữ màn mờ ở dưới

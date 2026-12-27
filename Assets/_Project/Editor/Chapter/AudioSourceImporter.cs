@@ -18,6 +18,8 @@ namespace SON.EditorTools.Chapter
     public class AudioSourceImporter : AssetPostprocessor
     {
         public const string Root = "Assets/_Project/Audio/Source";
+        /// <summary>File do <c>Tools/son-audio</c> tự tổng hợp; file cùng khóa trong <see cref="Root"/> được ưu tiên.</summary>
+        public const string Generated = "Assets/_Project/Audio/Generated";
         public const string LibraryPath = "Assets/_Project/Data/Audio/AudioLibrary.asset";
         static readonly string[] Folders = { "Music", "Ambience", "SFX/Player", "SFX/Combat", "SFX/Enemies", "SFX/World", "SFX/UI", "Voice" };
 
@@ -41,20 +43,23 @@ namespace SON.EditorTools.Chapter
 
         void OnPreprocessAudio()
         {
-            if (!assetPath.StartsWith(Root + "/")) return;
+            if (!Ours(assetPath)) return;
             var ai = (AudioImporter)assetImporter;
-            bool longClip = assetPath.Contains("/Music/") || assetPath.Contains("/Ambience/");
+            bool voice = assetPath.Contains("/Voice/"), longClip = voice || assetPath.Contains("/Music/") || assetPath.Contains("/Ambience/");
             AudioImporterSampleSettings s = ai.defaultSampleSettings;
             s.loadType = longClip ? AudioClipLoadType.Streaming : AudioClipLoadType.DecompressOnLoad;
             s.compressionFormat = longClip ? AudioCompressionFormat.Vorbis : AudioCompressionFormat.ADPCM;
-            s.quality = 0.8f;
+            s.quality = voice ? 0.5f : 0.7f;
+            s.preloadAudioData = !longClip;
             ai.defaultSampleSettings = s;
             ai.loadInBackground = longClip;
         }
 
+        static bool Ours(string p) => p.StartsWith(Root + "/") || p.StartsWith(Generated + "/");
+
         static void OnPostprocessAllAssets(string[] imported, string[] deleted, string[] moved, string[] movedFrom)
         {
-            bool hit = imported.Concat(deleted).Concat(moved).Concat(movedFrom).Any(p => p.StartsWith(Root + "/") && !p.EndsWith(".md") && !p.EndsWith(".keep"));
+            bool hit = imported.Concat(deleted).Concat(moved).Concat(movedFrom).Any(p => Ours(p) && !p.EndsWith(".md") && !p.EndsWith(".keep"));
             if (hit) EditorApplication.delayCall += () => Refresh();
         }
 
@@ -70,15 +75,10 @@ namespace SON.EditorTools.Chapter
             foreach (string f in Folders) WorldManifestImporter.EnsureFolder(Root + "/" + f);
             WorldManifestImporter.EnsureFolder(Path.GetDirectoryName(LibraryPath).Replace('\\', '/'));
             var map = new SortedDictionary<string, List<AudioClip>>(StringComparer.Ordinal);
-            foreach (string guid in AssetDatabase.FindAssets("t:AudioClip", new[] { Root }))
-            {
-                string p = AssetDatabase.GUIDToAssetPath(guid);
-                var clip = AssetDatabase.LoadAssetAtPath<AudioClip>(p);
-                if (clip == null) continue;
-                string key = Regex.Replace(Path.GetFileNameWithoutExtension(p).ToLowerInvariant(), "_\\d+$", "");
-                if (!map.TryGetValue(key, out var list)) map[key] = list = new List<AudioClip>();
-                list.Add(clip);
-            }
+            Collect(Root, map);
+            var own = new SortedDictionary<string, List<AudioClip>>(StringComparer.Ordinal);
+            if (AssetDatabase.IsValidFolder(Generated)) Collect(Generated, own);
+            foreach (var kv in own) if (!map.ContainsKey(kv.Key)) map[kv.Key] = kv.Value;
             foreach (var (key, path) in Fallback)
             {
                 if (map.ContainsKey(key)) continue;
@@ -91,6 +91,19 @@ namespace SON.EditorTools.Chapter
             EditorUtility.SetDirty(lib);
             AssetDatabase.SaveAssetIfDirty(lib);
             return lib;
+        }
+
+        static void Collect(string root, SortedDictionary<string, List<AudioClip>> map)
+        {
+            foreach (string guid in AssetDatabase.FindAssets("t:AudioClip", new[] { root }))
+            {
+                string p = AssetDatabase.GUIDToAssetPath(guid);
+                var clip = AssetDatabase.LoadAssetAtPath<AudioClip>(p);
+                if (clip == null) continue;
+                string key = Regex.Replace(Path.GetFileNameWithoutExtension(p).ToLowerInvariant(), "_\\d+$", "");
+                if (!map.TryGetValue(key, out var list)) map[key] = list = new List<AudioClip>();
+                list.Add(clip);
+            }
         }
     }
 }

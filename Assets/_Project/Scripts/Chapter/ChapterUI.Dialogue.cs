@@ -156,6 +156,7 @@ namespace SON.Chapter
             if (_line >= _dialog.lines.Length)
             {
                 Action done = _talkDone;
+                AudioDirector.Hush();
                 _dialog = null;
                 _talkDone = null;
                 Release();
@@ -176,8 +177,13 @@ namespace SON.Chapter
             float w = Mathf.Max(200f, _talkName.GetPreferredValues(l.who).x + 64f);
             _namePlate.sizeDelta = new Vector2(w, 62f);
             _namePlate.anchoredPosition = new Vector2(son ? 572f - w : -572f, 296f);
-            _typing = StartCoroutine(Type(_talkText, Story.Keys(l.text), f, npc != null && npc.voice > 0f ? npc.voice : son ? 0.92f : 0.42f, 1f));
+            // có lồng tiếng thì tiếng tít lùi xuống làm nền
+            float speech = AudioDirector.Speak(VoiceKey(_dialog.id, _line));
+            _typing = StartCoroutine(Type(_talkText, Story.Keys(l.text), f, npc != null && npc.voice > 0f ? npc.voice : son ? 0.92f : 0.42f, speech > 0f ? 0.3f : 1f));
         }
+
+        /// <summary>Tên file lồng tiếng của một câu trong đoạn thoại: <c>oru_1_l0</c>.</summary>
+        public static string VoiceKey(string dialog, int line) => (dialog + "_l" + line).ToLowerInvariant();
 
         /// <summary>
         /// Gõ từng ký tự: tăng maxVisibleCharacters, kêu một tiếng tít bằng AudioSource.PlayOneShot rồi chờ.
@@ -260,7 +266,8 @@ namespace SON.Chapter
                 if (f.Clip == null) continue;
                 f.Blink -= dt;
                 if (f.Blink < -0.12f) f.Blink = 1.8f + Mathf.Repeat(Time.unscaledTime * 1.7f, 2.6f);
-                Sprite s = f.Clip.frames[Mathf.Min(f.Clip.frames.Length - 1, f.Open ? 1 : f.Blink < 0f ? 2 : 0)];
+                bool open = f.Open || (_typed && i == speaking && AudioDirector.Speaking && Mathf.Repeat(Time.unscaledTime, 0.24f) < 0.12f);
+                Sprite s = f.Clip.frames[Mathf.Min(f.Clip.frames.Length - 1, open ? 1 : f.Blink < 0f ? 2 : 0)];
                 if (f.Face.sprite != s) f.Face.sprite = s;
             }
         }

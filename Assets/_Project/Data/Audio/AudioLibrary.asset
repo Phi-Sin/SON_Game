@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: AudioLibrary
   m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.AudioLibrarySO
   entries:
+  - key: ability_get
+    clips:
+    - {fileID: 8300000, guid: f8271b4c8c1c0be4bb564aadf3f4dd30, type: 3}
   - key: amb_cave
     clips:
     - {fileID: 8300000, guid: 5e78530a5953a614b989eba89abdc8f0, type: 3}
@@ -28,9 +31,856 @@ MonoBehaviour:
   - key: amb_wasteland_alive
     clips:
     - {fileID: 8300000, guid: 04339819a25ee7d4f8e2e853cfb8b67e, type: 3}
+  - key: area_exit
+    clips:
+    - {fileID: 8300000, guid: ddfcf649b8666a144a95a5f900f2665c, type: 3}
+  - key: area_rise
+    clips:
+    - {fileID: 8300000, guid: 0357a223f59ce8a4dba866fa82c0112b, type: 3}
+  - key: arena_gate
+    clips:
+    - {fileID: 8300000, guid: 946267a67c0f54241b4e190aa6e87048, type: 3}
+  - key: bells_done_l0
+    clips:
+    - {fileID: 8300000, guid: 3797cc44bad1081439f6f7fba1c95a55, type: 3}
+  - key: book_light_l0
+    clips:
+    - {fileID: 8300000, guid: ca2abf76d7e1a4c498cdf866a99d5749, type: 3}
+  - key: book_light_l1
+    clips:
+    - {fileID: 8300000, guid: 65dbcf5fb0b61a445af9916e46788560, type: 3}
+  - key: book_light_l2
+    clips:
+    - {fileID: 8300000, guid: c05b038cb570d7c4c96e5887322437dc, type: 3}
+  - key: boss_breath
+    clips:
+    - {fileID: 8300000, guid: 8d2d9091580be774fb01bd81b63c531d, type: 3}
+  - key: boss_clang
+    clips:
+    - {fileID: 8300000, guid: 13f6e02382a61074f8f3c32901b92649, type: 3}
+    - {fileID: 8300000, guid: a5aeb5dd8bad80c41a80c44a2f0ef3bf, type: 3}
+    - {fileID: 8300000, guid: 83744dff57ba96a449dcd09d3b20039c, type: 3}
+  - key: boss_collapse
+    clips:
+    - {fileID: 8300000, guid: e987388f6a2e1ee46a8e1bacaa5aa09e, type: 3}
+  - key: boss_core_hit
+    clips:
+    - {fileID: 8300000, guid: 1541032c393896a4da4ec9c556fd5ec0, type: 3}
+    - {fileID: 8300000, guid: a81b8108933916b4083037423dbf12a9, type: 3}
+    - {fileID: 8300000, guid: 5e1f85278554359408f802f8c842c22d, type: 3}
+  - key: boss_core_open
+    clips:
+    - {fileID: 8300000, guid: c9ea0f8c18b83bd408cd7dfd49f03259, type: 3}
+  - key: boss_death
+    clips:
+    - {fileID: 8300000, guid: 3a0a3fe1cc598f645a8b7957bfde722d, type: 3}
+  - key: boss_end_l0
+    clips:
+    - {fileID: 8300000, guid: 154f7aa9c3278214ab81933594e18f1f, type: 3}
+  - key: boss_end_l1
+    clips:
+    - {fileID: 8300000, guid: c13e837aad034d449be9f212073f6570, type: 3}
+  - key: boss_intro_l0
+    clips:
+    - {fileID: 8300000, guid: f16dbf52bd97133408706cbb4168083c, type: 3}
+  - key: boss_phase2_l0
+    clips:
+    - {fileID: 8300000, guid: 59b594ac8dcbbf74d878388dff6f85dc, type: 3}
+  - key: boss_phase2_l1
+    clips:
+    - {fileID: 8300000, guid: 7b5eadfcd8dc1f446ba8034d06fd82ae, type: 3}
+  - key: boss_phase3_l0
+    clips:
+    - {fileID: 8300000, guid: b9b25a73fc1089c42a03b39f445d376e, type: 3}
+  - key: boss_rise
+    clips:
+    - {fileID: 8300000, guid: 3e5857ca58b0fef438929108ccd37174, type: 3}
+  - key: boss_roar
+    clips:
+    - {fileID: 8300000, guid: 6ab6a57004ce68548a7706f67a2bf879, type: 3}
+    - {fileID: 8300000, guid: b8ad2ace13aae79488660efbc67a7429, type: 3}
+  - key: boss_shoot
+    clips:
+    - {fileID: 8300000, guid: d5735cadf2101f041b75389f51c8e501, type: 3}
+    - {fileID: 8300000, guid: 6e8136e2269165b409b39da02d7258c2, type: 3}
+  - key: boss_slam
+    clips:
+    - {fileID: 8300000, guid: c4af6d288d8805849aebb7bcb7e20666, type: 3}
+    - {fileID: 8300000, guid: 78f9069f6942097459a00b50013144b2, type: 3}
+    - {fileID: 8300000, guid: 1bc9b6d63531f0345a87f18014a4fc6c, type: 3}
+  - key: boss_step
+    clips:
+    - {fileID: 8300000, guid: a74e2a7341f6d104b8c280d2ae374e80, type: 3}
+    - {fileID: 8300000, guid: 7cbee23e9553bd14d8fb87418fa11e7a, type: 3}
+  - key: boss_sweep
+    clips:
+    - {fileID: 8300000, guid: 5b9ccb46c21079042bb3f3c2e7f207c1, type: 3}
+    - {fileID: 8300000, guid: 8057fbb1d191d5d429d1c4d77f6da3f6, type: 3}
+  - key: boss_sweep_wind
+    clips:
+    - {fileID: 8300000, guid: ab78cc5de9dc99844b88ff405c88b9af, type: 3}
+  - key: boss_weak_break
+    clips:
+    - {fileID: 8300000, guid: 6685dccfbaf22a14381bcd9dab63bd72, type: 3}
+    - {fileID: 8300000, guid: 60a6e44788a03064db78d8e5769c76ac, type: 3}
+  - key: boss_weak_grow
+    clips:
+    - {fileID: 8300000, guid: 946dfa7838870004b859231220669380, type: 3}
+  - key: boss_weak_hit
+    clips:
+    - {fileID: 8300000, guid: b76bea721a4f464479610a9fa3fbb6b3, type: 3}
+    - {fileID: 8300000, guid: 2abed74fa292c73448986a3797277999, type: 3}
+    - {fileID: 8300000, guid: f05f595aa57f8b3428b8ffa7ae30c644, type: 3}
+  - key: cage_break
+    clips:
+    - {fileID: 8300000, guid: 8976adcfa2f40444d8b0fa59f46f6597, type: 3}
+  - key: chapter_end
+    clips:
+    - {fileID: 8300000, guid: 51b30ea0cb014cf469ffd3b3f726bd81, type: 3}
+  - key: crate_break
+    clips:
+    - {fileID: 8300000, guid: 174b00cd49d2b0543bdac61b8953244f, type: 3}
+    - {fileID: 8300000, guid: f2a81f00464eafa459472da224c4fcbb, type: 3}
+    - {fileID: 8300000, guid: d60410d3ab827e047b5a4771e6f3bb72, type: 3}
+  - key: crate_hit
+    clips:
+    - {fileID: 8300000, guid: 6c8e444c78de8ca4688e180930ae7d1c, type: 3}
+    - {fileID: 8300000, guid: 45ff2d31770c75046a48d4da8bdb264d, type: 3}
+    - {fileID: 8300000, guid: 5dce2f136f766f44b8f5bd7271afa78a, type: 3}
+    - {fileID: 8300000, guid: fd0ead3c73768264ead726cfb6145db7, type: 3}
+  - key: dong_1_l0
+    clips:
+    - {fileID: 8300000, guid: 806f347592d3c3443be96d57651bfe3f, type: 3}
+  - key: dong_1_l1
+    clips:
+    - {fileID: 8300000, guid: 22450bf09884d5d4bba1a994ed92aacb, type: 3}
+  - key: dong_1_l2
+    clips:
+    - {fileID: 8300000, guid: bf38606c9a4f4b14f9c68b9aaf26bc82, type: 3}
+  - key: dong_1_l3
+    clips:
+    - {fileID: 8300000, guid: 206418b206ff848478cb91a77636ff4b, type: 3}
+  - key: dong_2_l0
+    clips:
+    - {fileID: 8300000, guid: 492e48a54265d3b4b82a397bf41f0e6e, type: 3}
+  - key: dong_2_l1
+    clips:
+    - {fileID: 8300000, guid: f5f11e68f1621ac4e804bdc0f66c827f, type: 3}
+  - key: dong_2_l2
+    clips:
+    - {fileID: 8300000, guid: 5254f4e38bd3698429fee01cdb908114, type: 3}
+  - key: dong_3_l0
+    clips:
+    - {fileID: 8300000, guid: 1d111ad185c85f14caff50140f08631e, type: 3}
+  - key: dong_wait_l0
+    clips:
+    - {fileID: 8300000, guid: 9985689ae50c59f44a044929ccab370b, type: 3}
+  - key: dongcon_1_l0
+    clips:
+    - {fileID: 8300000, guid: 14e90cbe2a52193419dc619d489f4645, type: 3}
+  - key: dongcon_1_l1
+    clips:
+    - {fileID: 8300000, guid: 81748492c81229640a3c310b88836fb3, type: 3}
+  - key: dongcon_1_l2
+    clips:
+    - {fileID: 8300000, guid: ccbf6355555e5c441850e2dc3a7a37d1, type: 3}
+  - key: dongcon_1_l3
+    clips:
+    - {fileID: 8300000, guid: 625d479816842224ab1c56e9a7f58583, type: 3}
+  - key: dongcon_2_l0
+    clips:
+    - {fileID: 8300000, guid: 4e3ecb55f65bb0942a2031790e3e17f4, type: 3}
+  - key: dongcon_2_l1
+    clips:
+    - {fileID: 8300000, guid: c7811ced0f995ca4fb9615c99c696ec5, type: 3}
+  - key: dongcon_3_l0
+    clips:
+    - {fileID: 8300000, guid: aaae61f36fc1e414aa8da4dd9bde991a, type: 3}
+  - key: dongcon_wait_l0
+    clips:
+    - {fileID: 8300000, guid: 85428ca5b25ca0c4c82f96920376bf71, type: 3}
+  - key: encounter_clear
+    clips:
+    - {fileID: 8300000, guid: b79a383975e2cb74ab25a18c9f53505e, type: 3}
+  - key: encounter_start
+    clips:
+    - {fileID: 8300000, guid: f5a6d393e878a844d902c1294b89d560, type: 3}
+  - key: enemy_absorb
+    clips:
+    - {fileID: 8300000, guid: 5efa94083482aaf4b971bfdbd53f99c0, type: 3}
+    - {fileID: 8300000, guid: 014ee661d535fb34982be6616338db1c, type: 3}
+  - key: enemy_attack
+    clips:
+    - {fileID: 8300000, guid: aee7c793e002fa3498c33047b1873f8f, type: 3}
+    - {fileID: 8300000, guid: 6162e4a40de7bf94297a5a4e8a12546e, type: 3}
+    - {fileID: 8300000, guid: 58b96f2430d0df04093877ae521ca241, type: 3}
+  - key: enemy_block
+    clips:
+    - {fileID: 8300000, guid: 4cd08479a39514d49b195ab02b815fad, type: 3}
+    - {fileID: 8300000, guid: 914cef847fcb72142aa0e7c9107d8f0a, type: 3}
+  - key: enemy_death
+    clips:
+    - {fileID: 8300000, guid: 8889d99b342907e469a086e275ed4c37, type: 3}
+    - {fileID: 8300000, guid: daeaeaa8d89d42142be199c7c4634fef, type: 3}
+    - {fileID: 8300000, guid: 5734bd15b6c6dae41a87c27cae839532, type: 3}
+  - key: enemy_hit
+    clips:
+    - {fileID: 8300000, guid: 0c9fec656e743c244b6ef205ec0869e7, type: 3}
+    - {fileID: 8300000, guid: 56f5637ed860fd3409207f48bde27b50, type: 3}
+    - {fileID: 8300000, guid: 019b3988e724b04489a4c670e04dae3d, type: 3}
+    - {fileID: 8300000, guid: 06f252bb975d06e4294959504ffb5afc, type: 3}
+  - key: enemy_hit_armor
+    clips:
+    - {fileID: 8300000, guid: 2cd4d36af8f1ad441b950246660f4a82, type: 3}
+    - {fileID: 8300000, guid: 403b29f41598c1242a7396f0f61705ff, type: 3}
+    - {fileID: 8300000, guid: bfafb38a994245e428b01eb0ff06e106, type: 3}
+  - key: enemy_shatter
+    clips:
+    - {fileID: 8300000, guid: 31180e61f1bada3439b45f5362c6bfe8, type: 3}
+    - {fileID: 8300000, guid: 835601186bba0b24c9ca754c5c2f42d6, type: 3}
+    - {fileID: 8300000, guid: ab0804e3ad4cf7f4eb88946f23620324, type: 3}
+  - key: enemy_shoot
+    clips:
+    - {fileID: 8300000, guid: 69c7c892bdb2ca046aeb22ab77df5c25, type: 3}
+    - {fileID: 8300000, guid: 8c9e765220cc67748856d6eda13b8340, type: 3}
+    - {fileID: 8300000, guid: 4c2616eeaee83df46b1d96fa884f3730, type: 3}
+  - key: enemy_spot
+    clips:
+    - {fileID: 8300000, guid: 3b40184e638aaa541baff9c2e220372d, type: 3}
+    - {fileID: 8300000, guid: 7dd2d775fb7219c40873f5869c4734bb, type: 3}
+    - {fileID: 8300000, guid: c530ad2bdfdd15341afa9ffea2e137ba, type: 3}
+  - key: enemy_warn
+    clips:
+    - {fileID: 8300000, guid: b0e3a629e08e85a46bf5e039fc4f45d3, type: 3}
+    - {fileID: 8300000, guid: a510535ffaf2112468ab92c65d218cfd, type: 3}
+  - key: flask_drink
+    clips:
+    - {fileID: 8300000, guid: 97a7d8655f3db344693d212d2220e5e6, type: 3}
+  - key: flask_heal
+    clips:
+    - {fileID: 8300000, guid: 85bf4a94962a15240915ebdbf59267f3, type: 3}
+  - key: forge
+    clips:
+    - {fileID: 8300000, guid: d06ed34343b499c4fa6ac6322ac7041f, type: 3}
+    - {fileID: 8300000, guid: 988710ba591631242a6360e8bc6c1416, type: 3}
+    - {fileID: 8300000, guid: e97ca9aca56f45d47a377d71be9474fb, type: 3}
+  - key: forge_upgrade
+    clips:
+    - {fileID: 8300000, guid: 3786cb7eabde7614fb07d6b6f03604e8, type: 3}
+  - key: gate_chain
+    clips:
+    - {fileID: 8300000, guid: 21075221f17fc2d4eaf3710cc620fd08, type: 3}
+  - key: gate_melt
+    clips:
+    - {fileID: 8300000, guid: 25dbd242dd0263248aa8351d9909358b, type: 3}
+  - key: gate_open
+    clips:
+    - {fileID: 8300000, guid: 61ffdcd7f13866b42b6abb439ae57a7a, type: 3}
+  - key: hac_1_l0
+    clips:
+    - {fileID: 8300000, guid: f71dcecd61230024d8726fc6d465d51f, type: 3}
+  - key: hac_1_l1
+    clips:
+    - {fileID: 8300000, guid: 3116af7248652b84294ba2bc01919cb4, type: 3}
+  - key: hac_2_l0
+    clips:
+    - {fileID: 8300000, guid: 9706c7af13765bb4d9f9fc290e736e07, type: 3}
+  - key: hac_bad_l0
+    clips:
+    - {fileID: 8300000, guid: 0f9e89d5e67b94c4cb1a695e2aeec600, type: 3}
+  - key: hac_meet_l0
+    clips:
+    - {fileID: 8300000, guid: a309d2757941a124cb7c587dad53af9d, type: 3}
+  - key: hac_meet_l1
+    clips:
+    - {fileID: 8300000, guid: ab516a7e3cd43d447b4ae2347a777aeb, type: 3}
+  - key: hac_ok_l0
+    clips:
+    - {fileID: 8300000, guid: 22bdfbfbb3be4c440bfc0ec8c9d94bc0, type: 3}
+  - key: hac_ok_l1
+    clips:
+    - {fileID: 8300000, guid: aef4a447e765ffe498623e227bb0782a, type: 3}
+  - key: hazard_lava
+    clips:
+    - {fileID: 8300000, guid: d3f5c066adc1a534bbe979de64fad46f, type: 3}
+    - {fileID: 8300000, guid: 673d2c08e1889014295dc7c2299442f2, type: 3}
+  - key: hazard_magnet
+    clips:
+    - {fileID: 8300000, guid: db3b1d698bd851146b17851cf8db165c, type: 3}
+  - key: hazard_press
+    clips:
+    - {fileID: 8300000, guid: 6ae2c13f415af8b4e8c7955de55a91ed, type: 3}
+    - {fileID: 8300000, guid: 55b80085c7c6a2a4a8ddf89b6e3ec028, type: 3}
+  - key: hazard_saw
+    clips:
+    - {fileID: 8300000, guid: 1ee4bbe05da016640be29db332a11336, type: 3}
+    - {fileID: 8300000, guid: 969a80c3543738e42a5e5bc75e60fd21, type: 3}
+  - key: hazard_spikes
+    clips:
+    - {fileID: 8300000, guid: be57d98557734d749a012b4d8da0d926, type: 3}
+    - {fileID: 8300000, guid: 4e9b577ed24289c4f8922e1c1194f989, type: 3}
+  - key: hazard_toxic
+    clips:
+    - {fileID: 8300000, guid: b6217eb9cde24a3438064981a838d434, type: 3}
+    - {fileID: 8300000, guid: 2135d59919e81cc4b9671bd057374cde, type: 3}
+  - key: hazard_vent
+    clips:
+    - {fileID: 8300000, guid: e4d7119782a8fe14ca86a96ad377e8f6, type: 3}
+    - {fileID: 8300000, guid: ec76e2733beefd9409051ef97618658e, type: 3}
+  - key: hoang_whale_l0
+    clips:
+    - {fileID: 8300000, guid: 315b76b09b8ff4a49a5c19d04fccb2f5, type: 3}
+  - key: hoang_whale_l1
+    clips:
+    - {fileID: 8300000, guid: b503b1dc7f3868a468b54a38daccaeca, type: 3}
+  - key: hoang_whale_l2
+    clips:
+    - {fileID: 8300000, guid: f2917b7f07f0883428737d32795dfbe4, type: 3}
+  - key: intro_ash
+    clips:
+    - {fileID: 8300000, guid: 1d9fc178ec023ab4086023ef3cbebd57, type: 3}
+  - key: intro_ember
+    clips:
+    - {fileID: 8300000, guid: 2487252f2d0509842b6493e21441a45a, type: 3}
+  - key: intro_fall
+    clips:
+    - {fileID: 8300000, guid: 9d0e32f7d93ed1c4cb36b622fdd9798d, type: 3}
+  - key: intro_light
+    clips:
+    - {fileID: 8300000, guid: 76ae1da135c75ed46a43b235481b222a, type: 3}
+  - key: intro_petals
+    clips:
+    - {fileID: 8300000, guid: 090cc22adca65c744b8b6848e0ecc450, type: 3}
+  - key: intro_valley
+    clips:
+    - {fileID: 8300000, guid: 27475f870bf19a84f907802e9b0867b5, type: 3}
+  - key: intro_wake
+    clips:
+    - {fileID: 8300000, guid: c93c09b9f6450eb4baa94fcd4986fa10, type: 3}
+  - key: item_key
+    clips:
+    - {fileID: 8300000, guid: 4620d15d29ef4df4b858ac63d1d87efc, type: 3}
+  - key: khien_1_l0
+    clips:
+    - {fileID: 8300000, guid: aedb252b98e51024ca68f39df0404b86, type: 3}
+  - key: khien_1_l1
+    clips:
+    - {fileID: 8300000, guid: 87bd1629c3ffd8345adf6d56b47c4972, type: 3}
+  - key: khien_1_l2
+    clips:
+    - {fileID: 8300000, guid: 333f65166e5f1f64f89888a6a488f876, type: 3}
+  - key: khien_2_l0
+    clips:
+    - {fileID: 8300000, guid: 12e4accf1696ebb4098dd46ab473342d, type: 3}
+  - key: khien_2_l1
+    clips:
+    - {fileID: 8300000, guid: 2e252245f830f0949823a9c81ed0e9e7, type: 3}
+  - key: khien_3_l0
+    clips:
+    - {fileID: 8300000, guid: 709de08f833ec9549b794f6770c447d0, type: 3}
+  - key: khien_wait_l0
+    clips:
+    - {fileID: 8300000, guid: 289497c054fdd754d95d29639fc72dce, type: 3}
+  - key: kho_army_l0
+    clips:
+    - {fileID: 8300000, guid: 1a97fed4caf118e4590e0c88d79887b1, type: 3}
+  - key: kho_army_l1
+    clips:
+    - {fileID: 8300000, guid: 7730119cb8f40204eb780677d1494d11, type: 3}
+  - key: kho_army_l2
+    clips:
+    - {fileID: 8300000, guid: 503a149025fae0b4fbd03addba35eb95, type: 3}
+  - key: kho_army_l3
+    clips:
+    - {fileID: 8300000, guid: c902e836f9dcff442921359b7564467a, type: 3}
+  - key: kiem_1_l0
+    clips:
+    - {fileID: 8300000, guid: 9c0b832fca1ed0445b6f7a1a51e4aa59, type: 3}
+  - key: kiem_1_l1
+    clips:
+    - {fileID: 8300000, guid: 7ce7bc12c720fb7419cf6014d0d4bec7, type: 3}
+  - key: kiem_1_l2
+    clips:
+    - {fileID: 8300000, guid: 6e984c540bbc38f47bcdf7992a87a6d8, type: 3}
+  - key: kiem_1_l3
+    clips:
+    - {fileID: 8300000, guid: 1028a9e1c5f264f4ba3322c28291e47c, type: 3}
+  - key: kiem_1_l4
+    clips:
+    - {fileID: 8300000, guid: c8d162d80a38e2e44ada69d8bdbbc977, type: 3}
+  - key: kiem_1_l5
+    clips:
+    - {fileID: 8300000, guid: 5106b0a35ea75184f95a9e19309290d0, type: 3}
+  - key: kiem_1_l6
+    clips:
+    - {fileID: 8300000, guid: 8a2b1a050ef075c499af3315ba12ed1a, type: 3}
+  - key: kiem_1_l7
+    clips:
+    - {fileID: 8300000, guid: e6fcccb921b826b4fbcd8f1cc31362d9, type: 3}
+  - key: kiem_2_l0
+    clips:
+    - {fileID: 8300000, guid: 8f2317ecb894eed429291420a9d390d0, type: 3}
+  - key: kiem_3_l0
+    clips:
+    - {fileID: 8300000, guid: 80bb09768e442df49bb78aabeff0dcfd, type: 3}
+  - key: kiem_4_l0
+    clips:
+    - {fileID: 8300000, guid: c8b05f924a8d88d44888e7d1956fdb04, type: 3}
+  - key: kiem_5_l0
+    clips:
+    - {fileID: 8300000, guid: 77c9000093b388d46a51f9d93d600591, type: 3}
+  - key: kiem_5_l1
+    clips:
+    - {fileID: 8300000, guid: 536b67ccde8c45248a512b520875aab7, type: 3}
+  - key: kiem_ask_l0
+    clips:
+    - {fileID: 8300000, guid: f63aae8f5079abd4da58237cd8690f95, type: 3}
+  - key: kiem_ask_l1
+    clips:
+    - {fileID: 8300000, guid: 6c0ff9eefddede14295a3e9b9860a48a, type: 3}
+  - key: kiem_cage_l0
+    clips:
+    - {fileID: 8300000, guid: b2c5e3eed95d51648842d7af4979974f, type: 3}
+  - key: kiem_hammer_l0
+    clips:
+    - {fileID: 8300000, guid: d245119a818f7d94f8601f6bcd2eefbc, type: 3}
+  - key: kiem_hammer_l1
+    clips:
+    - {fileID: 8300000, guid: 85485587e1973c14bb22a4cff31f0cf9, type: 3}
+  - key: kiem_steel_l0
+    clips:
+    - {fileID: 8300000, guid: 43a06487d04343146b406289e6011e5e, type: 3}
+  - key: kiem_steel_l1
+    clips:
+    - {fileID: 8300000, guid: 01ed91a7d2b093f48affa5ef33c3d6e6, type: 3}
+  - key: lep_1_l0
+    clips:
+    - {fileID: 8300000, guid: 04045e2ac20dcfe42921da8dc54ec069, type: 3}
+  - key: lep_1_l1
+    clips:
+    - {fileID: 8300000, guid: 82c29aa882ba7aa42a4fbafb836aeedc, type: 3}
+  - key: lep_1_l2
+    clips:
+    - {fileID: 8300000, guid: c3e5cc5945e0ad8429b78ea7cdeb9687, type: 3}
+  - key: lep_1_l3
+    clips:
+    - {fileID: 8300000, guid: 0b505f343b4a2424b88341e456211386, type: 3}
+  - key: lep_1_l4
+    clips:
+    - {fileID: 8300000, guid: b8b94d7e6692c1f4f9036639ff080639, type: 3}
+  - key: lep_1_l5
+    clips:
+    - {fileID: 8300000, guid: 7f470f94a1669be42bb325f73f080c60, type: 3}
   - key: lep_chirp
     clips:
     - {fileID: 8300000, guid: a76db16ae5e2f96429efd90061db8ed7, type: 3}
+  - key: mien_1_l0
+    clips:
+    - {fileID: 8300000, guid: daccc56cf0dca4f4380790fdafb4b7ad, type: 3}
+  - key: mien_1_l1
+    clips:
+    - {fileID: 8300000, guid: 3cf199961cfcf3148b42aacfb2f0896d, type: 3}
+  - key: mien_1_l2
+    clips:
+    - {fileID: 8300000, guid: b4f0ad7a01c48be42ab5ab8311eeae0f, type: 3}
+  - key: mien_2_l0
+    clips:
+    - {fileID: 8300000, guid: f68082663bfab0b45af8ba9d7db5e329, type: 3}
+  - key: mien_2_l1
+    clips:
+    - {fileID: 8300000, guid: ce213171bb44e034989a8095fc35bacb, type: 3}
+  - key: mien_3_l0
+    clips:
+    - {fileID: 8300000, guid: 020f06773b774a64e8e553c6e0fd2e94, type: 3}
+  - key: mien_3_l1
+    clips:
+    - {fileID: 8300000, guid: 70784efb0b75c8c4a8113ac3746ee0d5, type: 3}
+  - key: mien_3_l2
+    clips:
+    - {fileID: 8300000, guid: b305ac5f6c6f8f746888db9e84a0546f, type: 3}
+  - key: mien_3_l3
+    clips:
+    - {fileID: 8300000, guid: 5204babb56c3def42bc1908b9ffbf993, type: 3}
+  - key: mien_4_l0
+    clips:
+    - {fileID: 8300000, guid: 09b27f93fe57a0442999da5bd5f59d58, type: 3}
+  - key: mien_5_l0
+    clips:
+    - {fileID: 8300000, guid: 49271b60039cf3a448c3bb6d6d1fccf0, type: 3}
+  - key: mien_5_l1
+    clips:
+    - {fileID: 8300000, guid: 9412279d190bd1c4784b8cc90cd9b804, type: 3}
+  - key: mien_wait1_l0
+    clips:
+    - {fileID: 8300000, guid: bfc04d2e42540db428a59ea23f893052, type: 3}
+  - key: mien_wait2_l0
+    clips:
+    - {fileID: 8300000, guid: ee0d32b2292de36459b6ff2ef72acf34, type: 3}
+  - key: muc_1_l0
+    clips:
+    - {fileID: 8300000, guid: 5e957ddcf6824554a9b2736525293335, type: 3}
+  - key: muc_1_l1
+    clips:
+    - {fileID: 8300000, guid: 47f1402f9f737074fb51e1c42be85bcf, type: 3}
+  - key: muc_1_l2
+    clips:
+    - {fileID: 8300000, guid: b9c4d9911f324c24eb73707f0886a4b2, type: 3}
+  - key: muc_1_l3
+    clips:
+    - {fileID: 8300000, guid: 7cc0838cacee42748afa1ff5b62dd8dc, type: 3}
+  - key: muc_2_l0
+    clips:
+    - {fileID: 8300000, guid: c63e52c1063faab43a8a9f3235cba37b, type: 3}
+  - key: muc_2_l1
+    clips:
+    - {fileID: 8300000, guid: 32fb6b5e6a5f3ff479343734a37051c0, type: 3}
+  - key: muc_3_l0
+    clips:
+    - {fileID: 8300000, guid: 286773feeec77b541ba086338ba84316, type: 3}
+  - key: muc_3_l1
+    clips:
+    - {fileID: 8300000, guid: b2637bf1a71a4f64e85944414ce68eae, type: 3}
+  - key: muc_3_l2
+    clips:
+    - {fileID: 8300000, guid: 8c3437c0491602a4dac614de58801976, type: 3}
+  - key: muc_4_l0
+    clips:
+    - {fileID: 8300000, guid: 1d4dc260450ae904a92e598d710b56f5, type: 3}
+  - key: muc_wait2_l0
+    clips:
+    - {fileID: 8300000, guid: 990c9a534c5cb654facc674e34fc4683, type: 3}
+  - key: muc_wait_l0
+    clips:
+    - {fileID: 8300000, guid: eb71274ba87472d40a9120e4e23424fe, type: 3}
+  - key: music_armory
+    clips:
+    - {fileID: 8300000, guid: 3949bb7d784082049bfcc9c3b4075610, type: 3}
+  - key: music_armory_combat
+    clips:
+    - {fileID: 8300000, guid: 730a69253e37ffd4a973e3417020811d, type: 3}
+  - key: music_armory_restored
+    clips:
+    - {fileID: 8300000, guid: 75e8bf50961f2d6458142e00aa915990, type: 3}
+  - key: music_boss
+    clips:
+    - {fileID: 8300000, guid: e232b18e2c7f68845a889520c4e872a0, type: 3}
+  - key: music_boss_fight
+    clips:
+    - {fileID: 8300000, guid: 70d0a50273f079747b7907e2fb2a4bae, type: 3}
+  - key: music_core
+    clips:
+    - {fileID: 8300000, guid: 100b3c30a19b64948adb4726c047ea47, type: 3}
+  - key: music_core_combat
+    clips:
+    - {fileID: 8300000, guid: d97321d22d0522443a009450fa3d18e5, type: 3}
+  - key: music_ending
+    clips:
+    - {fileID: 8300000, guid: 7cfed07385c95734e83c88334ca32efc, type: 3}
+  - key: music_factory
+    clips:
+    - {fileID: 8300000, guid: c1e37f8c685b23640acd58079d45e894, type: 3}
+  - key: music_factory_combat
+    clips:
+    - {fileID: 8300000, guid: e3ea947f5a9538743bdfef8d64932c5d, type: 3}
+  - key: music_factory_restored
+    clips:
+    - {fileID: 8300000, guid: 78855e7d92f62be4a91d6991ebb0acf5, type: 3}
+  - key: music_final_boss
+    clips:
+    - {fileID: 8300000, guid: e71445ce429d83143aade120071925c9, type: 3}
+  - key: music_hoa_ash
+    clips:
+    - {fileID: 8300000, guid: 71e1715cfc7fb7f4fac9e0ca2e81b454, type: 3}
+  - key: music_hoa_ash_combat
+    clips:
+    - {fileID: 8300000, guid: 9910d0ef250bc164e94b16afd147c719, type: 3}
+  - key: music_hoa_ash_restored
+    clips:
+    - {fileID: 8300000, guid: dc84cf1c0bfdbf94391d0ce8a56f6a75, type: 3}
+  - key: music_hoa_boss
+    clips:
+    - {fileID: 8300000, guid: 99652e4ddf9b32c4993454f6f31025e0, type: 3}
+  - key: music_hoa_volcano
+    clips:
+    - {fileID: 8300000, guid: 4a6c6438c68ec7c4c9faf68cbdfd2fda, type: 3}
+  - key: music_hoa_volcano_combat
+    clips:
+    - {fileID: 8300000, guid: f79f3e9cba17e3249979c0e9ca970afc, type: 3}
+  - key: music_hoa_volcano_restored
+    clips:
+    - {fileID: 8300000, guid: 135adbf2b23177f41be18f12e4307cc3, type: 3}
+  - key: music_intro
+    clips:
+    - {fileID: 8300000, guid: 7f830a3e21de9864386cecd121f7f4c2, type: 3}
+  - key: music_library
+    clips:
+    - {fileID: 8300000, guid: a0d01897a0da32d47873cee5aedd6692, type: 3}
+  - key: music_library_combat
+    clips:
+    - {fileID: 8300000, guid: 1759e84fadb9abc40bd61089cf694ddf, type: 3}
+  - key: music_library_restored
+    clips:
+    - {fileID: 8300000, guid: 4652627ea9f50eb4e94c7d174d1726ba, type: 3}
+  - key: music_moc_boss
+    clips:
+    - {fileID: 8300000, guid: bba52fd47f54c5c4c8e97dc6c0852ef9, type: 3}
+  - key: music_moc_field
+    clips:
+    - {fileID: 8300000, guid: a01b9498b17a1d5498e35615ecd885a7, type: 3}
+  - key: music_moc_field_combat
+    clips:
+    - {fileID: 8300000, guid: 2f195096057028f4a8a99506bdd1dd1d, type: 3}
+  - key: music_moc_field_restored
+    clips:
+    - {fileID: 8300000, guid: 9d4460f5af3dccc458782ce36e386c5a, type: 3}
+  - key: music_moc_forest
+    clips:
+    - {fileID: 8300000, guid: 706b53241c181ce44921012327bef5a6, type: 3}
+  - key: music_moc_forest_combat
+    clips:
+    - {fileID: 8300000, guid: fb0a82821bddcec479768631ae4fd6a2, type: 3}
+  - key: music_moc_forest_restored
+    clips:
+    - {fileID: 8300000, guid: e94469dee311e4648b2410c39f213708, type: 3}
+  - key: music_moc_roots
+    clips:
+    - {fileID: 8300000, guid: 06a4ebe523a48d140af385bc876b7c86, type: 3}
+  - key: music_moc_roots_combat
+    clips:
+    - {fileID: 8300000, guid: 0b99dcddcd2062b49aa1b89f16fefea1, type: 3}
+  - key: music_moc_roots_restored
+    clips:
+    - {fileID: 8300000, guid: 0e01c8653b388a14a8115109a921e503, type: 3}
+  - key: music_prologue
+    clips:
+    - {fileID: 8300000, guid: 976b4e6b48fe8724e9db2981a38f5ee5, type: 3}
+  - key: music_prologue_combat
+    clips:
+    - {fileID: 8300000, guid: 7020aa5eb1564ff46848959667947d52, type: 3}
+  - key: music_ruins
+    clips:
+    - {fileID: 8300000, guid: c4bd5ac5efe70194286e7ef5d2af9975, type: 3}
+  - key: music_ruins_combat
+    clips:
+    - {fileID: 8300000, guid: 28e3ef010ca60e945a0fe8efd7ec0e81, type: 3}
+  - key: music_ruins_restored
+    clips:
+    - {fileID: 8300000, guid: 718dfc1f32d144b4aa63f48105e557f0, type: 3}
+  - key: music_suburb
+    clips:
+    - {fileID: 8300000, guid: 8aabc8ca55b58534cbbbb0f67045a758, type: 3}
+  - key: music_suburb_combat
+    clips:
+    - {fileID: 8300000, guid: e20879cb3b77e1e47bbbc62c3fac99a1, type: 3}
+  - key: music_suburb_restored
+    clips:
+    - {fileID: 8300000, guid: 3d29f2ec3b4a25c439c1994b50b4a2f5, type: 3}
+  - key: music_tho_boss
+    clips:
+    - {fileID: 8300000, guid: 436ab497bdc86b444845ff2ae972030e, type: 3}
+  - key: music_tho_canyon
+    clips:
+    - {fileID: 8300000, guid: 1ae60bb321d866146896ffa529246a43, type: 3}
+  - key: music_tho_canyon_combat
+    clips:
+    - {fileID: 8300000, guid: ab8ad13178766f74eb7fede4edd5c400, type: 3}
+  - key: music_tho_canyon_restored
+    clips:
+    - {fileID: 8300000, guid: 521003175eb253a4d98708291029db21, type: 3}
+  - key: music_tho_cave
+    clips:
+    - {fileID: 8300000, guid: 34d1aee9a51910843b7902919d7d6da0, type: 3}
+  - key: music_tho_cave_combat
+    clips:
+    - {fileID: 8300000, guid: e75c7384b2cfa9449aeb85351fd50df7, type: 3}
+  - key: music_tho_cave_restored
+    clips:
+    - {fileID: 8300000, guid: d9e3d94b3b441784abfe2faee78ffcec, type: 3}
+  - key: music_thuy_boss
+    clips:
+    - {fileID: 8300000, guid: ea8e10c2e3b57ca48ac00c8a0b360a21, type: 3}
+  - key: music_thuy_deep
+    clips:
+    - {fileID: 8300000, guid: 3c2f09480a4718743bef9bf30ce8a5a0, type: 3}
+  - key: music_thuy_deep_combat
+    clips:
+    - {fileID: 8300000, guid: 79c69d59e47742c4b8515492bc237bb9, type: 3}
+  - key: music_thuy_deep_restored
+    clips:
+    - {fileID: 8300000, guid: 3a9ac59c2b4fd3d47a97b7da26aeaa14, type: 3}
+  - key: music_thuy_river
+    clips:
+    - {fileID: 8300000, guid: d58bce8739c04ee44bf05e6d1b0ac117, type: 3}
+  - key: music_thuy_river_combat
+    clips:
+    - {fileID: 8300000, guid: c96ab7295d2df4249bce509a015aafdc, type: 3}
+  - key: music_thuy_river_restored
+    clips:
+    - {fileID: 8300000, guid: a9edd03a1800ee2428effea8926a39ea, type: 3}
+  - key: music_title
+    clips:
+    - {fileID: 8300000, guid: 8a2ecedc568173c4a81d1036c5374180, type: 3}
+  - key: music_wasteland
+    clips:
+    - {fileID: 8300000, guid: df740ba1b20262c45b5d91063dc7a63e, type: 3}
+  - key: music_wasteland_alive
+    clips:
+    - {fileID: 8300000, guid: 32b42de7f18e7bd4386f475f40a80be9, type: 3}
+  - key: music_wasteland_alive_combat
+    clips:
+    - {fileID: 8300000, guid: 64de740a92744db4fb61dd3638970b51, type: 3}
+  - key: music_wasteland_combat
+    clips:
+    - {fileID: 8300000, guid: 2f8cfddd7f707a7499705d4951b53d0f, type: 3}
+  - key: ngoaio_after_l0
+    clips:
+    - {fileID: 8300000, guid: 67ae874e26b44464781e8c13f5a84f5d, type: 3}
+  - key: ngoaio_after_l1
+    clips:
+    - {fileID: 8300000, guid: 6e5811932827db6408d315ee598b882a, type: 3}
+  - key: ngoaio_after_l2
+    clips:
+    - {fileID: 8300000, guid: 797a214d8a7e3f942a762302277e876c, type: 3}
+  - key: ngoaio_fall_l0
+    clips:
+    - {fileID: 8300000, guid: 26c99e6f2b6af4a4b95150143a82b562, type: 3}
+  - key: ngoaio_fish_l0
+    clips:
+    - {fileID: 8300000, guid: ebd3e05dd3ae056409c194c785fdc18f, type: 3}
+  - key: ngoaio_fish_l1
+    clips:
+    - {fileID: 8300000, guid: caee459f6c448a44d8aca93a2a13a2be, type: 3}
+  - key: oru_1_l0
+    clips:
+    - {fileID: 8300000, guid: f04ca0f3b48217d4eb22a432998065b2, type: 3}
+  - key: oru_1_l1
+    clips:
+    - {fileID: 8300000, guid: 9b299934b97336a4d8caf78367fae688, type: 3}
+  - key: oru_1_l2
+    clips:
+    - {fileID: 8300000, guid: 75b903aaa70c04e478114eda0d85204e, type: 3}
+  - key: oru_1_l3
+    clips:
+    - {fileID: 8300000, guid: 7af7ae1a2db6e12428140fd2c2c9b309, type: 3}
+  - key: oru_1_l4
+    clips:
+    - {fileID: 8300000, guid: 582aae1543b9d7840a091787e473d80c, type: 3}
+  - key: oru_1_l5
+    clips:
+    - {fileID: 8300000, guid: 846794a24cf8fd64d8964234ae8de925, type: 3}
+  - key: oru_1_l6
+    clips:
+    - {fileID: 8300000, guid: d07ca4fe444e2484ca2b0755ea293584, type: 3}
+  - key: oru_1_l7
+    clips:
+    - {fileID: 8300000, guid: c8cbb9aa9c553514f9f92d207354f3be, type: 3}
+  - key: oru_2_l0
+    clips:
+    - {fileID: 8300000, guid: f9b9aa1c9d679c246bf67e7f1a4fa49b, type: 3}
+  - key: oru_3_l0
+    clips:
+    - {fileID: 8300000, guid: 84e5aac480b459c4ea72d4ab7feab423, type: 3}
+  - key: oru_4_l0
+    clips:
+    - {fileID: 8300000, guid: 457bf31deeea0ba4a94c70b1d9590bca, type: 3}
+  - key: oru_5_l0
+    clips:
+    - {fileID: 8300000, guid: c58a5ffdf7f47a84b8c4ff9c54a6da19, type: 3}
+  - key: oru_5_l1
+    clips:
+    - {fileID: 8300000, guid: 0cb46f85e2fc33a40be8d21236322e71, type: 3}
+  - key: oru_5_l2
+    clips:
+    - {fileID: 8300000, guid: 4ff7d4bb3bdc87644b28b2c04f3fdc95, type: 3}
+  - key: oru_5_l3
+    clips:
+    - {fileID: 8300000, guid: 2b3199a6165a40643bd5ccbdf30b31d8, type: 3}
+  - key: oru_5_l4
+    clips:
+    - {fileID: 8300000, guid: 1d9e8fab740da194a904034feba6b541, type: 3}
+  - key: oru_6_l0
+    clips:
+    - {fileID: 8300000, guid: 8e3b78938e893c24e9db06a407f1f874, type: 3}
+  - key: oru_memory_l0
+    clips:
+    - {fileID: 8300000, guid: d64841979e00e5144b0002f06ff11bc8, type: 3}
+  - key: oru_memory_l1
+    clips:
+    - {fileID: 8300000, guid: 076f89c00e104594a99fce94c4240277, type: 3}
+  - key: oru_memory_l2
+    clips:
+    - {fileID: 8300000, guid: c3af8d51441a6834abe0d78298fbecf6, type: 3}
+  - key: oru_memory_l3
+    clips:
+    - {fileID: 8300000, guid: bc804527cea823a42965cddaf31f4d50, type: 3}
+  - key: oru_memory_l4
+    clips:
+    - {fileID: 8300000, guid: 5faf7215c0e14614b8d66667da4e9b76, type: 3}
+  - key: pickup_ore
+    clips:
+    - {fileID: 8300000, guid: 3060e03f21d847941bd465957a53e174, type: 3}
+    - {fileID: 8300000, guid: 8c6f18f92a243b44d837d6095d90aca3, type: 3}
+    - {fileID: 8300000, guid: 6eb5bd56e69eb48479a54f4d7e3ddaac, type: 3}
+  - key: platform_crumble
+    clips:
+    - {fileID: 8300000, guid: 9cde4a83cdfb3fa4490938874bf62ff4, type: 3}
+    - {fileID: 8300000, guid: 56cdb99e445da3546bcd6d220400e03a, type: 3}
+  - key: power_kim_l0
+    clips:
+    - {fileID: 8300000, guid: 5f13ff617a3c32c4eb03951ed13fa72c, type: 3}
+  - key: power_kim_l1
+    clips:
+    - {fileID: 8300000, guid: 7222fb87a9dc73244b81cdad93dc599b, type: 3}
+  - key: power_wall_l0
+    clips:
+    - {fileID: 8300000, guid: dfc7c50ffae35104f81b6952f69af830, type: 3}
+  - key: power_wall_l1
+    clips:
+    - {fileID: 8300000, guid: 9bbfd3e5fc494f54bb9eeb82f17a1f54, type: 3}
+  - key: prop_bell
+    clips:
+    - {fileID: 8300000, guid: 12ca5b3eda14bba4aba8516a46ef36e2, type: 3}
+    - {fileID: 8300000, guid: ef652638f08286242984a5e489fe9bcb, type: 3}
+  - key: prop_birds
+    clips:
+    - {fileID: 8300000, guid: cee34745f2d53934ea83d6a188176b59, type: 3}
+    - {fileID: 8300000, guid: e0b107b03feffdd4da96302f167caa8e, type: 3}
+    - {fileID: 8300000, guid: 1737e7865c7b4fc42afb4a74448ab845, type: 3}
+  - key: prop_chain
+    clips:
+    - {fileID: 8300000, guid: 6f34dd3be6f71fb42a9dfc274b878cd1, type: 3}
+    - {fileID: 8300000, guid: 3fdc4b9e7b3a1714ba2e3d1fa4888553, type: 3}
+    - {fileID: 8300000, guid: cef5492f6b214b042be28ba2d82092ba, type: 3}
+  - key: prop_chime
+    clips:
+    - {fileID: 8300000, guid: 560a1fccab52c04428dc8342bd0edf76, type: 3}
+    - {fileID: 8300000, guid: dc2bbc61143cd2a4684d70ea30abeebe, type: 3}
+    - {fileID: 8300000, guid: 8b1afb0e9920aac4581fdbba3e6a5d58, type: 3}
+    - {fileID: 8300000, guid: 67197e52510377f48a96ed805275f3fd, type: 3}
+  - key: prop_gear
+    clips:
+    - {fileID: 8300000, guid: 25922329983c682429ded33bd901b986, type: 3}
+    - {fileID: 8300000, guid: 10f90134fe1f1f24da9af08af9be3b8e, type: 3}
+  - key: prop_glow
+    clips:
+    - {fileID: 8300000, guid: c191354256b173545a75f1ef234e37a0, type: 3}
+    - {fileID: 8300000, guid: b5ec7b2bb71a05e49bd4c3a689a0807d, type: 3}
+    - {fileID: 8300000, guid: 94bc2dcbd0e337f44b350b5c267668af, type: 3}
+  - key: prop_leaves
+    clips:
+    - {fileID: 8300000, guid: 031023e9f74ddaf40892f88b12695c74, type: 3}
+    - {fileID: 8300000, guid: 31775c3501507a041bbaa0300148c469, type: 3}
+    - {fileID: 8300000, guid: 357a8196f74d6924cb5e305539b808a5, type: 3}
+  - key: prop_pot_break
+    clips:
+    - {fileID: 8300000, guid: 80b772f4a2ddf6c4bb7f797706c54cac, type: 3}
+    - {fileID: 8300000, guid: 3b7a3573c55e0e44f8d4a9b0d842e67d, type: 3}
+    - {fileID: 8300000, guid: 4f760ab5d3c7c164caf1bed5a6ed8b9b, type: 3}
+  - key: prop_rattle
+    clips:
+    - {fileID: 8300000, guid: 17215198d523a5847a10b45008f08e58, type: 3}
+    - {fileID: 8300000, guid: 00d7a63fb41fecc49b0fc12744d9c3aa, type: 3}
+    - {fileID: 8300000, guid: 51cacec57732c6f43ac818cbca3c9357, type: 3}
   - key: puzzle_chime
     clips:
     - {fileID: 8300000, guid: 98b8bd46aee693544831387ce71f30d7, type: 3}
@@ -43,9 +893,468 @@ MonoBehaviour:
   - key: qte_show
     clips:
     - {fileID: 8300000, guid: abb60eee8af4419458aaac68714a4927, type: 3}
+  - key: quake
+    clips:
+    - {fileID: 8300000, guid: f96fc9a0854187741a1f6b8c952ae0b3, type: 3}
+  - key: ri_1_l0
+    clips:
+    - {fileID: 8300000, guid: e1d2144e38f1fc245a193fe963dba989, type: 3}
+  - key: ri_1_l1
+    clips:
+    - {fileID: 8300000, guid: 0107b485bda3825429aac76a780eb58d, type: 3}
+  - key: ri_1_l2
+    clips:
+    - {fileID: 8300000, guid: 8f1ca11b8eb86f74eb540b5502e5fe79, type: 3}
+  - key: ri_2_l0
+    clips:
+    - {fileID: 8300000, guid: cde44355f0dd2114d92303298dfb620b, type: 3}
+  - key: ri_2_l1
+    clips:
+    - {fileID: 8300000, guid: c55a3940f9526bc42889c96c9f5f9f30, type: 3}
+  - key: ri_3_l0
+    clips:
+    - {fileID: 8300000, guid: cfcc9592e2bb5584eb60722f644a48b1, type: 3}
+  - key: ri_3_l1
+    clips:
+    - {fileID: 8300000, guid: 77cab72ffc8a96f4ca58c7c1a093021d, type: 3}
+  - key: ri_4_l0
+    clips:
+    - {fileID: 8300000, guid: 0a684d3b23b64164184c337523e0b7a0, type: 3}
+  - key: ri_5_l0
+    clips:
+    - {fileID: 8300000, guid: a9afc51a5c3cb7944ba53b02b18fc25d, type: 3}
+  - key: ri_wait1_l0
+    clips:
+    - {fileID: 8300000, guid: e3c2fa7f8ac1c6a43b926bb38462d60e, type: 3}
+  - key: ri_wait2_l0
+    clips:
+    - {fileID: 8300000, guid: 712fcbbb33171554ba036c0a4f623ccb, type: 3}
+  - key: scene_heart
+    clips:
+    - {fileID: 8300000, guid: 16fbddf36efc88248afa038d212e4bc5, type: 3}
+  - key: scene_rumble
+    clips:
+    - {fileID: 8300000, guid: ea3ce8f2d99d04e4f8ea81a06d1fd7fe, type: 3}
   - key: scene_wonder
     clips:
     - {fileID: 8300000, guid: b8605e661d50b1145b0ccfabd70f5093, type: 3}
+  - key: seed_grow
+    clips:
+    - {fileID: 8300000, guid: d9b5c901c74897b438ecce5aec98476c, type: 3}
+  - key: shrine_bloom
+    clips:
+    - {fileID: 8300000, guid: 2e8eebc318a3ede4abf023c41f818f4f, type: 3}
+  - key: shrine_warp
+    clips:
+    - {fileID: 8300000, guid: 7ac0bf51a2644f84a868a726103c1101, type: 3}
+  - key: siege_horn
+    clips:
+    - {fileID: 8300000, guid: 2f6e7788be12ad447944ca60c709530d, type: 3}
+  - key: son_attack
+    clips:
+    - {fileID: 8300000, guid: 0b03bb539dde3ac4aab3e9e40b47e4b9, type: 3}
+    - {fileID: 8300000, guid: db3d10ddf4eb0324aa0abd12d51a719c, type: 3}
+    - {fileID: 8300000, guid: 77b611ffcb04b894c9dab9b081ee7aa1, type: 3}
+    - {fileID: 8300000, guid: 288d7bfc912feff4382820e13f829a14, type: 3}
+  - key: son_attack_hoa
+    clips:
+    - {fileID: 8300000, guid: 2f7e2e81c2c7cb246a5aa538fc2a0762, type: 3}
+    - {fileID: 8300000, guid: 997639615e8773d41ae05c6ac66a27e3, type: 3}
+    - {fileID: 8300000, guid: c8d6627ad2e289b499ed4868fe023a12, type: 3}
+  - key: son_attack_kim
+    clips:
+    - {fileID: 8300000, guid: af66ee9de21989945a327fe6de39e920, type: 3}
+    - {fileID: 8300000, guid: de7570bdd29b11b4ca05ea3e3a7b18b2, type: 3}
+    - {fileID: 8300000, guid: d33aaae36455c6c439d62a84824d55cb, type: 3}
+  - key: son_attack_moc
+    clips:
+    - {fileID: 8300000, guid: 879120771b117664c8120e708beec653, type: 3}
+    - {fileID: 8300000, guid: a1ff624ca1898cf49a60d09e8896030e, type: 3}
+    - {fileID: 8300000, guid: ab17ef42887040543b35696611e36785, type: 3}
+  - key: son_attack_tho
+    clips:
+    - {fileID: 8300000, guid: 67422cfc973f8b84eb20e12af2c3397a, type: 3}
+    - {fileID: 8300000, guid: c5a8526d2026f0d44a0ca3bf987bfe9c, type: 3}
+    - {fileID: 8300000, guid: 2c505da1984d7dd4db99eda9d4f3a277, type: 3}
+  - key: son_attack_thuy
+    clips:
+    - {fileID: 8300000, guid: acadae18d61ba394aa97afd718b43548, type: 3}
+    - {fileID: 8300000, guid: caefaf0e10d88204fa4a80495e4fdcde, type: 3}
+    - {fileID: 8300000, guid: 35b80d1c759fced419d91416d5272c3f, type: 3}
+  - key: son_bash
+    clips:
+    - {fileID: 8300000, guid: 4ac2031f90a230748b789f2ab02f5799, type: 3}
+    - {fileID: 8300000, guid: 54c56d8be61386640b91a9fdb55da6f2, type: 3}
+  - key: son_dash
+    clips:
+    - {fileID: 8300000, guid: 74a8de4a1fe40e3449ae60bccd296375, type: 3}
+    - {fileID: 8300000, guid: ee433806e68b6fc48b62250861233fb7, type: 3}
+  - key: son_death
+    clips:
+    - {fileID: 8300000, guid: 9cadc41065440674a921413326354d9a, type: 3}
+  - key: son_dive
+    clips:
+    - {fileID: 8300000, guid: 9be2fa1f59b3410429f9c0241424eb43, type: 3}
+    - {fileID: 8300000, guid: db35399ac742f3b419d03f289918b4d1, type: 3}
+  - key: son_double
+    clips:
+    - {fileID: 8300000, guid: 33b09aa9e6cb6ed48a285c7dc4e0e577, type: 3}
+    - {fileID: 8300000, guid: 25aea93144fd50e43a9f8663cc26668d, type: 3}
+  - key: son_fall
+    clips:
+    - {fileID: 8300000, guid: 407f4b0426cd3d94ea38a45689b4a21e, type: 3}
+  - key: son_glide
+    clips:
+    - {fileID: 8300000, guid: 0a00d63d59dce2a4e8ba0134dc582632, type: 3}
+  - key: son_grapple
+    clips:
+    - {fileID: 8300000, guid: fb99f22b5649ec7498fcf820f057a616, type: 3}
+    - {fileID: 8300000, guid: 1111089d218e08e448be1463b98a3db6, type: 3}
+  - key: son_guard
+    clips:
+    - {fileID: 8300000, guid: caaf9a5827d3b8148bb57306d411e684, type: 3}
+    - {fileID: 8300000, guid: ecb2792e94d90664ab9cf6047429e5b6, type: 3}
+  - key: son_hurt
+    clips:
+    - {fileID: 8300000, guid: 1d0036961b3cd3c45beb9c57c1b84df6, type: 3}
+    - {fileID: 8300000, guid: ba66ad7c7508cc24080f751d16836a81, type: 3}
+    - {fileID: 8300000, guid: 86212a0d419713f44869ce2ad2d9ea0d, type: 3}
+  - key: son_jump
+    clips:
+    - {fileID: 8300000, guid: 0ef2b84c2d571c44884bc5dabe271ba5, type: 3}
+    - {fileID: 8300000, guid: c2bc57aaf47a8d84785d0ea89e0acdc0, type: 3}
+  - key: son_land
+    clips:
+    - {fileID: 8300000, guid: f9a774abac8bc4c41b1bf5bf51c743c1, type: 3}
+    - {fileID: 8300000, guid: 21193a76378a4af4a94b763992f6a6f8, type: 3}
+    - {fileID: 8300000, guid: 27381fc5a41c82d4a8a51d84244f25cb, type: 3}
+  - key: son_reaction
+    clips:
+    - {fileID: 8300000, guid: 0afd6f81755e3cb418236d537865a1f4, type: 3}
+    - {fileID: 8300000, guid: 874512a0234914b41b1b68fe23a6f968, type: 3}
+  - key: son_shot_cung
+    clips:
+    - {fileID: 8300000, guid: 015d29d800ebcaa44adbc9f45b606778, type: 3}
+    - {fileID: 8300000, guid: 7376a37d2dfcb51478b1ad16dc37c829, type: 3}
+  - key: son_shot_no
+    clips:
+    - {fileID: 8300000, guid: 185d4e4b8a47885408b5eb3430cfe779, type: 3}
+    - {fileID: 8300000, guid: 829de514624f8e147ad4579de99001e0, type: 3}
+  - key: son_shot_phao
+    clips:
+    - {fileID: 8300000, guid: faea5307da8ca85439e1bd4c298c01a5, type: 3}
+    - {fileID: 8300000, guid: eb721a932e5f1504d950c61178c95a44, type: 3}
+  - key: son_shot_sung
+    clips:
+    - {fileID: 8300000, guid: 7486c0885e3a1244ab9691911ec8b63b, type: 3}
+    - {fileID: 8300000, guid: 3530546a83e1dc144bd5f97813af773f, type: 3}
+    - {fileID: 8300000, guid: 8a563713112fc0c48bf3238d5a385383, type: 3}
+  - key: son_skill
+    clips:
+    - {fileID: 8300000, guid: b617f56560c9a7f4eabdac2c3241d2cd, type: 3}
+    - {fileID: 8300000, guid: 68ab7417baab6cd42a712b0ebfc15f9b, type: 3}
+  - key: son_slam
+    clips:
+    - {fileID: 8300000, guid: d87ab652df589be49989dc200d58536d, type: 3}
+    - {fileID: 8300000, guid: cb0abc7481b101d4ea9402e8c6af290c, type: 3}
+  - key: son_step
+    clips:
+    - {fileID: 8300000, guid: c11b8307d251b7c46a37c36e0870e700, type: 3}
+    - {fileID: 8300000, guid: b7c0c712184587049a0e55aeca88896e, type: 3}
+    - {fileID: 8300000, guid: b148215eb0fe3e64a8156c39d9aecc3d, type: 3}
+    - {fileID: 8300000, guid: db908f83bda4446418ec18d1ba8599de, type: 3}
+  - key: son_swap
+    clips:
+    - {fileID: 8300000, guid: 1945c326d19d9994ebbf898f9c801213, type: 3}
+  - key: son_ultimate
+    clips:
+    - {fileID: 8300000, guid: efec79d9710e798418cd01291831c388, type: 3}
+  - key: son_wall
+    clips:
+    - {fileID: 8300000, guid: 6d570c7155eaa8c498373836429a0733, type: 3}
+    - {fileID: 8300000, guid: 2c5e283f5305ae1468c4c73a5c1aa244, type: 3}
+  - key: stele_read
+    clips:
+    - {fileID: 8300000, guid: bec0e54b31bd2684986e29a6944f7064, type: 3}
+  - key: sun_done_l0
+    clips:
+    - {fileID: 8300000, guid: a1595b691a3e2bf48898aacf306824e0, type: 3}
+  - key: sun_done_l1
+    clips:
+    - {fileID: 8300000, guid: dac25c5ec7b748b4685c1dc598636730, type: 3}
+  - key: tantich_fall_l0
+    clips:
+    - {fileID: 8300000, guid: 21b24afb53785f24e9462ca3a0030af6, type: 3}
+  - key: thach_1_l0
+    clips:
+    - {fileID: 8300000, guid: 8e9ad3feb7f52914484d095ef2acb631, type: 3}
+  - key: thach_1_l1
+    clips:
+    - {fileID: 8300000, guid: 0da8a31632b1791469d6b76d0dbee8d1, type: 3}
+  - key: thach_1_l2
+    clips:
+    - {fileID: 8300000, guid: f3ef6c2f5cbc03443a71f8b0c850ff7e, type: 3}
+  - key: thach_2_l0
+    clips:
+    - {fileID: 8300000, guid: fab04f89813303e4f9f258c92ef0c283, type: 3}
+  - key: thach_2_l1
+    clips:
+    - {fileID: 8300000, guid: 10291b2280468b64b9f1c8ac68660b95, type: 3}
+  - key: thach_3_l0
+    clips:
+    - {fileID: 8300000, guid: 2e423cd18343acf479983a01be0e1cf5, type: 3}
+  - key: thach_meet_l0
+    clips:
+    - {fileID: 8300000, guid: 136666351be1fdb40ae840703e2b511e, type: 3}
+  - key: thach_meet_l1
+    clips:
+    - {fileID: 8300000, guid: 539f0a8338dc5ee46b33f514703763d2, type: 3}
+  - key: thach_meet_l2
+    clips:
+    - {fileID: 8300000, guid: b9e0f2e5503f1b546b84c52a6d693940, type: 3}
+  - key: thach_wait_l0
+    clips:
+    - {fileID: 8300000, guid: 33c9d66e36b7ab74abe2ca35ef6d0cb5, type: 3}
+  - key: than_flower_l0
+    clips:
+    - {fileID: 8300000, guid: 18b4cd8fea9207949bfd6d345dc85732, type: 3}
+  - key: than_flower_l1
+    clips:
+    - {fileID: 8300000, guid: 5ea21d3f66047bd408a293577396c00e, type: 3}
+  - key: than_flower_l2
+    clips:
+    - {fileID: 8300000, guid: 18b831b1090e87e4b952c642bc311ca5, type: 3}
+  - key: thepcon_1_l0
+    clips:
+    - {fileID: 8300000, guid: 060c5f90f62599c4fb8b5fd1468f0a77, type: 3}
+  - key: thepcon_1_l1
+    clips:
+    - {fileID: 8300000, guid: 7922de1fc0f50e44e951c8d15e0b3d6d, type: 3}
+  - key: thepcon_1_l2
+    clips:
+    - {fileID: 8300000, guid: 0a5e855c798f9b54aa4644d6086386b5, type: 3}
+  - key: thepcon_1_l3
+    clips:
+    - {fileID: 8300000, guid: 9a1dc5bf362e8c04f8b71cca431f632c, type: 3}
+  - key: thepcon_1_l4
+    clips:
+    - {fileID: 8300000, guid: 9cbbe9e7d633f024aa16b0f4c0f4c53e, type: 3}
+  - key: thepcon_2_l0
+    clips:
+    - {fileID: 8300000, guid: f85a1f96010b1ea43b6f673919c44bd8, type: 3}
+  - key: thepcon_3_l0
+    clips:
+    - {fileID: 8300000, guid: 90c02b8ddf061064bbc660bd35d0aaa0, type: 3}
+  - key: thepcon_3_l1
+    clips:
+    - {fileID: 8300000, guid: 377406effb940f5458077acf5da79539, type: 3}
+  - key: thepcon_4_l0
+    clips:
+    - {fileID: 8300000, guid: 014af0e75d229954295c78f5fd95b1a2, type: 3}
+  - key: tictac_1_l0
+    clips:
+    - {fileID: 8300000, guid: 1ea7d0a9f6ab78345bed7df35098fd3a, type: 3}
+  - key: tictac_1_l1
+    clips:
+    - {fileID: 8300000, guid: d89c5f009665a8e49b74f51aa83321b0, type: 3}
+  - key: tictac_1_l2
+    clips:
+    - {fileID: 8300000, guid: 0233b4b59140ed34f81cc3177f739109, type: 3}
+  - key: tictac_1_l3
+    clips:
+    - {fileID: 8300000, guid: 074c77eca0f21ad48824997c3f51c8d4, type: 3}
+  - key: tictac_2_l0
+    clips:
+    - {fileID: 8300000, guid: e11d7821e8243ce409a016d9348d8834, type: 3}
+  - key: tictac_2_l1
+    clips:
+    - {fileID: 8300000, guid: 80fc44bdd3cdaeb478edab8b1db22a6e, type: 3}
+  - key: tictac_3_l0
+    clips:
+    - {fileID: 8300000, guid: 757886d015211fe4f935b87da08d8025, type: 3}
+  - key: tictac_wait_l0
+    clips:
+    - {fileID: 8300000, guid: 3ce0511bea5ea494a87e4b1c658798e9, type: 3}
+  - key: tip_boss_died
+    clips:
+    - {fileID: 8300000, guid: a2e27e195bb478844aa6ee2015fdda5e, type: 3}
+  - key: tip_died1
+    clips:
+    - {fileID: 8300000, guid: 98a5d03ddcc54274da7f553f37dee115, type: 3}
+  - key: tip_died2
+    clips:
+    - {fileID: 8300000, guid: 73c872acf028e15449d30c32b24a7697, type: 3}
+  - key: tip_died3
+    clips:
+    - {fileID: 8300000, guid: 407f8db16f9a0a74984ea7926c0cf776, type: 3}
+  - key: tip_hoang1
+    clips:
+    - {fileID: 8300000, guid: b755ec80be411d8439d06dfc4632bbb9, type: 3}
+  - key: tip_hoang2
+    clips:
+    - {fileID: 8300000, guid: 893c953354267e640a714c0695c306d8, type: 3}
+  - key: tip_hoang3
+    clips:
+    - {fileID: 8300000, guid: 0c2295e46112a364585aaf79bca888a6, type: 3}
+  - key: tip_idle1
+    clips:
+    - {fileID: 8300000, guid: 0334774989d129d4c8b3a036de015e0e, type: 3}
+  - key: tip_idle2
+    clips:
+    - {fileID: 8300000, guid: 02ac4b75ee2cd544980bccdeb360d4d6, type: 3}
+  - key: tip_kho1
+    clips:
+    - {fileID: 8300000, guid: ccc038c397227e44eab5d793daaae189, type: 3}
+  - key: tip_kim1
+    clips:
+    - {fileID: 8300000, guid: 191a9137fb0c77047a9db88414b89503, type: 3}
+  - key: tip_lo1
+    clips:
+    - {fileID: 8300000, guid: a2332d30e7e1d5d449c505277b1485af, type: 3}
+  - key: tip_lo2
+    clips:
+    - {fileID: 8300000, guid: bd0e696a62746ff4d8cebc2811b59582, type: 3}
+  - key: tip_long1
+    clips:
+    - {fileID: 8300000, guid: 5c8437f84ff07bd49839aa8213afb56e, type: 3}
+  - key: tip_long2
+    clips:
+    - {fileID: 8300000, guid: ac2394b45b48eff46a12923c71a52a80, type: 3}
+  - key: tip_long3
+    clips:
+    - {fileID: 8300000, guid: eef1ff800d39f984eb0ac14cf207e23c, type: 3}
+  - key: tip_low1
+    clips:
+    - {fileID: 8300000, guid: dbb916115c9fde64c89b8fdfbb42208c, type: 3}
+  - key: tip_ngoaio1
+    clips:
+    - {fileID: 8300000, guid: 7e36d339d9bc2d841928fdb3612bc0b9, type: 3}
+  - key: tip_tantich1
+    clips:
+    - {fileID: 8300000, guid: 3f9ef99db314c4f49837478800e46e2d, type: 3}
+  - key: tip_than1
+    clips:
+    - {fileID: 8300000, guid: 1c075109c8835454b9c9a1a807f1f565, type: 3}
+  - key: tip_thuvien1
+    clips:
+    - {fileID: 8300000, guid: d51f51cc59d544c419f0093327639283, type: 3}
+  - key: tip_xuong1
+    clips:
+    - {fileID: 8300000, guid: 4819421c5c7b2194099e0287e01ccc72, type: 3}
+  - key: trial_start
+    clips:
+    - {fileID: 8300000, guid: 954a5922acc52e147ae1e2e642f586a9, type: 3}
+  - key: ui_close
+    clips:
+    - {fileID: 8300000, guid: 190aeb2128db63a488e91bf4d7e2fb0a, type: 3}
+  - key: ui_confirm
+    clips:
+    - {fileID: 8300000, guid: a7b249ef56f722b44a6bbb5199bcb66c, type: 3}
+  - key: ui_move
+    clips:
+    - {fileID: 8300000, guid: afc0cad50f541104e9c24592533078ad, type: 3}
+    - {fileID: 8300000, guid: b81b7697ca17a2748b7445a2d0b81cf8, type: 3}
+  - key: ui_open
+    clips:
+    - {fileID: 8300000, guid: ff37a8be8a7a7244aa7ef9f76d24a5ac, type: 3}
   - key: ui_talk
     clips:
     - {fileID: 8300000, guid: 96fd19c5240e226408b5319138a1b9ce, type: 3}
+  - key: vodanh_1_l0
+    clips:
+    - {fileID: 8300000, guid: 01b2c5aa04f00214c852baaa57cca928, type: 3}
+  - key: vodanh_1_l1
+    clips:
+    - {fileID: 8300000, guid: 3407056d95af9a34098519bcfd382b27, type: 3}
+  - key: vodanh_2_l0
+    clips:
+    - {fileID: 8300000, guid: d4108f76b6c7ca34e884849b7170e43a, type: 3}
+  - key: vodanh_2_l1
+    clips:
+    - {fileID: 8300000, guid: 5e6db2eae941bc946980a06f367effa2, type: 3}
+  - key: vodanh_2_l2
+    clips:
+    - {fileID: 8300000, guid: 72a1cd1491db7144a8c73138bfbcf660, type: 3}
+  - key: vodanh_3_l0
+    clips:
+    - {fileID: 8300000, guid: 5efb15a2028878843b4b34f65f901c07, type: 3}
+  - key: vodanh_meet_l0
+    clips:
+    - {fileID: 8300000, guid: 19645f89842135840bc925243d4a88b0, type: 3}
+  - key: vodanh_meet_l1
+    clips:
+    - {fileID: 8300000, guid: 1de15c670f19dea4bbcad1c209e8e3e8, type: 3}
+  - key: vodanh_wait_l0
+    clips:
+    - {fileID: 8300000, guid: e49c726a19f48d84c9aeb6836d062fdb, type: 3}
+  - key: vong_1_l0
+    clips:
+    - {fileID: 8300000, guid: d5d1c9e2af93ac94ba311b2c8425cc93, type: 3}
+  - key: vong_1_l1
+    clips:
+    - {fileID: 8300000, guid: fb34c53f4cffe1f47a2f9583955f1ff0, type: 3}
+  - key: vong_1_l2
+    clips:
+    - {fileID: 8300000, guid: 5984ee61bfadbab449234e8453feb265, type: 3}
+  - key: vong_1_l3
+    clips:
+    - {fileID: 8300000, guid: 75da0a3023a19fb46947ee3b64e8e25b, type: 3}
+  - key: vong_2_l0
+    clips:
+    - {fileID: 8300000, guid: c63eb05bd0ceaf14da439a3e8362a7a7, type: 3}
+  - key: vong_2_l1
+    clips:
+    - {fileID: 8300000, guid: b562ccad1063281418f07f80a8c111a7, type: 3}
+  - key: vong_2_l2
+    clips:
+    - {fileID: 8300000, guid: 16c1cfdf02bd3024cb1381076006c2ce, type: 3}
+  - key: vong_3_l0
+    clips:
+    - {fileID: 8300000, guid: 9fc3f84fdcf1676458d6ac58af89dcef, type: 3}
+  - key: vong_meet_l0
+    clips:
+    - {fileID: 8300000, guid: 07270e214502b5f429c1c1bf2580a43b, type: 3}
+  - key: vong_meet_l1
+    clips:
+    - {fileID: 8300000, guid: 778d914890aea53438c52a203a2a02e0, type: 3}
+  - key: vong_wait_l0
+    clips:
+    - {fileID: 8300000, guid: 5804aeac0c858084fb2c1ae7b51c5368, type: 3}
+  - key: vui_1_l0
+    clips:
+    - {fileID: 8300000, guid: 468c526f497c4df47a8ce81b6999feec, type: 3}
+  - key: vui_1_l1
+    clips:
+    - {fileID: 8300000, guid: 1db2abdae6037f34aa11bc9b2e21b483, type: 3}
+  - key: vui_1_l2
+    clips:
+    - {fileID: 8300000, guid: 9fc6418f8cab9ac4688f806b57bb1981, type: 3}
+  - key: vui_1_l3
+    clips:
+    - {fileID: 8300000, guid: 2a7cfada31293ba4fa00366b2692f73f, type: 3}
+  - key: vui_2_l0
+    clips:
+    - {fileID: 8300000, guid: 6dffc2e0e838d574eb90a93722871f0e, type: 3}
+  - key: vui_2_l1
+    clips:
+    - {fileID: 8300000, guid: eeb7e73155e17a74396d59ceb8559494, type: 3}
+  - key: vui_3_l0
+    clips:
+    - {fileID: 8300000, guid: 40b95dadc9e135f46a6e938ce104a895, type: 3}
+  - key: vui_wait_l0
+    clips:
+    - {fileID: 8300000, guid: 3c7cd618aee97f7478dea664dcd3e9ad, type: 3}
+  - key: water_splash
+    clips:
+    - {fileID: 8300000, guid: 42e357b1ac6d228408572e303e7f0db0, type: 3}
+    - {fileID: 8300000, guid: ee8c0e839fb9e674d872df35df8ef23c, type: 3}
+    - {fileID: 8300000, guid: 4b4e67b2aa3de084ba618e66521992b8, type: 3}
+  - key: xuong_gear_l0
+    clips:
+    - {fileID: 8300000, guid: 2b8cd4a02f6c1b648965028af3b76e6e, type: 3}
+  - key: xuong_gear_l1
+    clips:
+    - {fileID: 8300000, guid: 19408fa94882c30458e500a32dcb3e80, type: 3}
+  - key: xuong_gear_l2
+    clips:
+    - {fileID: 8300000, guid: 625898ceb04ffe04da4343dfb7398e79, type: 3}

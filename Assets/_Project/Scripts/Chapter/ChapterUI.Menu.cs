@@ -212,27 +212,29 @@ namespace SON.Chapter
 
         void Settings(Action back, int start = 0)
         {
-            Open("Cài đặt", null, 7, i => i switch
+            Open("Cài đặt", null, 8, i => i switch
             {
                 0 => "Âm lượng chung      " + Meter(AudioDirector.Master),
                 1 => "Nhạc nền                 " + Meter(AudioDirector.MusicVolume),
                 2 => "Hiệu ứng                 " + Meter(AudioDirector.SfxVolume),
-                3 => "Rung màn hình       " + (ScreenShake.Enabled ? "Bật" : "Tắt"),
-                4 => "Toàn màn hình       " + (Screen.fullScreen ? "Bật" : "Tắt"),
-                5 => "Xem phím điều khiển",
+                3 => "Lồng tiếng               " + Meter(AudioDirector.VoiceVolume),
+                4 => "Rung màn hình       " + (ScreenShake.Enabled ? "Bật" : "Tắt"),
+                5 => "Toàn màn hình       " + (Screen.fullScreen ? "Bật" : "Tắt"),
+                6 => "Xem phím điều khiển",
                 _ => "Quay lại",
             }, i =>
             {
-                if (i == 3) ScreenShake.Enabled = !ScreenShake.Enabled;
-                else if (i == 4) Screen.fullScreen = !Screen.fullScreen;
-                else if (i == 5) Controls(() => Settings(back, 5));
-                else if (i == 6) { PlayerPrefs.Save(); back(); }
+                if (i == 4) ScreenShake.Enabled = !ScreenShake.Enabled;
+                else if (i == 5) Screen.fullScreen = !Screen.fullScreen;
+                else if (i == 6) Controls(() => Settings(back, 6));
+                else if (i == 7) { PlayerPrefs.Save(); back(); }
             }, () => { PlayerPrefs.Save(); back(); }, (i, d) =>
             {
                 if (i == 0) AudioDirector.Master += d * 0.1f;
                 else if (i == 1) AudioDirector.MusicVolume += d * 0.1f;
                 else if (i == 2) AudioDirector.SfxVolume += d * 0.1f;
-                else if (i == 3) ScreenShake.Enabled = d > 0;
+                else if (i == 3) AudioDirector.VoiceVolume += d * 0.1f;
+                else if (i == 4) ScreenShake.Enabled = d > 0;
                 AudioDirector.RefreshVolumes();
             }, false, start, 1040f);
         }

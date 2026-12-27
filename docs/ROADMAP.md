@@ -155,14 +155,14 @@ Spec: §4.2, §3.3.
 Spec: §6, §7, §9.1, §9.3, §10, §8.4.
 
 **Lưu & chế tạo**
-- [ ] P4-01 `SaveSystem` JSON theo schema §9.3 (có `saveVersion`, migrate)
+- [x] P4-01 Lưu game JSON có phiên bản và chuyển đổi bản cũ (`Scripts/Chapter/WorldState`, `SaveData`)
 - [ ] P4-02 Vật phẩm, 12 vũ khí, 6 món giáp, chế tạo tuyến tính 7 bậc, thuốc và bẫy, đền phép khôi phục, khảm nguyên tố (thay cho Vũ Khí Lõi / Lá Chắn Nhụy; thiết kế: `item_design.md`). Còn chờ Phi chơi thử
-- [ ] P4-03 Inventory tài nguyên + Lò Rèn tuyến tính (UI tối thiểu)
-- [ ] P4-04 Giả Kim: Bình Nhựa Hoa + lọ thuốc
-- [ ] P4-05 Đài Hoa Nhụy: lưu game, hồi đầy, nạp bình, dịch chuyển nhanh
+- [x] P4-03 Inventory tài nguyên + Lò Rèn tuyến tính (làm chung với P4-02)
+- [x] P4-04 Giả Kim: Bình Nhựa Hoa + lọ thuốc (làm chung với P4-02)
+- [x] P4-05 Đài Hoa Nhụy (đền phép dựng lại được): lưu game, hồi đầy, nạp bình, dịch chuyển nhanh
 
 **Giao diện & thế giới (bản chức năng)**
-- [ ] P4-06 HUD Đóa Hoa 5 cánh bản chức năng (HP, Spirit, bình hồi, hệ đang chọn, mũi tên Tương Sinh) — UI Toolkit, hình giữ chỗ
+- [x] P4-06 HUD Đóa Hoa 5 cánh (HP, Spirit, bình hồi, hệ đã có) — uGUI trong `Scripts/Chapter/ChapterUI*`
 - [x] P4-07 Hệ thoại + nhiệm vụ chính/phụ, 16 NPC có hình thật, Lép đồng hành, phân cảnh và QTE (dữ liệu trong `story_design.md`)
 - [ ] P4-08 Bản đồ Đóa Hoa bản chức năng (dữ liệu phòng đã khám phá, auto-pin cửa nguyên tố)
 - [ ] P4-09 Streaming phòng: Addressables + additive scene, preload phòng kề (`SceneStreamer`)
@@ -170,8 +170,8 @@ Spec: §6, §7, §9.1, §9.3, §10, §8.4.
 - [ ] P4-11 Nâng cấp căn cứ + cơ chế Đột Kích Căn Cứ (NPC hỗ trợ bị động)
 
 **Hệ thống**
-- [ ] P4-12 Menu chính, cài đặt, đổi phím, tay cầm + Steam Deck, icon nút theo thiết bị; khung Localization Việt/Anh
-- [ ] P4-13 Âm thanh động 3 lớp (Explore/Combat/Restored): khung AudioMixer với âm giữ chỗ
+- [ ] P4-12 (menu chính, cài đặt, tay cầm đã có; còn đổi phím, icon theo thiết bị, bản tiếng Anh) Menu chính, cài đặt, đổi phím, tay cầm + Steam Deck, icon nút theo thiết bị; khung Localization Việt/Anh
+- [x] P4-13 Âm thanh động 3 lớp (nền / đánh nhau / đã khôi phục) trong `AudioDirector`; 208 file hiệu ứng, 60 lớp nhạc cho cả 6 vùng, lồng tiếng tạm cho mọi câu thoại, tất cả tổng hợp bằng `Tools/son-audio`. Phi thả file cùng tên vào `Audio/Source` là thay
 
 **Xong khi:** chơi trọn vòng lặp khám phá → đánh → nhặt → rèn → lưu → mở đường mới trên greybox, không cần đồ họa thật.
 
@@ -219,7 +219,7 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 - [ ] P7-03 (**đang làm**) Nền parallax từng vùng qua `WorldManifestImporter` (bản đầu 5 vùng + Hub 6 giai đoạn trong `Art/World`, prefab ở `Prefabs/World`; còn chỉnh theo góp ý)
 - [ ] P7-04 Hồi Sinh Màu Sắc: đã có hai bộ nền u ám / đã giải phóng cho mỗi vùng + hiện dần (`WorldArtFade`); còn nối vào tiến trình (hạ boss → đổi bộ nền + âm nền, Hub đổi giai đoạn theo số vùng), RestorationLUT cho địa hình 3D, ánh sáng, nước phản chiếu
 - [ ] P7-05 (**chờ Phi chơi thử**, 23/12/2026) Chương 1 chơi được từ menu tới hết chương trên nhánh `feat/P7-05-chapter1`: 8 khu, boss Goblin Thép, lưu game, menu chờ, cutscene. Thời lượng đo bằng máy (thuộc đường, không chết) 19 phút; người chơi lần đầu ước 55–70 phút, chưa đo trên người. Mục tiêu gốc: Thung Lũng Lõi + Vùng Kim 12–15 phòng, 3–4 Đài Hoa Nhụy; 4 loại quái Kim + Boss **Goblin Thép Khổng Lồ** (spec §2.3; bản thử Ký Sinh Thiết Lân chuyển sang làm khung cho Cự Rết Lòng Núi của Thổ); NPC Oru + Kiem; MQ-01, MQ-02 + 2 nhiệm vụ phụ
-- [ ] P7-06 Nhạc nền động 3 lớp cho Hub + Kim; SFX Phá Giáp / Trung tính / Hấp thụ (âm nền môi trường từng vùng đã có bản đầu: `Audio/Ambience`)
+- [x] P7-06 Nhạc nền động 3 lớp cho Hub + Kim; SFX Phá Giáp / Trung tính / Hấp thụ (xem P4-13). Còn chờ Phi nghe thử
 - [ ] P7-07 Hiệu năng: 60 FPS GTX 1060, < 150 batches, VRAM < 512 MB
 - [ ] P7-08 Vùng Mộc (Rừng Nguyên Sinh Cổ Thụ) + quái Mộc (cây ăn thịt, côn trùng, bò sát) + Boss **Cự Viên Cổ Thụ**; NPC Mien + Vườn Giả Kim; Đột Kích #1 (MQ-04)
 - [ ] P7-09 Demo: build Windows, playtest 5–10 người, sửa lỗi, trang Steam / itch.io (trailer, ảnh chụp)
@@ -255,13 +255,13 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 | Hiệu ứng chiêu, số sát thương, pool (§8.2) | `Scripts/VFX/*`, `Art/VFX/Generated` (pixelfx), `Editor/VFX/PixelfxImporter` | 2 | Đã có (P2-09) |
 | Quái & Boss (§5.5) | `Scripts/Enemies/*` (`EnemyController`, `EnemyShell`, `BossPhaseController`, `BossArenaHazard`, `BossTerrainShift`), `Data/Enemies` | 2 (cơ chế), 5–6 (hình), 7–8 (nội dung) | Bản cơ chế: quái thường, Tinh Anh, Đột Biến, Boss 3 phase (P2-10..14) |
 | Máu SON, Đài Hoa Nhụy (§7.3), đồ rơi | `Scripts/Combat/PlayerHealth`, `Scripts/World/BloomShrine`, `Scripts/Progression/ResourcePickup`, `PlayerInventory` | 2 (cơ chế), 4 (lưu game) | Bản cơ chế (P2-12) |
-| Save JSON (§9.3) | `Scripts/Core/SaveSystem` | 4 | Chưa có |
-| Chế tạo tuyến tính (§6) | `Scripts/Progression/LinearCraftingService` | 4 | Chưa có |
-| HUD Đóa Hoa (§10) | `UI/` (UI Toolkit) | 4 (chức năng), 5 (hình) | Chưa có |
-| Nhiệm vụ & NPC (§7, §2.4) | `Scripts/Progression/QuestManager` | 4 (hệ), 7–8 (nội dung) | Chưa có |
+| Save JSON (§9.3) | `Scripts/Core/SaveSystem` | 4 | Đã có trong `Scripts/Chapter/WorldState` (P4-01) |
+| Chế tạo tuyến tính (§6) | `Scripts/Progression/CraftingSO`, `Scripts/Chapter/ChapterUI.Craft` | 4 | Đã có (P4-02) |
+| HUD Đóa Hoa (§10) | `Scripts/Chapter/ChapterUI*` (uGUI) | 4 (chức năng), 5 (hình) | Đã có (P4-06) |
+| Nhiệm vụ & NPC (§7, §2.4) | `Scripts/Chapter/Story*`, `NpcTalker`, `Data/Story` | 4 (hệ), 7–8 (nội dung) | Hệ đã có, nội dung chương 1 (P4-07) |
 | Streaming phòng (§9.1) | `Scripts/Core/SceneStreamer` | 4 | Chưa có |
 | Shader hồi sinh (§8.1.5) | `RestorationController`, `Art/Shaders/RestorationLUT` | 4 (dữ liệu), 7 (hình) | Chưa có |
-| Âm thanh động (§8.4) | AudioMixer + `Audio/` | 4 (khung), 7 (nhạc) | Chưa có |
+| Âm thanh động (§8.4) | `Scripts/Chapter/AudioDirector`, `Tools/son-audio`, `Audio/Generated` | 4 (khung), 7 (nhạc) | Đã có (P4-13) |
 
 ## Các quyết định còn chờ Phi chốt (spec §12)
 

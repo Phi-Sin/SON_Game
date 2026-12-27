@@ -86,6 +86,7 @@ namespace SON.Chapter
                 }
                 return;
             }
+            AudioDirector.Threat();
             if (_delay > 0f)
             {
                 if ((_delay -= Time.deltaTime) <= 0f) Next();

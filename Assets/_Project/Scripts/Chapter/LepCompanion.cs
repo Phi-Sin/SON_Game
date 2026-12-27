@@ -113,7 +113,7 @@ namespace SON.Chapter
                 if (t.when == "died") _sinceDeath = 99f;
                 if (t.when == "idle") _still = 0f;
                 _lastTip = t.id;
-                Say(t.text);
+                Say(t.text, "tip_" + t.id.ToLowerInvariant());
                 return;
             }
         }
@@ -148,11 +148,11 @@ namespace SON.Chapter
             }
         }
 
-        public void Say(string text)
+        public void Say(string text, string voice = null)
         {
             _gap = StoryTuningSO.Current.lepGap;
             AudioDirector.Play("lep_chirp", 0.5f);
-            ChapterUI.Whisper(text);
+            ChapterUI.Whisper(text, voice);
         }
 
         public void Cheer() => _happy = 3f;

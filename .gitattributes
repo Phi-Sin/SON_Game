@@ -93,3 +93,4 @@
 # LightingData & NavMesh là nhị phân lớn
 LightingData.asset filter=lfs diff=lfs merge=lfs -text
 *NavMesh*.asset    filter=lfs diff=lfs merge=lfs -text
+*.flac filter=lfs diff=lfs merge=lfs -text
