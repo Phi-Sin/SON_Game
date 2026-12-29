@@ -91,7 +91,7 @@ namespace SON.Chapter
             _mapSon = Img(view.transform, "Son", SpriteBankSO.Frame("fx_ui_mark"), Color.white);
             _mapFoot = Txt(g, "Foot", _sans, 23, TextAnchor.MiddleCenter, Dim);
             Place(_mapFoot, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(0f, 30f), new Vector2(1800f, 34f));
-            _mapFoot.text = "A D đổi vùng   ·   W S đổi khu   ·   M hoặc Esc để đóng";
+            _mapFoot.text = "{MOVE} đổi vùng và khu   ·   {M} hoặc {ESC} để đóng";
         }
 
         /// <summary>Chỗ của một khu trên đóa hoa: thung lũng ở giữa, Tâm Địa Cầu ngay dưới, còn lại xếp dọc theo cánh.</summary>

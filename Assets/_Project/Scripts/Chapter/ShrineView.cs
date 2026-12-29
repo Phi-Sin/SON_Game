@@ -50,7 +50,7 @@ namespace SON.Chapter
             if (!_rebuilt) { AskRebuild(); return; }
             bool travel = GameFlow.ShrineCount > 1;
             string[] o = travel ? new[] { "Chế tạo và trang bị", "Dịch chuyển", "Rời đi" } : new[] { "Chế tạo và trang bị", "Rời đi" };
-            ChapterUI.Choose("Đền phép", WorldState.Has(WorldState.Inlay) ? "Khảm nguyên tố: mở Chế tạo, chọn vũ khí rồi bấm E." : null, o, i =>
+            ChapterUI.Choose("Đền phép", WorldState.Has(WorldState.Inlay) ? "Khảm nguyên tố: mở Chế tạo, chọn vũ khí rồi bấm {E}." : null, o, i =>
             {
                 if (i == 0) ChapterUI.OpenCraft(ChapterUI.CraftMode.Shrine);
                 else if (travel && i == 1) GameFlow.OpenShrineTravel(RebuiltFlag);

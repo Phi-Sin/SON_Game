@@ -23,6 +23,8 @@ namespace SON.Chapter
         public WorldMapSO map;
         public SiegeTuningSO siege;
         public ChaseTuningSO chase;
+        [Header("Phím")]
+        public UnityEngine.InputSystem.InputActionAsset input;
 
         [Header("Bình Nhựa Hoa")]
         public float flaskHeal = 40f;

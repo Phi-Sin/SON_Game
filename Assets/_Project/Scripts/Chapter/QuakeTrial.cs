@@ -46,7 +46,7 @@ namespace SON.Chapter
 
         protected override void OnEnd() { _on = false; foreach (GroundWave v in _view) if (v != null) v.Stop(); }
 
-        void Tell() => ChapterUI.Hint(this, $"Đứng vững trước sóng địa chấn  {_passed}/{waves}      Trượt <color=#ffd36a>{_missed}/{lives}</color>      <color=#ffd36a>Esc</color>  để sau");
+        void Tell() => ChapterUI.Hint(this, $"Đứng vững trước sóng địa chấn  {_passed}/{waves}      Trượt <color=#ffd36a>{_missed}/{lives}</color>      {{PAUSE}}  để sau");
 
         void Update()
         {

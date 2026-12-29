@@ -46,7 +46,7 @@ namespace SON.Chapter
         float _hudTarget = 1f;
 
         // lời nhắc, gợi ý, thông báo
-        RectTransform _prompt; Text _promptText; string _promptShown; bool _promptOn; Vector3 _promptAt;
+        RectTransform _prompt; KeyBadge _promptKey; Text _promptText; string _promptShown; bool _promptOn; Vector3 _promptAt;
         CanvasGroup _hintGroup; Text _hintText; object _hintOwner; float _hintTarget;
         readonly Text[] _toasts = new Text[4]; readonly float[] _toastTime = new float[4]; int _toastNext;
         CanvasGroup _titleGroup; Text _titleText, _titleSub; float _titleTime = 99f;
@@ -59,6 +59,7 @@ namespace SON.Chapter
         void Awake()
         {
             s_ui = this;
+            KeyMap.Changed += OnKeys;
             _serif = Font.CreateDynamicFontFromOSFont(new[] { "Constantia", "Cambria", "Georgia", "Times New Roman" }, 48);
             _sans = Font.CreateDynamicFontFromOSFont(new[] { "Segoe UI", "Arial" }, 32);
             var tex = Texture2D.whiteTexture;
@@ -92,7 +93,8 @@ namespace SON.Chapter
             _fade.enabled = false;
         }
 
-        void OnDestroy() { if (_bag != null) _bag.Changed -= OnBag; if (s_ui == this) s_ui = null; for (int i = 0; i < _danger.Length; i++) if (_danger[i] != null) Destroy(_danger[i].gameObject); }
+        void OnKeys() { LiveText.RefreshAll(); if (_promptShown != null) LayPrompt(); }
+        void OnDestroy() { KeyMap.Changed -= OnKeys; if (_bag != null) _bag.Changed -= OnBag; if (s_ui == this) s_ui = null; for (int i = 0; i < _danger.Length; i++) if (_danger[i] != null) Destroy(_danger[i].gameObject); }
 
         // ---------- dựng khối ----------
 
@@ -136,7 +138,7 @@ namespace SON.Chapter
         {
             var go = new GameObject(n, typeof(RectTransform));
             go.transform.SetParent(parent, false);
-            var t = go.AddComponent<Text>();
+            var t = go.AddComponent<LiveText>();
             t.font = f; t.fontSize = size; t.alignment = align; t.color = c; t.raycastTarget = false;
             t.supportRichText = true; t.horizontalOverflow = HorizontalWrapMode.Wrap; t.verticalOverflow = VerticalWrapMode.Overflow;
             var o = go.AddComponent<Shadow>();
@@ -247,6 +249,10 @@ namespace SON.Chapter
             _prompt = Place(p, Vector2.zero, new Vector2(0.5f, 0f), Vector2.zero, new Vector2(260f, 54f));
             _promptText = Txt(p.transform, "Text", _sans, 26, TextAnchor.MiddleCenter, Paper);
             Stretch(_promptText.rectTransform);
+            Text pk = Txt(p.transform, "Key", _sans, 24, TextAnchor.MiddleCenter, Gold);
+            pk.fontStyle = FontStyle.Bold; pk.horizontalOverflow = HorizontalWrapMode.Overflow;
+            Place(pk, new Vector2(0f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(36f, 1f), new Vector2(40f, 38f));
+            _promptKey = KeyBadge.Add(_prompt, GameAct.Interact, pk, 38f);
             _prompt.gameObject.SetActive(false);
 
             for (int i = 0; i < _labels.Length; i++)
@@ -305,8 +311,17 @@ namespace SON.Chapter
             s_ui._promptAt = at;
             if (s_ui._promptShown == text) return;
             s_ui._promptShown = text;
-            s_ui._promptText.text = "<color=#ffd36a><b>[F]</b></color>  " + text;
-            s_ui._prompt.sizeDelta = new Vector2(s_ui._promptText.preferredWidth + 56f, 54f);
+            s_ui.LayPrompt();
+        }
+
+        void LayPrompt()
+        {
+            _promptText.text = _promptShown;
+            _promptKey.Refresh();
+            float key = _promptKey.Width;
+            _promptKey.Slide(new Vector2(18f + key * 0.5f, 1f));
+            _promptText.rectTransform.offsetMin = new Vector2(key + 14f, 0f);
+            _prompt.sizeDelta = new Vector2(_promptText.preferredWidth + key + 52f, 54f);
         }
 
         public static void HidePrompt() { if (s_ui != null) s_ui._promptOn = false; }
@@ -386,6 +401,7 @@ namespace SON.Chapter
 
         void Update()
         {
+            KeyMap.Tick();
             UpdateDialogue();
             UpdateScene();
             UpdateMenu();

@@ -188,7 +188,7 @@ namespace SON.Chapter
                         t.Show(SpriteBankSO.Frame("gear_tool_" + c.tools[i].id));
                         int n = WorldState.Data.tools[i], key = Array.IndexOf(WorldState.Data.quick, i);
                         t.Icon.color = n > 0 ? Color.white : new Color(0.5f, 0.48f, 0.56f);
-                        t.Badge.text = (key >= 0 ? $"<color=#ffd36a>[{key + 1}]</color>  " : "") + n + "/" + c.toolMax;
+                        t.Badge.text = (key >= 0 ? $"<color=#ffd36a>[{KeyMap.Name(GameAct.Tool1 + key)}]</color>  " : "") + n + "/" + c.toolMax;
                         t.Frame.Set(1, 5f, n == 0);
                         break;
                     }
@@ -216,7 +216,7 @@ namespace SON.Chapter
         {
             CraftingSO c = CraftingSO.Current;
             Recipe cost = default;
-            string main = null, foot = "Tab  đổi trang     W A S D  chọn     ";
+            string main = null, foot = "{TAB}  đổi trang     {MOVE}  chọn     ";
             var b = new StringBuilder(256);
             bool pair = false, can = false, open = _craftMode != CraftMode.View;
             if (_craftCount == 0) { _craftName.text = "Túi trống"; _craftTier.text = ""; b.Append("Đánh quái, hái hoa cỏ và đập đá để tìm nguyên liệu."); }
@@ -230,15 +230,15 @@ namespace SON.Chapter
                 if (pair) _craftNext.Show(w, tier + 1);
                 b.Append(w.description);
                 if (tier > 0) b.Append("  <color=#").Append(Hex(Elements.Color((ElementType)WorldState.Data.Weapon(w.id).element))).Append(">Khảm: ").Append(ElementName((ElementType)WorldState.Data.Weapon(w.id).element)).Append("</color>");
-                b.Append("\n<color=#74d2f2>K  ").Append(w.skill.displayName).Append("</color>  ").Append(w.skill.description);
-                b.Append("\n<color=#ffd36a>U  ").Append(w.burst.displayName).Append("</color>  ").Append(w.burst.description);
+                b.Append("\n<color=#74d2f2>{K}  ").Append(w.skill.displayName).Append("</color>  ").Append(w.skill.description);
+                b.Append("\n<color=#ffd36a>{U}  ").Append(w.burst.displayName).Append("</color>  ").Append(w.burst.description);
                 float now = tier > 0 ? c.weaponPower[tier - 1] : 0f;
                 if (pair) b.Append("\nSát thương  ").Append(Percent(now)).Append("  <color=#8fe07f>»  ").Append(Percent(c.weaponPower[tier])).Append("</color>");
                 else b.Append("\nSát thương  ").Append(Percent(now));
                 cost = Loadout.WeaponCost(w);
                 main = tier == 0 ? "Rèn món này" : "Nâng lên " + Tiers.Name(tier + 1);
-                if (open && tier > 0 && !Loadout.Equipped(w)) foot += "R  mang món này     ";
-                if (tier > 0 && WorldState.Has(WorldState.Inlay)) foot += _craftMode == CraftMode.Shrine ? "E  đổi nguyên tố khảm     " : "";
+                if (open && tier > 0 && !Loadout.Equipped(w)) foot += "{EQUIP}  mang món này     ";
+                if (tier > 0 && WorldState.Has(WorldState.Inlay)) foot += _craftMode == CraftMode.Shrine ? "{E}  đổi nguyên tố khảm     " : "";
             }
             else if (_craftTab == 1)
             {
@@ -293,10 +293,10 @@ namespace SON.Chapter
             can = open && main != null && Loadout.CanPay(cost);
             bool top = !cost.Exists && _craftTab < 2;
             _craftMain.text = top ? "Đã đạt bậc cao nhất" : _craftTab == 3 ? "" : !open ? "Tới lò rèn của Kiem hoặc đền phép đã dựng lại để chế tạo"
-                : main == null ? "Đã mang đủ" : can ? "<color=#fff2c8>[F]</color>  " + main : main + ": còn thiếu nguyên liệu";
+                : main == null ? "Đã mang đủ" : can ? "{OK}  " + main : main + ": còn thiếu nguyên liệu";
             _craftMain.color = can ? Gold : Dim;
             _craftMainBack.enabled = _craftMain.text.Length > 0;
-            _craftFoot.text = foot + "Esc  đóng";
+            _craftFoot.text = foot + "{ESC}  đóng";
         }
 
         static string Percent(float power) => Mathf.RoundToInt(power * 100f) + "%";

@@ -65,7 +65,7 @@ namespace SON.Chapter
             _skip = New<Text>(go.transform, "Skip");
             _skip.font = Font.CreateDynamicFontFromOSFont(new[] { "Segoe UI", "Arial" }, 24);
             _skip.fontSize = 22; _skip.alignment = TextAnchor.UpperRight; _skip.color = new Color(1f, 1f, 1f, 0.5f);
-            _skip.text = "Giữ Esc để bỏ qua";
+            _skip.text = KeyMap.Resolve("Giữ {ESC} để bỏ qua");
             Edge(_skip.rectTransform, 1f, 60f);
             _skip.rectTransform.offsetMax = new Vector2(-40f, -30f);
             _skipBar = New<Image>(go.transform, "SkipBar");

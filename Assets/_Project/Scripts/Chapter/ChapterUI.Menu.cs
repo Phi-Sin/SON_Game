@@ -92,7 +92,7 @@ namespace SON.Chapter
                 Place(_menuTitle, c, new Vector2(0.5f, 1f), new Vector2(0f, top - 34f), new Vector2(width - 80f, 74f));
                 Place(_menuBody, c, new Vector2(0.5f, 1f), new Vector2(0f, top - 124f), new Vector2(width - 140f, bodyH));
                 for (int i = 0; i < _count; i++) Place(_items[i], c, new Vector2(0.5f, 0.5f), new Vector2(40f, top - 150f - bodyH - i * lineH), new Vector2(width - 220f, lineH));
-                _menuFoot.text = "W S hoặc chuột để chọn   ·   F / Enter để xác nhận   ·   Esc để quay lại";
+                _menuFoot.text = "{MOVE} hoặc chuột để chọn   ·   {OK} để xác nhận   ·   {ESC} để quay lại";
             }
             _menuTitle.enabled = !left;
             _menuBody.enabled = !left && !string.IsNullOrEmpty(body);
@@ -121,6 +121,7 @@ namespace SON.Chapter
             float dt = Time.unscaledDeltaTime;
             _menuGroup.alpha = Mathf.MoveTowards(_menuGroup.alpha, _menuOpen ? 1f : 0f, dt * 7f);
             if (!_menuOpen) return;
+            if (KeyMap.Waiting) return;
             _markTime += dt;
             Sprite m = SpriteBankSO.Frame("fx_ui_mark", (int)(_markTime * 6f) % 4);
             if (m != null) _mark.sprite = m;
@@ -230,7 +231,7 @@ namespace SON.Chapter
                 3 => "Lồng tiếng               " + Meter(AudioDirector.VoiceVolume),
                 4 => "Rung màn hình       " + (ScreenShake.Enabled ? "Bật" : "Tắt"),
                 5 => "Toàn màn hình       " + (Screen.fullScreen ? "Bật" : "Tắt"),
-                6 => "Xem phím điều khiển",
+                6 => "Phím điều khiển",
                 _ => "Quay lại",
             }, i =>
             {
@@ -249,15 +250,41 @@ namespace SON.Chapter
             }, false, start, 1040f);
         }
 
-        void Controls(Action back) => Open("Phím điều khiển",
-            "<color=#ffd36a>A D</color>  di chuyển          <color=#ffd36a>Space</color>  nhảy          <color=#ffd36a>Shift</color>  lướt\n" +
-            "<color=#ffd36a>J</color> / chuột trái  đánh          <color=#ffd36a>Q</color>  đổi vũ khí gần, xa (đổi giữa combo vẫn nối đòn)\n" +
-            "<color=#ffd36a>K</color>  kỹ năng 1 của vũ khí (Spirit)          <color=#ffd36a>U</color>  kỹ năng 2 (Nộ Hoa)\n" +
-            "<color=#ffd36a>1 2 3 4</color>  thuốc và bẫy          <color=#ffd36a>R</color>  uống Bình Nhựa Hoa\n" +
-            "<color=#ffd36a>Ctrl</color>  bám tường (khi đã học)          <color=#ffd36a>S + Space</color>  tụt qua bệ mỏng\n" +
-            "<color=#ffd36a>F</color>  tương tác, nói chuyện          <color=#ffd36a>T</color>  hỏi Lép nên làm gì          <color=#ffd36a>M</color>  bản đồ          <color=#ffd36a>Esc</color>  tạm dừng, giữ để bỏ qua phân cảnh\n\n" +
-            "Tay cầm: cần trái, A nhảy, B lướt, X đánh, Y và RT hai kỹ năng, LB RB đổi vũ khí, D-pad lên tương tác, xuống uống bình, trái chọn đồ nghề, phải dùng, nhấn cần phải để hỏi Lép, nút Select mở bản đồ.",
-            1, _ => "Quay lại", _ => back(), back, null, false, 0, 1240f);
+        // ---------- đổi phím ----------
+
+        static readonly GameAct[] s_moveActs = { GameAct.Left, GameAct.Right, GameAct.Up, GameAct.Down, GameAct.Jump, GameAct.Dash, GameAct.Grab, GameAct.Bash };
+        static readonly GameAct[] s_fightActs = { GameAct.Attack, GameAct.Skill, GameAct.Ultimate, GameAct.Swap, GameAct.Flask, GameAct.Tool1, GameAct.Tool2, GameAct.Tool3, GameAct.Tool4, GameAct.Interact, GameAct.Map, GameAct.Ask };
+
+        void Controls(Action back, int start = 0) => Open("Phím điều khiển",
+            "Chọn một việc rồi bấm phím mới. Bấm {ESC} khi đang chờ thì giữ phím cũ. Hai việc trùng phím sẽ đổi chỗ cho nhau.\n" +
+            "{S} + {SPACE}  tụt qua bệ mỏng          {PAUSE}  tạm dừng          Chuột trái cũng là đánh",
+            4, i => i switch { 0 => "Di chuyển", 1 => "Chiến đấu và đồ nghề", 2 => "Về phím mặc định", _ => "Quay lại" }, i =>
+            {
+                if (i < 2) Rebind(i == 0 ? s_moveActs : s_fightActs, i == 0 ? "Di chuyển" : "Chiến đấu và đồ nghề", () => Controls(back, i));
+                else if (i == 2) { KeyMap.ResetAll(); Toast("Đã trả mọi phím về mặc định"); }
+                else back();
+            }, back, null, false, start, 1240f);
+
+        void Rebind(GameAct[] acts, string title, Action back, int start = 0)
+        {
+            bool pad = KeyMap.Pad;
+            GameAct[] list = Array.FindAll(acts, a => KeyMap.CanRebind(a, pad));
+            int wait = -1;
+            Open(title + (pad ? "  ·  tay cầm" : "  ·  bàn phím"), null, list.Length + 1,
+                i => i >= list.Length ? "Quay lại" : KeyLine(list[i], pad, wait == i),
+                i =>
+                {
+                    if (i >= list.Length) { back(); return; }
+                    wait = i;
+                    KeyMap.Listen(list[i], pad, () => { wait = -1; _menuFrame = Time.frameCount; if (_menuOpen) RefreshItems(); });
+                }, back, null, false, start, 1000f);
+        }
+
+        static string KeyLine(GameAct a, bool pad, bool wait)
+        {
+            string name = KeyMap.Name(a, out Color c, pad);
+            return wait ? KeyMap.Label(a) + "      <color=#ffffff>bấm phím mới...</color>" : KeyMap.Label(a) + "      <color=#" + ColorUtility.ToHtmlStringRGB(c) + "><b>[" + name + "]</b></color>";
+        }
 
         // ---------- tạm dừng ----------
 

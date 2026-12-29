@@ -82,7 +82,7 @@ namespace SON.Chapter
             for (int i = 0; i < stops.Length; i++) { Show(i, won, false); if (stops[i].pad != null) stops[i].pad.transform.localScale = Vector3.one; }
         }
 
-        void Tell() => ChapterUI.Hint(this, $"{title}  {_next}/{stops.Length}      <color=#ffd36a>{Mathf.CeilToInt(Mathf.Max(0f, _left))}</color> giây      <color=#ffd36a>Esc</color>  để sau");
+        void Tell() => ChapterUI.Hint(this, $"{title}  {_next}/{stops.Length}      <color=#ffd36a>{Mathf.CeilToInt(Mathf.Max(0f, _left))}</color> giây      {{PAUSE}}  để sau");
 
         bool Near()
         {

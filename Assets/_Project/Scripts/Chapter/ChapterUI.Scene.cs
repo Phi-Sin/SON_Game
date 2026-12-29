@@ -35,7 +35,7 @@ namespace SON.Chapter
             _skipGroup = Group(_topLayer, "Skip");
             TextMeshProUGUI st = Tmp(_skipGroup.transform, "Text", font, 22f, TextAlignmentOptions.Right, Dim);
             Place(st, br, br, new Vector2(-48f, 38f), new Vector2(420f, 30f));
-            st.text = "Giữ Esc để bỏ qua";
+            st.text = "Giữ {ESC} để bỏ qua";
             _skipFill = Img(_skipGroup.transform, "Fill", _white, Gold);
             Place(_skipFill, br, br, new Vector2(-48f, 30f), new Vector2(0f, 3f));
 
@@ -145,7 +145,7 @@ namespace SON.Chapter
             _qteGroup.alpha = q != null ? Mathf.MoveTowards(_qteGroup.alpha, 1f, dt * 12f) : _qteFlash;
             if (q != null)
             {
-                string key = q.Key == "MASH" ? "J" : q.Key;
+                string key = KeyMap.Name(q.Key == "SPACE" ? GameAct.Jump : q.Key == "SHIFT" ? GameAct.Dash : GameAct.Attack);
                 if (_qteKey.text != key) { _qteKey.text = key; _qteKey.fontSize = key.Length > 1 ? 32f : 56f; }
                 if (_qteLabel.text != q.Label) _qteLabel.text = q.Label;
                 float left = q.Remaining, pulse = q.Mash ? 1f + 0.08f * Mathf.Sin(Time.unscaledTime * 34f) : 1f;

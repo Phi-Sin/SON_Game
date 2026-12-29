@@ -240,6 +240,7 @@ namespace SON.EditorTools.Chapter
             }
             c.map = WorldMapBuilder.Build();
             c.siege = Ensure<SiegeTuningSO>("Assets/_Project/Data/World/SiegeTuning.asset", out _);
+            c.input = AssetDatabase.LoadAssetAtPath<UnityEngine.InputSystem.InputActionAsset>("Assets/InputSystem_Actions.inputactions");
             c.chase = Ensure<ChaseTuningSO>("Assets/_Project/Data/World/ChaseTuning.asset", out _);
             c.story = AssetDatabase.LoadAssetAtPath<TextAsset>("Assets/_Project/Data/Story/chapter1.json");
             c.resources = items;

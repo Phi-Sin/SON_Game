@@ -63,12 +63,14 @@ namespace SON.Chapter
                 {
                     d.Key = Txt(d.Root, "Key", _sans, 21, TextAnchor.MiddleCenter, Gold);
                     Place(d.Key, new Vector2(0.5f, 0f), new Vector2(0.5f, 0.5f), new Vector2(0f, -8f), new Vector2(40f, 26f));
-                    d.Key.text = i == 0 ? "K" : "U"; d.Key.fontStyle = FontStyle.Bold; Rim(d.Key);
+                    d.Key.fontStyle = FontStyle.Bold; d.Key.horizontalOverflow = HorizontalWrapMode.Overflow;
+                    KeyBadge.Add(d.Root, i == 0 ? GameAct.Skill : GameAct.Ultimate, d.Key, 28f).Front();
                 }
             }
             _swapKey = Txt(_arms, "SwapKey", _sans, 21, TextAnchor.MiddleCenter, Gold);
             Place(_swapKey, Vector2.zero, new Vector2(0.5f, 0.5f), new Vector2(178f, 42f), new Vector2(40f, 26f));
-            _swapKey.text = "Q"; _swapKey.fontStyle = FontStyle.Bold; Rim(_swapKey);
+            _swapKey.fontStyle = FontStyle.Bold; _swapKey.horizontalOverflow = HorizontalWrapMode.Overflow;
+            KeyBadge.Add(new GameObject("SwapBadge", typeof(RectTransform)).GetComponent<RectTransform>(), GameAct.Swap, _swapKey, 28f).Join(_swapKey);
             for (int i = 0; i < 4; i++)
             {
                 _tools[i] = new ItemTile(_arms, "Tool" + i, _white, _sans);

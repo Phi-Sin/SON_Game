@@ -63,7 +63,7 @@ namespace SON.Chapter
         {
             _time = 0f;
             _wait = rest;
-            ChapterUI.Hint(this, $"Rèn Lõi Kim  {_done}/{blows}      <color=#ffd36a>J</color>  nện khi vòng lửa chạm vòng bạc      <color=#ffd36a>Esc</color>  để sau");
+            ChapterUI.Hint(this, $"Rèn Lõi Kim  {_done}/{blows}      {{J}}  nện khi vòng lửa chạm vòng bạc      {{PAUSE}}  để sau");
         }
 
         void Update()

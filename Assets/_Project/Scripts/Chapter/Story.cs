@@ -148,11 +148,10 @@ namespace SON.Chapter
             return -1;
         }
 
-        /// <summary>Đổi {J}, {SPACE}... thành tên phím tô màu.</summary>
+        /// <summary>Đổi {J}, {SPACE}... thành tên phím thật của thiết bị đang dùng, tô màu.</summary>
         public static string Keys(string s)
         {
-            if (string.IsNullOrEmpty(s) || s.IndexOf('{') < 0) return s;
-            return s.Replace("{", "<color=#ffd36a><b>[").Replace("}", "]</b></color>");
+            return KeyMap.Resolve(s);
         }
     }
 }

@@ -101,7 +101,8 @@ namespace SON.Chapter
             _talkText.rectTransform.offsetMin = new Vector2(46f, 30f); _talkText.rectTransform.offsetMax = new Vector2(-46f, -48f);
             _talkNext = Tmp(p.transform, "Next", _tmpSans, 25f, TextAlignmentOptions.BottomRight, Gold);
             Place(_talkNext, new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(-26f, 14f), new Vector2(200f, 32f));
-            _talkNext.text = "[F]";
+            _talkNext.text = KeyMap.Resolve("{F}");
+            KeyMap.Changed += () => { if (_talkNext != null) _talkNext.text = KeyMap.Resolve("{F}"); };
 
             var c = new Vector2(0.5f, 0.5f);
             _readGroup = Group(_modalLayer, "Read");
@@ -115,7 +116,7 @@ namespace SON.Chapter
             _readText.rectTransform.offsetMin = new Vector2(70f, 50f); _readText.rectTransform.offsetMax = new Vector2(-70f, -40f);
             Text rn = Txt(rp.transform, "Next", _sans, 24, TextAnchor.LowerRight, Gold);
             Place(rn, new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(-28f, 16f), new Vector2(260f, 30f));
-            rn.text = "[F] Đóng";
+            rn.text = "{F} Đóng";
 
             _bannerGroup = Group(_modalLayer, "Banner");
             Image bs = Img(_bannerGroup.transform, "Shade", _white, new Color(0.03f, 0.02f, 0.06f, 0.72f));
@@ -130,7 +131,7 @@ namespace SON.Chapter
             Place(_bannerDesc, c, new Vector2(0.5f, 1f), new Vector2(0f, -40f), new Vector2(1200f, 130f));
             Text bn = Txt(_bannerGroup.transform, "Next", _sans, 24, TextAnchor.MiddleCenter, Dim);
             Place(bn, c, c, new Vector2(0f, -196f), new Vector2(400f, 30f));
-            bn.text = "[F] Tiếp tục";
+            bn.text = "{F} Tiếp tục";
         }
 
         /// <summary>Hội thoại từng câu; xong thì gọi <paramref name="done"/>.</summary>
