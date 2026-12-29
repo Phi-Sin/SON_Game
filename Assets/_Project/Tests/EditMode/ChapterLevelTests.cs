@@ -150,6 +150,21 @@ namespace SON.Tests
             Assert.GreaterOrEqual(minis.Count, 5 + 3 * (Realms.All.Length - 2));
         }
 
+        /// <summary>Lớp MonoBehaviour đặt nhầm tên file thì Editor vẫn chạy, còn bản xuất sập khi nạp scene ("levelN is corrupted").</summary>
+        [Test]
+        public void NoPlayableSceneHasALostScript()
+        {
+            var bad = new List<string>();
+            foreach (Realm r in Realms.All)
+                foreach (string a in r.Areas)
+                {
+                    string f = $"Assets/_Project/Scenes/Chapter{r.Chapter}/{Realms.SceneOf(a)}.unity";
+                    int n = System.IO.File.ReadLines(f).Count(l => l.Contains("m_Script: {") && !l.Contains("guid: "));
+                    if (n > 0) bad.Add($"{a}: {n}");
+                }
+            Assert.IsEmpty(bad, "script mất tham chiếu: " + string.Join(", ", bad));
+        }
+
         [Test]
         public void FlowerMapMatchesTheLevels()
         {
