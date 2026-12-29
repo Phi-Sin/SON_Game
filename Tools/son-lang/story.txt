@@ -1,0 +1,1395 @@
+# Lời thoại, nhiệm vụ, lời nhắc và phân cảnh. Mỗi dòng: tiếng Việt ⇒ tiếng Anh. Sửa câu gốc trong Tools/son-story thì sửa cả dòng ở đây.
+Thuở đầu, năm dòng khí Kim, Mộc, Thổ, Thủy, Hỏa xoay quanh một đóa hoa ở giữa lòng Địa Cầu. ⇒ In the beginning, five breaths, Metal, Wood, Earth, Water and Fire, circled a single flower at the heart of the world.
+Rồi Bacterian rơi xuống. Chúng không giết muôn loài. Chúng ăn mòn, ký sinh, và khoác lên thân mình thứ chúng đã nuốt. ⇒ Then the Bacterians fell. They did not kill living things. They corroded, they nested, and they wore whatever they had swallowed.
+Năm cánh hoa bị xé rời. Màu sắc rút khỏi thế giới, để lại một vùng đất hoang câm lặng. ⇒ The five petals were torn away. Color drained out of the world and left a wasteland without a voice.
+Dưới đáy sâu, nơi than còn nóng, nụ hoa cuối cùng vẫn giữ một tàn lửa. ⇒ Far below, where the coals were still warm, the last bud kept one ember alive.
+Nó đã ngủ rất lâu. Hôm nay, nó mở mắt. ⇒ It slept for a very long time. Today, it opened its eyes.
+Lõi Kim tan vào mạch đất. Ánh bạc chạy dọc những đường ống đã chết, soi qua từng ô cửa vỡ. ⇒ The Metal Core melted into the veins of the land. Silver light ran along dead pipes and shone through every broken window.
+Và lần đầu tiên sau rất lâu, vùng đất hoang có tiếng lá. ⇒ And for the first time in a very long while, the wasteland heard the sound of leaves.
+{A}{D} hoặc cần trái để di chuyển ⇒ {A}{D} or the left stick to move
+{SPACE} để nhảy. Giữ lâu thì nhảy cao hơn ⇒ {SPACE} to jump. Hold it to jump higher
+{SHIFT} để lướt. Lướt được cả khi đang ở trên không ⇒ {SHIFT} to dash. It works in midair too
+{J} hoặc chuột trái để đánh, bấm liền tay để nối combo. {Q} đổi vũ khí gần và xa ⇒ {J} or left click to attack, press again quickly to chain a combo. {Q} switches between your melee and ranged weapons
+Ánh sáng ở phía trên. Đi về phía đó ⇒ There is light above. Head for it
+Đi về bên phải. {S}{SPACE} để tụt qua bệ mỏng ⇒ Go right. {S}{SPACE} to drop through a thin platform
+Chốt thép này rất dày. Tàn Hỏa có thể nung chảy nó: đánh vào cổng ⇒ This steel bolt is thick. The Ember can melt it: strike the gate
+Lưỡi cưa chạy theo nhịp. Chờ nó qua rồi lướt ⇒ The saw moves to a rhythm. Let it pass, then dash
+Giữ {CTRL} khi sát tường để bám. {W}{S} để leo, {SPACE} để bật sang vách đối diện ⇒ Hold {CTRL} against a wall to cling. {W}{S} to climb, {SPACE} to leap to the opposite wall
+{Q} đổi vũ khí: món xa mang Kim, món gần mang Hỏa. Kim cắt được dây xích ⇒ {Q} switches weapons: the ranged one carries Metal, the melee one carries Fire. Metal cuts chains
+NGOẠI Ô PHÍA TÂY. Ai còn tay chân thì xuống cống mà đi, phố trên không còn an toàn. Kho nước đã nhiễm độc. ⇒ WESTERN OUTSKIRTS. If you still have arms and legs, take the sewers. The streets above are no longer safe. The water store is poisoned.
+XƯỞNG GIẢ KIM SỐ 3. Ca đêm: đừng đứng dưới máy dập. Nếu bánh răng dừng, đừng cho tay vào. ⇒ ALCHEMY WORKS NO. 3. Night shift: do not stand under the press. If the gears stop, do not put your hand in.
+THƯ VIỆN CÔNG THỨC. Xin giữ im lặng. Phòng Từ Tính ở tầng trên chỉ dành cho học giả đã khắc ấn. ⇒ LIBRARY OF FORMULAS. Silence, please. The Magnetic Room upstairs is for scholars who bear the seal.
+KHO VŨ KHÍ. Mọi thanh thép ở đây đều đã nếm máu của chính người rèn ra nó. ⇒ THE ARMORY. Every blade in here has tasted the blood of the one who forged it.
+ĐẠI TÀN TÍCH. Nơi đây từng có một mặt trời bằng đồng, và một ngàn người giữ cho nó cháy. ⇒ THE GREAT RUIN. There was once a bronze sun here, and a thousand people to keep it burning.
+Mảnh khắc trong Lòng Than: "Nếu ngươi đọc được dòng này, tức là hạt giống đã nảy mầm. Đừng vội giận thế giới. Hãy đi lên, và nhìn nó trước đã." ⇒ A carving in the Ember Hollow: "If you can read this, the seed has sprouted. Do not be angry at the world just yet. Go up, and look at it first."
+Mảnh Hồi Ức I: "Bacterian không đến để hủy diệt. Chúng đến vì đói. Thứ đầu tiên chúng ăn là bức tường thành của chúng tôi, và chúng tôi đã mỉm cười vì nghĩ đó chỉ là gỉ sét." ⇒ Memory Shard I: "The Bacterians did not come to destroy. They came because they were hungry. The first thing they ate was our city wall, and we smiled, because we thought it was only rust."
+Mảnh Hồi Ức II: "Chúng tôi rèn một người khổng lồ để giữ Lõi Kim. Chúng tôi dạy nó một mệnh lệnh duy nhất: không để ai lấy lõi đi. Nó chưa từng quên." ⇒ Memory Shard II: "We forged a giant to guard the Metal Core. We taught it a single order: let no one take the core. It has never forgotten."
+Mảnh Hồi Ức III: "Đóa hoa giữa lòng đất không phải vũ khí. Nó là lời xin lỗi. Ai mang nó đi tới cùng sẽ hiểu chúng tôi đã xin lỗi ai." ⇒ Memory Shard III: "The flower at the heart of the earth is not a weapon. It is an apology. Whoever carries it to the end will understand whom we were apologizing to."
+Bám Tường Từ Tính|Giữ {CTRL} khi sát tường để bám. {W}{S} để leo lên xuống, {SPACE} để bật khỏi tường. ⇒ Magnetic Grip|Hold {CTRL} against a wall to cling. {W}{S} to climb up and down, {SPACE} to leap off.
+Nguyên tố Kim|Vũ khí xa của SON giờ mang Kim, vũ khí gần vẫn mang Hỏa. Bấm {Q} để đổi. Kim cắt được dây xích, nhưng giáp thép hút đòn Kim: gặp quái giáp thép thì đổi về Hỏa để nung vỡ. ⇒ Element of Metal|SON's ranged weapon now carries Metal, while the melee weapon still carries Fire. Press {Q} to switch. Metal cuts chains, but steel armor soaks up Metal hits: against armored foes, switch to Fire and melt your way through.
+Hạt Sương Lõi|Thêm một Bình Nhựa Hoa. Bấm {R} để uống, hồi 40 máu. ⇒ Core Dew|One more Nectar Flask. Press {R} to drink and recover 40 health.
+Búa Của Kiem|Cây búa thợ rèn khắc chữ K. Mang về lò cho Kiem ở Xưởng Giả Kim. ⇒ Kiem's Hammer|A smith's hammer marked with the letter K. Bring it back to Kiem at the forge in the Alchemy Works.
+Lõi Kim|Trái tim của vùng Kim đã trở lại. Hãy mang nó về vùng đất hoang. ⇒ Metal Core|The heart of the Metal region beats again. Carry it back to the wasteland.
+Đã lưu ⇒ Saved
+Vùng Đất Hoang, Đài Hoa Gốc ⇒ The Wasteland, First Flower Shrine
+Ngoại Ô, cửa cống ⇒ Outskirts, sewer gate
+Xưởng Giả Kim, sân đúc ⇒ Alchemy Works, casting yard
+Xưởng Giả Kim, lò rèn của Kiem ⇒ Alchemy Works, Kiem's forge
+Thư Viện, phòng đọc ⇒ Library, reading room
+Thư Viện, gác mái ⇒ Library, attic
+Kho Vũ Khí, cửa trên ⇒ Armory, upper door
+Kho Vũ Khí, tầng đáy ⇒ Armory, lowest floor
+Đại Tàn Tích, sảnh gãy ⇒ Great Ruin, broken hall
+Đại Tàn Tích, trước Lò Phản Ứng ⇒ Great Ruin, before the Reactor
+Hết việc phải lo rồi. Mình đi dạo thôi, tớ thích đi dạo. ⇒ Nothing left to worry about. Let's go for a walk. I like walks.
+Bánh Xe Của Rỉ|Cái bánh xe còn quay tốt. Mang về cho Rỉ ở cuối đường cống Ngoại Ô. ⇒ Rusty's Wheel|The wheel still spins just fine. Bring it to Rusty at the end of the sewer in the Outskirts.
+Hạt Nước Sạch|Giọt nước cuối cùng chưa nhiễm độc, đông lại thành ngọc. Bà Đong đang tìm nó. ⇒ Clean Water Bead|The last drop that was never poisoned, set hard as a pearl. Granny Ladle is looking for it.
+Trang Sách Rời|Một trang bị xé khỏi cuốn sổ của Thư Viện. Cô Mực gom đủ ba trang. ⇒ Loose Page|A page torn from the Library's ledger. Miss Ink is collecting all three.
+Thẻ Tên|Chữ khắc đã mòn, chỉ còn đọc được: An. Có người ở cửa kho đang tìm tên mình. ⇒ Name Tag|The engraving has worn away. Only one word can be read: An. Someone at the armory door is looking for their name.
+ĐỒNG CỎ LỚN. Xin đi nhẹ, cỏ đang ngủ. (Bên dưới có nét chữ khác: Cỏ ngủ mười hai năm rồi.) ⇒ THE GREAT MEADOW. Please walk softly, the grass is asleep. (Below, in another hand: It has been asleep for twelve years.)
+BÌA RỪNG. Ai vào rừng xin gọi tên mình thật to, để rừng nhớ mà trả lại. ⇒ FOREST EDGE. Before you enter, call out your own name, loudly, so the forest remembers to give you back.
+RỪNG GIÀ. Cây ở đây lớn tuổi hơn mọi cái tên. Xin đừng khắc chữ lên thân cây. ⇒ THE OLD FOREST. The trees here are older than any name. Please do not carve words into them.
+RỄ CỔ THỤ. Đi xuống tức là đi về nhà. Mang theo một hạt giống. ⇒ THE ANCIENT ROOTS. Going down is going home. Bring a seed.
+Mảnh Hồi Ức IV: "Bầy heo từng cày ruộng cho cả làng mà không cần ai dắt. Khi mùa thôi đến, chúng vẫn cày. Không ai bảo chúng dừng, và chúng không biết phải làm gì khác." ⇒ Memory Shard IV: "The boars used to plow the whole village's fields with no one to lead them. When the seasons stopped coming, they kept plowing. Nobody told them to stop, and they did not know what else to do."
+Mảnh Hồi Ức V: "Mỗi đứa trẻ trong rừng được gieo một cây cùng tuổi. Cây của con gái tôi mọc nghiêng. Tôi không uốn nó thẳng, tôi chỉ dời cái ghế sang phía có bóng mát." ⇒ Memory Shard V: "Every child in the forest is given a tree of the same age. My daughter's tree grew crooked. I did not bend it straight. I only moved the chair to the side with the shade."
+Mảnh Hồi Ức VI: "Bacterian không ăn được mùa xuân, nên chúng ăn trí nhớ về mùa xuân. Cây vẫn sống. Cây chỉ không biết lúc nào thì nên nở." ⇒ Memory Shard VI: "The Bacterians cannot eat spring, so they eat the memory of spring. The trees are still alive. They just no longer know when to bloom."
+Mảnh Hồi Ức VII: "Tôi giao Lõi cho người bạn già canh vườn. Tôi dặn: đừng buông tay. Tôi quên dặn khi nào thì được buông." ⇒ Memory Shard VII: "I gave the Core to my old friend who keeps the garden. I told him: do not let go. I forgot to tell him when he may."
+Lại gần nụ hoa treo trên cao, giữ {L} để quấn dây. {A}{D} lấy đà, thả {L} để bay ra ⇒ Get close to a hanging bud and hold {L} to catch it with a vine. Swing with {A}{D}, release {L} to fly
+Đang ở trên không, bấm {SPACE} lần nữa để nhảy tiếp ⇒ While in the air, press {SPACE} again to jump once more
+Bấm {E} ở ụ đất để gieo hạt. Dây leo mọc tới đâu thì có lá đứng được tới đó ⇒ Press {E} at a mound of soil to plant a seed. Wherever the vine grows, its leaves will hold you
+Dây Leo|Giữ {L} gần nụ hoa treo để quấn dây và đu. {A}{D} lấy đà, {W}{S} thu và nhả dây, thả {L} để bay ra. ⇒ Vine Swing|Hold {L} near a hanging bud to grab on and swing. {A}{D} to build momentum, {W}{S} to shorten or lengthen the vine, release {L} to fly.
+Nhảy Nở Hoa|Đang ở trên không, bấm {SPACE} thêm tối đa hai lần. Mỗi lần một bông hoa nở dưới chân và đẩy SON lên. ⇒ Blossom Jump|While in the air, press {SPACE} up to two more times. Each time, a flower opens under SON's feet and pushes up.
+Nguyên tố Mộc|Mộc phá đá, khắc quái hệ Thổ. Có thể gieo hạt vào ụ đất để dây leo mọc lên. Vào đền phép, mở Chế tạo rồi bấm {E} để khảm Mộc cho vũ khí. ⇒ Element of Wood|Wood breaks stone and overcomes Earth creatures. Plant seeds in soil mounds to grow vines. At a flower shrine, open Crafting and press {E} to inlay Wood into a weapon.
+Lõi Mộc|Một nhịp tim màu xanh. Cả khu rừng đang chờ nghe lại nó. ⇒ Wood Core|A green heartbeat. The whole forest is waiting to hear it again.
+Đèn Của Chị Cả|Chiếc đèn lồng bé bằng móng tay, vẫn còn sáng. Đom Đóm Út đang tìm nó ở bìa rừng. ⇒ Big Sister's Lantern|A lantern the size of a fingernail, still lit. Little Firefly is looking for it at the forest edge.
+Gió phía tây đặc bụi, chưa đi được. Hãy đưa Lõi Kim về trước đã. ⇒ The western wind is thick with dust. There is no way through. Bring the Metal Core home first.
+Đất ở đây cằn quá. Phải hiểu được cây thì hạt mới chịu mọc. ⇒ The soil here is too dry. A seed will only grow for someone who understands plants.
+Đồng Cỏ Lớn ⇒ The Great Meadow
+Đồng Cỏ, bìa tây ⇒ Meadow, western edge
+Bìa Rừng ⇒ Forest Edge
+Rừng Già ⇒ The Old Forest
+Tán cây khổng lồ ⇒ The giant canopy
+Miệng hốc rễ ⇒ Mouth of the root hollow
+Buồng ấn Mộc ⇒ Chamber of the Wood Seal
+Trước Lòng Cây ⇒ Before the Tree's Heart
+HẺM NÚI. Đi sát vách khi có gió. Gió ở đây không xấu tính, nó chỉ không nhìn thấy ai. ⇒ THE CANYON. Keep to the wall when the wind comes. The wind here is not cruel. It just doesn't see anyone.
+SA MẠC NUỐT TIẾNG. Hãy nói nhỏ. Cát nghe được bước chân, và có thứ dưới cát nghe được cát. ⇒ THE DESERT THAT SWALLOWS SOUND. Speak softly. The sand can hear footsteps, and something under the sand can hear the sand.
+MỎ QUẶNG SỐ 1. Hôm nay: 0 tai nạn. (Con số 0 được sơn lại rất nhiều lần.) ⇒ ORE MINE NO. 1. Accidents today: 0. (The number 0 has been repainted many times.)
+Mảnh Hồi Ức VIII: "Người miền núi không xây nhà. Họ hỏi xin ngọn núi một chỗ, rồi đợi. Có khi đợi ba đời mới có câu trả lời. Câu trả lời luôn là: vào đi." ⇒ Memory Shard VIII: "Mountain people do not build houses. They ask the mountain for a place, and then they wait. Sometimes it takes three generations to get an answer. The answer is always: come in."
+Mảnh Hồi Ức IX: "Tôi đã đo cơn đói của Bacterian. Nó không có đáy. Nhưng tôi cũng đo được một thứ nữa: chúng luôn chừa lại những chỗ có người đang hát." ⇒ Memory Shard IX: "I measured the hunger of the Bacterians. It has no bottom. But I measured one more thing: they always leave alone the places where someone is singing."
+Mảnh Hồi Ức X: "Muốn đất giữ lấy mình thì phải đứng yên lúc nó rung. Con trai tôi đứng được bốn giây. Tôi vỗ tay như thể nó vừa dời được một quả núi." ⇒ Memory Shard X: "If you want the earth to hold you, stand still while it shakes. My son managed four seconds. I clapped as if he had just moved a mountain."
+Nền đá nứt kìa. Nhảy lên rồi giữ {S} và bấm {SHIFT} để dậm xuống cho nó vỡ ⇒ The stone floor is cracked. Jump, then hold {S} and press {SHIFT} to slam down and break it
+Đứng lên bệ hổ phách, giữ {S} và bấm {SHIFT} để dựng cột đá nâng mình lên ⇒ Stand on the amber pad, hold {S} and press {SHIFT} to raise a stone pillar under you
+Dậm Địa Chấn|Đang ở trên không, giữ {S} và bấm {SHIFT} để lao thẳng xuống. Phá được nền đá nứt, hất văng quái xung quanh. ⇒ Quake Slam|In midair, hold {S} and press {SHIFT} to plunge straight down. It breaks cracked stone floors and throws back nearby enemies.
+Cột Hổ Phách|Đang đứng trên đất, giữ {S} và bấm {SHIFT} để dựng một cột đá dưới chân. Cột đứng được sáu giây, đứng trên đầu cột mà nhảy tiếp. ⇒ Amber Pillar|On the ground, hold {S} and press {SHIFT} to raise a pillar under your feet. It stands for six seconds. Jump again from the top.
+Nguyên tố Thổ|Thổ chặn được nước, khắc quái hệ Thủy. Vào đền phép, mở Chế tạo rồi bấm {E} để khảm Thổ cho vũ khí. ⇒ Element of Earth|Earth holds back water and overcomes Water creatures. At a flower shrine, open Crafting and press {E} to inlay Earth into a weapon.
+Lõi Thổ|Nặng bằng một ngọn núi, và nằm gọn trong lòng bàn tay. Nó đã thôi run. ⇒ Earth Core|As heavy as a mountain, and it fits in the palm of a hand. It has stopped trembling.
+Mảnh Bình Gốm|Men màu trời chiều, cạnh vỡ còn sắc. Bà Gốm ở hang gió đang gom đủ ba mảnh. ⇒ Pottery Shard|A glaze the color of evening, the broken edge still sharp. Granny Clay in the wind cave is gathering all three.
+Nửa Tấm Bản Đồ|Vẽ bằng than, chỗ nào cũng ghi "có lẽ". Chuột Đào Hầm ở đầu hẻm núi đang tìm nó. ⇒ Half a Map|Drawn in charcoal, with "maybe" written everywhere. Digger Mouse at the head of the canyon is looking for it.
+Nửa Bản Đồ Còn Lại|Ở góc có hình trái tim bị gạch đi, rồi vẽ lại. Chuột Đào Hầm chắc sẽ mừng lắm. ⇒ The Other Half|In one corner there is a heart, crossed out, then drawn again. Digger Mouse will be so glad.
+Vách đá phía đông vẫn đóng chặt. Phải đưa Lõi Mộc về đồng cỏ trước đã. ⇒ The eastern cliff is still sealed shut. Bring the Wood Core back to the meadow first.
+Bên kia là tiếng nước, nhưng đất dưới chân còn run. Hãy đưa Lõi Thổ về trước. ⇒ There is water on the other side, but the ground underfoot is still shaking. Bring the Earth Core home first.
+Hẻm Núi ⇒ The Canyon
+Hang Gió ⇒ Wind Cave
+Sa Mạc ⇒ The Desert
+Miệng mộ cổ ⇒ Mouth of the ancient tomb
+Cửa Mỏ ⇒ Mine Entrance
+Trên tầng tối ⇒ Above the dark level
+Trước Lòng Núi ⇒ Before the Mountain's Heart
+BỜ SUỐI. Bến đò Lưu. Khách đợi đò xin ngồi ghế. Ghế gãy thì xin đứng cạnh ghế. ⇒ STREAMSIDE. Luu's ferry landing. Passengers, please wait on the bench. If the bench is broken, please stand beside the bench.
+THÁC NƯỚC. Tiếng thác át mọi lời nói, nên ở đây người ta chỉ nói những điều quan trọng. ⇒ THE WATERFALL. The falls drown out every word, so people here only say the things that matter.
+ĐÁY SÂU. Hít vào một hơi. Nhớ mặt trời trông thế nào. Rồi hãy đi. ⇒ THE DEEP. Take a breath. Remember what the sun looks like. Then go.
+Mảnh Hồi Ức XI: "Sông không chảy ra biển vì nó muốn tới biển. Nó chảy vì phía sau có nước khác đang đợi tới lượt." ⇒ Memory Shard XI: "A river does not run to the sea because it wants the sea. It runs because behind it, other water is waiting its turn."
+Mảnh Hồi Ức XII: "Tôi hỏi người gác đèn có buồn không. Ông ấy bảo buồn thì có, nhưng tắt đèn thì không." ⇒ Memory Shard XII: "I asked the lighthouse keeper if he was sad. He said sad, yes, but not sad enough to put out the light."
+Mảnh Hồi Ức XIII: "Thành phố chìm trong một đêm. Có một con cá lớn đội mái vòm trên lưng cho tới sáng. Tôi viết điều này để có người biết mà cảm ơn nó." ⇒ Memory Shard XIII: "The city sank in one night. A great fish carried the dome on its back until morning. I write this so that someone will know to thank it."
+Lặn được rồi. {A}{D}{W}{S} để bơi, {SHIFT} để lao nhanh dưới nước. Hết hơi thì tìm bong bóng khí ⇒ You can dive now. {A}{D}{W}{S} to swim, {SHIFT} to surge through the water. When you run out of breath, find an air bubble
+Nhảy tới gần giọt nước lớn, giữ {L} rồi chọn hướng, thả ra để bật đi ⇒ Jump close to the big droplet, hold {L}, choose a direction, then release to launch
+Lướt Thủy Triều|Lặn được dưới nước sâu. {A}{D}{W}{S} để bơi, {SHIFT} để lao đi như cá. Dưới nước phải canh hơi thở, chạm bong bóng khí để thở lại. ⇒ Tidal Glide|You can dive into deep water. {A}{D}{W}{S} to swim, {SHIFT} to dart like a fish. Watch your breath down there, and touch air bubbles to breathe.
+Dội Sóng|Gần giọt nước lớn, đạn hoặc quái bay, giữ {L} để dừng lại một nhịp, chọn hướng bằng {A}{D}{W}{S} rồi thả để bật đi. ⇒ Wave Bash|Near a large droplet, a shot or a flying enemy, hold {L} to freeze the moment, choose a direction with {A}{D}{W}{S}, then release to launch away.
+Nguyên tố Thủy|Thủy dập được lửa, khắc quái hệ Hỏa. Hơi thở dưới nước dài gấp đôi. Vào đền phép để khảm Thủy cho vũ khí. ⇒ Element of Water|Water puts out flames and overcomes Fire creatures. Your breath lasts twice as long underwater. Visit a flower shrine to inlay Water into a weapon.
+Lõi Thủy|Áp vào tai nghe được tiếng sóng. Áp vào ngực thì sóng nghe lại mình. ⇒ Water Core|Hold it to your ear and you hear the waves. Hold it to your chest and the waves hear you.
+Mái Chèo Cũ|Tay cầm mòn đúng hình một bàn tay. Lưu ở bến đò chỉ có hai tay không. ⇒ Old Oar|The handle is worn into the exact shape of a hand. Luu at the ferry landing has nothing but empty hands.
+Bấc Đèn Biển|Ướt sũng mà ngửi vẫn thấy mùi khói. Người Gác Đèn ở miệng vực đang cần nó. ⇒ Lighthouse Wick|Soaking wet, and it still smells of smoke. The Lamp Keeper at the edge of the abyss needs it.
+Bên kia nóng tới mức nước bốc hơi hết. Hãy đưa Lõi Thủy về bến đò trước. ⇒ It is so hot over there that water boils away. Bring the Water Core back to the landing first.
+Bến Đò ⇒ The Ferry Landing
+Cửa suối ngầm ⇒ Mouth of the hidden spring
+Chân Thác ⇒ Foot of the Falls
+Đỉnh Thác ⇒ Top of the Falls
+Miệng Vực ⇒ Edge of the Abyss
+Buồng ấn Thủy ⇒ Chamber of the Water Seal
+Trước Thành Phố Chìm ⇒ Before the Sunken City
+RỪNG CHÁY. Cấm lửa. (Tấm biển đã cháy mất một nửa.) ⇒ THE BURNED FOREST. No open flames. (Half of the sign has burned away.)
+ĐỒNG TRO. Đi khẽ. Mỗi nắm tro ở đây từng là một căn bếp. ⇒ THE ASH FIELDS. Step lightly. Every handful of ash here was once a kitchen.
+SƯỜN LỬA. Không có đường. Chỉ có hơi nóng, và người biết dựa vào nó. ⇒ THE FIRE SLOPE. There is no road. There is only hot air, and those who know how to lean on it.
+Mảnh Hồi Ức XIV: "Người ta bảo con trai tôi làm bằng lửa thì nguy hiểm. Tôi bảo: các vị vẫn nấu cơm bằng gì đấy thôi." ⇒ Memory Shard XIV: "They told me it was dangerous for my son to be made of fire. I said: and what is it you all cook your rice with?"
+Mảnh Hồi Ức XV: "Ngọn lửa đầu tiên do một người lạnh tay thắp lên, cho một người khác lạnh tay hơn. Từ đó tới giờ chưa ai nghĩ ra lý do nào hay hơn." ⇒ Memory Shard XV: "The first fire was lit by someone with cold hands, for someone whose hands were colder. No one has come up with a better reason since."
+Mảnh Hồi Ức XVI: "Tôi không dạy nó cách cháy to. Cái đó thì lửa nào cũng biết. Tôi dạy nó cách cháy vừa đủ." ⇒ Memory Shard XVI: "I never taught him how to burn big. Any fire knows that. I taught him how to burn just enough."
+Đang rơi, giữ {CTRL} để lượn. Gặp cột khí nóng thì nó nâng mình lên cao ⇒ While falling, hold {CTRL} to glide. A column of hot air will carry you up
+Lượn Nhiệt|Đang ở trên không, giữ {CTRL} để xòe cánh lửa mà lượn. Lượn vào cột khí nóng thì được nâng lên. Thả {CTRL} để rơi. ⇒ Thermal Glide|In midair, hold {CTRL} to spread wings of flame and glide. Glide into a column of hot air to be lifted. Release {CTRL} to drop.
+Thức Tỉnh Mặt Trời|Ngọn lửa của SON hóa thành Chân Hỏa. Đang ở trên không, giữ {W} và bấm {SHIFT} để bùng nổ phóng thẳng lên trời. ⇒ Sun Awakening|SON's flame becomes True Fire. In midair, hold {W} and press {SHIFT} to burst straight up into the sky.
+Lõi Hỏa|Ấm vừa đủ để cầm bằng hai tay. Nó không muốn cháy nữa, nó muốn sưởi. ⇒ Fire Core|Just warm enough to hold in both hands. It no longer wants to burn. It wants to keep someone warm.
+Hòn Than Đầu Tiên|Nguội từ lâu rồi mà cầm vẫn thấy ấm. Nhật ở rừng cháy kể về nó suốt. ⇒ The First Coal|It went cold long ago, and still it feels warm to hold. Nhat in the burned forest never stops talking about it.
+Cuộn Ngòi Nổ|Buộc nơ cẩn thận, có mẩu giấy ghi "để dành". Thợ Pháo ở rừng cháy làm rơi. ⇒ Roll of Fuse|Tied with a careful bow, with a note that says "saving this". The Firework Maker in the burned forest dropped it.
+Lòng đất phía dưới đang gầm gừ. Phải đưa Lõi Hỏa về trước, có đủ năm cánh hoa mới xuống được. ⇒ The ground below is growling. Bring the Fire Core home first. Only a flower with all five petals can go down there.
+Rừng Cháy ⇒ The Burned Forest
+Bờ hồ lửa ⇒ Shore of the fire lake
+Đồng Tro ⇒ The Ash Fields
+Chân Núi Lửa ⇒ Foot of the Volcano
+Sườn Lửa ⇒ The Fire Slope
+Lưng Núi ⇒ Halfway up the mountain
+Trước Miệng Lửa ⇒ Before the Mouth of Fire
+HÀNH LANG VỰC SÂU. (Không có chữ nào khác. Chỉ có năm dấu bàn tay, và một dấu bé xíu ở giữa.) ⇒ HALL OF THE ABYSS. (There are no other words. Only five handprints, and a tiny one in the middle.)
+Mảnh Hồi Ức XVII: "Tôi gieo năm cánh hoa vào năm vùng đất, để chúng lớn lên cùng những người ở đó. Hạt thứ sáu tôi giữ lại trong túi áo. Nó lép. Tôi lại càng thương nó." ⇒ Memory Shard XVII: "I planted five petals in five lands so they could grow up with the people there. The sixth seed I kept in my pocket. It was hollow, what we call a lep seed. I loved it all the more."
+Mảnh Hồi Ức XVIII: "Bacterian không ác. Chúng đói. Chúng ta đã đốt cả hành tinh để không ai phải đói, trừ chính hành tinh. Con trai, nếu con đọc được dòng này: đừng thắng nó. Hãy cho nó ăn." ⇒ Memory Shard XVIII: "The Bacterians are not evil. They are hungry. We burned the whole planet so that no one would go hungry, except the planet. My son, if you can read this: do not defeat it. Feed it."
+Trái Tim Trái Đất|Một nụ hoa khép kín. Ở giữa còn trống một chỗ, bé bằng đốm than. ⇒ Heart of the Earth|A flower bud, closed tight. In its center there is still one empty place, as small as an ember.
+Hành Lang Vực Sâu ⇒ Hall of the Abyss
+Giữa hành lang ⇒ Middle of the hall
+Trước Tâm Lõi ⇒ Before the Core's Heart
+ĐỀN TỪ TRƯỜNG. Người thợ rèn đầu tiên xây chỗ này để thử đôi chân, không phải để thử thanh kiếm. Bão tới thì chạy. ⇒ TEMPLE OF THE LODESTONE. The first smith built this place to test legs, not swords. When the storm comes, run.
+ĐỀN GAI. Rừng không ghét ai cả. Rừng chỉ khép lại sau lưng người đi chậm. ⇒ TEMPLE OF THORNS. The forest hates no one. It only closes behind those who walk slowly.
+ĐỀN LỞ. Núi nói: rơi cũng là một cách đi. Miễn là mình chọn chỗ mà rơi. ⇒ TEMPLE OF THE FALL. The mountain says: falling is a way of going, too. As long as you choose where you fall.
+ĐỀN TRIỀU. Nước dâng không vội, nhưng nước không bao giờ nghỉ. ⇒ TEMPLE OF THE TIDE. Rising water is never in a hurry, but it never rests.
+ĐỀN DUNG NHAM. Hơi nóng đi lên. Lửa cũng đi lên. Hãy đi lên trước lửa. ⇒ TEMPLE OF LAVA. Hot air rises. Fire rises too. Rise before the fire does.
+Bão từ kéo tới sau lưng. Chạy! ⇒ A magnetic storm is coming up behind you. Run!
+Rừng gai đang khép lại. Chạy! ⇒ The thorns are closing in. Run!
+Trần hang sập xuống rồi. Rơi nhanh hơn nó! ⇒ The ceiling is coming down. Fall faster than it does!
+Nước xoáy đang dâng. Leo lên! ⇒ The whirlpool is rising. Climb!
+Dung nham đang dâng. Cưỡi khí nóng mà lên! ⇒ The lava is rising. Ride the hot air up!
+Người Chạy Trước Bão ⇒ The One Who Outran the Storm
+Kẻ Gai Không Níu Được ⇒ The One the Thorns Could Not Hold
+Người Rơi Đẹp Nhất ⇒ The Most Beautiful Fall
+Bạn Của Con Nước ⇒ Friend of the Tide
+Đốm Lửa Đi Trước Lửa ⇒ The Spark That Went Before the Fire
+Đôi Chân Năm Mùa ⇒ Legs of Five Seasons
+Cổng này dẫn tới một nơi mình chưa từng đặt chân. Nó chỉ mở cho người biết mặt cả hai đầu. ⇒ This gate leads somewhere I have never set foot. It only opens for someone who knows both ends.
+Trong cổng là một luồng hơi nóng dựng đứng. Phải biết lượn trên khí nóng mới qua được. ⇒ Inside the gate, a wall of hot air stands straight up. I need to know how to glide on heat to pass.
+Bên kia cổng ngập nước tới nóc. Phải biết lướt dưới nước mới qua được. ⇒ Beyond the gate, water reaches the ceiling. I need to know how to glide underwater to pass.
+Bên kia cổng là khoảng không, chỉ có nụ hoa treo lơ lửng. Phải có dây leo mới qua được. ⇒ Beyond the gate there is only empty air and hanging buds. I need a vine to pass.
+Lối đi sau cổng bị một phiến đá bịt kín. Phải biết dậm vỡ nền mới qua được. ⇒ The way past the gate is sealed by a slab of stone. I need to know how to break the floor to pass.
+Sau cổng là một vách đứng. Phải biết bám tường mới qua được. ⇒ Past the gate stands a sheer wall. I need to know how to cling to walls to pass.
+Cổng im lìm. Có lẽ nó đợi Lõi Kim trở về. ⇒ The gate is silent. Maybe it is waiting for the Metal Core to come home.
+Cổng im lìm. Có lẽ nó đợi Lõi Mộc trở về. ⇒ The gate is silent. Maybe it is waiting for the Wood Core to come home.
+Cổng im lìm. Có lẽ nó đợi Lõi Thổ trở về. ⇒ The gate is silent. Maybe it is waiting for the Earth Core to come home.
+Cổng im lìm. Có lẽ nó đợi Lõi Thủy trở về. ⇒ The gate is silent. Maybe it is waiting for the Water Core to come home.
+Cổng im lìm. Có lẽ nó đợi Lõi Hỏa trở về. ⇒ The gate is silent. Maybe it is waiting for the Fire Core to come home.
+Người Dựng Nhà ⇒ The Home Builder
+Lão Oru ⇒ Old Oru
+Khoan. Đứng yên đã. Để lão nhìn cho rõ. ⇒ Wait. Stand still. Let me take a good look at you.
+Tóc còn cháy ở ngọn. Lồng ngực có tàn lửa. Vậy ra cái nụ ấy nở thật rồi. ⇒ Hair still burning at the tips. An ember in the chest. So that bud really did bloom.
+SON ⇒ SON
+...Đây là đâu? ⇒ ...Where am I?
+Trước kia gọi là Thung Lũng Lõi. Bây giờ thì chẳng ai còn ở lại để gọi nữa. Lão là Oru, giữ cái đài hoa này cho khỏi tắt. ⇒ It used to be called Core Valley. Now there's nobody left to call it anything. I'm Oru. I keep this flower shrine from going out.
+Bacterian đã giật năm cánh hoa đi, mỗi cánh ghim vào một vùng đất. Cánh gần nhất là Kim, nằm giữa thành phố hoang ở phía đông. ⇒ The Bacterians tore away five petals and pinned each one to a different land. The nearest is Metal, in the empty city to the east.
+Cổng thành bị chốt thép đóng kín. Thép thì sợ lửa, mà lửa thì cháu có sẵn trong ngực đấy. ⇒ The city gate is bolted with steel. Steel fears fire, and fire, my child, you already carry in your chest.
+Tôi sẽ đi. ⇒ I'll go.
+Ừ. Mệt thì tìm mấy đài hoa nhỏ dọc đường mà nghỉ. Chúng nhớ cháu, dù cháu chưa nhớ chúng. ⇒ Good. When you're tired, rest at the little flower shrines along the way. They remember you, even if you don't remember them yet.
+Cổng ở phía đông. Cứ đánh vào chốt thép cho tới khi nó chảy ra. ⇒ The gate is to the east. Keep striking that steel bolt until it melts.
+Vẫn còn sống. Tốt. Trong xưởng giả kim có một thợ rèn tên Kiem. Nếu hắn còn thở thì hắn biết đường tới Lõi Kim. ⇒ Still alive. Good. There's a smith named Kiem in the alchemy works. If he's still breathing, he knows the way to the Metal Core.
+Kiem nhắn là cháu đã phá lồng cho hắn. Thằng đó chưa từng khen ai bao giờ, nên lão đoán hắn quý cháu lắm. ⇒ Kiem sent word that you broke him out of his cage. That boy never praised anyone in his life, so I'd guess he's very fond of you.
+...Lão nghe thấy tiếng lá. Cháu có nghe không? ⇒ ...I hear leaves. Do you hear them too?
+Đã lâu lắm rồi, lão tưởng tai mình hỏng. ⇒ It's been so long. I thought my ears had gone bad.
+Nơi này sáng quá. ⇒ It's so bright here.
+Đây mới là một cánh. Còn bốn vùng đất nữa đang chờ. Nhưng hôm nay thì cứ ngồi xuống đây một lát đã. ⇒ This is only one petal. Four more lands are waiting. But today, just sit down here for a while.
+Cảm ơn cháu, SON. ⇒ Thank you, SON.
+Khi nào cháu sẵn sàng, rừng ở phía tây vẫn đang khóc. Nhưng không phải hôm nay. ⇒ Whenever you're ready, the forest in the west is still crying. But not today.
+Kiem ⇒ Kiem
+Ê! Bên này! Đừng đứng giữa phòng, bọn nó nghe thấy bây giờ! ⇒ Hey! Over here! Don't stand in the middle of the room, they'll hear you!
+Ba tuần. Ba tuần tôi ngồi trong cái lồng do chính tay tôi rèn. Đừng cười. ⇒ Three weeks. Three weeks I've been sitting in a cage I forged with my own hands. Don't laugh.
+Tôi không cười. ⇒ I'm not laughing.
+Mắt cậu cười. Thôi, tôi là Kiem, thợ rèn. Cậu cầm lửa bằng tay không thì chắc là người mà Oru cứ lải nhải. ⇒ Your eyes are. Fine. I'm Kiem, the smith. You carry fire in your bare hands, so you must be the one Oru keeps going on about.
+Lõi Kim nằm trong lò phản ứng, dưới Đại Tàn Tích. Canh nó là con goblin thép to bằng tòa tháp. Chúng tôi rèn ra nó, bọn Bacterian chui vào nó. ⇒ The Metal Core is in the reactor, under the Great Ruin. It's guarded by a steel goblin as big as a tower. We forged it. The Bacterians crawled into it.
+Giáp nó đánh không thủng. Nhưng lần nào nó nện xuống, lò trên ngực nó cũng phải mở ra để xả nhiệt. Đánh vào đó, bằng lửa. ⇒ You can't pierce its armor. But every time it slams down, the furnace in its chest has to open to let the heat out. Hit that, with fire.
+Đường xuống Đại Tàn Tích bị xích. Muốn cắt xích thì cần hệ Kim, trong Kho Vũ Khí. Muốn vào kho thì phải leo tường, mà ấn từ tính ở Thư Viện. Cậu ghi lại chưa? ⇒ The way down to the Great Ruin is chained shut. To cut chains you need Metal, and that's in the Armory. To get into the Armory you have to climb walls, and the magnetic seal is in the Library. Are you writing this down?
+Thư viện. Kho vũ khí. Tàn tích. ⇒ Library. Armory. Ruin.
+Được. À, nếu thấy cây búa của tôi trong kho thì nhặt giùm. Không có nó tôi thấy hai tay mình thừa thãi. ⇒ Good. Oh, and if you see my hammer in the Armory, pick it up for me. Without it I don't know what my hands are for.
+Cửa Thư Viện ở phía tây xưởng, nung chốt mà đi. Mang quặng bạc về đây thì tôi rèn cho. ⇒ The Library door is on the west side of the works. Melt the bolt and go. Bring me silver ore and I'll forge for you.
+Tường leo được rồi thì tới Kho Vũ Khí đi. Coi chừng bọn cầm khiên: chờ nó vung tay rồi hãy đánh. ⇒ Now that you can climb, go to the Armory. Watch out for the ones with shields: wait until they swing, then strike.
+Búa của tôi! Trời ơi, nó còn nguyên. Cậu không biết đâu, cán này là gỗ của cây cuối cùng trong thành phố. ⇒ My hammer! Good heavens, not a scratch. You don't understand, this handle came from the last tree in the city.
+Cầm lấy sáu viên quặng bạc này. Đừng cãi, tôi cất chúng trong giày suốt ba tuần đấy. ⇒ Take these six pieces of silver ore. Don't argue. I kept them in my shoe for three weeks.
+Mọi thứ cậu cần đều có rồi. Đi hạ con goblin đó đi, rồi mang tim nó về đây cho tôi. ⇒ You've got everything you need. Go bring down that goblin, and bring its heart back to me.
+Cậu hạ được nó thật. Đưa cái tim đây, lò còn đang nóng. ⇒ You actually beat it. Give me the heart, the furnace is still hot.
+Tôi sẽ dọn dẹp thành phố này. Từ từ thôi, nhưng tôi sẽ làm. ⇒ I'm going to clean up this city. Slowly. But I'm going to do it.
+Goblin Thép ⇒ Steel Goblin
+LÕI... Ở... LẠI. KHÔNG... AI... ĐƯỢC... LẤY. ⇒ THE CORE... STAYS... HERE. NO... ONE... TAKES IT.
+??? ⇒ ???
+Ơ. Cậu nhìn thấy tớ hả? Thật không? Đếm thử xem tớ có mấy cái tai. ⇒ Oh. You can see me? Really? Quick, count how many ears I have.
+Hai. ⇒ Two.
+Lép ⇒ Lep
+Hai! Cậu thấy tớ thật rồi! Tớ là Lép. Tớ là đốm than rơi ra lúc cái nụ của cậu nở đấy. ⇒ Two! You really can see me! I'm Lep. I'm the spark that fell off when your bud opened.
+Tớ không biết đánh nhau, nhưng tớ sáng, và tớ nhớ đường. Cho tớ đi cùng nhé? ⇒ I can't fight, but I glow, and I'm good at remembering the way. Can I come with you?
+...Ừ. ⇒ ...Okay.
+Hay quá! Lúc nào không biết đi đâu thì bấm {T} hỏi tớ. Tớ mà không biết thì tớ sẽ đoán thật tự tin. ⇒ Yay! Whenever you don't know where to go, press {T} and ask me. If I don't know, I'll guess with great confidence.
+Khẽ thôi. Đất đang ngủ. ⇒ Quietly now. The earth is sleeping.
+Ông là ai? ⇒ Who are you?
+Ông Vùi ⇒ Old Cinder
+Vùi. Hồi còn sống ta giữ lò cho cả thung lũng. Giờ ta giữ mấy cọng cỏ này, chúng mọc từ tro nên chẳng ai thèm. ⇒ Cinder. When I was alive I kept the hearth for the whole valley. Now I keep these few blades of grass. They grew out of ash, so nobody else wants them.
+Hái cho ta một nhánh Cỏ Tro được không? Tay ta giờ xuyên qua mọi thứ. ⇒ Would you pick me a stem of Ashgrass? My hands pass through everything these days.
+Cỏ Tro mọc sát vách, ngọn xám, chạm vào thì ấm. Một nhánh thôi, đừng nhổ cả bụi. ⇒ Ashgrass grows close to the wall. Gray tips, warm to the touch. Just one stem, don't pull up the whole clump.
+Đúng nó. Ngửi như buổi sáng ngày xưa ấy. ⇒ That's the one. It smells like mornings used to.
+Cầm lấy lọ cao này. Cỏ Tro nghiền với sương là cầm được máu. Dọc đường thấy cây gì lạ cứ hái, đền phép sẽ dạy cháu cách dùng. ⇒ Take this jar of salve. Ashgrass ground with dew will stop bleeding. Pick any strange plant you find on the road. The flower shrines will teach you how to use it.
+Đi lên đi. Ta ở lại canh lửa, dù lửa chẳng cần ta canh nữa. ⇒ Go on up. I'll stay and watch the fire, though the fire no longer needs me to.
+Nhìn kìa! Tàn lửa đang tự xếp thành hoa. ⇒ Look! The embers are arranging themselves into a flower.
+Chúng đang chào mình. ⇒ They're greeting us.
+Tớ nghĩ là chào tạm biệt. Trên kia không có lửa nào nhớ cậu lâu như lửa ở đây đâu. ⇒ I think they're saying goodbye. No fire up there will ever remember you as long as the fire down here.
+Có con gì đang bơi trên trời! ⇒ Something is swimming in the sky!
+Không thấy bóng của nó dưới đất. ⇒ It has no shadow on the ground.
+Vì nó là ký ức thôi. Ngày xưa ở đây là đáy biển. Đất vẫn còn mơ thấy cá voi. ⇒ Because it's only a memory. This used to be the bottom of the sea. The land still dreams about whales.
+Mien ⇒ Mien
+Đừng giẫm! ...À, chưa giẫm. May quá. ⇒ Don't step there! ...Oh, you haven't. Phew.
+Tôi là Mien, tôi trồng cây. Đúng hơn là tôi cãi nhau với đất, và đất đang thắng. ⇒ I'm Mien, I grow plants. More accurately, I argue with the soil, and the soil is winning.
+Cậu đi nhiều đúng không? Kiếm giúp tôi ba nhánh Cỏ Tro. Tôi ủ chúng làm phân, còn cậu thì có thuốc. ⇒ You travel a lot, right? Find me three stems of Ashgrass. I'll compost them, and you'll get medicine.
+Ba nhánh Cỏ Tro. Ở đây có, dưới Lòng Than cũng có. Đừng lấy cây bị sói nằm lên. ⇒ Three stems of Ashgrass. There's some here, and some down in the Ember Hollow. Don't take any the wolves have been lying on.
+Đủ ba. Rễ còn nguyên nữa chứ, cậu có tay làm vườn đấy. ⇒ All three. Roots and all! You have a gardener's hands.
+Hai lọ cao cho cậu. Còn việc nữa, khó hơn: trong thành phố có Hoa Gỉ, và Địa Y Bạc mọc ở mấy chỗ tối như Thư Viện. Mang cho tôi hai Hoa Gỉ và một Địa Y Bạc nhé. ⇒ Two jars of salve for you. One more thing, a harder one: there's Rustbloom in the city, and Silver Lichen in dark places like the Library. Bring me two Rustblooms and one Silver Lichen, would you?
+Hai Hoa Gỉ, một Địa Y Bạc. Hoa Gỉ màu cam, mọc trên sắt vụn. Địa Y thì cứ tìm chỗ nào ẩm và buồn. ⇒ Two Rustblooms, one Silver Lichen. Rustbloom is orange and grows on scrap iron. For the lichen, look for somewhere damp and sad.
+Chúng sống được với nhau! Nhìn này, cây mầm không chết trong đêm đầu tiên. ⇒ They can live together! Look, the seedling made it through its first night.
+Uống thứ này vào thì da cứng như đá một lúc. Đừng hỏi vị nó thế nào. ⇒ Drink this and your skin turns hard as stone for a while. Don't ask me how it tastes.
+Vị thế nào? ⇒ How does it taste?
+Như đất. Đất thắng cả trong khoản đó. ⇒ Like dirt. The soil wins that one too.
+Mầm cây lên thêm một đốt. Tôi đặt tên nó là Lì. ⇒ The seedling grew another joint. I named it Stubborn.
+Cậu nghe tiếng lá chưa? Tôi khóc từ sáng tới giờ. Đừng kể với Oru. ⇒ Have you heard the leaves? I've been crying since this morning. Don't tell Oru.
+Khi nào cậu sang phía tây, tôi sẽ đi cùng. Rừng ở đó từng là vườn của mẹ tôi. ⇒ When you go west, I'm coming along. The forest there used to be my mother's garden.
+Tôi đã đọc ba tấm bia. ⇒ I've read the three tablets.
+Cả ba à? Vậy đọc lại cho lão nghe đi. Mắt lão kém, còn bia thì toàn khắc chữ nhỏ. ⇒ All three? Then read them to me. My eyes are poor, and tablets are nothing but tiny letters.
+Bacterian đến vì đói. Người khổng lồ chỉ biết một mệnh lệnh. Và đóa hoa... là lời xin lỗi. ⇒ The Bacterians came because they were hungry. The giant knew only one order. And the flower... is an apology.
+...Người khắc mấy tấm bia đó là em gái lão. Nó là người gieo hạt giống của cháu. ⇒ ...The one who carved those tablets was my little sister. She was the one who planted your seed.
+Cảm ơn cháu đã mang tiếng nó về. Cầm lấy, đây là bình sương nó để lại. ⇒ Thank you for bringing her voice back. Here, take this. It's a flask of dew she left behind.
+Nước ở đây không uống được đâu, cháu ơi. Bà nếm rồi, bà nếm từng ngày một. ⇒ You can't drink the water here, dear. I've tasted it. I taste it every single day.
+Bà ở dưới cống một mình? ⇒ You're down in the sewer all alone?
+Bà Đong ⇒ Granny Ladle
+Bà là Đong, người chia nước. Mỗi nhà một gầu, không ai hơn ai. Rồi đến ngày trong kho chỉ còn đúng một giọt sạch. ⇒ They call me Granny Ladle. I shared out the water. One scoop per house, no one more than another. Then came the day there was just one clean drop left in the store.
+Giọt ấy lăn theo dòng cống về phía đông, đông lại như viên ngọc. Cháu nhặt về cho bà nhé? Bà còn nợ thành phố một gầu nước. ⇒ That drop rolled east along the drain and hardened like a pearl. Would you bring it back to me? I still owe the city one scoop of water.
+Đi về phía đông, qua chỗ hơi độc phụt lên. Nó màu xanh, nhỏ thôi, nhưng sáng. ⇒ Go east, past where the poison gas shoots up. It's blue, and small, but it shines.
+Ôi. Nó vẫn trong như hôm ấy. ⇒ Oh. It's as clear as it was that day.
+Bà sẽ thả nó về nguồn. Một giọt sạch thì cũng là nước sạch. ⇒ I'll let it go at the source. One clean drop is still clean water.
+Bình của cháu cũ quá, để bà vá thêm cho một cái. ⇒ Your flask is so old. Let me patch up another one for you.
+Nghe không? Tiếng nước nhỏ giọt. Hôm qua nó còn nghe như tiếng ho. ⇒ Hear that? Water, dripping. Yesterday it still sounded like coughing.
+Rỉ ⇒ Rusty
+Dừng! Kiểm tra giấy thông hành! ...Đùa thôi. Ở đây làm gì còn ai mà kiểm. ⇒ Halt! Papers, please! ...Just kidding. As if there's anyone left to check.
+Tớ là Rỉ. Tớ chở thư khắp thành phố, tới khi cái bánh xe chạy trước tớ và không chịu quay lại. ⇒ I'm Rusty. I delivered mail all over the city, until my wheel ran off ahead of me and refused to come back.
+Nó lăn lên mấy tầng trên kia kìa. Thấy thì mang về giùm, tớ trả công đàng hoàng! ⇒ It rolled up to one of those upper floors. Bring it back if you see it, I pay fair wages!
+Bánh xe ở tầng ngay trên đầu mình. Nó thích chỗ cao lắm, không giống chủ. ⇒ My wheel is on the floor right above us. It loves high places. Nothing like its owner.
+Bánh xe ơi! Mày gầy đi rồi! ⇒ My wheel! You've lost weight!
+Quặng bạc đây, tớ nhặt dọc đường. À, trục xe cũng mòn. Có hai mảnh Đồng Thau thì tớ đúc trục mới, rồi tớ chỉ cậu một mẹo của dân đưa thư. ⇒ Here's some silver ore I picked up on my route. Hmm, the axle is worn too. With two pieces of Brass I could cast a new one, and then I'll teach you a mail carrier's trick.
+Hai mảnh Đồng Thau. Cứ gõ vào mấy khối vàng vàng trong Ngoại Ô hay Xưởng là ra. ⇒ Two pieces of Brass. Just knock on those yellowish lumps in the Outskirts or the Works.
+Chạy êm ru! Mẹo đây: Thuốc Cuồng Lực, uống trước khi đánh, đừng uống lúc đang chạy trốn. Tớ thử cả hai rồi. ⇒ Smooth as butter! Here's the trick: drink Frenzy Tonic before a fight, never while running away. I've tried both.
+Tớ còn một lá thư chưa giao, gửi cho một người tên An ở Kho Vũ Khí. Nếu gặp thì bảo người ta là thư vẫn còn đây. ⇒ I still have one letter to deliver, for someone named An at the Armory. If you meet them, tell them the letter is still here.
+Thư từ thì chậm, nhưng tới nơi. Đó là khẩu hiệu của tớ. Tớ vừa nghĩ ra. ⇒ The mail is slow, but it gets there. That's my motto. I just made it up.
+Cậu tìm được tên cho người ấy rồi hả? Vậy là lá thư có người nhận. Lâu lắm rồi tớ mới lại được giao thư. ⇒ You found that person's name? Then the letter has someone to receive it. It's been so long since I got to deliver one.
+Trần đang kêu! SON, chạy, chạy, chạy! ⇒ The ceiling is groaning! SON, run, run, run!
+Sợ quá... Tớ tắt mất một nửa rồi. Cậu có sao không? ⇒ That was so scary... Half of me went out. Are you okay?
+Không sao. ⇒ I'm fine.
+Nói dối. Nhưng cảm ơn. ⇒ Liar. But thank you.
+Suỵt. Đàn cá đèn. ⇒ Shh. Lantern fish.
+Chúng bơi trong không khí vì nước độc quá. Vậy mà vẫn bơi thành đàn, không con nào bỏ con nào. ⇒ They swim in the air because the water is too poisonous. And still they swim as a school. None of them leaves another behind.
+Bánh răng bằng ánh sáng! Nó quay mà không cần ai đẩy. ⇒ A gear made of light! It's turning and nobody is pushing it.
+Có tiếng gõ nhịp. ⇒ Something is keeping time.
+Cả xưởng này từng thở theo nhịp đó. Chắc nó vẫn chưa biết là mọi người đi hết rồi. ⇒ This whole factory used to breathe to that beat. I guess it still doesn't know everyone has gone.
+Tích Tắc ⇒ Tick-Tock
+Trễ. Trễ. Trễ mười hai năm, bốn tháng, sáu ngày. ⇒ Late. Late. Twelve years, four months and six days late.
+Trễ cái gì? ⇒ Late for what?
+Hồi chuông tan ca! Không có chuông thì không ai được về. Tôi vẫn đang trong ca làm đây này! ⇒ The closing bell! Without the bell, no one can go home. I'm still on shift right now!
+Ba quả chuông trong sảnh lò rèn. Đánh theo một ngày làm việc: bình minh đỏ, rồi giữa trưa vàng, rồi đêm xuống xanh. Sai một quả là đánh lại từ đầu. ⇒ Three bells in the forge hall. Ring them like a working day: red dawn, then golden noon, then blue nightfall. One wrong bell and you start over.
+Đỏ, vàng, xanh. Bình minh, giữa trưa, đêm xuống. Đừng đánh theo thứ tự chúng đứng, người treo chuông hôm ấy say. ⇒ Red, gold, blue. Dawn, noon, nightfall. Don't go by the order they hang in, the man who hung them was drunk that day.
+Chuông tan ca... Tôi được về rồi. ⇒ The closing bell... I can go home.
+Mà về đâu nhỉ? Thôi, tôi ngồi đây nghe cho hết tiếng vang đã. Phần thưởng chuyên cần của tôi, cậu cầm đi. ⇒ But go home where? Oh well, I'll sit here and listen until the echo is gone. My bonus for perfect attendance, you take it.
+Tích. Tắc. Lần này là nhịp nghỉ ngơi, nghe khác hẳn, đúng không? ⇒ Tick. Tock. This time it's the rhythm of resting. Sounds completely different, doesn't it?
+Cả xưởng im rồi. Không phải im đáng sợ đâu, im kiểu tan học ấy. ⇒ The whole factory is quiet. Not scary quiet. After-school quiet.
+Có búa rồi thì phải có việc. Tôi định rèn lại cái chốt cửa thành, lần này để mở chứ không để đóng. ⇒ A man with a hammer needs a job. I'm going to reforge the bolt on the city gate, and this time it'll be for opening, not closing.
+Kiếm cho tôi hai thanh Thép Cổ. Trong Kho Vũ Khí hay Đại Tàn Tích đều có. Thép bây giờ toàn rỗng ruột. ⇒ Find me two bars of Ancient Steel. There's some in the Armory and the Great Ruin. Steel these days is all hollow.
+Nghe tiếng này. Keng. Thép thật thì nó hát, thép dỏm thì nó ho. ⇒ Listen to that. Clang. Real steel sings. Fake steel coughs.
+Còn dư quặng, cậu lấy đi. Và... cảm ơn. Tôi chỉ nói một lần thôi đấy. ⇒ There's ore left over, take it. And... thank you. I'm only saying it once.
+Mấy trang giấy sáng lên này. Chúng đang tự đọc mình. ⇒ Those pages lit up. They're reading themselves.
+Viết gì vậy? ⇒ What do they say?
+Công thức nấu canh. Cả thư viện toàn phép thuật, mà trang được đọc nhiều nhất là canh bí. ⇒ A soup recipe. A whole library of magic, and the page people read most is pumpkin soup.
+Cô Mực ⇒ Miss Ink
+Trả sách ở quầy bên trái. Không ăn uống. Không bốc cháy. Cậu vi phạm điều cuối rồi. ⇒ Returns go on the left-hand counter. No eating. No drinking. No being on fire. You've already broken the last one.
+Xin lỗi. ⇒ Sorry.
+Biết xin lỗi là hơn khối người. Tôi là Mực, thủ thư. Cuốn sổ mượn sách bị xé mất ba trang. Không có nó thì tôi quên mất ai từng tới đây. ⇒ An apology. That's more than most people manage. I'm Ink, the librarian. Three pages were torn from the lending ledger. Without it, I forget who ever came here.
+Một trang ở hành lang dưới, một trang trên giá gỗ, trang cuối ở tận góc tây phòng đọc này. ⇒ One page is in the lower corridor, one is on the wooden shelves, and the last is in the far west corner of this reading room.
+Ba trang. Hành lang dưới, giá gỗ, góc tây phòng đọc. Xin đừng gấp mép. ⇒ Three pages. Lower corridor, wooden shelves, west corner of the reading room. Please don't fold the corners.
+Lan, bảy tuổi, mượn truyện cổ tích. Ông Tư, mượn sách làm vườn, quá hạn chín lần... Tôi nhớ rồi. Tôi nhớ hết rồi. ⇒ Lan, seven years old, borrowed fairy tales. Mr. Tu, borrowed gardening books, overdue nine times... I remember. I remember all of them.
+Đây là lọ Sương Tinh Thần, ngày trước dành cho học giả thức khuya. Còn nữa: ở Kho Vũ Khí có một tấm bia tôi chưa chép được. Đọc xong thì về kể tôi nghe. ⇒ Here is a Spirit Dew. We used to keep them for scholars who stayed up late. One more thing: there's a tablet in the Armory I never got to copy. Read it, then come and tell me.
+Tấm bia ở Kho Vũ Khí, ngay sau phòng của gã giữ ấn. Đọc chậm thôi, chữ khắc cũng biết mỏi. ⇒ The tablet in the Armory, just past the room of the one who guards the seal. Read slowly. Carved words get tired too.
+"Đóa hoa giữa lòng đất không phải vũ khí. Nó là lời xin lỗi." ⇒ "The flower at the heart of the earth is not a weapon. It is an apology."
+...Tôi sẽ chép câu đó vào trang đầu. Mọi thư viện nên bắt đầu bằng một lời xin lỗi. ⇒ ...I'll copy that onto the first page. Every library should begin with an apology.
+Cầm mấy thứ này. Tiền phạt trả sách trễ của cả thành phố, tôi miễn hết rồi. ⇒ Take these. The late fees of the entire city. I've forgiven them all.
+Cậu có thẻ mượn sách rồi đấy. Số một. Người đầu tiên sau mười hai năm. ⇒ You have a library card now. Number one. The first person in twelve years.
+Ơ, gió ở đâu ra thế? Giấy bay hết lên rồi. ⇒ Huh, where's that wind coming from? All the paper is flying up.
+Đứng yên, đứng yên. Ta sắp gấp xong chính ta rồi. ⇒ Hold still, hold still. I'm almost done folding myself.
+Hạc Giấy ⇒ Paper Crane
+Ta là Hạc Giấy. Người ta gấp ta từ một câu đố, nên ta chỉ biết nói bằng câu đố. ⇒ I am Paper Crane. I was folded out of a riddle, so riddles are the only way I know how to speak.
+Trả lời đúng thì ta cho cậu thứ giấu trong cánh. Trả lời sai thì... thì trả lời lại. Ta rảnh lắm. ⇒ Answer correctly and I'll give you what's hidden in my wing. Answer wrong and... well, answer again. I have plenty of time.
+Đúng! Công thức. Bị đốt mà vẫn còn, vì có người đã thuộc nó. ⇒ Correct! A formula. Burn it and it still remains, because someone has learned it by heart.
+Đây, thứ giấu trong cánh. Giờ ta nhẹ hơn rồi, chắc ta bay được qua cái cửa sổ kia. ⇒ Here, the thing hidden in my wing. I'm lighter now. I think I can make it over that windowsill.
+Không phải. Nghĩ xem, ở thư viện này thứ gì quý hơn giấy? ⇒ No. Think: in this library, what is worth more than paper?
+Ta đang nghĩ câu đố mới. Đáp án là "SON", nhưng ta chưa nghĩ ra câu hỏi. ⇒ I'm working on a new riddle. The answer is "SON", but I haven't come up with the question yet.
+SON... bộ giáp kia vừa thở. ⇒ SON... that suit of armor just breathed.
+Đừng rút vũ khí. Tôi không nhớ mình ở phe nào, nên tôi quyết định không đánh ai cả. ⇒ Don't draw your weapon. I can't remember which side I'm on, so I decided not to fight anyone.
+Vô Danh ⇒ Nameless
+Tôi có một thanh kiếm, một vết thương, và không có tên. Hai thứ đầu thì tôi quen rồi. ⇒ I have a sword, a wound, and no name. The first two I'm used to.
+Lúc bỏ chạy tôi làm rơi thẻ tên trên gác phía đông, chỗ để mấy cây búa. Tôi không dám quay lại. Cậu giúp tôi nhé? ⇒ When I ran, I dropped my name tag on the upper floor to the east, where they keep the hammers. I'm too scared to go back. Would you help me?
+Gác trên, bên phải chỗ để búa. Nếu trên đó ghi một cái tên xấu thì cứ nói dối tôi. ⇒ Upper floor, to the right of the hammers. If the name on it is ugly, just lie to me.
+An. Tên cậu là An. ⇒ An. Your name is An.
+An... An. Nghe như tên một người từng có nhà. ⇒ An... An. It sounds like the name of someone who had a home.
+Có người giao thư cũng từng gọi tên này. Tôi sẽ đi tìm cậu ta. Cầm lấy bẫy gai, tôi không cần đánh nhau nữa. ⇒ Someone delivering mail once called out that name. I'll go find them. Take these spike traps, I don't need to fight anymore.
+Tôi tập viết tên mình. Có hai chữ cái mà tôi viết sai ba lần. ⇒ I'm practicing writing my name. It has two letters and I've gotten it wrong three times.
+Khiên Già ⇒ Old Shield
+Lính mới à? Đứng thẳng lên. Phía trước là tên giữ ấn. Hắn từng là học trò của ta. ⇒ New recruit? Stand up straight. The one who guards the seal is up ahead. He was once my student.
+Giờ thì chẳng còn gì bên trong bộ giáp ấy ngoài lũ ký sinh. Cho hắn nghỉ đi. Ta già rồi, tay không nâng nổi nữa. ⇒ There's nothing left inside that armor now but parasites. Let him rest. I'm old, and my arms can't lift this anymore.
+Nhớ này: thằng cầm khiên nào cũng phải hạ khiên lúc vung tay. Chờ. Rồi đánh. ⇒ Remember: anyone with a shield has to lower it to swing. Wait. Then strike.
+Hắn ở ngay phòng bên. Chờ hắn vung tay rồi hãy đánh. ⇒ He's in the next room. Wait for him to swing, then strike.
+Xong rồi à. Hắn có... Thôi. Hắn được nghỉ là được. ⇒ It's done, then. Did he... Never mind. He can rest. That's enough.
+Đây là khẩu phần của ta, để dành mười hai năm. Thép không hỏng đâu, bánh thì đừng ăn. ⇒ Here are my rations, twelve years saved. The steel is still good. Don't eat the bread.
+Khiên là để che cho người đứng sau. Ta quên mất điều đó một lần. Một lần là đủ. ⇒ A shield is for covering whoever stands behind you. I forgot that once. Once is enough.
+Có người đứng xếp hàng... trong suốt luôn. ⇒ There are people standing in line... and you can see right through them.
+Họ đang chào. ⇒ They're saluting.
+Họ chờ lệnh giải tán đấy. Cậu nói đi. ⇒ They're waiting to be dismissed. You say it.
+Về nhà thôi. ⇒ Let's go home.
+Cột kia nghiêng rồi! Bên trên, bên trên! ⇒ That pillar is tipping over! Above you, above you!
+Đồng ⇒ Copper
+Cậu có đem theo ban ngày không? Tớ chờ nó lâu lắm rồi. ⇒ Did you bring the daytime with you? I've been waiting for it for so long.
+Ban ngày? ⇒ The daytime?
+Ông tớ là thợ giữ mặt trời đồng. Ông bảo chỉ cần ba tấm gương cùng sáng thì mặt trời sẽ dậy. Nhưng tớ chạy chậm quá, thắp được cái này thì cái kia tắt. ⇒ My grandpa kept the bronze sun. He said if three mirrors shine together, the sun will wake up. But I'm too slow. By the time I light one, the other goes out.
+Cậu đánh vào cả ba tấm gương thật nhanh giúp tớ với! ⇒ Hit all three mirrors for me, really fast!
+Ba tấm gương ngay bên phải mình đó. Phải thắp đủ trước khi cái đầu tiên tắt. Cậu lướt giỏi mà! ⇒ The three mirrors are right there on our right. Light them all before the first one goes out. You're good at dashing!
+Dậy rồi! Mặt trời dậy rồi! ⇒ It's up! The sun is up!
+Ấm quá. Tớ có họ hàng to thế này cơ à? ⇒ So warm. I have a relative this big?
+Ông tớ mà thấy thì ông sẽ giả vờ bụi bay vào mắt. ⇒ If Grandpa could see this, he'd pretend he had dust in his eye.
+Cho cậu này, tớ nhặt quanh đây. Tớ có cả một mặt trời rồi, không cần mấy cục lấp lánh nữa. ⇒ This is for you, I found it around here. I have a whole sun now, I don't need shiny little lumps anymore.
+Nó còn nhỏ, nhưng nó đúng giờ hơn mặt trời thật. ⇒ It's small, but it keeps better time than the real sun.
+Tảng đá này có mặt. ⇒ This rock has a face.
+Lũ... trẻ... bây giờ... vội... quá. ⇒ Children... these days... are always... in a hurry.
+Tảng đá này biết nói! ⇒ This rock can talk!
+Thạch ⇒ Boulder
+Ta... là Thạch. Ta đi từ vùng Thổ... tới đây... mất... một trăm năm. ⇒ I... am Boulder. I walked here... from the land of Earth. It took... a hundred years.
+Phòng trước... có rắn. Chúng làm tổ... trên lưng bạn ta. Bạn ta... không nói được... vì buồn. ⇒ In the next room... there are snakes. They nest... on my friend's back. My friend... cannot speak... for sadness.
+Dọn chúng đi... ta sẽ đợi. Ta... giỏi đợi. ⇒ Clear them away... I will wait. I am... good at waiting.
+Rắn... vẫn còn. Ta nghe chúng bò... trên lưng bạn ta. ⇒ The snakes... are still there. I hear them crawling... on my friend's back.
+Bạn ta... vừa thở ra. Lần đầu... trong bốn mươi năm. ⇒ My friend... just breathed out. The first time... in forty years.
+Đá từ vùng Thổ... cho cháu. Khi nào cháu tới đó... hãy đi chậm. Đất nhớ... từng bước chân. ⇒ A stone from the land of Earth... for you. When you get there... walk slowly. The ground remembers... every step.
+Ta sẽ về nhà. Có lẽ... cháu sẽ tới... trước ta. ⇒ I will go home now. Perhaps... you will get there... before me.
+Đừng bước thêm. Nó nghe được tiếng tim. ⇒ Not another step. It can hear a heartbeat.
+Ai nói đấy? Tớ chỉ thấy khói thôi. ⇒ Who said that? All I see is smoke.
+Tiếng Vọng ⇒ The Echo
+Ta là người thợ cả đã đặt lõi vào ngực nó. Giờ ta chỉ còn là tiếng vọng trong lò. ⇒ I am the master smith who placed the core in its chest. All that is left of me now is an echo in the furnace.
+Nó không ác. Ta chỉ dạy nó một câu: không để ai lấy lõi đi. Ta quên dạy nó câu "xong rồi, con nghỉ đi". ⇒ It isn't evil. I taught it only one sentence: let no one take the core. I forgot to teach it another: "It's done, child. You can rest."
+Cháu phá hết tinh thể trên người nó thì nó sẽ gục, lõi lò mở ra. Kết thúc cho nó. Thay ta. ⇒ Break every crystal on its body and it will fall, and the core of the furnace will open. End it. For my sake.
+Tôi sẽ nói câu đó với nó. ⇒ I'll say those words to it.
+Tinh thể xanh trước, lõi lò sau. Và tránh hai nắm tay của nó, chính ta rèn chúng, ta biết chúng nặng thế nào. ⇒ The blue crystals first, then the furnace core. And keep away from its fists. I forged them myself. I know how heavy they are.
+Im lặng rồi. Lần đầu tiên cái lò này im lặng. ⇒ It's quiet. For the first time, this furnace is quiet.
+Tôi đã nói với nó. "Xong rồi, nghỉ đi." ⇒ I told it. "It's done. You can rest."
+...Cảm ơn cháu. Vậy thì ta cũng nghỉ được rồi. Cầm hết thép quý của ta đi, thợ rèn đi xa không mang theo búa. ⇒ ...Thank you. Then I can rest as well. Take all my precious steel. A smith on a long journey doesn't bring a hammer.
+Nghe kìa. Không còn tiếng vọng nào nữa. ⇒ Listen. There's no echo anymore.
+Thép Con ⇒ Steelkin
+Bíp. Con ra từ... bụng của Bố To. ⇒ Beep. I came out of... Big Papa's tummy.
+Nó bé xíu! Nó là một con goblin thép bé xíu! ⇒ It's tiny! It's a teeny tiny steel goblin!
+Bố To ngủ rồi. Trước khi ngủ, Bố To hết giận. Con biết, con ở bên trong mà. ⇒ Big Papa is asleep. Before he fell asleep, he stopped being angry. I know, because I was inside.
+Con đi theo ánh sáng được không? Con ăn ít lắm. Một con ốc mỗi ngày. ⇒ Can I follow the light? I don't eat much. One screw a day.
+Về vùng đất hoang đi. Ở đó có người trồng cây. ⇒ Go to the wasteland. There's someone there who grows plants.
+Bíp! Con nhớ đường rồi. Con đi ngay sau hai người. ⇒ Beep! I know the way now. I'll be right behind you two.
+Bíp! Cô Mien cho con tưới cây! Con tưới nhầm dầu, cô Mien hét, rồi cô cười. ⇒ Beep! Miss Mien let me water the plant! I used oil by mistake. Miss Mien screamed. Then she laughed.
+Con nhặt cho người này. Đồ sáng. Bố To cũng thích đồ sáng. ⇒ I picked this up for you. Shiny thing. Big Papa liked shiny things too.
+Cây tên Lì. Con tên Thép Con. Bọn con là bạn. ⇒ The plant is called Stubborn. I'm called Steelkin. We're friends.
+Cái ấn đang kéo cậu kìa! Hay là cậu đang kéo nó? ⇒ The seal is pulling you in! Or are you pulling it?
+Tường... như đang giữ tay tôi lại. ⇒ The wall... feels like it's holding my hand.
+Lạnh. Rồi không lạnh nữa. ⇒ Cold. And then not cold anymore.
+Cánh hoa thứ hai! SON, tóc cậu có một sợi màu bạc này! ⇒ The second petal! SON, there's a silver strand in your hair!
+KHÔNG... AI... ĐƯỢC... LẤY. ⇒ NO... ONE... TAKES IT.
+Nó đang nóng lên đấy! Bám cho chắc! ⇒ It's heating up! Hold on tight!
+Mắt nó đỏ rực rồi! Nó sắp nện cả hai lần, cẩn thận! ⇒ Its eyes are glowing red! It's going to slam twice in a row, be careful!
+LÕI... Ở... ⇒ THE CORE... STAYS...
+Xong rồi. Nghỉ đi. ⇒ It's done. You can rest.
+Cậu tới rồi. Tôi đứng đây nãy giờ mà chưa dám bước thêm bước nào. ⇒ You came. I've been standing here all this time and I haven't dared take one more step.
+Đây là vườn của mẹ cậu? ⇒ This is your mother's garden?
+Từ chỗ tôi đứng tới chỗ mắt cậu không nhìn thấy nữa. Mẹ tôi gieo hết, bằng hai bàn tay và một cái thìa. ⇒ From where I'm standing to farther than you can see. My mother planted all of it, with two hands and one spoon.
+Một cái thìa thôi á? ⇒ Just one spoon?
+Cái thứ hai bị gãy. ⇒ The second one broke.
+Rừng này ngày xưa có bốn mùa. Giờ nó chỉ có một mùa duy nhất, mà mùa đó không có tên. Đi với tôi nhé. Tôi không muốn vào nhà một mình. ⇒ This forest used to have four seasons. Now it has only one, and that one has no name. Come with me. I don't want to walk into the house alone.
+Cứ đi về phía tây. Tôi sẽ đi vòng lối cũ của mẹ, chỗ đó chỉ có tôi chui lọt. Gặp cậu ở trong rừng già. ⇒ Just keep going west. I'll take my mother's old path, it's too narrow for anyone but me. I'll meet you in the Old Forest.
+Cái ghế vẫn còn ở đây. Mẹ tôi hay ngồi vá áo ở chỗ này. ⇒ The chair is still here. My mother used to sit here and mend clothes.
+Cái cây bên cạnh mọc nghiêng. ⇒ The tree beside it grew crooked.
+Cây của tôi đấy. Bằng tuổi tôi. ⇒ That's my tree. It's the same age as me.
+Tôi cứ nghĩ nó chết rồi. Nó không chết. Nó chỉ đứng yên chờ ai đó bảo là được lớn tiếp. ⇒ I was sure it had died. It didn't. It was only standing still, waiting for someone to say it could keep growing.
+Cậu bảo nó đi! ⇒ So tell it!
+Tôi bảo rồi. Nó nặng tai giống tôi. ⇒ I did. It's hard of hearing, like me.
+Cầm lấy này. Thuốc của tôi, lần này không đắng. ⇒ Take this. My own medicine, and this time it isn't bitter.
+Đi lên theo thân cây lớn nhất. Trong ruột nó rỗng, đi xuống nữa là tới rễ. Ngày bé tôi bị cấm leo cây đó, nên tôi biết rõ lắm. ⇒ Follow the biggest trunk up. It's hollow inside, and if you keep going down you reach the roots. I was forbidden to climb that tree as a child, so I know it very well.
+Tôi nghe tiếng gầm từ tận trên kia. Rồi nó im. Rồi... cây của tôi rụng một cái lá. ⇒ I heard the roar from all the way up there. Then it went quiet. And then... my tree dropped a leaf.
+Rụng lá là buồn à? ⇒ Is dropping leaves sad?
+Không. Rụng lá là mùa thu. Nó nhớ ra mùa thu rồi, Lép ơi. ⇒ No. Dropping leaves is autumn. It remembers autumn now, Lep.
+Bà Lá ⇒ Lady Leaf
+Con đứng thẳng lưng lên xem nào. ⇒ Stand up straight and let me look at you.
+...Mẹ? ⇒ ...Mother?
+Tóc tai thế kia. Con có ăn uống đàng hoàng không đấy? ⇒ Look at that hair. Have you been eating properly?
+Con có. Con ăn cỏ. Ý con là, cỏ thuốc. ⇒ I have. I've been eating grass. I mean, medicinal grass.
+Mẹ không ở lại lâu được. Mẹ chỉ là chỗ rừng còn nhớ mẹ thôi. Rừng khỏe rồi thì nó sẽ nhớ sang chuyện khác. ⇒ I can't stay long. I'm only the place where the forest still remembers me. Once the forest is well, it will remember other things.
+Vậy con sẽ nhớ thay. ⇒ Then I'll do the remembering.
+Tôi ổn. Mắt tôi chỉ đang tưới cây thôi. Cậu mang Lõi về đi, tôi theo ngay. ⇒ I'm fine. My eyes are just watering the plants. Go on, take the Core home, I'll be right behind you.
+Cậu nhìn kìa. Bên trái đang là mùa xuân, bên phải đang là mùa thu. Chúng nó cãi nhau xem ai tới trước. ⇒ Look. On the left it's spring, on the right it's autumn. They're arguing about who got here first.
+Mình có phải phân xử không? ⇒ Do we have to settle it?
+Không. Cứ để chúng nó cãi. Ồn ào thế này mới là vườn. ⇒ No. Let them argue. It's not a garden unless it's noisy.
+Tôi sẽ ở lại đây. Lì cũng ở lại. Oru thì... tôi sẽ viết thư cho Oru, nhờ cái bác rô bốt bé tí ấy mang về. ⇒ I'm going to stay here. Stubborn is staying too. And Oru... I'll write Oru a letter. That tiny robot fellow can carry it.
+Rỉ. Đi chậm nhưng tới nơi. ⇒ Rusty. Slow, but it gets there.
+Cảm ơn cậu đã đi cùng tôi về nhà, SON. ⇒ Thank you for walking home with me, SON.
+Tôi trồng thêm một cây mới. Nó mọc nghiêng ngay từ đầu. Tôi đã dời cái ghế rồi. ⇒ I planted a new tree. It grew crooked right from the start. I've already moved the chair.
+Sáo Tre ⇒ Bamboo Flute
+Khoan, đừng nói gì. ...Hết rồi. Nốt cuối của tôi vừa bay mất. ⇒ Wait, don't say anything. ...It's gone. My last note just flew away.
+Anh thổi sáo cho ai? ⇒ Who do you play for?
+Cho cỏ. Cỏ là khán giả tốt nhất, chúng nó luôn ngả theo điệu nhạc. Có điều dạo này ngả sai nhịp. ⇒ The grass. Grass is the best audience there is, it always sways to the music. Only lately it's been swaying off the beat.
+Sáo của tôi nứt mất rồi. Nếu cậu gặp Dương Xỉ Bạc, hái giúp tôi hai nhánh nhé. Quấn quanh thân sáo thì nó lại hát. ⇒ My flute has cracked. If you see any Silver Fern, would you pick me two fronds? Wrap them around it and it will sing again.
+Dương Xỉ Bạc mọc thành bụi, lá trắng như có sương. Hai nhánh là đủ. Nhạc hay không cần nhiều dây. ⇒ Silver Fern grows in clumps, with white leaves that look frosted. Two fronds are enough. Good music doesn't need much string.
+Để tôi thử... Nghe thấy không? Nốt "fa" quay về rồi! ⇒ Let me try... Do you hear that? The "fa" is back!
+Tớ tưởng đó là nốt "mi". ⇒ I thought that was "mi".
+Nhóc này có tai đấy. Nốt "mi", và tôi đang xấu hổ. ⇒ This little one has an ear. It was "mi", and I'm embarrassed.
+Tặng cậu ít sắt rễ tôi nhặt dọc đường. Với một lời khuyên: khi con heo cúi đầu xuống thì đừng đứng trước mặt nó. ⇒ Here's some root iron I picked up on the road. And a piece of advice: when the boar lowers its head, don't be standing in front of it.
+Tôi đang viết một bài về cậu. Vần với "SON" khó tìm lắm. Tạm thời tôi dùng chữ "giòn". ⇒ I'm writing a song about you. It's awfully hard to rhyme with "SON". For now I'm using "onion".
+Cỏ ngả đúng nhịp rồi! Cả một cánh đồng khán giả vỗ tay cho tôi. Tôi sẽ không bao giờ quên hôm nay, và tôi sẽ kể lại hơi quá lên một chút. ⇒ The grass is swaying on the beat! A whole field of listeners, clapping for me. I'll never forget today, and when I tell the story I'll exaggerate a little.
+Bé Hạt ⇒ Little Seed
+Đừng lại gần! Em chưa nảy mầm, và em không định nảy mầm! ⇒ Stay back! I haven't sprouted, and I don't intend to!
+Ơ, cậu cũng là hạt giống à? Tớ cũng thế! ⇒ Oh, are you a seed too? So am I!
+Anh... không sợ sao? Nảy mầm là phải nứt ra đấy. Nứt làm đôi luôn. ⇒ You're... not scared? To sprout you have to crack open. Right down the middle.
+Tớ chưa biết. Tớ lép mà, chưa nứt được bao giờ. ⇒ I wouldn't know. I'm a hollow one. I've never managed to crack.
+Các anh gan thật. Nếu các anh đánh bại được cái con cứ vo ve ngoài kia thì em sẽ... em sẽ nghĩ lại. Nghĩ thôi đấy nhé. ⇒ You two are so brave. If you can beat those things that keep buzzing out there, then I'll... I'll think about it. Only think, mind you.
+Bầy quái ở khoảng đất trống phía tây ấy. Em nghe chúng nó qua hai lớp vỏ và một cái chăn. ⇒ The swarm is in the clearing to the west. I can hear it through two layers of shell and a blanket.
+Yên tĩnh rồi. Em nghe được cả tiếng tim em. Hóa ra nó không đập vì sợ, nó đập vì muốn ra ngoài. ⇒ It's quiet now. I can even hear my own heart. It turns out it isn't beating because it's scared. It's beating because it wants to come out.
+Nứt có đau không? ⇒ Does cracking hurt?
+Hơi nhột. ⇒ It tickles a bit.
+Nhột thì tớ chịu được. ⇒ Tickling I can handle.
+Cho anh cái này. Nhựa em để dành để dán vỏ lại. Em nghĩ em không cần dán nữa. ⇒ This is for you. It's resin I was saving to glue my shell back together. I don't think I'll need glue anymore.
+Anh nhìn đỉnh đầu em xem. Có cái lá chưa? Chưa à? Mai anh nhìn lại nhé. ⇒ Look at the top of my head. Is there a leaf yet? No? Look again tomorrow, then.
+Em có HAI cái lá! Cái thứ hai mọc lệch nhưng Mien bảo lệch mới đẹp. ⇒ I have TWO leaves! The second one came in crooked, but Mien says crooked is prettier.
+Đom Đóm Út ⇒ Little Firefly
+Chị ơi? ...À, không phải chị. ⇒ Sis? ...Oh. You're not my sister.
+Cậu bị lạc à? ⇒ Are you lost?
+Em không lạc. Em đứng yên. Mọi người lạc khỏi em thì có. ⇒ I'm not lost. I stayed put. It's everybody else who got lost from me.
+Chị cả đánh rơi đèn ở chỗ cao phía tây, chị quay lại tìm, rồi mấy anh quay lại tìm chị. Giờ chỉ còn em. ⇒ My big sister dropped her lantern somewhere high up in the west. She went back for it, and then my brothers went back for her. Now there's only me.
+Đèn đó mà sáng thì cả đàn thấy đường về. Nhưng em bay chưa tới. ⇒ If that lantern were lit, the whole swarm could see the way home. But I can't fly that high yet.
+Để tôi. ⇒ I'll get it.
+Cái hốc trên cao, qua hố gai đầu tiên. Phải đu dây mới tới. Em sẽ sáng hết cỡ ở đây để anh nhìn thấy đường quay lại. ⇒ It's in the high hollow, past the first pit of thorns. You have to swing on vines to reach it. I'll shine as hard as I can, so you can see the way back.
+Đèn của chị! Vẫn còn ấm! ⇒ My sister's lantern! It's still warm!
+Em sẽ mang nó xuống chỗ rễ cây. Chỗ tối nhất là chỗ người ta cần đèn nhất, chị em bảo thế. ⇒ I'm taking it down to the roots. The darkest place is where people need a lantern most. My sister says so.
+Cậu dám đi một mình á? ⇒ You'd dare to go all alone?
+Em không đi một mình. Em đi cùng cái đèn. ⇒ I'm not going alone. I'm going with the lantern.
+Anh ơi! Mọi người ở đây hết! Chị cả ngủ quên trong rễ cây, đèn sáng cái là chị dậy ngay! ⇒ Look! Everyone's here! My sister fell asleep in the roots, and she woke up the moment the lantern lit!
+Cậu tìm thấy cả nhà rồi... ⇒ You found your whole family...
+Anh Lép cũng vào đi. Đàn em có một trăm bốn mươi mốt con, thêm một nữa cho chẵn hơn. ⇒ You should join us, Lep. There are a hundred and forty-one of us. One more would make it nice and even.
+Tớ... tớ phải đi cùng SON. Nhưng cảm ơn cậu. Tớ sẽ nhớ là ở đây có một chỗ trống. ⇒ I... I have to go with SON. But thank you. I'll remember there's an empty place here.
+Chỗ trống của anh Lép vẫn còn nhé. Bọn em xếp hàng chừa ra đấy. ⇒ Your place is still empty, Lep. We line up and leave a gap for you.
+Cụ Rêu ⇒ Old Moss
+Khoan... để ta nhớ. Cậu là... mùa đông phải không? ⇒ Wait... let me remember. You are... winter, aren't you?
+Tôi là SON. ⇒ I'm SON.
+À. Tiếc quá. Ta đợi mùa đông lâu lắm rồi, để còn được ngủ. ⇒ Ah. What a pity. I've been waiting so long for winter, so that I could sleep.
+Ta đã đứng đây ba trăm năm, và ta không nhớ nổi hôm nay là mùa nào. Rừng hỏi ta thì ta trả lời bừa. Thế là cả rừng nở hoa trong lúc rụng lá. ⇒ I have stood here three hundred years, and I can't remember what season it is today. When the forest asks me, I guess. And so the whole forest blooms while it drops its leaves.
+Bốn tảng đá mùa ở ngay cạnh ta. Đánh vào chúng cho đúng thứ tự, may ra ta nhớ lại. Bắt đầu từ mùa mà cái gì cũng bắt đầu. ⇒ The four season stones are right beside me. Strike them in the proper order and perhaps I'll remember. Start with the season when everything starts.
+Mùa mọi thứ bắt đầu, mùa ve kêu, mùa lá rơi, rồi mùa ta được ngủ. Ta nhớ cảm giác, ta chỉ quên mất tên. ⇒ The season when things begin, the season when cicadas sing, the season when leaves fall, and then the season when I get to sleep. I remember how they feel. I've only lost the names.
+Hoa, nắng, lá đỏ, rồi tuyết! Cả bốn mùa chạy qua trong một phút! ⇒ Flowers, sunshine, red leaves, then snow! All four seasons went by in one minute!
+Hắt... xì! Ôi. Tuyết rơi vào mũi ta. Tuyệt vời. ⇒ Ah... choo! Oh. Snow fell up my nose. Wonderful.
+Xuân, hạ, thu, đông. Xuân, hạ, thu, đông. Ta sẽ lẩm nhẩm cho tới khi rễ ta cũng thuộc. ⇒ Spring, summer, autumn, winter. Spring, summer, autumn, winter. I'll keep mumbling it until my roots know it by heart.
+Cậu cầm lấy. Bình này hứng sương của đúng một buổi sáng mùa xuân, ta giữ mà quên mất là giữ để làm gì. Chắc là để cho cậu. ⇒ Take this. This flask caught the dew of one particular spring morning. I kept it and then forgot what I was keeping it for. It must have been for you.
+Còn đứa canh vườn ở dưới kia... Nó từng bế từng cây non lên phía có nắng. Đừng giận nó. Nó chỉ quên mất cách mở tay ra. ⇒ As for the one who tends the garden down there... He used to carry every sapling to where the sun was. Don't be angry with him. He's only forgotten how to open his hands.
+Xuân, hạ, thu... Khoan, đừng nhắc. Đông! Thấy chưa, ta nhớ mà. ⇒ Spring, summer, autumn... Wait, don't tell me. Winter! See, I remember.
+Lá của ta rụng rồi. Ngủ được rồi. Chúc cậu ngủ ngon, mùa đông... à không. Chúc cậu ngủ ngon, SON. ⇒ My leaves have fallen. I can sleep now. Good night, winter... no, wait. Good night, SON.
+Cậu đi nhẹ thật. Phần lớn người ta giẫm lên rễ mà không hề hay biết. ⇒ You walk so lightly. Most people step on the roots and never notice.
+Bà là ai? ⇒ Who are you?
+Là chỗ mà khu rừng còn nhớ về một người. Người đó có một đứa con gái, tóc lúc nào cũng dính lá. ⇒ A place where the forest still remembers someone. That someone had a daughter who always had leaves in her hair.
+Mien! Mien đang ở ngay trên kia! ⇒ Mien! Mien is right up there!
+Ta biết. Ta nghe tiếng chân nó. Nó vẫn đi lệch sang bên trái. ⇒ I know. I can hear her footsteps. She still drifts to the left.
+Phía trước là ấn Mộc. Nó không thử sức cậu đâu, nó thử xem cậu có chịu chờ một cái mầm hay không. Mầm mọc tới đâu, cậu đi tới đó. ⇒ The Wood Seal is ahead. It won't test your strength. It will test whether you're willing to wait for a sprout. As far as the sprout grows, that's how far you go.
+Đứng lên chiếc lá vừa mọc, đừng ngoái lại chiếc lá đã héo. Cây nào cũng leo như thế cả. ⇒ Stand on the leaf that has just grown, and don't look back at the one that has withered. That's how every tree climbs.
+Cậu nghe được cây rồi. Giờ thì tảng đá kia chỉ là chỗ rễ chưa đi qua thôi. Ta sẽ đợi cậu ở trước Lòng Cây. ⇒ You can hear the trees now. From here on, that rock is only a place where the roots haven't been yet. I'll wait for you before the Tree's Heart.
+Lá bay ngược lên kìa. SON, có ai đó đang dệt chúng lại. ⇒ The leaves are flying upward. SON, someone is weaving them together.
+Xuống tới đây rồi à. Khỏe chân lắm. ⇒ You made it all the way down. You have strong legs.
+Sau cánh cửa này là bạn ta. Nó canh vườn từ hồi vườn mới có đúng ba cái cây. ⇒ Behind this door is my friend. He has tended this garden since there were just three trees in it.
+Chúng tôi phải đánh nó sao? ⇒ Do we have to fight him?
+Ngày Bacterian tới, ta đưa Lõi Mộc cho nó và bảo: đừng buông tay. Rồi ta không quay lại nữa. ⇒ The day the Bacterians came, I gave him the Wood Core and told him: do not let go. And then I never came back.
+Nó đã nghe lời ta suốt mười hai năm. Lõi mọc rễ vào tay nó, vào ngực nó. Nó đau, nhưng nó không buông. ⇒ He has obeyed me for twelve years. The Core has put down roots in his hands and in his chest. It hurts him, but he won't let go.
+Cậu hãy bẻ những chỗ mục trên người nó. Khi nó mở tay ra, nói với nó giúp ta: vườn vẫn ổn. ⇒ Break off the rot that grows on his body. And when he opens his hands, tell him something for me: the garden is all right.
+Đi đi. Nó chỉ mạnh ở chỗ nào nó sợ mất nhất. ⇒ Go now. He's only strong in the places where he's most afraid of loss.
+Mười hai năm. Vậy mà nó giữ cái Lõi không xước lấy một vết. Cảm ơn cậu đã cho nó nghỉ. ⇒ Twelve years, and there isn't a scratch on that Core. Thank you for letting him rest.
+SON, cậu có thấy không? Cả đồng cỏ vừa hít vào. ⇒ SON, do you see that? The whole meadow just breathed in.
+Giờ thì thở ra. ⇒ And now out.
+Cả rừng cũng thở theo. Cùng một nhịp. Giống như có ai đang ngủ rất say ở dưới kia. ⇒ The forest is breathing with it. The same rhythm. As if someone were fast asleep down there.
+Hươu ánh sáng! Nó to bằng cái nhà! ⇒ A deer made of light! It's as big as a house!
+Nó đi mà cỏ không rạp xuống. ⇒ It walks and the grass doesn't bend.
+Nó đang đi tìm mùa xuân đấy. Tớ đoán vậy, vì nó cứ ngửi mấy cái nụ. ⇒ It's looking for spring. I think so, anyway. It keeps sniffing the buds.
+Bướm này... làm từ đom đóm! ⇒ This butterfly... is made of fireflies!
+Chào anh! Bọn em xếp hình đấy! Chị cả làm cái râu! ⇒ Hello! We're making shapes! My big sister is a feeler!
+Đẹp quá. Tớ ghi điểm mười. ⇒ Beautiful. I give it a ten.
+Cái cây kia đang nghiêng! Nó ngủ gật kìa, nó đổ về phía mình kìa! ⇒ That tree is leaning! It's nodding off, and it's falling right at us!
+Phù... Nó đổ xong vẫn ngáy. Rừng này cần cà phê. ⇒ Phew... It fell over and it's still snoring. This forest needs coffee.
+Nụ hoa này vừa nắm tay cậu! ⇒ That bud just took your hand!
+Nó bảo... cứ bám vào, rồi hãy buông. ⇒ It's saying... hold on first, then let go.
+Buông thì ngã chứ? ⇒ If I let go, won't I fall?
+Buông đúng lúc thì bay. ⇒ Let go at the right time and you fly.
+Dưới chân tôi vừa có gì đó nở ra. ⇒ Something just opened under my feet.
+Hoa! Cậu giẫm lên không khí mà nó nở hoa! Làm lại đi, làm lại đi! ⇒ A flower! You stepped on thin air and it bloomed! Do it again, do it again!
+Tim tôi đập chậm lại. Chậm như cây. ⇒ My heart is slowing down. As slow as a tree.
+Cánh hoa màu xanh! Cậu có mùi như cơn mưa đầu tiên ấy. ⇒ The green petal! You smell like the first rain.
+Mưa đầu tiên có mùi gì? ⇒ What does the first rain smell like?
+Mùi như có ai đó sắp về nhà. ⇒ Like someone's about to come home.
+Cự Viên ⇒ The Great Ape
+CỦA... BÀ ẤY. KHÔNG... BUÔNG. ⇒ HERS... IT'S HERS. WON'T... LET GO.
+Nó ôm cái Lõi chặt quá. SON, mắt nó đang khóc ra nhựa cây. ⇒ He's holding the Core so tightly. SON, his eyes are crying sap.
+VƯỜN... LẠNH. PHẢI... GIỮ... CHẶT. ⇒ THE GARDEN... IS COLD. MUST... HOLD... TIGHT.
+Rễ mọc từ dưới đất lên kìa! Nhìn chỗ đất sáng lên thì tránh ra ngay! ⇒ Roots are coming up out of the ground! When a patch of earth glows, get away from it!
+BÀ ẤY... HỨA... SẼ VỀ. ⇒ SHE... PROMISED... SHE'D COME BACK.
+Nó sắp chui xuống đất! Nghe tiếng rung dưới chân nhé! ⇒ He's about to dig underground! Listen for the rumble under your feet!
+BÀ ẤY... CÓ VỀ... KHÔNG? ⇒ DID SHE... COME BACK?
+Vườn vẫn ổn. Bà ấy nhờ tôi nói với ông như thế. ⇒ The garden is all right. She asked me to tell you that.
+À... Vậy... ta... mở tay... được rồi. ⇒ Oh... Then... I can... open... my hands.
+Nó cười kìa. SON, nó vừa cười. ⇒ He's smiling. SON, he just smiled.
+Chuột Đào Hầm ⇒ Digger Mouse
+Đứng lại! Cậu đang giẫm lên... à không, chỗ đó chỉ là đất thôi. Cứ giẫm. ⇒ Halt! You're standing on... oh, no, that's only dirt. Carry on.
+Bạn đang tìm gì à? ⇒ Are you looking for something?
+Bản đồ của tôi! Ba mươi năm đào hầm, tôi vẽ hết vào một tấm giấy. Rồi gió thổi nó làm đôi. Không phải rách làm đôi đâu nhé. Thổi. Mỗi nửa một hướng. ⇒ My map! Thirty years of digging, and I drew all of it on one sheet of paper. Then the wind blew it in half. Not tore, mind you. Blew. One half in each direction.
+Trên bản đồ có gì? ⇒ What's on the map?
+Đường về nhà. Tôi đào giỏi quá nên tôi không biết mình đang ở đâu nữa. ⇒ The way home. I'm so good at digging that I no longer know where I am.
+Một nửa bay qua vực gai, nửa kia rơi xuống mỏ. Tôi sẽ đợi ở mỏ. Tôi biết đường tới mỏ, vì chỗ nào đào xuống mãi thì cũng ra mỏ. ⇒ One half flew across the pit of thorns, the other fell into the mine. I'll wait at the mine. I know the way there, because if you dig down long enough you always end up in the mine.
+Một nửa ở cái bệ treo bên kia vực gai. Nửa kia ở tầng tối của mỏ. Tôi ngửi thấy mùi than của chính tôi. ⇒ One half is on the hanging ledge beyond the pit of thorns. The other is on the dark level of the mine. I can smell my own charcoal.
+Hai nửa! Để tôi ghép... Khoan. Sao nhà tôi lại nằm ngay dưới chân tôi thế này? ⇒ Both halves! Let me put them together... Hold on. Why is my house directly under my feet?
+Vậy là bạn đứng trên nóc nhà mình suốt à? ⇒ So you've been standing on your own roof all along?
+Ba năm. Tôi đã gõ xuống sàn suốt ba năm và tự trả lời "ai đấy" bằng giọng của mình. ⇒ Three years. For three years I knocked on that floor, and answered "who is it?" in my own voice.
+Cầm lấy, chỗ quặng này tôi giấu cho ngày tìm được nhà. Và tôi nợ cậu một cái hầm. Loại hầm đẹp nhất. ⇒ Here, I hid this ore for the day I found my house. And I owe you a tunnel. The very finest kind.
+Tôi đang đào một cái cửa sổ. Dưới đất thì cửa sổ nhìn ra đất, nhưng mà là đất nhìn đẹp. ⇒ I'm digging a window. Underground, windows look out on dirt, but it's very handsome dirt.
+Sàn nhà đang phồng lên kìa! ⇒ The floor is bulging!
+Bụp! Hầm đẹp nhất, như đã hứa. Đường tắt tới tận đây. ⇒ Pop! The very finest tunnel, as promised. A shortcut all the way here.
+Con rết ở trong kia ngày xưa là sếp của tôi đấy. Đội trưởng đội đào hầm. Nó đào chậm, vì nó đi vòng qua mọi tổ kiến. ⇒ That centipede in there used to be my boss, you know. Head of the digging crew. It dug slowly, because it went around every anthill.
+Chuyện gì đã xảy ra với nó? ⇒ What happened to it?
+Lõi Thổ rơi trúng lưng nó. Từ đó nó nghe thấy mọi bước chân trên cả dãy núi, cùng một lúc. Cậu thử nghĩ xem cậu có ngủ được không. ⇒ The Earth Core fell on its back. Ever since, it's heard every footstep on the whole mountain range, all at once. Try to imagine sleeping through that.
+Khi nó lặn xuống, đừng nhìn nó. Nhìn đất. Đất gợn ở đâu thì nó lên ở đó. ⇒ When it dives, don't look for it. Look at the ground. Where the ground ripples, that's where it comes up.
+Sếp thích im lặng. Nên cậu đánh thì đánh, nhưng nhớ đừng hét. ⇒ The boss likes quiet. So go ahead and fight, just remember not to shout.
+Sếp ngủ rồi. Lần đầu tiên sau mười hai năm. Tôi sẽ đứng đây suỵt bất cứ ai đi qua. ⇒ The boss is asleep. First time in twelve years. I'm going to stand here and shush anyone who walks by.
+Bà Gốm ⇒ Granny Clay
+Nhấc chân cao lên một chút, cháu. Dưới sàn toàn là mảnh của bà. ⇒ Lift your feet a little, dear. There are pieces of mine all over the floor.
+Bà vỡ ạ?! ⇒ You broke?!
+Cái bình của bà vỡ. Bà thì mới chỉ rạn thôi. ⇒ My jar broke. I'm only cracked.
+Ngày núi bắt đầu run, mọi thứ trên kệ đi xuống sàn cùng một lúc. Bà vá được hết. Chỉ còn một cái bình, thiếu ba mảnh, cát cuốn ra sa mạc mất rồi. ⇒ The day the mountain began to shake, everything on my shelves went to the floor at once. I mended all of it. There's just one jar left, missing three pieces. The sand carried them off into the desert.
+Cái bình đó quan trọng lắm sao? ⇒ Is that jar so important?
+Không. Nó méo. Nhưng nó là cái đầu tiên con gái bà nặn. ⇒ No. It's lopsided. But it's the first one my daughter ever made.
+Ba mảnh men màu trời chiều. Một mảnh mắc trên bệ đá, một mảnh ở trên vách, một mảnh dưới ngôi mộ cổ. ⇒ Three shards with a glaze the color of evening. One is caught on a stone ledge, one is up on the cliff, and one is beneath the ancient tomb.
+Để yên cho bà... Đấy. Khít rồi. ⇒ Hold still now... There. A perfect fit.
+Nhưng vẫn nhìn thấy vết nứt mà bà? ⇒ But you can still see the cracks, Granny.
+Bà tô vàng vào đấy. Chỗ nào từng vỡ mà lành lại được thì nên cho người ta nhìn thấy. ⇒ I painted them with gold. When something has been broken and made whole again, people ought to see where.
+Bình này không cắm hoa đâu, méo thế thì hoa đổ. Bà đựng nhựa hoa cho cháu. Cầm lấy, đi đường xa. ⇒ It's no good for flowers. It's so crooked they'd fall out. I've filled it with nectar for you. Take it, you have a long way to go.
+Đất sét nhớ dai lắm. Ấn tay vào một lần là nó giữ dấu tay cháu cả nghìn năm. ⇒ Clay has a long memory. Press your hand into it once and it'll keep your handprint for a thousand years.
+Núi thôi run rồi. Bà vừa đặt một cái bình lên kệ, rồi đứng nhìn nó cả buổi. Nó không rơi. Đẹp thật. ⇒ The mountain has stopped shaking. I put a jar on the shelf just now and stood looking at it all morning. It didn't fall. Beautiful.
+Cát đang tự xếp thành cửa kìa! ⇒ The sand is building itself into a door!
+Cháu... tới... trước ta. Ta... đã nói... mà. ⇒ You... got here... before me. I... told you... so.
+Đây... là nhà ta. Ta... đi từ đại tàn tích... về đây. Mất... một mùa. ⇒ This... is my home. I walked... from the Great Ruin... to here. It took... one season.
+Bọn cháu đi có mấy hôm! ⇒ It only took us a few days!
+Vội... thì... không thấy đường. ⇒ Hurry... and you... don't see the road.
+Trong mỏ tối quá. ⇒ It's so dark in the mine.
+Đèn mỏ... chạy bằng... cân. Ba tảng đá. Nhẹ... trước. Nặng... sau. Đặt đúng... thì sáng. ⇒ The mine lamps... run on... scales. Three stones. Light one... first. Heavy one... last. Get it right... and they shine.
+Ta không tự làm được. Ta mà bước lên cân... thì cân... hỏng. ⇒ I cannot do it myself. If I step on the scale... the scale... breaks.
+Nhẹ nhất... có một chấm... hổ phách. Nặng nhất... có ba. Ta... đợi. ⇒ The lightest... has one amber... dot. The heaviest... has three. I will... wait.
+Đèn sáng! Từng cái một, xuống tận dưới đáy luôn! ⇒ The lamps are lit! One after another, all the way to the bottom!
+Ngày xưa... mỗi ngọn đèn... là một người thợ. Họ... về... rồi. ⇒ Long ago... every lamp... was a miner. They have all... gone... home.
+Sáng... rồi. Cháu cầm... cái này. Bình... của người thợ cuối cùng. Anh ấy... để lại... cho người thắp đèn. ⇒ There is... light. Take... this. It is the flask... of the last miner. He left it... for whoever lit the lamps.
+Dưới kia có ấn Thổ. Nó sẽ rung. Cháu... đừng đánh nó. Nhảy... khi sóng tới. Đứng... khi sóng qua. ⇒ The Earth Seal is down there. It will shake. Do not... fight it. Jump... when the wave comes. Stand... when it has passed.
+Con rết... là bạn ta. Nó gãi lưng... cho núi. Ta nhớ... tiếng chân nó. Nhiều... chân lắm. ⇒ The centipede... is my friend. It scratches the mountain's... back. I remember... the sound of its feet. So... many feet.
+Nó... nằm yên rồi à. ⇒ Is it... lying still now?
+Nó chỉ ngủ thôi. ⇒ It's only sleeping.
+Tốt. Ta sẽ ngồi... cạnh nó. Ta... giỏi... việc đó. ⇒ Good. I will sit... beside it. I am... good... at that.
+Ông ngồi bao lâu ạ? ⇒ How long will you sit there?
+Không... lâu. Một... hai trăm năm. ⇒ Not... long. One... or two hundred years.
+Cháu nghe... không? ⇒ Do you... hear?
+Cháu có nghe thấy gì đâu? ⇒ I don't hear anything.
+Đúng. Im... lặng. Mười hai năm... ta mới được nghe lại... nó. ⇒ Yes. Si... lence. After twelve years... I can hear it... again.
+Có một dòng sông... phía tây. Nó từng chảy ngang chân ta... và kể chuyện biển. Lâu rồi... nó không kể nữa. ⇒ There is a river... in the west. It used to flow past my feet... and tell stories of the sea. It has been a long time... since it told any.
+Chúng tôi sẽ đi tìm nó. ⇒ We'll go and find it.
+Đi... chậm thôi. À không. Cháu... cứ... vội đi. Ta... quen rồi. ⇒ Go... slowly. No... never mind. You... go ahead... and hurry. I am... used to it.
+Màn nước ở bờ tây... Thổ thì chặn được nước. Cháu đi đi. Ta trông... núi. ⇒ The curtain of water on the western shore... Earth can hold back water. Go on. I will watch... the mountain.
+Cát đang mọc lên! Tháp kìa, cửa sổ kìa, có cả dây phơi quần áo! ⇒ The sand is growing! There's a tower, there are windows, there's even a clothesline!
+Một thành phố. ⇒ A city.
+Nó dựng trong có một phút... rồi nó lại tan mất. Chắc cát đang nằm mơ. ⇒ It built itself in a minute... and now it's gone again. I guess the sand is dreaming.
+Cá voi! Cá voi bằng cát, bơi dưới cồn cát! ⇒ A whale! A whale made of sand, swimming under the dunes!
+Ngày xưa ở đây là biển. ⇒ This used to be the sea.
+Vậy là cát cũng nhớ. Cái gì cũng nhớ hết. Mình cũng nên nhớ gì đó, SON ạ. ⇒ So the sand remembers too. Everything remembers something. We should remember something too, SON.
+Bánh răng ánh sáng... Là cái thang máy của mỏ! Nó đang đưa mấy đốm sáng lên trên. ⇒ Gears of light... It's the mine elevator! It's carrying little sparks up to the top.
+Ca cuối cùng đang về nhà. ⇒ The last shift is going home.
+Chào các bác! Các bác về cẩn thận! ⇒ Bye, everyone! Get home safe!
+Trên đầu! Đá lăn! ⇒ Above you! Falling rocks!
+Đá ở đây lăn mà chẳng xin lỗi ai cả. Trừ bác Thạch. ⇒ Rocks around here roll over you and never say sorry. Except Boulder.
+Chân tôi nặng quá. ⇒ My legs are so heavy.
+Nặng tốt hay nặng xấu? ⇒ Good heavy or bad heavy?
+Như thể cả mặt đất đang đứng về phía tôi. ⇒ As if the whole ground were on my side.
+Vậy là nặng tốt! ⇒ Good heavy, then!
+Đất vừa nâng cậu lên! Như bố nâng con ấy! ⇒ The ground just lifted you up! Like a dad with his kid!
+Nó bảo là cứ đứng lên vai nó. ⇒ It's telling me to stand on its shoulders.
+Nó rung, tôi đứng. Rồi nó thôi rung. ⇒ It shook, and I stood. Then it stopped shaking.
+Cánh hoa màu hổ phách! Cậu có mùi như mái nhà lúc trời mưa. ⇒ The amber petal! You smell like a roof in the rain.
+Mái nhà của ai? ⇒ Whose roof?
+Của mình. Tớ nghĩ thế. Bao giờ mình có mái nhà. ⇒ Ours. I think. Someday when we have a roof.
+Cự Rết ⇒ The Great Centipede
+BƯỚC... CHÂN. BƯỚC CHÂN. BƯỚC CHÂN. BƯỚC CHÂN. ⇒ FOOT... STEPS. FOOTSTEPS. FOOTSTEPS. FOOTSTEPS.
+Nó bịt tai bằng hai chục cái chân kìa. SON, nó ồn trong đầu quá. ⇒ It's covering its ears with about twenty legs. SON, it's so loud inside its head.
+IM. IM ĐI. TẤT CẢ... IM ĐI. ⇒ QUIET. BE QUIET. ALL OF YOU... BE QUIET.
+Nó sắp cuộn mình quét cả phòng đấy! ⇒ It's going to curl up and sweep the whole room!
+ĐÀO XUỐNG. XUỐNG NỮA. Ở DƯỚI... CHẮC LÀ YÊN. ⇒ DIG DOWN. FARTHER DOWN. BELOW... IT MUST BE QUIET.
+Nó kéo cả mình xuống theo! Bám lấy lưng nó! ⇒ It's dragging us down with it! Hold on to its back!
+NGHE... NÀY. ⇒ LISTEN... TO THIS.
+Tôi không nghe thấy gì. ⇒ I don't hear anything.
+Đúng... rồi. Không... gì cả. Hay... quá. ⇒ That's... right. Not... anything. How... nice.
+Nó cuộn lại ngủ rồi. Suỵt. ⇒ It curled up and fell asleep. Shh.
+Lưu ⇒ Luu
+Đò đây. Đi đâu cũng được, miễn là đi xuôi. ⇒ Ferry here. I'll take you anywhere, as long as it's downstream.
+Nhưng... làm gì có sông ạ? ⇒ But... there isn't any river?
+Ừ. Tôi cũng thấy hơi cạn. ⇒ Right. I did think it seemed shallow.
+Ba đời nhà tôi chèo đò. Một sáng thức dậy, sông không chảy nữa. Nó đứng lại. Như người đi được nửa đường thì quên mất mình định đi đâu. ⇒ My family has rowed this ferry for three generations. One morning we woke up and the river wasn't flowing. It had stopped. Like someone halfway down the road who forgot where they were going.
+Anh vẫn đợi khách à? ⇒ Are you still waiting for passengers?
+Tôi đợi sông. Khách thì có rồi, cậu đấy. ⇒ I'm waiting for the river. I already have a passenger. You.
+Chỉ có điều tôi đánh rơi mái chèo ở mé trên, chỗ bệ đá sau vũng nước rộng. Người lái đò không có mái chèo thì chỉ là người ngồi trong thuyền thôi. ⇒ Only, I dropped my oar up there, on the stone ledge past the wide pool. A ferryman without an oar is just a man sitting in a boat.
+Mái chèo ở trên bệ đá phía đông. Tôi với không tới. Tôi giỏi đường ngang, đường lên thì kém. ⇒ The oar is on the ledge to the east. I can't reach it. I'm good at across, not so good at up.
+Nó đây rồi. Cậu nhìn chỗ này, ông tôi mòn một nửa, bố tôi mòn một nửa. Phần tôi mới lõm được chút xíu. ⇒ There it is. Look here: my grandfather wore down half of this, my father wore down the other half. My part is barely a dent so far.
+Cậu nhận cho tôi chỗ san hô này. Khách đi đò thì trả tiền cho tôi, còn cậu trả lại nghề cho tôi, tôi phải trả lại cậu. ⇒ Please take this coral. Passengers pay me for the ride. You gave me back my trade, so I have to pay you.
+Vậy sông chạy về đâu mất rồi ạ? ⇒ Where did the river go, then?
+Xuống. Cứ đi theo tiếng thác. Nước mà quên đường thì nó toàn đi xuống. ⇒ Down. Just follow the sound of the falls. When water forgets its way, it always goes down.
+Tôi đang tập chèo trên cạn. Tới giờ đi được hai gang tay. ⇒ I'm practicing rowing on dry land. So far I've gone about two hand spans.
+Có con thuyền đang trôi... trong không khí! ⇒ There's a boat floating... in midair!
+Bám sát mạn thuyền nhé. Tôi vừa chèo qua cái thác. ⇒ Stay close to the side of the boat. I just rowed through the waterfall.
+Tôi nghe thấy sông. Nó ở dưới này, nó cuộn quanh thành phố này mà ngủ. ⇒ I can hear the river. It's down here, curled up asleep around this city.
+Con cá phía trước giữ nó sao? ⇒ The fish up ahead is holding it?
+Đừng gọi nó là quái. Đêm thành phố chìm, nó đội mái vòm lên lưng để dân có không khí mà thở. Ông tôi chở những người cuối cùng ra khỏi đây. Ông kể là nó nháy mắt chào. ⇒ Don't call her a monster. The night the city sank, she took the dome on her back so people would have air to breathe. My grandfather ferried the last of them out. He said she winked goodbye.
+Nó tưởng ngoài kia bão chưa tan. Chừng nào nó còn tưởng thế, nó sẽ còn giữ nước lại. ⇒ She thinks the storm out there hasn't passed. As long as she thinks so, she'll go on holding back the water.
+Vậy mình phải bảo nó là trời tạnh rồi! ⇒ Then we have to tell her the sky has cleared!
+Nó há miệng ra thì nhìn vào mắt nó, đừng nhìn vào răng. Răng thì nhiều lắm, đếm không kịp. ⇒ When she opens her mouth, look at her eyes, not her teeth. There are far too many teeth. You won't have time to count.
+Nó nháy mắt với tôi. Đúng như ông kể. ⇒ She winked at me. Just like my grandfather said.
+Cậu nghe kìa! Nó chảy rồi! Nó nhớ ra rồi! ⇒ Listen! It's flowing! It remembers!
+Thuyền anh nổi lên rồi kìa! Khoan, dây buộc đâu ạ? ⇒ Your boat is floating! Wait, where's the mooring rope?
+Tôi có buộc bao giờ đâu. Mười hai năm nó có trôi đi đâu mất. ⇒ I never tied it. In twelve years, it never drifted anywhere.
+Lên đi, tôi chở. Khách đầu tiên thì không lấy tiền. ⇒ Hop in, I'll take you. The first passenger rides free.
+Chúng tôi phải đi về phía lửa. ⇒ We have to go toward the fire.
+Phía tây kia hả. Nóng lắm. Tôi chở được tới chỗ nước bắt đầu sôi thôi. Đoạn còn lại, cậu nhớ rằng sau lưng cậu có một dòng sông. ⇒ West, then. It's very hot. I can only take you to where the water starts to boil. For the rest of the way, remember there's a river at your back.
+Hôm nay chở được ba con vịt với một ông già kể chuyện ma. Nghề đang lên. ⇒ Today I ferried three ducks and an old man who tells ghost stories. Business is picking up.
+Ngọc Trai ⇒ Pearl
+... ⇒ ...
+Chào bạn! Bạn tên gì? ⇒ Hello! What's your name?
+...! ⇒ ...!
+Bạn ấy chỉ gật thôi, SON. Bạn ấy có viên ngọc trong tay kìa. ⇒ She just nods, SON. Look, she has a pearl in her hands.
+Bạn ấy chỉ vào ba cái cửa cống. Rồi lăn viên ngọc... sang bên phải. Rồi sang bên trái. Rồi dừng ở giữa. ⇒ She's pointing at three sluice gates. Then she rolls the pearl... to the right. Then to the left. Then it stops in the middle.
+...!! ⇒ ...!!
+Gật mạnh lắm! Tớ nghĩ là mình đoán đúng rồi. Hoặc là bạn ấy đang nhảy. ⇒ That was a big nod! I think we guessed right. Either that or she's dancing.
+Viên ngọc lại lăn: phải, trái, rồi giữa. Bạn ấy kiên nhẫn ghê. ⇒ The pearl is rolling again: right, left, then middle. She's so patient.
+Nước chảy qua cả ba cửa! Thác đổ mạnh lên rồi! ⇒ Water is running through all three gates! The falls are roaring!
+...!!! ⇒ ...!!!
+Bạn ấy vỗ tay mà nước bắn hết vào tớ! ⇒ She's clapping and splashing water all over me!
+Bạn ấy đưa cho cậu cái bình. Bạn ấy chỉ lên trời, rồi chỉ xuống nước, rồi chỉ vào tim. ⇒ She's giving you a flask. She points at the sky, then at the water, then at her heart.
+Tôi hiểu. ⇒ I understand.
+Cậu hiểu á? Nghĩa là gì? ⇒ You do? What does it mean?
+Cảm ơn. ⇒ Thank you.
+Gật rồi! Sao cậu giỏi thế! ⇒ She nodded! How are you so good at this?
+Bạn ấy đang nghe thác. Mình đứng nghe cùng một lúc đi. ⇒ She's listening to the falls. Let's stand here and listen together for a bit.
+Chào. ⇒ Hi.
+BẠN ẤY NÓI RỒI! SON! Bạn ấy vừa NÓI! ⇒ SHE TALKED! SON! She just TALKED!
+Thôi, một chữ cũng được. Chữ đẹp mà. ⇒ Well, one word is enough. It's a lovely word.
+Người Gác Đèn ⇒ The Lamp Keeper
+Ai đó? Nói to lên. Tôi gác đèn, nên tôi nhìn xa thì giỏi, nhìn gần thì chịu. ⇒ Who's there? Speak up. I keep a lighthouse, so I see well far away and not at all up close.
+Con trai à. Tốt. Tôi cũng từng có một đứa ở ngoài khơi. ⇒ A boy, is it? Good. I had one too, out at sea.
+Đèn này tắt đúng đêm nó về. Tôi đã thắp lại mỗi đêm từ đó, nhưng bấc thì hết rồi. Tôi thắp bằng... thói quen. ⇒ This lamp went out the very night he was coming home. I've lit it every night since, but the wick is gone. I light it with... habit.
+Bấc đèn ở đâu ạ? ⇒ Where's the wick?
+Rơi xuống hang ngập phía dưới. Ở đó tối, tôi biết chứ. Tại tôi mà nó tối. ⇒ It fell into the flooded cave below. It's dark down there, I know. It's dark because of me.
+Đáy hang ngập, chính giữa. Bơi từ bong bóng này sang bong bóng kia. Đừng vội mà cũng đừng ngắm cảnh. ⇒ The bottom of the flooded cave, right in the center. Swim from one bubble to the next. Don't rush, but don't stop to admire the view either.
+Bấc... Đưa đây. Tay tôi run, nhưng tay nào thắp đèn mà chẳng run. ⇒ The wick... Give it here. My hands shake, but whose don't, when they light a lamp?
+Sáng rồi! Sáng xuống tận đáy luôn! ⇒ It's lit! It shines all the way to the bottom!
+Cậu có thấy thuyền nào không? ...Thôi, không cần trả lời. Đèn đâu phải để thấy thuyền. Đèn là để thuyền thấy. ⇒ Do you see any boats? ...No, you don't have to answer. A lamp isn't for seeing boats. A lamp is for boats to see.
+Cầm lấy viên ngọc này. Sóng đem tới, chắc là trả tiền đèn. ⇒ Take this pearl. The waves brought it. Payment for the light, I suppose.
+Đêm qua có người nháy đèn lại với tôi. Ở tít dưới sâu. Chắc là cá. Nhưng tôi cứ chào. ⇒ Last night someone blinked a light back at me. From way down deep. Probably a fish. I waved anyway.
+Con cá đó. Hóa ra nó nhìn thấy đèn của tôi suốt. Nó tưởng tôi giữ đèn cho nó. ⇒ That fish. It turns out she could see my lamp the whole time. She thought I was keeping it lit for her.
+Thế ông trả lời sao ạ? ⇒ And what did you tell her?
+Tôi bảo: ừ. ⇒ I said: yes.
+SON... mưa đang rơi lên. ⇒ SON... the rain is falling up.
+Nó đang về trời. ⇒ It's going home to the sky.
+Tớ mở miệng ra hứng mà chẳng được giọt nào. Phải trồng cây chuối mới uống được. ⇒ I opened my mouth to catch some and didn't get a drop. You'd have to do a handstand to drink it.
+Con hạc nước! Nó bay ngược dòng thác kìa! ⇒ A water crane! It's flying up the waterfall!
+Nó bay về đầu nguồn. ⇒ It's flying back to the source.
+Tớ chúc nó đừng quên đường. Ở đây hay quên lắm. ⇒ I hope it doesn't forget the way. Things forget so easily around here.
+Cá voi! Lần này thì có nước thật rồi! ⇒ A whale! And this time there's real water!
+Nó đang hát. ⇒ She's singing.
+Tớ nghe bằng bụng ấy. Nghe như "về nhà ăn cơm". ⇒ I can hear it with my tummy. It sounds like "come home, dinner's ready".
+Cái gì ầm ầm thế? Đập vỡ rồi! Nước tới kìa! ⇒ What's that rumbling? The dam broke! The water's coming!
+Ướt hết cả rồi. Tớ kêu xèo xèo luôn đây này. Đừng lo, tớ chưa tắt. ⇒ Everything's soaked. Listen, I'm sizzling. Don't worry, I haven't gone out.
+Nước không đẩy tôi ra nữa. ⇒ The water isn't pushing me away anymore.
+Cậu là lửa mà! Sao cậu không xèo? ⇒ But you're fire! Why aren't you sizzling?
+Nó bảo nó nhớ có một ngọn lửa từng sưởi cho nó. ⇒ It says it remembers a flame that once kept it warm.
+Cậu vừa đạp lên một giọt nước rồi bay đi! ⇒ You just stepped on a drop of water and flew!
+Tôi mượn sức nó. Nó đang định đi hướng kia sẵn rồi. ⇒ I borrowed its strength. It was already heading that way.
+Đừng giữ. Cứ để nó đưa đi. ⇒ Don't hold it. Let it carry you.
+Cánh hoa màu xanh biển! Bốn cánh rồi! Cậu có mùi như... như lúc tắm xong. ⇒ The sea-blue petal! That's four! You smell like... like just after a bath.
+Thơm à? ⇒ Is that good?
+Ừ! Trước đó cậu có mùi khét. ⇒ Yes! Before that you smelled burnt.
+Megalodon ⇒ Megalodon
+BÃO... CHƯA... TAN. VÀO TRONG... ĐI. ⇒ THE STORM... HASN'T... PASSED. GET... INSIDE.
+Nó đang che cho mấy ngôi nhà trống kìa. Nó không biết là chẳng còn ai trong đó. ⇒ She's shielding those empty houses. She doesn't know there's nobody left in them.
+NƯỚC... LẠI LÊN. GIỮ... LẤY... VÒM. ⇒ THE WATER... IS RISING AGAIN. HOLD... UP... THE DOME.
+Nó há miệng kìa! Nhiều răng quá, SON ơi! ⇒ She's opening her mouth! So many teeth, SON!
+TA... CÒN... ĐỘI ĐƯỢC. TA... CÒN... ⇒ I CAN... STILL... CARRY IT. I CAN... STILL...
+Nó mệt lắm rồi mà nó không chịu buông! ⇒ She's so tired, and she still won't let go!
+TRỜI... SÁNG... CHƯA? ⇒ IS IT... MORNING... YET?
+Sáng rồi. Mọi người về bờ hết rồi. ⇒ It's morning. Everyone made it back to shore.
+Tốt... Lưng ta... mỏi quá. ⇒ Good... My back... is so tired.
+Nó nháy mắt kìa, SON! Nháy lại đi, nhanh lên! ⇒ She's winking, SON! Wink back, quick!
+Nhật ⇒ Nhat
+Dừng ở đó. Cậu là lửa. ⇒ Stop right there. You're fire.
+Ừ, nhưng mà cậu là lửa. Tôi nhìn ra ngay. Bà tổ của tôi là người đầu tiên thắp được nó. ⇒ Yes, but you're fire. I can tell. My great-ancestor was the first person who ever lit one.
+Người đầu tiên luôn á? Của cả thế giới? ⇒ The very first? In the whole world?
+Bà bị lạnh tay. Em bà lạnh hơn. Thế là bà cọ hai cái que vào nhau suốt một đêm. Chuyện chỉ có vậy thôi. ⇒ Her hands were cold. Her little sister's were colder. So she rubbed two sticks together all night long. That's all there is to the story.
+Ngọn lửa đó lớn lên, mọc cánh, rồi thành Hỏa Phượng. Giờ nó đốt mọi thứ. Nó đốt cả nhà tôi, mà nhà tôi là nhà nó. ⇒ That fire grew up, grew wings, and became the Phoenix. Now she burns everything. She even burned my house, and my house is her house.
+Bà để lại một hòn than. Hòn than đầu tiên. Tôi làm rơi nó ngoài đồng tro lúc bỏ chạy. Tôi chưa bao giờ nói chuyện này với ai. ⇒ My ancestor left one coal. The very first coal. I dropped it in the ash fields when I ran away. I've never told anyone.
+Ở đồng tro có một mỏm đá treo trên hồ lửa. Khí nóng nâng cậu lên được. Tôi thì... tôi sợ lửa. Buồn cười nhỉ. Con cháu nhà thắp lửa đấy. ⇒ In the ash fields there's a rock hanging over the lake of fire. The hot air can lift you there. As for me... I'm scared of fire. Funny, isn't it? A child of the family that lit it.
+Nó đây. Bé thế này thôi à? Hồi nhỏ tôi nhớ nó to bằng cái đầu tôi. ⇒ Here it is. Is it really this small? When I was little I remember it being as big as my head.
+Hồi đó đầu bạn bé hơn mà. ⇒ Your head was smaller back then.
+Nó còn ấm, SON ạ. Mấy nghìn năm rồi mà vẫn ấm. ⇒ It's still warm, SON. Thousands of years, and it's still warm.
+Cậu cầm đi. Cầm thật ấy. Lõi của nó là một mẩu tim đất, bà tôi bảo thế. Tôi chỉ cần giữ câu chuyện là đủ. ⇒ You take it. I mean it. There's a piece of the earth's heart in its core, my grandmother used to say. Keeping the story is enough for me.
+Tôi sẽ đi lên miệng lửa. Tôi sẽ đi chậm, và tôi sẽ run suốt dọc đường. Nhưng tôi sẽ đi. ⇒ I'm going up to the mouth of fire. I'll go slowly, and I'll shake the whole way there. But I'm going.
+Có ai đang tới. Đi mà run bần bật ấy. ⇒ Someone's coming. Walking and shaking like a leaf.
+Tôi... tới rồi. Đừng nhìn đầu gối của tôi. ⇒ I... made it. Don't look at my knees.
+Nó ở trong đó. Hồi bé tôi được nó ru ngủ. Nó khép cánh lại quanh cái nôi, và cả mùa đông tôi không biết lạnh là gì. ⇒ She's in there. When I was little she used to rock me to sleep. She'd fold her wings around my cradle, and all winter long I never knew what cold was.
+Vì sao nó đốt mọi thứ? ⇒ Why does she burn everything?
+Bacterian ăn hết hơi ấm. Người ta kêu lạnh. Nó nghe thấy, nên nó cháy to hơn. Người ta kêu nóng, kêu đau, nhưng nó chỉ còn nghe được chữ lạnh. ⇒ The Bacterians ate all the warmth. People cried out that they were cold. She heard them, so she burned bigger. They cried out that it was hot, that it hurt, but the only word she could still hear was cold.
+Nó sợ nếu nó nhỏ lại thì tất cả chúng tôi sẽ chết cóng. Cậu là lửa. Cậu bảo nó đi. Lửa nhỏ thì vẫn là lửa. ⇒ She's afraid that if she gets smaller, we'll all freeze to death. You're fire. You tell her. A small fire is still a fire.
+Nó vỗ cánh theo nhịp ru. Một, hai, nghỉ. Một, hai, nghỉ. Nhảy vào nhịp nghỉ ấy. ⇒ Her wings beat to the lullaby. One, two, rest. One, two, rest. Jump on the rest.
+Tôi hết run rồi. Cậu xem này, tay tôi đứng yên. ⇒ I've stopped shaking. Look, my hands are perfectly still.
+Nó đậu trên mái nhà tôi. Bé bằng con gà. Nó sưởi vừa đúng một căn phòng. ⇒ She's roosting on my roof. She's the size of a chicken. She warms exactly one room.
+Bằng con gà thôi á? Cho tớ xem với! ⇒ Only as big as a chicken? Let me see!
+Nó mổ đấy. Yêu mới mổ. ⇒ She pecks. Only people she loves.
+SON này. Năm cánh hoa của cậu sáng hết rồi. Lúc nãy đất dưới chân tôi thở một cái, như thể có gì đó rất to vừa nhận ra là cậu đang tới. ⇒ SON. All five of your petals are lit. A moment ago the ground under my feet took a breath, as if something very big had just noticed that you're coming.
+Tôi biết. Tôi cũng nghe thấy. ⇒ I know. I felt it too.
+Lối xuống ở phía tây khu rừng. Nếu lạnh thì nghĩ tới bà tổ của tôi. Hai cái que, một đêm. ⇒ The way down is on the west side of the forest. If you get cold, think of my ancestor. Two sticks, one night.
+Tôi đang tập nhóm bếp. Hôm nay cháy có một góc áo. Tiến bộ rồi. ⇒ I'm learning to light the stove. Today I only burned one corner of my shirt. That's progress.
+Thợ Pháo ⇒ Firework Maker
+Đừng hắt hơi! ...Được rồi, giờ thì hắt đi. Chào hai cậu, tôi làm pháo hoa. ⇒ Don't sneeze! ...Okay, now you can sneeze. Hello, you two. I make fireworks.
+Pháo hoa! Loại nổ đùng đùng á? ⇒ Fireworks! The kind that goes boom?
+Loại nở. Nổ thì ai cũng làm được. Tôi có quả pháo cuối cùng, để dành cho ngày trời hết khói. Nhưng cuộn ngòi thì rơi mất, trên cái bệ đá sau hồ lửa rộng. ⇒ The kind that blooms. Anyone can do boom. I have one last shell, and I'm saving it for the day the smoke clears. But I dropped my roll of fuse, on the stone ledge past the wide lake of fire.
+Trời hết khói thì anh bắn à? ⇒ So when the smoke clears, you'll set it off?
+Tôi hứa với cả xóm thế. Xóm không còn ai, nhưng lời hứa thì vẫn còn nguyên. ⇒ I promised the whole neighborhood. There's no neighborhood anymore, but the promise is still in one piece.
+Cuộn ngòi buộc nơ đỏ. Tôi buộc nơ cho mọi thứ dễ cháy. Để nhớ mà cẩn thận. ⇒ The fuse has a red bow on it. I tie a bow on everything that burns easily. It reminds me to be careful.
+Nơ vẫn còn! Khô ráo! Cậu tuyệt vời! ⇒ The bow is still on! And it's bone dry! You're wonderful!
+Tôi sẽ lắp nó ngay. À, cầm mấy cái này. Đồ bỏ đi của tôi, nhưng quái giẫm vào thì nó không nghĩ là đồ bỏ đi đâu. ⇒ I'll fit it right away. Oh, and take these. They're my rejects, but monsters that step on them won't think they're rejects.
+Tôi ngồi canh trời. Hôm nào thấy đúng một ngôi sao là tôi bắn. ⇒ I'm sitting here watching the sky. The day I can see even one star, I'll light it.
+Cậu thấy không? Cậu có thấy không?! Nó nở kín cả trời! Tôi khóc tới mức suýt dập tắt quả thứ hai! ⇒ Did you see? Did you see?! It bloomed across the whole sky! I cried so hard I almost put out the second one!
+Hóa ra có quả thứ hai! ⇒ So there was a second one!
+Luôn luôn có quả thứ hai. ⇒ There's always a second one.
+Tro Bay ⇒ Old Flyash
+Uuuu... Ta là hồn ma của đồng tro... Hãy run sợ... ⇒ Oooooh... I am the ghost of the ash fields... Tremble in fear...
+Chào ông ạ! ⇒ Hello, sir!
+Cháu không run à? Dạo này chẳng ai run cho ông cả. ⇒ You're not trembling? Nobody trembles for me these days.
+Ông kể chuyện ma ngày xưa. Bọn trẻ ngồi quanh ba đống lửa, ông kể tới đoạn hay thì cả ba cùng phụt sáng. Hồi đó ông chỉ có mỗi nghề ấy. ⇒ I used to tell ghost stories. The children sat around three fires, and whenever I got to the good part, all three would flare up at once. That was the only trade I had.
+Giờ lửa tắt hết. Mà kể chuyện ma trong bóng tối thì tối quá, ông tự sợ. Cháu thắp cả ba lên giúp ông với. Phải nhanh, gió ở đây tính hay thổi phù một cái. ⇒ Now the fires are out. And telling ghost stories in the dark is too dark, I scare myself. Light all three for me, would you? Be quick, the wind here likes to go puff.
+Đánh vào chậu lửa là nó cháy. Cả ba phải cùng sáng thì mới ra không khí. Chạy nhanh lên, một ngọn cháy chừng tám giây thôi. ⇒ Hit a fire bowl and it will light. All three have to burn together to set the mood. Run fast, each one lasts about eight seconds.
+VÀ RỒI... CÁNH CỬA... MỞ RA! ⇒ AND THEN... THE DOOR... SWUNG OPEN!
+Á! ⇒ Aah!
+Kêu rồi! Có đứa kêu rồi! Ôi, ông hạnh phúc quá. ⇒ A scream! Somebody screamed! Oh, I'm so happy.
+Chuyện này ông chưa kể ai. Ngày xưa có một người đàn bà gieo một bông hoa xuống tận đáy Trái Đất. Bà gieo cả một hạt thứ sáu, bé tí, lép kẹp, không ai biết để làm gì. ⇒ I've never told anyone this one. Once there was a woman who planted a flower at the very bottom of the Earth. She planted a sixth seed too, tiny, hollow, and no one knew what it was for.
+...Hạt lép ạ? ⇒ ...A hollow seed?
+Người ta hỏi, bà bảo: hoa thì có cánh, nhưng cánh phải mọc quanh một cái gì đó chứ. ⇒ When people asked, she said: a flower has petals, but petals have to grow around something.
+SON... Chuyện này không giống chuyện ma lắm. ⇒ SON... This doesn't sound much like a ghost story.
+Chuyện ma hay là chuyện làm người ta nổi da gà. Cầm lấy cái bình này. Ông uống không được, uống vào nó cứ rơi qua người ông. ⇒ A good ghost story is one that gives you goosebumps. Here, take this flask. I can't drink it, it just falls right through me.
+Tối nay ông kể chuyện "Con than biết đi". Có thật đấy, nó đang đứng trước mặt ông này. ⇒ Tonight I'm telling "The Ember That Could Walk". It's a true story. It's standing in front of me.
+Ông lên tận đây xem phượng ngủ. Ông định kể cho nó nghe một chuyện ma. Chuyện nhẹ thôi. ⇒ I came all the way up here to see the phoenix asleep. I was going to tell her a ghost story. A gentle one.
+Một con chim lửa! Nó nở ra từ khói kìa! ⇒ A bird of fire! It's hatching out of the smoke!
+Nó đang tìm ai đó. ⇒ It's looking for someone.
+Cái bóng của nó che lên mấy căn nhà cháy. Như kiểu nó đang ấp ấy. ⇒ Its shadow covers those burned houses. It's like it's sitting on eggs.
+Cuốn sách bằng tàn lửa! Trang nào cũng vẽ một cái bếp. ⇒ A book made of embers! There's a kitchen drawn on every page.
+Mỗi trang là một nhà. ⇒ Every page is a home.
+Trang cuối trống. Chắc là để dành cho mình. ⇒ The last page is empty. It must be saved for us.
+Cây cháy đổ kìa! Nó đổ dây chuyền luôn! ⇒ That burned tree is falling! It's knocking down the next one!
+Tớ là than mà tớ còn thấy nóng. Khu rừng này quá đáng thật. ⇒ I'm an ember and even I think it's hot. This forest is really too much.
+Lưng tôi vừa mọc ra cái gì đó. ⇒ Something just grew out of my back.
+Cánh! Cánh bằng lửa! Hơi nóng nâng cậu lên kìa! ⇒ Wings! Wings of fire! The hot air is lifting you up!
+Nó bảo đừng vùng vẫy. Cứ dang tay ra. ⇒ It's telling me not to struggle. Just hold out my arms.
+Lửa trong tôi không còn gào nữa. Nó hát. ⇒ The fire in me isn't screaming anymore. It's singing.
+Cánh hoa thứ năm! Năm cánh đủ rồi! Cậu có mùi như bếp nhà ai lúc năm giờ chiều. ⇒ The fifth petal! You have all five! You smell like somebody's kitchen at five in the afternoon.
+Tôi thích mùi đó. ⇒ I like that smell.
+Tớ cũng thế. Tớ thích từ trước khi tớ biết nó là mùi gì. ⇒ Me too. I liked it before I knew what it was.
+Hỏa Phượng ⇒ The Phoenix
+LẠNH... AI... ĐANG... LẠNH? ⇒ COLD... WHO... IS... COLD?
+Con không lạnh nữa! Mẹ phượng ơi, con không lạnh! ⇒ I'm not cold anymore! Mother Phoenix, I'm not cold!
+Nó không nghe thấy. Lửa của nó kêu to quá. ⇒ She can't hear. Her own fire is too loud.
+TA... CHÁY... THÊM... CHO. ⇒ I'LL... BURN... BRIGHTER... FOR YOU.
+Nó vỗ cánh rồi! Một, hai, nghỉ! Nhảy theo nhịp đi! ⇒ She's beating her wings! One, two, rest! Jump with the rhythm!
+ĐỪNG... TẮT. TA... KHÔNG ĐƯỢC... TẮT. ⇒ DON'T... GO OUT. I... MUST NOT... GO OUT.
+Nó sợ kìa, SON. Nó sợ hệt như tớ hồi đầu. ⇒ She's scared, SON. She's scared, just like I was at the beginning.
+NẾU TA... NHỎ LẠI... CÁC CON... CÓ LẠNH KHÔNG? ⇒ IF I... GROW SMALL... WILL MY CHILDREN... BE COLD?
+Lửa nhỏ thì người ta mới ngồi lại gần được. ⇒ When a fire is small, people can sit close to it.
+...À. Ta... quên mất. Ngồi... gần. ⇒ ...Oh. I... had forgotten. Sitting... close.
+Nó bé lại rồi. Bé xíu. Ấm ghê. ⇒ She's small again. So tiny. So warm.
+Tôi đi cùng rễ cây xuống được tới đây thôi. Cả khu rừng gửi cho cậu một câu: cứ thở đều. ⇒ I came with the roots, and this is as far down as they go. The whole forest sends you one message: just keep breathing.
+Ta... chạy đấy. Lần đầu... trong đời. Đừng... kể ai. Cháu... đứng vững nhé. ⇒ I... ran. For the first time... in my life. Do not... tell anyone. Stand... firm, child.
+Sông nào rồi cũng xuống tới đây cả. Lúc về, cậu cứ xuôi theo tôi. Tôi đợi. Tôi quen đợi rồi. ⇒ Every river gets down here in the end. When you're ready to go back, just ride along with me. I'll wait. I'm used to waiting.
+Con phượng nằm trong áo tôi này, nó đòi đi. Hai cái que, một đêm. Cậu nhớ chưa? ⇒ The phoenix is inside my shirt, she insisted on coming. Two sticks, one night. Remember?
+Cậu về rồi. Em gái ta gieo một bông hoa xuống đáy Trái Đất, và ta cứ tưởng nó gieo cho Trái Đất. ⇒ You're back. My sister planted a flower at the bottom of the Earth, and all this time I thought she had planted it for the Earth.
+Nó gieo cho cậu đấy. Để cậu có chỗ mà về. ⇒ She planted it for you. So you would have somewhere to come home to.
+Năm bông hoa ánh sáng... Mỗi bông một màu. Chúng nó xoay quanh một chỗ trống kìa. ⇒ Five flowers of light... A different color each. They're circling an empty place.
+Thiếu nhụy hoa. ⇒ The heart of the flower is missing.
+Ừ... Bé nhỉ, chỗ trống ấy. Bé bằng tớ. ⇒ Yeah... It's small, isn't it, that empty place. As small as me.
+SON này. Dừng lại chút được không? ⇒ SON. Can we stop for a second?
+Tớ nghĩ ra rồi. Hạt thứ sáu ấy. Cái hạt lép trong túi áo ấy. ⇒ I figured it out. The sixth seed. The hollow one, in the pocket.
+Là cậu. ⇒ It's you.
+Tớ cứ tưởng tớ là đốm than rơi ra lúc cậu nở. Hóa ra tớ là chỗ mà mấy cánh hoa phải mọc quanh. ⇒ I always thought I was a spark that fell off when you bloomed. It turns out I'm the thing the petals were meant to grow around.
+Tớ sợ lắm. Bé Hạt bảo nứt ra thì hơi nhột. Nhưng tớ không sợ nhột. Tớ sợ... xong rồi thì cậu đi một mình. ⇒ I'm really scared. Little Seed said cracking tickles a bit. But I'm not scared of tickling. I'm scared that... afterward, you'll be walking alone.
+Tôi chưa bao giờ đi một mình. ⇒ I've never walked alone.
+...Ừ. Ừ nhỉ. Vậy đi thôi. Đi nhanh kẻo tớ đổi ý. ⇒ ...Yeah. That's right, you haven't. Let's go, then. Quick, before I change my mind.
+Hỗn Mang Lõi ⇒ The Core Chaos
+ĐÓI. ⇒ HUNGRY.
+Nó mặc giáp của cả năm vùng. Nó ăn mà chẳng no được cái gì cả. ⇒ It's wearing armor from all five lands. It eats and eats and nothing ever fills it.
+Giáp nó đổi màu thì mình đổi vũ khí. ⇒ When its armor changes color, we change weapons.
+NỮA. NỮA. NỮA. ⇒ MORE. MORE. MORE.
+Nó bắt chước con vượn! Rồi con rết! Mình đánh mấy con này rồi, mình biết hết! ⇒ It's copying the ape! And the centipede! We've fought all of these before, we know every one!
+KHÔNG... ĐẦY. KHÔNG BAO GIỜ... ĐẦY. ⇒ NOT... FULL. NEVER... FULL.
+Mẹ cậu bảo đừng thắng nó. SON... tớ biết phải làm gì rồi. ⇒ Your mother said not to defeat it. SON... I know what to do.
+CÁI... GÌ... ĐÂY? ⇒ WHAT... IS... THIS?
+Một bông hoa. Cho ngươi. ⇒ A flower. For you.
+KHÔNG... ĂN... ĐƯỢC. ⇒ CAN'T... EAT... IT.
+Không phải để ăn đâu. Để ngửi thôi. Thử đi, thơm lắm. ⇒ It's not for eating. It's just for smelling. Try it, it's lovely.
+À... Hết... đói... rồi. ⇒ Oh... Not... hungry... anymore.
+Nó tan ra thành phấn hoa kìa... ⇒ It's dissolving into pollen...
+Đấy. Chỗ của tớ. ⇒ There. That's my place.
+Cậu có chắc không? ⇒ Are you sure?
+Không. Nhưng tớ có mặt. ⇒ No. But I'm here.
+Nứt rồi này... Nhột thật! Ha ha! Bé Hạt nói đúng! ⇒ I'm cracking... It really does tickle! Ha ha! Little Seed was right!
+SON ơi, tớ thấy hết! Mien đang tưới cây! Bác Thạch vừa bước một bước! Anh Lưu chở vịt! ⇒ SON, I can see everything! Mien is watering the plants! Boulder just took a step! Luu is ferrying ducks!
+Tớ để lại đây một nửa thôi nhé. Trong này chật, mà nửa kia thì đã hứa đi với cậu rồi. ⇒ I'm only leaving half of me here, okay? It's cramped in here, and the other half already promised to go with you.
+...Cảm ơn cậu, Lép. ⇒ ...Thank you, Lep.
+Tớ hết lép rồi! À mà cứ gọi tớ là Lép. Tớ quen rồi. ⇒ I'm not hollow anymore! But keep calling me Lep. I'm used to it.
+Cậu về rồi! Tớ mọc lên ở đây trước, đợi cậu nãy giờ. Tớ có HAI cái lá này, thấy không? ⇒ You're back! I sprouted here first and I've been waiting all this time. I have TWO leaves, see?
+Cái thứ hai mọc lệch. ⇒ The second one is crooked.
+Lệch mới đẹp! ⇒ Crooked is prettier!
+Mọi người bảo Trái Đất thở lại rồi. Tớ biết, vì tớ đang nằm trong ngực nó mà. Nó thở nhột lắm. ⇒ Everyone says the Earth is breathing again. I know, because I'm lying inside its chest. It tickles when it breathes.
+Giờ mình đi đâu? ⇒ Where do we go now?
+Về nhà. ⇒ Home.
+Nhà ở đâu? ⇒ Where's home?
+Ở chỗ có mùi bếp lúc năm giờ chiều. ⇒ Where it smells like a kitchen at five in the afternoon.
+À! Tớ ngửi thấy rồi. Lối này! ⇒ Oh! I can smell it. This way!
+Tớ vẫn ở đây mà. Cả ở kia nữa. Và ở dưới đó nữa. Tớ nhiều lắm. ⇒ I'm still here. And over there too. And down there too. There's a lot of me.
+Cậu về kịp rồi. Nghe thấy không? Đất đang run, mà không phải tại tôi già. ⇒ You're back just in time. Hear that? The ground is shaking, and it isn't because I'm old.
+Chúng ngửi thấy hai cánh hoa sáng. Cả bầy đang kéo xuống thung lũng. ⇒ They've caught the scent of two shining petals. The whole horde is coming down into the valley.
+Tôi mang phấn hoa theo đây. Không giỏi đánh nhau, nhưng tôi giỏi băng bó. ⇒ I brought pollen with me. I'm not good at fighting, but I'm good at bandages.
+Chúng còn sống thì chúng còn hút Đài Hoa. Đứng gần thì hút nhanh hơn, nên kéo chúng ra xa nha! ⇒ As long as they're alive they'll keep draining the shrine. The closer they are, the faster they drain it, so lure them away!
+Khi nào sẵn sàng thì đánh cái chuông bên phải đài hoa. Không ai giục cậu cả. ⇒ When you're ready, strike the bell to the right of the flower shrine. Nobody's rushing you.
+Hết rồi. Tôi đếm lại hai lần, vì tôi không tin. ⇒ It's over. I counted twice, because I didn't believe it.
+Đài hoa còn sáng. Nhỏ thôi, nhưng còn sáng. ⇒ The shrine is still lit. Just a little, but it's lit.
+Bốn mươi năm tôi ngồi đây một mình canh nó. Hôm nay là lần đầu tôi thấy chật chỗ. Dễ chịu lắm. ⇒ For forty years I've sat here and watched over it alone. Today is the first time it's ever felt crowded. It's very nice.
+Chúng sẽ quay lại. ⇒ They'll come back.
+Ừ. Mà mình thì vẫn ở đây. ⇒ Yes. And we'll still be here.
+Có chuyện này tôi thấy lúc chúng rút đi. Vài con không chạy. Chúng nuốt lẫn nhau, rồi đổi màu. ⇒ There's something I saw as they were pulling back. A few of them didn't run. They swallowed one another, and changed color.
+Một con mang hai hệ thì không có hệ nào khắc được lâu. Đợi nó đổi màu xong hãy ra đòn. ⇒ A creature with two elements has no lasting weakness. Wait until it has finished changing color, then strike.
+Tớ sẽ chấm đỏ trên bản đồ chỗ nào có chúng. Mở bản đồ bằng phím {M} đó. ⇒ I'll put red dots on the map where they are. You open the map with {M}, remember.
+Tôi chèo một mạch từ bến về đây. Chúng đi dọc theo bờ suối, đông tới mức nước phải tránh sang bên. ⇒ I rowed from the landing without stopping once. They're coming along the stream, so many that the water has to step aside.
+Tôi đã xếp đá quanh đài. Sẽ đỡ được vài đòn. Đá thì không hứa nhiều hơn thế. ⇒ I have set stones... around the shrine. They will take... a few blows. Stones do not promise... more than that.
+Lần này đủ bốn hệ. Trụ từ của tôi giữ chân chúng được mấy nhịp thở, cậu dùng cho khéo. ⇒ Four elements this time. My magnet pylons will hold them for a few breaths. Make good use of it.
+Còn tôi thì vẫn băng bó. Lần này tôi mang gấp đôi. ⇒ And I'm still on bandages. I brought twice as many this time.
+Chuông ở chỗ cũ. Đánh đi, con trai. Tụi tôi đứng sau lưng cậu. ⇒ The bell is where it was. Ring it, my boy. We're right behind you.
+Nước lặng rồi. Tôi nghe được tiếng mình thở. ⇒ The water's gone still. I can hear myself breathe.
+Tảng đá thứ ba bị mẻ một góc. Tôi sẽ để nguyên vậy. Nó có chuyện để kể rồi. ⇒ The third stone... has a chip in it. I will leave it... that way. It has a story... to tell now.
+SON này, hồi mới gặp cậu, tụi mình có hai người. Tớ vừa đếm lại, tớ đếm phải dùng cả hai tay. ⇒ You know, SON, when we first met there were two of us. I just counted again, and I needed both hands.
+Cậu làm gì có tay. ⇒ You don't have hands.
+Thì tớ đếm mượn tay cậu. ⇒ So I borrowed yours.
+Năm con hai màu, cậu dọn sạch cả năm. Lúc tan ra, trông chúng nhẹ nhõm hơn tôi tưởng. ⇒ Five creatures of two colors, and you took care of all five. When they came apart they looked more relieved than I expected.
+Mang hai thứ trái nhau trong một cái bụng thì mệt lắm. Tôi biết. Cầm lấy cái này, tôi để dành cho người chịu ngồi nghe. ⇒ It's exhausting to carry two opposite things in one belly. I would know. Take this. I was saving it for someone willing to sit and listen.
+Cậu đọc hết rồi hả? Cả mười tám mảnh? ⇒ You read them all? All eighteen shards?
+Bà ấy gọi tôi là con trai. ⇒ She called me her son.
+Còn tớ thì bà ấy cất trong túi áo. Hạt lép. Người ta hay bỏ hạt lép đi, mà bà ấy không bỏ. ⇒ And me, she kept in her pocket. A hollow seed. People throw hollow seeds away, and she didn't.
+Vậy tụi mình là anh em. ⇒ Then we're brothers.
+Ừ. Tớ nghĩ tớ biết từ lâu rồi, mà tớ đợi cậu tự đọc. Đi với tớ một chút không? Có chỗ này tớ muốn cậu xem. ⇒ Yeah. I think I've known for a long time, but I wanted you to read it yourself. Take a little walk with me? There's a place I want you to see.
+Ngày mai tụi mình trồng gì? Không cần cứu ai hết. Chỉ trồng thôi. ⇒ What should we plant tomorrow? No saving anyone. Just planting.
+Năm giọt sương. Cậu có biết không, người thợ rèn xây năm ngôi đền ấy cho sáu đứa con chạy chơi. ⇒ Five drops of dew. Did you know? The smith who built those five temples made them for six children to run around in.
+Chạy chơi. Với dung nham? ⇒ Run around in. With lava?
+Ông ấy là một người cha rất tệ trong khoản chọn đồ chơi. Nhưng lần nào cũng đứng đợi ở cửa ra. ⇒ He was a terrible father when it came to picking toys. But every single time, he stood waiting at the way out.
+Vậy lúc tụi mình ra tới nơi, có ai đứng đợi không? ⇒ And when we came out, was anyone waiting?
+Hôm nay thì có. Tôi đây. ⇒ Today there was. Here I am.
+Lò rèn đỏ lửa. Vườn thơm mùi thuốc. Tháp sáng đèn. Tôi cứ tưởng mình ngủ quên. ⇒ The forge is glowing. The garden smells of medicine. The tower is lit. I thought I had dozed off.
+Mọi người cùng dựng. Tôi chỉ đi nhặt đá. ⇒ We all built it together. I only picked up stones.
+Ngày xưa người ta cũng nói vậy, rồi mỗi người giữ một ngọn lửa cho riêng mình. Vì thế Lõi mới tắt. ⇒ They used to say that in the old days too, and then everyone kept a flame just for themselves. That's how the Core went out.
+Còn bây giờ thì năm ngọn lửa chung một sân! ⇒ And now there are five flames in one yard!
+Ừ. Bấy nhiêu là đủ để một nơi được gọi là nhà. Cầm lấy, SON. Chủ nhà thì phải khỏe. ⇒ Yes. That much is enough for a place to be called home. Take this, SON. The head of the house has to stay strong.
+Đóa Hoa Trong Tro Tàn ⇒ A Flower in the Ashes
+Tìm đường lên mặt đất ⇒ Find a way up to the surface
+Ánh sáng ở trên cao, phía bên phải. Cứ đi về phía nào ấm dần lên ấy. ⇒ The light is high up, on the right. Just go whichever way gets warmer.
+Nói chuyện với người canh đài hoa ⇒ Talk to the keeper of the flower shrine
+Có một ông cụ ngồi cạnh bông hoa đá lớn, đi về bên phải là gặp. ⇒ There's an old man sitting by the big stone flower. Go right and you'll find him.
+Nung chảy cổng thép phía đông ⇒ Melt the steel gate in the east
+Cổng thép ở cuối vùng đất này, phía đông. Cứ đánh vào nó, lửa của cậu nung chảy được. ⇒ The steel gate is at the far east end of this land. Keep hitting it, your fire can melt it.
+Bạc Lạnh Tầng Mây ⇒ Cold Silver Above the Clouds
+Băng qua ngoại ô, tìm xưởng giả kim ⇒ Cross the outskirts and find the alchemy works
+Phố trên bị chặn rồi. Xuống cống, đi về phía đông, rồi leo lên lại là tới xưởng. ⇒ The streets above are blocked. Go down into the sewer, head east, then climb back up and you're at the works.
+Tìm người thợ rèn trong xưởng ⇒ Find the smith in the works
+Tớ nghe tiếng ai gõ song sắt ở tầng đáy xưởng, phía tây sân đúc. ⇒ I heard someone knocking on iron bars on the lowest floor of the works, west of the casting yard.
+Nói chuyện với Kiem ⇒ Talk to Kiem
+Anh thợ rèn ra khỏi lồng rồi kìa, lại hỏi chuyện đi. ⇒ The smith is out of his cage. Go ask him what's going on.
+Lấy ấn Bám Tường ở Thư Viện ⇒ Get the Magnetic Grip seal in the Library
+Cửa Thư Viện ở phía tây xưởng, bị chốt thép. Ấn nằm ở góc tây phòng đọc lớn. ⇒ The Library door is on the west side of the works, bolted with steel. The seal is in the west corner of the great reading room.
+Lấy nguyên tố Kim ở Kho Vũ Khí ⇒ Get the element of Metal in the Armory
+Từ phòng ấn, bám tường leo lên gác mái Thư Viện, bên kia là Kho Vũ Khí. Hạ tên giữ ấn thì lấy được Kim. ⇒ From the seal room, climb the wall up to the Library attic. The Armory is on the other side. Beat the seal guardian and Metal is yours.
+Cắt xích, xuống Đại Tàn Tích ⇒ Cut the chains and go down to the Great Ruin
+Đổi sang vũ khí mang Kim rồi đánh vào cổng xích ở phía đông kho, sau đó xuống tận đáy. ⇒ Switch to the weapon that carries Metal and hit the chained gate east of the Armory, then go all the way down.
+Hạ Goblin Thép Khổng Lồ ⇒ Defeat the Giant Steel Goblin
+Nó ở lò phản ứng, cuối Đại Tàn Tích. Phá hết tinh thể xanh thì nó gục, lúc đó đánh vào lõi trên ngực. ⇒ It's in the reactor, at the end of the Great Ruin. Break all the blue crystals and it collapses. Then hit the core in its chest.
+Lấy lại Lõi Kim ⇒ Take back the Metal Core
+Lõi Kim ở ngay sau lưng nó, phía bên phải. ⇒ The Metal Core is right behind it, on the right.
+Trở về vùng đất hoang, gặp Oru ⇒ Return to the wasteland and see Oru
+Mình về thôi! Ông Oru đang chờ ở bông hoa đá. ⇒ Let's go home! Oru is waiting by the stone flower.
+Búa Của Kiem ⇒ Kiem's Hammer
+Tìm cây búa trong Kho Vũ Khí (gác trên) ⇒ Find the hammer in the Armory (upper floor)
+Búa của Kiem ở gác trên Kho Vũ Khí, leo tường mới tới. ⇒ Kiem's hammer is on the upper floor of the Armory. You have to climb walls to get there.
+Mang búa về cho Kiem ⇒ Bring the hammer back to Kiem
+Có búa rồi, về lò rèn trong xưởng thôi. Dịch chuyển bằng đài hoa cho nhanh. ⇒ We have the hammer, so back to the forge in the works. It's faster to travel by flower shrine.
+Mảnh Hồi Ức ⇒ Memory Shards
+Đọc bia ở Ngoại Ô ⇒ Read the tablet in the Outskirts
+Có tấm bia ở tầng trên Ngoại Ô, gần lối vào. ⇒ There's a tablet on an upper floor of the Outskirts, near the entrance.
+Đọc bia ở Xưởng Giả Kim ⇒ Read the tablet in the Alchemy Works
+Tấm bia thứ hai ở tầng trên Xưởng Giả Kim. ⇒ The second tablet is on an upper floor of the Alchemy Works.
+Đọc bia ở Kho Vũ Khí ⇒ Read the tablet in the Armory
+Tấm thứ ba ở ngay sau phòng của tên giữ ấn, trong Kho Vũ Khí. ⇒ The third is just past the seal guardian's room, in the Armory.
+Kể lại cho Oru ⇒ Tell Oru about them
+Đủ ba tấm rồi. Ông Oru chắc muốn nghe lắm. ⇒ That's all three. I bet Oru really wants to hear them.
+Một Nhánh Cỏ ⇒ A Stem of Grass
+Hái một nhánh Cỏ Tro cho ông Vùi ⇒ Pick a stem of Ashgrass for Old Cinder
+Cỏ Tro là bụi xám sát vách, đi ngang là hái được. Rồi quay lại chỗ ông Vùi. ⇒ Ashgrass is the gray clump close to the wall. You can pick it just by walking past. Then go back to Old Cinder.
+Cãi Nhau Với Đất ⇒ Arguing with the Soil
+Mang cho Mien ba nhánh Cỏ Tro ⇒ Bring Mien three stems of Ashgrass
+Cỏ Tro mọc ở Lòng Than và Đất Hoang. Đủ ba nhánh thì về chỗ Mien, gần cái cây khô. ⇒ Ashgrass grows in the Ember Hollow and the Wasteland. Once you have three, go to Mien, near the dead tree.
+Mang cho Mien hai Hoa Gỉ và một Địa Y Bạc ⇒ Bring Mien two Rustblooms and one Silver Lichen
+Hoa Gỉ có ở Ngoại Ô và Xưởng. Địa Y Bạc thì ở Thư Viện, Kho Vũ Khí, Đại Tàn Tích. ⇒ Rustbloom is in the Outskirts and the Works. Silver Lichen is in the Library, the Armory and the Great Ruin.
+Gầu Nước Cuối Cùng ⇒ The Last Scoop of Water
+Tìm giọt nước sạch trong đường cống ⇒ Find the drop of clean water in the sewer
+Đi về phía đông theo đường cống, viên ngọc xanh nằm trước chỗ hơi độc. ⇒ Head east along the sewer. The blue pearl is just before the poison gas.
+Mang về cho bà Đong ⇒ Bring it to Granny Ladle
+Bà Đong đang chờ cạnh đài hoa ở cửa cống. ⇒ Granny Ladle is waiting by the flower shrine at the sewer gate.
+Thư Chậm Nhưng Tới ⇒ Slow, but It Gets There
+Tìm bánh xe của Rỉ ở tầng trên ⇒ Find Rusty's wheel on an upper floor
+Leo lên tầng ngay trên chỗ Rỉ, nhìn về bên phải. ⇒ Climb to the floor right above Rusty and look to the right.
+Trả bánh xe cho Rỉ ⇒ Give Rusty the wheel
+Rỉ ở đoạn cuối đường cống, dưới mình một tầng. ⇒ Rusty is at the end of the sewer, one floor below us.
+Mang cho Rỉ hai mảnh Đồng Thau ⇒ Bring Rusty two pieces of Brass
+Đồng Thau là mấy khối vàng ở Ngoại Ô và Xưởng Giả Kim, đánh vào là ra. ⇒ Brass is in those yellow lumps in the Outskirts and the Alchemy Works. Hit them and it falls out.
+Tan Ca ⇒ Closing Time
+Đánh ba quả chuông theo đúng một ngày ⇒ Ring the three bells in the order of a day
+Đỏ là bình minh, vàng là giữa trưa, xanh là đêm. Đánh theo thứ tự đó. ⇒ Red is dawn, gold is noon, blue is night. Ring them in that order.
+Báo cho Tích Tắc ⇒ Tell Tick-Tock
+Tích Tắc ở ngay lối vào sảnh lò rèn, phía đông. ⇒ Tick-Tock is right at the entrance to the forge hall, to the east.
+Sổ Mượn Sách ⇒ The Lending Ledger
+Tìm trang sách ở hành lang dưới ⇒ Find the page in the lower corridor
+Hành lang dưới là đoạn gần cửa vào Thư Viện, trang giấy phát sáng nhẹ. ⇒ The lower corridor is the part near the Library entrance. The page glows faintly.
+Tìm trang sách trên giá gỗ ⇒ Find the page on the wooden shelves
+Lên một tầng từ hành lang dưới, đi hết giá gỗ bên phải. ⇒ One floor up from the lower corridor, at the far right end of the wooden shelves.
+Tìm trang sách ở góc tây phòng đọc ⇒ Find the page in the west corner of the reading room
+Đi hết phòng đọc lớn về phía tây, quá chỗ đặt ấn. ⇒ Go all the way west through the great reading room, past where the seal stands.
+Trả ba trang cho cô Mực ⇒ Return the three pages to Miss Ink
+Đủ ba trang rồi. Cô Mực ở cạnh đài hoa phòng đọc. ⇒ That's all three pages. Miss Ink is by the flower shrine in the reading room.
+Đọc bia ở Kho Vũ Khí rồi kể cho cô Mực ⇒ Read the tablet in the Armory, then tell Miss Ink
+Bia ở sau phòng của tên giữ ấn. Đọc xong thì dịch chuyển về phòng đọc cho nhanh. ⇒ The tablet is past the seal guardian's room. After you read it, take a flower shrine back to the reading room, it's faster.
+Thép Biết Hát ⇒ Steel That Sings
+Mang cho Kiem hai thanh Thép Cổ ⇒ Bring Kiem two bars of Ancient Steel
+Thép Cổ ở Kho Vũ Khí và Đại Tàn Tích. Đánh vào khối thép là lấy được. ⇒ Ancient Steel is in the Armory and the Great Ruin. Hit the steel blocks to get it.
+Câu Đố Của Hạc Giấy ⇒ Paper Crane's Riddle
+Trả lời câu đố của Hạc Giấy ⇒ Answer Paper Crane's riddle
+Ở thư viện này, thứ gì cháy rồi mà vẫn còn trong đầu người ta nhỉ? ⇒ In this library, what can burn up and still be in people's heads?
+Người Không Tên ⇒ The One Without a Name
+Tìm thẻ tên trên gác Kho Vũ Khí ⇒ Find the name tag on the Armory's upper floor
+Gác phía đông, bên phải chỗ để búa. Coi chừng nấm. ⇒ East side of the upper floor, to the right of the hammers. Watch out for the mushrooms.
+Trả thẻ tên cho Vô Danh ⇒ Give the name tag to Nameless
+Người mặc giáp ở gần cửa trên của kho, quay lại đó thôi. ⇒ The one in armor, near the upper door of the Armory. Let's go back there.
+Học Trò Của Khiên Già ⇒ Old Shield's Student
+Hạ kẻ giữ ấn ⇒ Defeat the one who guards the seal
+Hắn ở phòng ngay bên phải Khiên Già. Chờ hắn vung tay rồi hãy đánh. ⇒ He's in the room just right of Old Shield. Wait until he swings, then strike.
+Báo cho Khiên Già ⇒ Tell Old Shield
+Quay lại chỗ ông cụ cầm khiên, bên trái phòng. ⇒ Go back to the old man with the shield, to the left of the room.
+Đánh Thức Mặt Trời ⇒ Waking the Sun
+Thắp cả ba tấm gương đồng cùng lúc ⇒ Light all three bronze mirrors at once
+Đánh tấm đầu rồi lướt ngay sang hai tấm sau, chậm là tấm đầu tắt mất. ⇒ Hit the first mirror, then dash straight to the other two. Too slow, and the first goes out.
+Nói chuyện với Đồng ⇒ Talk to Copper
+Mặt trời dậy rồi, về hỏi Đồng xem cậu ấy vui không. ⇒ The sun is up. Let's go see if Copper is happy.
+Lưng Của Bạn Thạch ⇒ The Back of Boulder's Friend
+Dọn tổ rắn trong phòng trước ⇒ Clear the snakes' nest in the next room
+Tổ rắn ở phòng lớn bên phải. Uống đầy bình rồi hãy vào. ⇒ The nest is in the big room on the right. Fill your flasks before you go in.
+Quay lại chỗ Thạch ⇒ Go back to Boulder
+Thạch vẫn đứng đó. Ông ấy bảo giỏi đợi mà. ⇒ Boulder is still standing there. He did say he's good at waiting.
+Câu Còn Thiếu ⇒ The Missing Sentence
+Cho người khổng lồ được nghỉ ⇒ Let the giant rest
+Phá tinh thể xanh, né nắm đấm, rồi đánh lõi lò. ⇒ Break the blue crystals, dodge the fists, then hit the furnace core.
+Nói chuyện với Tiếng Vọng ⇒ Talk to the Echo
+Tiếng Vọng đang ở phía sau, cạnh Lõi Kim. ⇒ The Echo is behind it, next to the Metal Core.
+Đứa Con Của Lò ⇒ Child of the Furnace
+Gặp lại Thép Con ở vùng đất hoang ⇒ Meet Steelkin again in the wasteland
+Thép Con đi theo mình về vùng đất hoang rồi. Tìm nó gần đài hoa. ⇒ Steelkin followed us back to the wasteland. Look near the flower shrine.
+Khu Rừng Quên Mùa ⇒ The Forest That Forgot the Seasons
+Đi về phía tây, tới đồng cỏ lớn ⇒ Go west to the great meadow
+Vách đá phía tây vùng đất hoang ấy. Bám tường mà leo lên, rồi cứ đi mãi về bên trái. ⇒ It's past the cliff on the west side of the wasteland. Climb the wall, then just keep going left.
+Tìm lối qua hang heo, vào bìa rừng ⇒ Find the way through the boar cave to the forest edge
+Đồng cỏ có chỗ sụt xuống. Rơi xuống rồi đi tiếp về bên trái, bụi gai thì dùng Kim mà cắt. ⇒ There's a place where the meadow has sunk. Drop down and keep going left. Use Metal to cut the brambles.
+Chạm vào nụ hoa biết nắm tay ⇒ Touch the bud that holds hands
+Tớ ngửi thấy mùi hoa, qua cái đầm lầy, ở cuối khoảng đất trống phía tây. ⇒ I can smell flowers, past the swamp, at the end of the clearing to the west.
+Vào rừng già ⇒ Enter the old forest
+Đu qua mấy cái hố gai. Giữ {L} gần nụ hoa treo, đung đưa rồi thả tay. ⇒ Swing across the pits of thorns. Hold {L} near a hanging bud, swing, then let go.
+Tìm hạt giống nở trên không ⇒ Find the seed that blooms in midair
+Ngay dưới gốc cây to nhất, phía tây cụ Rêu. ⇒ It's right at the foot of the biggest tree, west of Old Moss.
+Leo thân cây khổng lồ, chui vào rễ ⇒ Climb the giant trunk and crawl into the roots
+Nhảy kép lên từng cái bệ. Mỏi thì đứng nghỉ, cây không vội. ⇒ Double jump from ledge to ledge. Rest when you're tired, the tree isn't in a hurry.
+Leo theo mầm cây để hiểu hệ Mộc ⇒ Climb with the sprout to understand Wood
+Buồng ấn ở tầng đáy của rễ. Mầm mọc tới đâu mình đi tới đó. ⇒ The seal chamber is at the bottom of the roots. As far as the sprout grows, that's how far we go.
+Mở tay Cự Viên Cổ Thụ ⇒ Open the hands of the Ancient Great Ape
+Phá đá, gieo hạt, leo lên hết là tới Lòng Cây. Bẻ mấy chỗ gỗ mục trên người nó. ⇒ Break the rocks, plant the seeds, climb to the top and you're at the Tree's Heart. Break the rotten wood off his body.
+Lấy Lõi Mộc ⇒ Take the Wood Core
+Lõi ở ngay buồng phía sau nó đấy. ⇒ The Core is in the chamber right behind him.
+Đưa Lõi về đồng cỏ ⇒ Bring the Core back to the meadow
+Đi tiếp về bên phải, có ánh sáng đưa mình về. ⇒ Keep going right. There's a light that will take us back.
+Nói chuyện với Mien ⇒ Talk to Mien
+Mien đang đứng ở đầu đồng cỏ, chỗ mình gặp cậu ấy lần đầu. ⇒ Mien is at the start of the meadow, where we first met her there.
+Nốt Nhạc Bay Mất ⇒ The Note That Flew Away
+Hái hai nhánh Dương Xỉ Bạc cho Sáo Tre ⇒ Pick two fronds of Silver Fern for Bamboo Flute
+Bụi lá trắng bạc, ở ngay đồng cỏ này có mấy bụi. ⇒ The clumps with silver-white leaves. There are a few right here in the meadow.
+Hạt Không Chịu Nảy Mầm ⇒ The Seed That Won't Sprout
+Dọn sạch khoảng đất trống phía tây ⇒ Clear out the clearing to the west
+Qua đầm lầy, đi tới khoảng đất rộng là chúng nó ùa ra. ⇒ Past the swamp, when you reach the wide open space, they'll come pouring out.
+Báo tin cho Bé Hạt ⇒ Tell Little Seed the news
+Quay lại chỗ bạn ấy đội mũ quả sồi, phía đông. ⇒ Go back east to the little one with the acorn cap.
+Đèn Của Chị Cả ⇒ Big Sister's Lantern
+Tìm chiếc đèn trong hốc cao ⇒ Find the lantern in the high hollow
+Đu dây qua hố gai đầu tiên, rồi đu tiếp lên cái hốc ngay trên đầu. ⇒ Swing across the first pit of thorns, then swing on up to the hollow right above.
+Trả đèn cho Đom Đóm Út ⇒ Give the lantern to Little Firefly
+Bạn ấy đứng cạnh đầm lầy, sáng nhất rừng. ⇒ Right next to the swamp, the brightest thing in the forest.
+Tìm bầy đom đóm trong rễ cây ⇒ Find the fireflies among the roots
+Tầng giữa của Rễ Cổ Thụ, chỗ nào sáng nhất ấy. ⇒ The middle level of the Ancient Roots, wherever it's brightest.
+Bốn Mùa Của Cụ Rêu ⇒ Old Moss's Four Seasons
+Đánh bốn tảng đá theo đúng thứ tự mùa ⇒ Strike the four stones in the order of the seasons
+Hoa hồng là xuân, nắng xanh là hạ, lá cam là thu, tuyết trắng là đông. ⇒ Pink flowers are spring, green sunlight is summer, orange leaves are autumn, white snow is winter.
+Quay lại gặp Cụ Rêu ⇒ Go back to Old Moss
+Cụ đứng ngay cạnh mấy tảng đá thôi. ⇒ Old Moss is standing right beside the stones.
+Dãy Núi Vạn Động ⇒ The Mountains of Ten Thousand Caves
+Phá vách đá phía đông Đồng Cỏ Lớn ⇒ Break the cliff east of the Great Meadow
+Vách đá ở ngay bên phải chỗ Mien đứng. Đánh bằng hệ Mộc thì nó nứt ra. ⇒ The cliff is just to the right of Mien. Hit it with Wood and it will crack.
+Nhận sức nặng của núi ⇒ Receive the weight of the mountain
+Qua vực gai rồi đi mãi về phía đông. Gió lên thì đứng sát vách, gió lặng thì chạy. ⇒ Cross the pit of thorns and keep going east. When the wind rises, hug the wall. When it drops, run.
+Dậm vỡ nền đá nứt, tìm lối ra sa mạc ⇒ Smash the cracked floor and find the way out to the desert
+Nhảy lên, giữ {S} rồi bấm {SHIFT}. Rơi xuống hang gió thì đi về bên phải. ⇒ Jump, hold {S} and press {SHIFT}. Once you're down in the wind cave, go right.
+Tìm bệ hổ phách ⇒ Find the amber pad
+Qua mấy vũng cát lún. Đừng đứng lên cát sẫm màu, nó nuốt đấy. ⇒ Cross the patches of quicksand. Don't stand on the dark sand, it swallows you.
+Vào mỏ qua ngôi mộ cổ ⇒ Enter the mine through the ancient tomb
+Vách cao thì tìm bệ hổ phách, giữ {S} bấm {SHIFT} để dựng cột rồi nhảy lên. ⇒ If a wall is too high, find an amber pad, hold {S} and press {SHIFT} to raise a pillar, then jump.
+Đứng vững trước ấn Thổ ⇒ Stand firm before the Earth Seal
+Xuống tận đáy mỏ. Sóng tới thì nhảy, sóng qua thì đứng. ⇒ All the way down at the bottom of the mine. Jump when the wave comes, stand when it has passed.
+Đưa Cự Rết vào giấc ngủ ⇒ Help the Great Centipede fall asleep
+Màn nước ở đáy mỏ, Thổ chặn được. Nó lặn thì nhìn đất gợn mà tránh. ⇒ Earth can hold back the curtain of water at the bottom of the mine. When it dives, watch for ripples in the ground and get clear.
+Lấy Lõi Thổ ⇒ Take the Earth Core
+Buồng ngay phía sau nó. ⇒ The chamber right behind it.
+Đưa Lõi về hẻm núi ⇒ Bring the Core back to the canyon
+Nói chuyện với Thạch ⇒ Talk to Boulder
+Bác ấy đứng ở đầu hẻm núi. Bác ấy bảo sẽ đợi, mà bác ấy đợi thì giỏi lắm. ⇒ Boulder is at the head of the canyon, waiting for us. Nobody waits better than Boulder.
+Bản Đồ Của Có Lẽ ⇒ The Map of Maybe
+Tìm nửa bản đồ bên kia vực gai ⇒ Find half of the map beyond the pit of thorns
+Cái bệ đá treo ngay sau hố gai rộng. Nhảy ba bước là tới. ⇒ On the hanging ledge just past the wide pit of thorns. Three jumps will get you there.
+Tìm nửa bản đồ ở tầng tối của mỏ ⇒ Find half of the map on the dark level of the mine
+Tầng giữa của Mỏ Quặng, chỗ tối nhất. ⇒ The middle level of the Ore Mine, the darkest part.
+Trả bản đồ cho Chuột Đào Hầm ⇒ Give the map to Digger Mouse
+Bạn ấy ngồi ngay trong tầng tối, tự nói chuyện một mình. ⇒ Sitting right there on the dark level, having a conversation with no one.
+Cái Bình Méo ⇒ The Lopsided Jar
+Tìm ba mảnh gốm ngoài sa mạc ⇒ Find three pottery shards in the desert
+Một trên bệ đá sau cồn cát, một trên vách bệ hổ phách, một dưới mộ cổ. ⇒ One on the ledge past the dunes, one on the cliff by the amber pad, one beneath the ancient tomb.
+Đem về cho Bà Gốm ⇒ Bring them to Granny Clay
+Bà ở hang gió, dưới nền đá nứt của hẻm núi. ⇒ She's in the wind cave, under the cracked floor of the canyon.
+Ngọn Đèn Của Người Thợ ⇒ The Miners' Lamps
+Đánh ba tảng đá theo thứ tự nhẹ tới nặng ⇒ Strike the three stones from lightest to heaviest
+Đếm chấm hổ phách: một, hai, ba. ⇒ Count the amber dots: one, two, three.
+Báo cho Thạch ⇒ Tell Boulder
+Bác ấy ở ngay cửa mỏ. ⇒ Boulder is right at the mine entrance.
+Dòng Sông Quên Biển ⇒ The River That Forgot the Sea
+Qua màn nước ở bờ tây hẻm núi ⇒ Pass the curtain of water on the west side of the canyon
+Ngay bên trái chỗ bác Thạch đứng. Đánh bằng hệ Thổ thì nước rẽ ra. ⇒ Just to the left of Boulder. Hit it with Earth and the water parts.
+Học cách thở của nước ⇒ Learn how water breathes
+Đi về phía đông. Mưa tạt mạnh lắm, chờ nó ngớt rồi hãy nhảy. ⇒ Go east. The rain comes in hard, so wait for it to ease before you jump.
+Lặn qua suối ngầm ⇒ Dive through the hidden spring
+Bấm {SHIFT} dưới nước là lao nhanh. Hết hơi thì chạm vào bong bóng. ⇒ Press {SHIFT} underwater to surge ahead. Out of breath? Touch a bubble.
+Tìm giọt nước biết bật ⇒ Find the droplet that lets you bounce
+Ngay dưới chân thác, qua cái hồ sâu. ⇒ Right at the foot of the falls, past the deep pool.
+Bật qua từng giọt nước lên đỉnh thác, rồi xuống đáy sâu ⇒ Bounce from droplet to droplet to the top of the falls, then go down to the deep
+Giữ {L} gần giọt nước, chọn hướng lên trên rồi thả. Tới đỉnh thì nhảy xuống cột nước. ⇒ Hold {L} near a droplet, aim up, then release. At the top, jump into the column of water.
+Bơi thuận dòng để hiểu hệ Thủy ⇒ Swim with the current to understand Water
+Hồ tròn ở cuối đáy sâu. Cứ theo mấy đốm sáng, đừng cưỡng lại dòng. ⇒ The round pool at the end of the deep. Follow the little lights and don't fight the current.
+Báo cho Megalodon là trời đã tạnh ⇒ Tell the Megalodon the sky has cleared
+Màn lửa ở đáy sâu, Thủy dập được. Qua đó là thành phố chìm. ⇒ There's a curtain of fire in the deep. Water can put it out. The sunken city is on the other side.
+Lấy Lõi Thủy ⇒ Take the Water Core
+Đưa Lõi về bến đò ⇒ Bring the Core back to the ferry landing
+Đi tiếp về bên phải. ⇒ Keep going right.
+Nói chuyện với Lưu ⇒ Talk to Luu
+Anh ấy ở bến đò chứ còn ở đâu nữa. ⇒ At the ferry landing. Where else would he be?
+Mái Chèo Ba Đời ⇒ An Oar of Three Generations
+Tìm mái chèo trên bệ đá phía đông ⇒ Find the oar on the ledge to the east
+Sau vũng nước rộng nhất, bệ đá treo ngay trên đầu. ⇒ Past the widest pool, the ledge is hanging right overhead.
+Trả mái chèo cho Lưu ⇒ Give the oar to Luu
+Anh ấy ngồi trong con thuyền không có sông. ⇒ He's sitting in the boat that has no river.
+Ba Cửa Nước ⇒ Three Sluice Gates
+Mở ba cửa cống đúng thứ tự ⇒ Open the three gates in the right order
+Bên phải trước, rồi bên trái, rồi ở giữa. ⇒ First right, then left, then middle.
+Quay lại gặp Ngọc Trai ⇒ Go back to Pearl
+Bạn ấy đứng ngay cạnh cống, gật liên tục. ⇒ She's right beside the sluice gates, nodding nonstop.
+Đèn Để Thuyền Thấy ⇒ A Lamp for Boats to See
+Lặn xuống hang ngập tìm bấc đèn ⇒ Dive into the flooded cave and find the wick
+Đáy hang, chính giữa. Nhớ canh hơi thở nhé. ⇒ The bottom of the cave, right in the center. Mind your breath.
+Trả bấc cho Người Gác Đèn ⇒ Give the wick to the Lamp Keeper
+Ông ấy ở miệng vực, chỗ mình vừa vào. ⇒ He's at the edge of the abyss, where we came in.
+Ngọn Núi Giữ Lửa ⇒ The Mountain That Kept the Fire
+Dập màn lửa ở bờ tây bến đò ⇒ Put out the curtain of fire on the west side of the landing
+Bên trái chỗ anh Lưu. Đánh bằng hệ Thủy thì lửa tắt. ⇒ To the left of Luu. Hit it with Water and the fire dies.
+Học cách dựa vào hơi nóng ⇒ Learn how to lean on hot air
+Đi về phía đông. Hồ lửa rộng thì đu hai nụ hoa liền nhau. ⇒ Go east. If a lake of fire is too wide, swing across two buds in a row.
+Lượn qua hồ lửa ⇒ Glide across the lake of fire
+Nhảy ra rồi giữ {CTRL}. Vào cột khí nóng là nó nâng mình lên. ⇒ Jump out and hold {CTRL}. Get into a column of hot air and it will lift you.
+Băng qua đồng tro tới chân núi ⇒ Cross the ash fields to the foot of the mountain
+Gió thổi ngược đấy. Chờ nó nghỉ rồi hãy lượn. ⇒ The wind blows against you. Wait for it to rest, then glide.
+Mang lửa lên núi trước khi nó tắt ⇒ Carry the flame up the mountain before it goes out
+Buồng ấn ở lưng núi. Chạy theo mấy đốm sáng, đừng dừng lại. ⇒ The seal chamber is halfway up. Run after the little lights and don't stop.
+Bảo Hỏa Phượng rằng lửa nhỏ vẫn là lửa ⇒ Tell the Phoenix that a small fire is still a fire
+Cửa thép thì Hỏa nung chảy được. Lên ống khói cuối là tới miệng lửa. ⇒ Fire can melt a steel gate. Go up the last chimney and you're at the mouth of fire.
+Lấy Lõi Hỏa ⇒ Take the Fire Core
+Đưa Lõi về khu rừng ⇒ Bring the Core back to the forest
+Nói chuyện với Nhật ⇒ Talk to Nhat
+Bạn ấy ở đầu khu rừng, chắc đang nhóm bếp. ⇒ At the start of the forest, probably trying to light a stove.
+Hòn Than Đầu Tiên ⇒ The First Coal
+Tìm hòn than trên mỏm đá treo ở đồng tro ⇒ Find the coal on the hanging rock in the ash fields
+Hồ lửa thứ hai của đồng tro. Lượn trong cột khí cho cao rồi rẽ sang phải. ⇒ The second lake of fire in the ash fields. Ride the hot air up high, then turn right.
+Trả hòn than cho Nhật ⇒ Give the coal to Nhat
+Bạn ấy đứng ở đầu rừng cháy. ⇒ At the start of the burned forest.
+Quả Pháo Cuối Cùng ⇒ The Last Firework
+Tìm cuộn ngòi nổ trên bệ đá ⇒ Find the roll of fuse on the stone ledge
+Qua hồ lửa có hai nụ hoa, nhìn lên trên đầu. ⇒ Past the lake of fire with two hanging buds, look up.
+Trả ngòi cho Thợ Pháo ⇒ Give the fuse to the Firework Maker
+Anh ấy đứng cạnh ngôi đền ở rừng cháy. ⇒ Next to the shrine in the burned forest.
+Ba Đống Lửa Kể Chuyện ⇒ Three Fires for a Story
+Thắp cả ba chậu lửa cùng lúc ⇒ Light all three fire bowls at once
+Đánh cái đầu, lướt sang cái thứ hai, rồi cái thứ ba. Đừng dừng lại ngắm. ⇒ Hit the first, dash to the second, then the third. Don't stop to admire them.
+Nghe Tro Bay kể chuyện ⇒ Listen to Old Flyash's story
+Ông ấy đứng ngay cạnh ba chậu lửa. ⇒ He's right beside the three fire bowls.
+Tâm Địa Cầu ⇒ The Core of the World
+Đi xuống lòng đất từ phía tây Rừng Cháy ⇒ Go down into the earth from the west side of the Burned Forest
+Bên trái chỗ Nhật đứng. Đủ năm cánh hoa rồi, cửa sẽ mở. ⇒ To the left of Nhat. You have all five petals, so the door will open.
+Đi hết hành lang, dùng lại mọi thứ mình đã học ⇒ Go through the hall, using everything we've learned
+Đu dây, dậm nền nứt, dựng cột, lặn, rồi lượn. Mình làm được hết mà. ⇒ Swing, slam, raise a pillar, dive, then glide. We can do all of it.
+Cho Hỗn Mang Lõi thứ nó cần ⇒ Give the Core Chaos what it needs
+Mỗi lần nó đứng dậy là đổi một hệ. Nhìn chữ hiện lên rồi đổi vũ khí khắc nó. ⇒ Every time it gets up it changes element. Read the word that appears and switch to the weapon that overcomes it.
+Chạm vào Trái Tim Trái Đất ⇒ Touch the Heart of the Earth
+Buồng ngay phía sau. ⇒ The chamber right behind it.
+Mang bông hoa trở về mặt đất ⇒ Carry the flower back to the surface
+Đi về phía ánh sáng, bên phải. ⇒ Go toward the light, to the right.
+Tìm Lép ở vùng đất hoang ngày xưa ⇒ Find Lep in what used to be the wasteland
+Tớ ở ngay đầu Vùng Đất Hoang này! ⇒ I'm right here at the start of the Wasteland!
+Tiếng Gọi Thung Lũng ⇒ The Valley Calls
+Trở về vùng đất hoang ⇒ Return to the wasteland
+Ông Oru gọi mình đó. Tới đền nào đã dựng rồi dịch chuyển về cho nhanh. ⇒ Oru is calling us. Go to any shrine we've rebuilt and travel back, it's faster.
+Đánh chuông, giữ Đài Hoa Lõi qua ba đợt ⇒ Ring the bell and protect the Core Calyx through three waves
+Chuông ở bên phải đài hoa. Kéo quái ra xa đài, đừng để con nào sống lâu. ⇒ The bell is to the right of the flower shrine. Lure them away from it, and don't let any of them live long.
+Tất Cả Cùng Đứng Dậy ⇒ Everyone Stands Together
+Trở về vùng đất hoang lần nữa ⇒ Return to the wasteland once more
+Lần này chúng kéo cả bốn hệ. Mọi người đang đợi mình ở đài hoa. ⇒ This time they're bringing all four elements. Everyone is waiting for us at the flower shrine.
+Giữ Đài Hoa Lõi trước đợt tổng phản công ⇒ Protect the Core Calyx from the great counterattack
+Khảm hai hệ khác nhau vào hai vũ khí trước khi đánh chuông nha. ⇒ Inlay two different elements into your two weapons before you ring the bell, okay?
+Năm Con Hai Màu ⇒ Five of Two Colors
+Hạ con hai màu ở Kho Vũ Khí ⇒ Defeat the two-colored one in the Armory
+Chỗ Hiệp Sĩ Rỗng từng đứng. Kim rồi Thủy, nhìn màu mà đổi vũ khí. ⇒ Where the Hollow Knight used to stand. Metal, then Water. Watch the color and switch weapons.
+Hạ con hai màu ở Rễ Cổ Thụ ⇒ Defeat the two-colored one in the Ancient Roots
+Chỗ con bướm lớn. Mộc rồi Hỏa. ⇒ Where the great moth was. Wood, then Fire.
+Hạ con hai màu ở Mỏ Quặng ⇒ Defeat the two-colored one in the Ore Mine
+Sảnh Người Đá. Thổ rồi Kim. Vùng Thổ phải hồi sinh trước đã. ⇒ The Stone Golem's hall. Earth, then Metal. The Earth region has to be restored first.
+Hạ con hai màu ở Thác Nước ⇒ Defeat the two-colored one at the Waterfall
+Hang bạch tuộc. Thủy rồi Mộc. Vùng Thủy phải hồi sinh trước đã. ⇒ The octopus cave. Water, then Wood. The Water region has to be restored first.
+Hạ con hai màu ở Sườn Lửa ⇒ Defeat the two-colored one on the Fire Slope
+Chỗ Đao Phủ Tro. Hỏa rồi Thổ. Vùng Hỏa phải hồi sinh trước đã. ⇒ Where the Ash Executioner was. Fire, then Earth. The Fire region has to be restored first.
+Kể cho Lão Oru nghe ⇒ Tell Old Oru about it
+Ông ấy vẫn ngồi cạnh đài hoa thôi. ⇒ He's still sitting by the flower shrine.
+Điều Người Gieo Hạt Giấu ⇒ What the Sower Kept Hidden
+Đọc đủ mười tám Mảnh Hồi Ức ⇒ Read all eighteen Memory Shards
+Mở bản đồ bằng phím {M} mà xem khu nào còn thiếu bia. ⇒ Open the map with {M} to see which areas still have tablets you haven't read.
+Đi với Lép ⇒ Walk with Lep
+Tớ đợi ở đầu Vùng Đất Hoang. ⇒ I'm waiting at the start of the Wasteland.
+Năm Ngôi Đền ⇒ The Five Temples
+Vượt Đền Từ Trường, cổng ở Đại Tàn Tích ⇒ Clear the Temple of the Lodestone, gate in the Great Ruin
+Giờ mình biết lượn rồi, mấy cái cổng đá chắc chịu mở. Có một cái giữa Đại Tàn Tích đó. ⇒ Now that we can glide, I bet those stone gates will open for us. There's one in the middle of the Great Ruin.
+Vượt Đền Gai, cổng ở Rừng Già ⇒ Clear the Temple of Thorns, gate in the Old Forest
+Cổng nằm ngay đầu Rừng Già, chỗ mình đi từ Bìa Rừng vào. ⇒ The gate is right at the start of the Old Forest, where we come in from the Forest Edge.
+Vượt Đền Lở, cổng ở Mỏ Quặng ⇒ Clear the Temple of the Fall, gate in the Ore Mine
+Cổng ở tầng đáy Mỏ Quặng, giữa đền và phòng Người Đá. ⇒ The gate is on the lowest level of the Ore Mine, between the shrine and the Stone Golem's room.
+Vượt Đền Triều, cổng ở Thác Nước ⇒ Clear the Temple of the Tide, gate at the Waterfall
+Cổng ở chân thác, qua khỏi cái hồ một chút. ⇒ The gate is at the foot of the falls, just past the pool.
+Vượt Đền Dung Nham, cổng ở Đồng Tro ⇒ Clear the Temple of Lava, gate in the Ash Fields
+Cổng ở giữa Đồng Tro. Phải đưa Lõi Hỏa về trước nha. ⇒ The gate is in the middle of the Ash Fields. We have to bring the Fire Core home first.
+Ông ấy biết ai xây mấy ngôi đền này đó. ⇒ He knows who built those temples.
+Một Nơi Gọi Là Nhà ⇒ A Place Called Home
+Dựng Lò Rèn Bạc ở Vùng Đất Hoang ⇒ Build the Silver Forge in the Wasteland
+Có nền móng mới hiện ra cạnh Đài Hoa Lõi kìa. Kiem gom sẵn gạch rồi, chỉ thiếu quặng thôi. ⇒ There's a new foundation next to the Core Calyx. Kiem already has the bricks, all that's missing is ore.
+Dựng Vườn Giả Kim ⇒ Build the Alchemy Garden
+Phải đưa Lõi Mộc về thì cây thuốc mới chịu mọc ở thung lũng. ⇒ Herbs will only grow in the valley once the Wood Core is home.
+Dựng Đài Khảm Hổ Phách ⇒ Build the Amber Inlay Table
+Thạch cần hổ phách và quặng sâu, ở Dãy Núi Vạn Động có đó. ⇒ Boulder needs amber and deep ore. You can find both in the Mountains of Ten Thousand Caves.
+Dựng Tháp Hải Đồ ⇒ Build the Chart Tower
+Leo lên tháp là thấy hết. Lưu nói vậy, mà Lưu thì chưa leo bao giờ. ⇒ You can see everything from the top. Luu says so, and Luu has never climbed it.
+Dựng Lò Chân Hỏa ⇒ Build the True Fire Hearth
+Nhật xin một chỗ thật thoáng, kẻo cháy mất râu Lão Oru. ⇒ Nhat asked for a nice open spot, or else Old Oru's beard might catch fire.
+Cùng Lão Oru ngắm thung lũng ⇒ Look out over the valley with Old Oru
+Đủ năm ngọn lửa rồi! Đi khoe với Lão Oru đi! ⇒ All five flames are burning! Let's go show Old Oru!
+SON, cậu chảy máu nhiều quá! Bấm {R} uống bình hoa đi! ⇒ SON, you're bleeding so much! Press {R} and drink a flask!
+Cậu dậy rồi! Tớ đếm tới một nghìn lẻ ba đấy. Lần này mình đi chậm hơn nhé. ⇒ You're awake! I counted to a thousand and three. Let's go slower this time.
+Lại đau à? Nhìn vệt đỏ dưới đất ấy, chỗ nào đỏ là sắp bị đánh. Lướt bằng {SHIFT} là né được. ⇒ Hurt again? Watch for the red marks on the ground. Red means something's about to hit there. Dash with {SHIFT} to dodge it.
+Không sao đâu. Hoa ngày nào cũng rụng rồi nở, cậu cũng vậy. ⇒ It's okay. Flowers fall and bloom again every day, and so do you.
+Thằng khổng lồ mạnh thật. Phá tinh thể thấp trước, rồi nhảy lên nắm đấm của nó mà với tới chỗ cao. ⇒ That giant is really strong. Break the low crystals first, then jump on its fist to reach the high ones.
+Tớ chưa lên mặt đất bao giờ. Cậu có hồi hộp không? Tớ hồi hộp thay cho cậu rồi đấy. ⇒ I've never been up on the surface. Are you nervous? I'm being nervous for you.
+Rộng quá... Bên phải có bông hoa đá to lắm, lại đó xem đi. ⇒ It's so big... There's a huge stone flower on the right, let's go look.
+Có dấu ! trên đầu ai là người đó đang có chuyện muốn nói. Dấu ? là cậu có đủ thứ họ nhờ rồi. ⇒ A ! over someone's head means they have something to tell you. A ? means you have everything they asked for.
+Màu xanh kìa! Xanh thật luôn! Tớ khóc được không? Khóc thì tớ có tắt không? ⇒ It's green! It's really green! Can I cry? If I cry, will I go out?
+Nước xanh lè kia độc lắm, đừng đặt chân xuống. Nước mà sủi bọt là nước không thích mình. ⇒ That bright green water is poison, don't put your feet in it. When water bubbles like that, it doesn't like us.
+Máy vẫn chạy mà không có ai. Đứng ngoài đếm nhịp một lượt rồi hãy qua, tớ đếm cùng cậu. ⇒ The machines are still running and there's nobody here. Stand back and count the beat once before you go through. I'll count with you.
+Ở đây phải nói nhỏ. Tớ đang nói nhỏ này. Cậu nghe được không? ⇒ We have to whisper in here. I'm whispering. Can you hear me?
+Nhiều gươm quá. Có thanh nào còn nhớ mình từng là cái cày không nhỉ? ⇒ So many swords. Do you think any of them remember being a plow?
+Cậu có hai nguyên tố rồi. Quái giáp thép thì dùng Hỏa, xích thì dùng Kim, đổi bằng {Q}. ⇒ You have two elements now. Use Fire on steel armor and Metal on chains. Switch with {Q}.
+Chỗ này từng có cả nghìn người. Tớ đếm được đúng một mình cậu. Với tớ nữa là hai. ⇒ A thousand people used to be here. I counted exactly one, and it's you. Two, with me.
+Tim cậu đập to quá. Nếu sợ thì cứ sợ, tớ sợ cùng cho đỡ lẻ. ⇒ Your heart is beating so loud. If you're scared, be scared. I'll be scared with you, so you're not the only one.
+Nó ngủ rồi. Cậu cũng ngồi nghỉ một chút đi, tớ canh cho. ⇒ It's asleep. You should sit down for a bit too. I'll keep watch.
+Cậu mỏi chân à? Đứng nghỉ cũng được, tớ sưởi cho. ⇒ Are your legs tired? It's okay to stand and rest. I'll keep you warm.
+Không biết đi đâu hả? Bấm {T}, tớ chỉ cho. ⇒ Don't know where to go? Press {T} and I'll show you.
+Cậu có khát không? Tớ thì không khát bao giờ, nhưng tớ thấy nên hỏi. ⇒ Are you thirsty? I never get thirsty, but it felt like something I should ask.
+Này, SON. Cảm ơn vì hôm đó cậu nhìn thấy tớ. ⇒ Hey, SON. Thank you for seeing me that day.
+Mắt cậu có mỏi không? Gần đây có đài hoa thì ghé ngồi một lát nhé. ⇒ Are your eyes tired? If there's a flower shrine nearby, let's go sit for a while.
+Gió đổi hướng rồi. Phía tây có mùi cỏ. Leo lên vách đá bên trái đi, Mien chờ mình ở đó. ⇒ The wind has changed. The west smells of grass. Climb the cliff on the left, Mien is waiting for us there.
+Cỏ cao hơn cả tớ! Mà cái gì cũng cao hơn tớ thì phải. ⇒ The grass is taller than me! Then again, I think everything is taller than me.
+Con nhím kia cuộn tròn là sắp lăn đấy. Nhảy qua nó, hoặc lướt xuyên qua. ⇒ When that hedgehog curls up, it's about to roll. Jump over it, or dash straight through.
+Đồng cỏ xanh lại rồi. Tớ muốn lăn một vòng. Cậu trông đường giúp tớ nhé. ⇒ The meadow is green again. I want to roll around in it. Watch the road for me, okay?
+Quái ở đây là hệ Mộc. Kim cắt được chúng, Hỏa thì đốt, cậu có cả hai này! ⇒ The creatures here are Wood. Metal cuts them and Fire burns them, and you have both!
+Hố to quá thì đừng cố nhảy. Tìm nụ hoa treo rồi giữ {L}. Đung đưa giống xích đu ấy. ⇒ If a pit is too wide, don't try to jump it. Find a hanging bud and hold {L}. Swing, just like on a swing.
+Suỵt. Ở đây cây nhiều tuổi tới mức tớ thấy mình phải chào. ⇒ Shh. The trees here are so old I feel like I should say hello.
+Nhảy, rồi nhảy nữa, rồi nữa! Tớ đếm hộ cậu: ba là hết. Phải chạm đất mới đếm lại được. ⇒ Jump, then jump again, then again! I'll count for you: three and that's it. You have to touch the ground before we start over.
+Trong này ấm. Giống lúc tớ còn nằm trong vỏ. Tớ kể cậu nghe chưa, tớ nằm trong đó lâu lắm. ⇒ It's warm in here. Like when I was still inside my shell. Did I ever tell you? I was in there for a really long time.
+Ụ đất kia cần một hạt giống. Đừng nhìn tớ! Bấm {E}, cậu có hạt khác mà. ⇒ That mound of soil needs a seed. Don't look at me! Press {E}, you have other seeds.
+Có tiếng thở. To lắm. Mà nghe... mệt, chứ không giận. ⇒ Something is breathing. Something big. But it sounds... tired, not angry.
+Đất sáng lên ở đâu là rễ đâm ở đó. Khi nó lặn mất thì cứ chạy, đừng đứng yên. ⇒ Where the ground glows, roots come up. When he disappears, keep running, don't stand still.
+Nó ngủ rồi. Lần này là ngủ thật. ⇒ He's asleep. Really asleep, this time.
+Phía đông có vách đá, cậu ngửi mà xem, mùi như gạch nung. Mộc phá được đá đấy. ⇒ There's a cliff to the east. Smell that? Like baked brick. Wood can break stone, you know.
+Gió ở đây có giờ giấc hẳn hoi. Nó thổi một lúc rồi nghỉ. Mình đi lúc nó nghỉ. ⇒ The wind here keeps a proper schedule. It blows for a while, then rests. We go when it rests.
+Quái ở đây là hệ Thổ. Rễ cây thì xuyên được đá, dùng Mộc đi! ⇒ The creatures here are Earth. Roots can split stone, so use Wood!
+Đứng trên núi mà không thấy núi run, lạ thật. Tớ lại thấy hơi nhớ. ⇒ Standing on the mountain and not feeling it shake, how strange. I almost miss it.
+Cát sẫm màu là cát lún. Cát nhạt màu là cát ngoan. ⇒ Dark sand is quicksand. Light sand is good sand.
+Cột đá chỉ đứng được một lúc thôi. Lên tới nơi là nhảy ngay nhé! ⇒ The pillar only stays up for a little while. Jump as soon as you're at the top!
+Tối quá. Tớ sáng hết cỡ rồi mà vẫn chỉ thấy mỗi cậu. Thôi, thế cũng được. ⇒ It's so dark. I'm glowing as hard as I can and all I can see is you. Well, that's good enough.
+Dưới này có ai gõ. Cộc, cộc. Hay là tim tớ nhỉ? ⇒ Something's knocking down here. Knock, knock. Or is that my heart?
+Nghe kìa, nhiều chân lắm. Tớ đếm tới bốn mươi rồi bị loạn. ⇒ Listen, so many feet. I counted to forty and lost track.
+Nó lặn xuống thì đừng đứng yên một chỗ. Đất gợn ở đâu là chạy khỏi chỗ đó. ⇒ When it dives, don't stay in one spot. Wherever the ground ripples, run away from there.
+Nghe thấy tiếng nước không? Bên trái, sau màn nước ấy. Thổ chặn được nước. ⇒ Do you hear water? On the left, behind that curtain. Earth can hold water back.
+Mưa. Tớ trốn vào tóc cậu nhé. Tớ là than, tớ không thích mưa lắm. ⇒ Rain. I'm going to hide in your hair. I'm an ember, I don't really like rain.
+Quái ở đây là hệ Thủy. Đất thì chặn nước, dùng Thổ đi! ⇒ The creatures here are Water. Earth holds back water, so use Earth!
+Tớ phải nói to vì thác to quá! TỚ BẢO LÀ THÁC TO QUÁ! ⇒ I have to talk loud because the waterfall is so loud! I SAID THE WATERFALL IS SO LOUD!
+Mấy giọt nước kia không rơi. Nó đợi cậu đấy. Lại gần rồi giữ {L}. ⇒ Those drops of water aren't falling. They're waiting for you. Get close and hold {L}.
+Mấy chấm sáng quanh đầu cậu là hơi thở đấy. Tắt hết thì tớ lo lắm. ⇒ Those little lights around your head are your breath. When they all go out I get really worried.
+Bàn ghế vẫn còn nguyên. Có cái bát ăn dở nữa. Mình đi nhẹ thôi nhé. ⇒ The tables and chairs are all still here. There's even a half-eaten bowl. Let's walk softly.
+Cột nước phun lên từ chỗ sàn sáng. Nó lặn thì cứ chạy vòng quanh, đừng đứng lại. ⇒ Water shoots up where the floor glows. When she dives, keep running in circles and don't stop.
+Bên trái có màn lửa. Lửa mà cháy trên bờ sông thì láo thật. Dùng Thủy đi. ⇒ There's a curtain of fire on the left. Burning on a riverbank, how rude. Use Water.
+Mùi này tớ biết. Mùi của tớ. Nhưng mà nhiều quá. ⇒ I know this smell. It's my smell. But there's so much of it.
+Quái ở đây là hệ Hỏa. Nước dập lửa, dùng Thủy đi! ⇒ The creatures here are Fire. Water puts out fire, so use Water!
+Có ông cụ nào vừa nói "uuuu" với tớ. Dễ thương ghê. ⇒ Some old man just said "ooooh" to me. He's so sweet.
+Lượn thì đừng giữ mãi. Tới mỏm đá là thả {CTRL} ra cho rơi xuống. ⇒ Don't hold a glide forever. When you're over a ledge, let go of {CTRL} and drop.
+Cột khí này mạnh lắm! Giữ {CTRL} vào, mình thành cái diều luôn! ⇒ This hot air is so strong! Hold {CTRL} and we'll be a kite!
+Chuyện của ông Tro Bay ấy... Hạt thứ sáu. Tớ cứ nghĩ mãi. ⇒ That story Old Flyash told... The sixth seed. I can't stop thinking about it.
+Một, hai, nghỉ. Cậu có nghe thấy không? Nó đang ru. ⇒ One, two, rest. Do you hear it? She's singing a lullaby.
+Lông lửa rơi thì nhìn bóng trên sàn. Nó quét cánh hai lần liền nhau, đừng nhảy sớm. ⇒ When burning feathers fall, look for their shadows on the floor. She sweeps her wings twice in a row, so don't jump too early.
+Lối xuống ở bên trái. Tớ... tớ cứ thấy như có ai gọi tên mình ở dưới đó. ⇒ The way down is on the left. I... I keep feeling like someone's calling my name down there.
+Mọi người tới hết rồi. Tớ đếm được bốn người, với một con phượng trong áo. ⇒ Everyone came. I count four people, and one phoenix inside a shirt.
+Tim tớ với tim nó đập cùng nhịp. Lạ ghê. ⇒ My heart is beating in time with its heart. How strange.
+Kim khắc Mộc, Mộc khắc Thổ, Thổ khắc Thủy, Thủy khắc Hỏa, Hỏa khắc Kim. Khảm hai vũ khí hai hệ khác nhau rồi đổi qua đổi lại! ⇒ Metal beats Wood, Wood beats Earth, Earth beats Water, Water beats Fire, Fire beats Metal. Inlay a different element into each weapon and keep switching!
+Chuông ở ngay bên phải đài hoa. Đánh là chúng kéo tới liền đó, uống nước chưa? ⇒ The bell is right beside the flower shrine. They'll come the moment you ring it. Have you had some water?
+Bốn hệ cùng tới. Hai vũ khí, hai hệ khác nhau, đổi qua đổi lại nha. ⇒ Four elements at once. Two weapons, two different elements, keep switching.
+Tóc cậu dựng lên hết rồi kìa! Bệ mục thì đạp một cái rồi đi luôn, đừng đứng lại ngắm. ⇒ Your hair is standing straight up! Step on a rotten ledge once and keep moving, don't stop to look at it.
+Có nụ hoa treo trên kia. Móc vào, đu qua, đừng nhìn xuống. ⇒ There are buds hanging up there. Hook on, swing across, and don't look down.
+Khe hở đổi bên liên tục. Nhìn tầng dưới trước khi rơi khỏi tầng này! ⇒ The gap keeps switching sides. Look at the floor below before you drop from this one!
+Bệ rộng thì chắc chân, bệ hẹp thì nhanh. Nhảy kép giữa trời cũng tính là đường đó. ⇒ Wide ledges are safe, narrow ones are fast. A double jump through the open air counts as a road too.
+Chỗ nào không khí rung rung là khí nóng. Giữ {CTRL} cho nó bế mình lên. ⇒ Where the air shimmers, it's hot. Hold {CTRL} and let it carry you up.
+Có một nền móng dở dang cạnh Đài Hoa Lõi kìa. Lại gần bấm {F} xem nó cần gì đi! ⇒ There's an unfinished foundation next to the Core Calyx. Go up to it, press {F} and see what it needs!
+Câu đố của Hạc Giấy ⇒ Paper Crane's riddle
+Ta nằm trong thư viện mà không nằm trên giá. Đốt giấy đi ta vẫn còn, miễn là có một người nhớ. Ta là gì? ⇒ I live in a library but not on a shelf. Burn the paper and I still remain, as long as one person remembers. What am I?
+Tro ⇒ Ash
+Công thức ⇒ A formula
+Mực ⇒ Ink
+Im lặng ⇒ Silence
+Trần cống sập! Lướt! ⇒ The sewer ceiling is falling! Dash!
+Cột đá đổ! Lướt! ⇒ A pillar is falling! Dash!
+Đá lăn tới! Nhảy! ⇒ Rolling rocks! Jump!
+Goblin Thép Khổng Lồ|Kẻ chỉ biết một mệnh lệnh ⇒ Giant Steel Goblin|The one who knew a single order
+Nắm đấm giáng xuống! Lướt! ⇒ The fist comes down! Dash!
+Hơi lò thổi tới! Bấm dồn để trụ vững ⇒ A blast from the furnace! Mash to stand your ground
+Lướt! ⇒ Dash!
+Sóng chấn động! Nhảy! ⇒ Shockwave! Jump!
+Lõi lò đang hở! Đánh! ⇒ The furnace core is open! Strike!
+Thêm nữa! ⇒ Again!
+Dồn hết Tàn Hỏa vào lõi! ⇒ Pour all of the Ember into the core!
+Cây đổ! Lướt! ⇒ Falling tree! Dash!
+Cành quật ngang! Nhảy! ⇒ A branch sweeps across! Jump!
+Cự Viên Cổ Thụ|Người canh vườn quên cách buông tay ⇒ Ancient Great Ape|The gardener who forgot how to let go
+Bàn tay rễ giáng xuống! Lướt! ⇒ A hand of roots comes down! Dash!
+Dây leo quấn chân! Bấm dồn để giằng ra ⇒ Vines around your legs! Mash to tear free
+Rễ đâm lên! Nhảy! ⇒ Roots burst up! Jump!
+Nó kéo dây lại! Giằng! ⇒ He's pulling the vines back! Pull!
+Dây leo quanh Lõi đang lỏng! Chém! ⇒ The vines around the Core are loose! Cut!
+Thêm sợi nữa! ⇒ One more vine!
+Gỡ từng ngón tay nó ra! ⇒ Open his fingers one by one!
+Đá lăn xuống! Lướt! ⇒ Falling rocks! Dash!
+Tảng thứ hai! Nhảy! ⇒ A second one! Jump!
+Cự Rết Lòng Núi|Kẻ nghe thấy mọi bước chân ⇒ Great Centipede of the Mountain|The one who hears every footstep
+Càng nó bổ xuống! Lướt! ⇒ Its pincers come down! Dash!
+Sóng đất! Nhảy! ⇒ A wave in the ground! Jump!
+Thân nó quét ngang! Nhảy! ⇒ Its body sweeps across! Jump!
+Nó quét ngược lại! Lướt! ⇒ It's sweeping back! Dash!
+Nó đang chui xuống! Bám chặt lưng nó! ⇒ It's burrowing down! Hold tight to its back!
+Đá quệt ngang người! Đừng buông! ⇒ Rocks are scraping past! Don't let go!
+Nó trồi lên! Nhảy khỏi lưng nó! ⇒ It's coming up! Jump off its back!
+Đốt giáp cuối cùng hở rồi! Chém! ⇒ The last plate is open! Cut!
+Nhát nữa! ⇒ Once more!
+Rút Lõi ra khỏi lưng nó! ⇒ Pull the Core out of its back!
+Nước tràn tới! Nhảy! ⇒ A flood! Jump!
+Khúc gỗ lao tới! Lướt! ⇒ A log is coming! Dash!
+Bám lấy mỏm đá! ⇒ Grab the rock!
+Megalodon Thành Chìm|Người đội mái vòm tới sáng ⇒ Megalodon of the Sunken City|The one who carried the dome till morning
+Vây nó bổ xuống! Lướt! ⇒ Her fin comes down! Dash!
+Hàm nó khép lại! Chống ra! ⇒ Her jaws are closing! Hold them open!
+Đẩy nữa! ⇒ Push again!
+Hở rồi! Lướt ra ngoài! ⇒ There's a gap! Dash out!
+Sóng lớn! Nhảy! ⇒ A great wave! Jump!
+Ngạnh san hô cuối cùng! Chém! ⇒ The last coral spike! Cut!
+Đỡ mái vòm giúp nó! ⇒ Hold up the dome for her!
+Cây cháy đổ! Lướt! ⇒ A burning tree falls! Dash!
+Cây thứ hai! Lướt tiếp! ⇒ The second one! Keep dashing!
+Tàn lửa quét sàn! Nhảy! ⇒ Embers sweep the floor! Jump!
+Hỏa Phượng|Ngọn lửa đầu tiên của loài người ⇒ The Phoenix|Humankind's first fire
+Cánh lửa quạt xuống! Lướt! ⇒ Wings of fire sweep down! Dash!
+Một! ⇒ One!
+Hai! ⇒ Two!
+Nghỉ! Lướt qua! ⇒ Rest! Dash through!
+Gió lửa thổi bay! Bám vào sàn! ⇒ A burning wind! Hold on to the floor!
+Lớp than cuối cùng! Chém! ⇒ The last layer of coal! Cut!
+Ôm lấy ngọn lửa! ⇒ Embrace the flame!
+Hỗn Mang Lõi|Cơn đói mặc giáp của năm vùng đất ⇒ The Core Chaos|A hunger in the armor of five lands
+Nắm đấm thép! Lướt! ⇒ A steel fist! Dash!
+Dây leo quấn chân! Giằng ra! ⇒ Vines around your legs! Tear free!
+Đất nuốt chân! Bám chặt! ⇒ The ground is swallowing your feet! Hold tight!
+Hàm nước khép lại! Lướt ra! ⇒ Jaws of water are closing! Dash out!
+Cánh lửa! Một! ⇒ Wings of fire! One!
+Nó giáng cả năm hệ xuống! Lướt! ⇒ It brings down all five elements! Dash!
+Kim! ⇒ Metal!
+Mộc! ⇒ Wood!
+Thổ! ⇒ Earth!
+Thủy! ⇒ Water!
+Hỏa! ⇒ Fire!
+Đừng đánh nữa. Chìa bông hoa ra! ⇒ Stop fighting. Hold out the flower!
+Lõi Mộc chìm vào đất. Khu rừng hít một hơi rất dài, rồi nhớ ra rằng sau mùa đông là mùa xuân. ⇒ The Wood Core sank into the soil. The forest took one very long breath, and remembered that after winter comes spring.
+Trên đồng cỏ, có cô gái tóc dính lá ngồi khóc và cười cùng một lúc. Không cây nào bắt cô phải chọn. ⇒ In the meadow, a girl with leaves in her hair sat crying and laughing at the same time. No tree asked her to choose.
+Lõi Thổ chìm vào lòng núi. Dãy núi duỗi lưng, kêu răng rắc một lượt từ đầu tới cuối, rồi nằm yên. ⇒ The Earth Core sank into the heart of the mountain. The range stretched its back, cracked once from end to end, and lay still.
+Trong một cái hang, có bà cụ đặt chiếc bình méo lên kệ. Lần này nó ở lại trên đó. ⇒ In a cave, an old woman set a lopsided jar on a shelf. This time, it stayed there.
+Lõi Thủy tan vào dòng suối cạn. Con sông giật mình, xin lỗi vì đã ngủ quên, rồi chạy một mạch ra biển. ⇒ The Water Core melted into the dry stream. The river woke with a start, apologized for oversleeping, and ran all the way to the sea.
+Có một con đò trôi ngang ngọn hải đăng. Hai bên nháy đèn chào nhau, dù trời đang sáng. ⇒ A ferry drifted past a lighthouse. They blinked their lights at each other, though it was broad daylight.
+Lõi Hỏa nằm lại giữa tro. Ngọn núi thở ra lần cuối, và lần đầu tiên sau mười hai năm, khói tan. ⇒ The Fire Core stayed among the ashes. The mountain breathed out one last time, and for the first time in twelve years, the smoke cleared.
+Đêm đó có một bông pháo nở kín bầu trời. Người thợ già đứng dưới, giữ đúng lời hứa với một xóm không còn ai. ⇒ That night a firework bloomed across the whole sky. Beneath it stood its maker, keeping a promise to a neighborhood that was no longer there.
+Kim, Mộc, Thổ, Thủy, Hỏa. Năm cánh hoa nở cùng một lúc, quanh một đốm than bé xíu không còn lép nữa. ⇒ Metal, Wood, Earth, Water, Fire. Five petals opened at once, around one tiny ember that was no longer hollow.
+Trên mặt đất, người ta ngẩng lên. Không ai nói gì. Rồi có một đứa trẻ hỏi: "Mùi gì mà thơm thế?" ⇒ Up on the surface, people raised their heads. No one spoke. Then a child asked: "What smells so nice?"
+Bacterian không biến mất. Chúng nằm ngủ dưới lớp đất ấm, no lần đầu tiên, và làm cho cây lớn nhanh hơn một chút. ⇒ The Bacterians did not disappear. They sleep under the warm soil, full for the first time, and make the trees grow a little faster.
+Còn người con trai của ngọn lửa thì đi về phía có khói bếp. Trên vai anh, có ai đó nói không ngừng. ⇒ And the son of the flame walked toward the smoke of someone's kitchen. On his shoulder, somebody never stopped talking.
+Rất lâu về trước, có một người gieo sáu hạt giống. Năm hạt nảy mầm. Hạt thứ sáu, bà giữ lại, vì không nỡ. ⇒ Long, long ago, someone planted six seeds. Five of them sprouted. The sixth she kept, because she could not bear to throw it away.
+Bà thổi hơi ấm cuối cùng của mình vào một đốm than, và gọi nó là con. ⇒ She breathed the last of her warmth into a single ember, and called it her child.
+Bây giờ hạt lép ấy đã nằm trong đất, giữa năm cánh hoa, chỗ ấm nhất. ⇒ Now that hollow seed lies in the earth, among the five petals, in the warmest place of all.
+Sáng hôm sau có một mầm xanh, bé bằng đầu ngón tay. Nó không thuộc về Kim, Mộc, Thổ, Thủy hay Hỏa. Nó chỉ sống. ⇒ The next morning there was a green sprout the size of a fingertip. It did not belong to Metal, Wood, Earth, Water or Fire. It was simply alive.
+Bacterian ngửi thấy nó, rồi nằm xuống quanh nó như một bầy chó canh nhà. Không con nào há miệng. ⇒ The Bacterians caught its scent, and lay down around it like dogs guarding a house. Not one of them opened its mouth.
+SON tưới nước. Lép đứng bên cạnh, kể cho cái mầm nghe mọi chuyện từ đầu. Chuyện dài lắm. Không sao cả, tụi mình có thời gian. ⇒ SON watered it. Lep stood beside him and told the sprout everything, from the very beginning. It's a long story. That's all right. We have time.

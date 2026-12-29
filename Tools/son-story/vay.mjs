@@ -43,8 +43,8 @@ export const dialogs = {
   ],
   lep_true: [
     [L, 'Cậu đọc hết rồi hả? Cả mười tám mảnh?'],
-    [S, 'Ông ấy gọi tớ là con trai.'],
-    [L, 'Còn tớ thì ông ấy cất trong túi áo. Hạt lép. Người ta hay bỏ hạt lép đi, mà ông ấy không bỏ.'],
+    [S, 'Bà ấy gọi tôi là con trai.'],
+    [L, 'Còn tớ thì bà ấy cất trong túi áo. Hạt lép. Người ta hay bỏ hạt lép đi, mà bà ấy không bỏ.'],
     [S, 'Vậy tụi mình là anh em.'],
     [L, 'Ừ. Tớ nghĩ tớ biết từ lâu rồi, mà tớ đợi cậu tự đọc. Đi với tớ một chút không? Có chỗ này tớ muốn cậu xem.'],
   ],
@@ -73,7 +73,7 @@ export const quests = [
     st('Hạ con hai màu ở Thác Nước', 'mutant_thuy', 'Hang bạch tuộc. Thủy rồi Mộc. Vùng Thủy phải hồi sinh trước đã.'),
     st('Hạ con hai màu ở Sườn Lửa', 'mutant_hoa', 'Chỗ Đao Phủ Tro. Hỏa rồi Thổ. Vùng Hỏa phải hồi sinh trước đã.'),
     st('Kể cho Lão Oru nghe', 'mutant_done', 'Ông ấy vẫn ngồi cạnh đài hoa thôi.')] },
-  { id: 'SQ-31', title: 'Điều Người Cha Giấu', giver: L, start: 'lep_loiend', steps: [
+  { id: 'SQ-31', title: 'Điều Người Gieo Hạt Giấu', giver: L, start: 'lep_loiend', steps: [
     st('Đọc đủ mười tám Mảnh Hồi Ức', 'memory_all', 'Mở bản đồ bằng phím {M} mà xem khu nào còn thiếu bia.'),
     st('Đi với Lép', 'true_end', 'Tớ đợi ở đầu Vùng Đất Hoang.')] },
 ];
@@ -91,8 +91,8 @@ export const scenes = {
 };
 
 export const endings = [{ id: 'that', shots: [
-  { shot: 'ash', text: 'Rất lâu về trước, có một người gieo sáu hạt giống. Năm hạt nảy mầm. Hạt thứ sáu, ông giữ lại, vì không nỡ.' },
-  { shot: 'ember', text: 'Ông thổi hơi ấm cuối cùng của mình vào một đốm than, và gọi nó là con.' },
+  { shot: 'ash', text: 'Rất lâu về trước, có một người gieo sáu hạt giống. Năm hạt nảy mầm. Hạt thứ sáu, bà giữ lại, vì không nỡ.' },
+  { shot: 'ember', text: 'Bà thổi hơi ấm cuối cùng của mình vào một đốm than, và gọi nó là con.' },
   { shot: 'petals', text: 'Bây giờ hạt lép ấy đã nằm trong đất, giữa năm cánh hoa, chỗ ấm nhất.' },
   { shot: 'valley_moc', text: 'Sáng hôm sau có một mầm xanh, bé bằng đầu ngón tay. Nó không thuộc về Kim, Mộc, Thổ, Thủy hay Hỏa. Nó chỉ sống.' },
   { shot: 'valley_thuy', text: 'Bacterian ngửi thấy nó, rồi nằm xuống quanh nó như một bầy chó canh nhà. Không con nào há miệng.' },

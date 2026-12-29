@@ -37,7 +37,7 @@ namespace SON.Chapter
             fr.anchorMin = Vector2.zero; fr.anchorMax = Vector2.one; fr.offsetMin = fr.offsetMax = Vector2.zero;
             var b = new GameObject("Badge", typeof(RectTransform));
             b.transform.SetParent(Root, false);
-            Badge = b.AddComponent<Text>();
+            Badge = b.AddComponent<LiveText>();
             Badge.font = font; Badge.fontSize = 22; Badge.fontStyle = FontStyle.Bold; Badge.alignment = TextAnchor.LowerRight; Badge.raycastTarget = false;
             Badge.horizontalOverflow = HorizontalWrapMode.Overflow; Badge.verticalOverflow = VerticalWrapMode.Overflow;
             var br = Badge.rectTransform;

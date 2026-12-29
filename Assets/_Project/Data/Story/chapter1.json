@@ -246,7 +246,7 @@
   },
   {
    "id": "ability.Moc",
-   "text": "Nguyên tố Mộc|Mộc phá đá, khắc quái hệ Thổ. Có thể gieo hạt vào ụ đất để dây leo mọc lên. Vào đền phép, mở Chế tạo rồi bấm E để khảm Mộc cho vũ khí."
+   "text": "Nguyên tố Mộc|Mộc phá đá, khắc quái hệ Thổ. Có thể gieo hạt vào ụ đất để dây leo mọc lên. Vào đền phép, mở Chế tạo rồi bấm {E} để khảm Mộc cho vũ khí."
   },
   {
    "id": "item.core_moc",
@@ -338,7 +338,7 @@
   },
   {
    "id": "ability.Tho",
-   "text": "Nguyên tố Thổ|Thổ chặn được nước, khắc quái hệ Thủy. Vào đền phép, mở Chế tạo rồi bấm E để khảm Thổ cho vũ khí."
+   "text": "Nguyên tố Thổ|Thổ chặn được nước, khắc quái hệ Thủy. Vào đền phép, mở Chế tạo rồi bấm {E} để khảm Thổ cho vũ khí."
   },
   {
    "id": "item.core_tho",
@@ -4784,11 +4784,11 @@
     },
     {
      "who": "SON",
-     "text": "Ông ấy gọi tớ là con trai."
+     "text": "Bà ấy gọi tôi là con trai."
     },
     {
      "who": "Lép",
-     "text": "Còn tớ thì ông ấy cất trong túi áo. Hạt lép. Người ta hay bỏ hạt lép đi, mà ông ấy không bỏ."
+     "text": "Còn tớ thì bà ấy cất trong túi áo. Hạt lép. Người ta hay bỏ hạt lép đi, mà bà ấy không bỏ."
     },
     {
      "who": "SON",
@@ -6874,7 +6874,7 @@
   },
   {
    "id": "SQ-31",
-   "title": "Điều Người Cha Giấu",
+   "title": "Điều Người Gieo Hạt Giấu",
    "giver": "Lép",
    "start": "lep_loiend",
    "steps": [
@@ -6947,17 +6947,17 @@
     {
      "text": "Dựng Đài Khảm Hổ Phách",
      "done": "site_tho",
-     "hint": "Thach cần hổ phách và quặng sâu, ở Dãy Núi Vạn Động có đó."
+     "hint": "Thạch cần hổ phách và quặng sâu, ở Dãy Núi Vạn Động có đó."
     },
     {
      "text": "Dựng Tháp Hải Đồ",
      "done": "site_thuy",
-     "hint": "Leo lên tháp là thấy hết. Luu nói vậy, mà Luu thì chưa leo bao giờ."
+     "hint": "Leo lên tháp là thấy hết. Lưu nói vậy, mà Lưu thì chưa leo bao giờ."
     },
     {
      "text": "Dựng Lò Chân Hỏa",
      "done": "site_hoa",
-     "hint": "Nhat xin một chỗ thật thoáng, kẻo cháy mất râu Lão Oru."
+     "hint": "Nhật xin một chỗ thật thoáng, kẻo cháy mất râu Lão Oru."
     },
     {
      "text": "Cùng Lão Oru ngắm thung lũng",
@@ -7700,7 +7700,7 @@
   },
   {
    "id": "site_kim",
-   "text": "Có một nền móng dở dang cạnh Đài Hoa Lõi kìa. Lại gần bấm F xem nó cần gì đi!",
+   "text": "Có một nền móng dở dang cạnh Đài Hoa Lõi kìa. Lại gần bấm {F} xem nó cần gì đi!",
    "need": "kim_restored",
    "unless": "site_kim",
    "area": "DatHoang",
@@ -12738,11 +12738,11 @@
    "shots": [
     {
      "shot": "ash",
-     "text": "Rất lâu về trước, có một người gieo sáu hạt giống. Năm hạt nảy mầm. Hạt thứ sáu, ông giữ lại, vì không nỡ."
+     "text": "Rất lâu về trước, có một người gieo sáu hạt giống. Năm hạt nảy mầm. Hạt thứ sáu, bà giữ lại, vì không nỡ."
     },
     {
      "shot": "ember",
-     "text": "Ông thổi hơi ấm cuối cùng của mình vào một đốm than, và gọi nó là con."
+     "text": "Bà thổi hơi ấm cuối cùng của mình vào một đốm than, và gọi nó là con."
     },
     {
      "shot": "petals",

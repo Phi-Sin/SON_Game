@@ -755,7 +755,7 @@ MonoBehaviour:
       keep: {fileID: 0}
   - element: 3
     title: "\u0110\xE0i Kh\u1EA3m H\u1ED5 Ph\xE1ch"
-    description: "Thach b\u1EA3o h\u1ED5 ph\xE1ch n\u1EB1m \u0111\xFAng ch\u1ED7 th\xEC t\u1EF1 bi\u1EBFt ng\xE2n."
+    description: "Th\u1EA1ch b\u1EA3o h\u1ED5 ph\xE1ch n\u1EB1m \u0111\xFAng ch\u1ED7 th\xEC t\u1EF1 bi\u1EBFt ng\xE2n."
     perk: "K\u1EF9 n\u0103ng v\u0169 kh\xED h\u1ED3i nhanh h\u01A1n {0:0}%"
     shown: 100
     value: 0.15
@@ -770,7 +770,7 @@ MonoBehaviour:
       keep: {fileID: 0}
   - element: 4
     title: "Th\xE1p H\u1EA3i \u0110\u1ED3"
-    description: "T\u1EEB tr\xEAn cao, Luu v\u1EBD \u0111\u01B0\u1EE3c c\u1EA3 nh\u1EEFng n\u01A1i m\xECnh l\u1EE1 \u0111i qua."
+    description: "T\u1EEB tr\xEAn cao, L\u01B0u v\u1EBD \u0111\u01B0\u1EE3c c\u1EA3 nh\u1EEFng n\u01A1i m\xECnh l\u1EE1 \u0111i qua."
     perk: "B\u1EA3n \u0111\u1ED3 ch\u1EC9 ra bia, c\u1ED5ng, \u0111\u1EC1n v\xE0 H\u1EA1t S\u01B0\u01A1ng L\xF5i c\xF2n s\xF3t \u1EDF m\u1ECDi khu \u0111\xE3 t\u1EDBi"
     shown: 1
     value: 1
@@ -785,7 +785,7 @@ MonoBehaviour:
       keep: {fileID: 0}
   - element: 5
     title: "L\xF2 Ch\xE2n H\u1ECFa"
-    description: "Nhat gi\u1EEF m\u1ED9t m\u1ED3i l\u1EEDa kh\xF4ng bao gi\u1EDD t\u1EAFt cho thung l\u0169ng."
+    description: "Nh\u1EADt gi\u1EEF m\u1ED9t m\u1ED3i l\u1EEDa kh\xF4ng bao gi\u1EDD t\u1EAFt cho thung l\u0169ng."
     perk: "Linh L\u1EF1c t\u1ED1i \u0111a +{0:0}"
     shown: 1
     value: 40

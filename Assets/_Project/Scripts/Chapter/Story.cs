@@ -151,7 +151,7 @@ namespace SON.Chapter
         /// <summary>Đổi {J}, {SPACE}... thành tên phím thật của thiết bị đang dùng, tô màu.</summary>
         public static string Keys(string s)
         {
-            return KeyMap.Resolve(s);
+            return KeyMap.Resolve(Lang.T(s));
         }
     }
 }

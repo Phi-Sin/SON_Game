@@ -17,7 +17,7 @@ export const texts = {
   'hint.seed': 'Bấm {E} ở ụ đất để gieo hạt. Dây leo mọc tới đâu thì có lá đứng được tới đó',
   'ability.VineGrapple': 'Dây Leo|Giữ {L} gần nụ hoa treo để quấn dây và đu. {A}{D} lấy đà, {W}{S} thu và nhả dây, thả {L} để bay ra.',
   'ability.BloomJump': 'Nhảy Nở Hoa|Đang ở trên không, bấm {SPACE} thêm tối đa hai lần. Mỗi lần một bông hoa nở dưới chân và đẩy SON lên.',
-  'ability.Moc': 'Nguyên tố Mộc|Mộc phá đá, khắc quái hệ Thổ. Có thể gieo hạt vào ụ đất để dây leo mọc lên. Vào đền phép, mở Chế tạo rồi bấm E để khảm Mộc cho vũ khí.',
+  'ability.Moc': 'Nguyên tố Mộc|Mộc phá đá, khắc quái hệ Thổ. Có thể gieo hạt vào ụ đất để dây leo mọc lên. Vào đền phép, mở Chế tạo rồi bấm {E} để khảm Mộc cho vũ khí.',
   'item.core_moc': 'Lõi Mộc|Một nhịp tim màu xanh. Cả khu rừng đang chờ nghe lại nó.',
   'item.ut_lantern': 'Đèn Của Chị Cả|Chiếc đèn lồng bé bằng móng tay, vẫn còn sáng. Đom Đóm Út đang tìm nó ở bìa rừng.',
   'exit.kim_restored': 'Gió phía tây đặc bụi, chưa đi được. Hãy đưa Lõi Kim về trước đã.',

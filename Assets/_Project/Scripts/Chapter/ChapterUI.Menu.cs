@@ -223,7 +223,7 @@ namespace SON.Chapter
 
         void Settings(Action back, int start = 0)
         {
-            Open("Cài đặt", null, 8, i => i switch
+            Open("Cài đặt", null, 9, i => i switch
             {
                 0 => "Âm lượng chung      " + Meter(AudioDirector.Master),
                 1 => "Nhạc nền                 " + Meter(AudioDirector.MusicVolume),
@@ -232,13 +232,15 @@ namespace SON.Chapter
                 4 => "Rung màn hình       " + (ScreenShake.Enabled ? "Bật" : "Tắt"),
                 5 => "Toàn màn hình       " + (Screen.fullScreen ? "Bật" : "Tắt"),
                 6 => "Phím điều khiển",
+                7 => "Ngôn ngữ      " + (Lang.English ? "English" : "Tiếng Việt"),
                 _ => "Quay lại",
             }, i =>
             {
                 if (i == 4) ScreenShake.Enabled = !ScreenShake.Enabled;
                 else if (i == 5) Screen.fullScreen = !Screen.fullScreen;
                 else if (i == 6) Controls(() => Settings(back, 6));
-                else if (i == 7) { PlayerPrefs.Save(); back(); }
+                else if (i == 7) Lang.English = !Lang.English;
+                else if (i == 8) { PlayerPrefs.Save(); back(); }
             }, () => { PlayerPrefs.Save(); back(); }, (i, d) =>
             {
                 if (i == 0) AudioDirector.Master += d * 0.1f;
@@ -246,6 +248,7 @@ namespace SON.Chapter
                 else if (i == 2) AudioDirector.SfxVolume += d * 0.1f;
                 else if (i == 3) AudioDirector.VoiceVolume += d * 0.1f;
                 else if (i == 4) ScreenShake.Enabled = d > 0;
+                else if (i == 7) Lang.English = !Lang.English;
                 AudioDirector.RefreshVolumes();
             }, false, start, 1040f);
         }

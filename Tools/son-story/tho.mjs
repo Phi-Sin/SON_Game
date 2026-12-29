@@ -14,7 +14,7 @@ export const texts = {
   'hint.pillar': 'Đứng lên bệ hổ phách, giữ {S} và bấm {SHIFT} để dựng cột đá nâng mình lên',
   'ability.SeismicSlam': 'Dậm Địa Chấn|Đang ở trên không, giữ {S} và bấm {SHIFT} để lao thẳng xuống. Phá được nền đá nứt, hất văng quái xung quanh.',
   'ability.AmberPillar': 'Cột Hổ Phách|Đang đứng trên đất, giữ {S} và bấm {SHIFT} để dựng một cột đá dưới chân. Cột đứng được sáu giây, đứng trên đầu cột mà nhảy tiếp.',
-  'ability.Tho': 'Nguyên tố Thổ|Thổ chặn được nước, khắc quái hệ Thủy. Vào đền phép, mở Chế tạo rồi bấm E để khảm Thổ cho vũ khí.',
+  'ability.Tho': 'Nguyên tố Thổ|Thổ chặn được nước, khắc quái hệ Thủy. Vào đền phép, mở Chế tạo rồi bấm {E} để khảm Thổ cho vũ khí.',
   'item.core_tho': 'Lõi Thổ|Nặng bằng một ngọn núi, và nằm gọn trong lòng bàn tay. Nó đã thôi run.',
   'item.relic_shard': 'Mảnh Bình Gốm|Men màu trời chiều, cạnh vỡ còn sắc. Bà Gốm ở hang gió đang gom đủ ba mảnh.',
   'item.relic_map1': 'Nửa Tấm Bản Đồ|Vẽ bằng than, chỗ nào cũng ghi "có lẽ". Chuột Đào Hầm ở đầu hẻm núi đang tìm nó.',

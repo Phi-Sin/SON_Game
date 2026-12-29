@@ -14,6 +14,8 @@ namespace SON.Chapter
         [Serializable] public struct EnemyEntry { public string kind; public GameObject prefab; public GameObject weakPrefab; }
 
         public TextAsset story;
+        [Tooltip("Bản tiếng Anh, sinh bởi Tools/son-lang/build.mjs")]
+        public TextAsset english;
         public EnemyEntry[] enemies;
         public ResourceSO ore;
         public ResourceSO goblinHeart;

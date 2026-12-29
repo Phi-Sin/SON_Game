@@ -65,7 +65,7 @@ namespace SON.Chapter
             _skip = New<Text>(go.transform, "Skip");
             _skip.font = Font.CreateDynamicFontFromOSFont(new[] { "Segoe UI", "Arial" }, 24);
             _skip.fontSize = 22; _skip.alignment = TextAnchor.UpperRight; _skip.color = new Color(1f, 1f, 1f, 0.5f);
-            _skip.text = KeyMap.Resolve("Giữ {ESC} để bỏ qua");
+            _skip.text = Story.Keys("Giữ {ESC} để bỏ qua");
             Edge(_skip.rectTransform, 1f, 60f);
             _skip.rectTransform.offsetMax = new Vector2(-40f, -30f);
             _skipBar = New<Image>(go.transform, "SkipBar");
@@ -101,7 +101,7 @@ namespace SON.Chapter
             for (int i = 0; i < shots.Length && !skip; i++)
             {
                 float t = 0f, leave = -1f;
-                string s = shots[i].text;
+                string s = Lang.T(shots[i].text);
                 float spoken = AudioDirector.Speak("intro_" + shots[i].shot);
                 while (true)
                 {

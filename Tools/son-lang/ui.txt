@@ -1,0 +1,688 @@
+# Chữ giao diện, tên riêng và mẩu câu ghép. Mỗi dòng: tiếng Việt ⇒ tiếng Anh. Câu ghép được dịch theo mẩu dài nhất trước.
+Nhận ấn ⇒ Take the seal
+Chinh phục nguyên tố ⇒ Master the element
+Dựng ⇒ Build
+Rèn ở ⇒ Forge at
+Nạp Bình Nhựa Hoa ⇒ Refill Nectar Flasks
+Khảm ở ⇒ Inlay at
+Xem hải đồ ⇒ View the chart
+Sưởi ở ⇒ Warm up at
+Bình Nhựa Hoa đã đầy ⇒ Nectar Flasks are full
+Ấm tới tận đầu cánh hoa. Máu và Linh Lực đã đầy ⇒ Warm to the tips of your petals. Health and Spirit are full
+Dựng lên ⇒ Build it
+Để sau ⇒ Later
+để sau ⇒ later
+Sắp hết hơi! Tìm bong bóng khí hoặc ngoi lên ⇒ Almost out of breath! Find an air bubble or surface
+Vũ khí ⇒ Weapons
+Giáp ⇒ Armor
+Thuốc và bẫy ⇒ Potions & traps
+Túi đồ ⇒ Bag
+Đang mang ⇒ Equipped
+Rèn được ⇒ Can forge
+Nâng được ⇒ Upgrade ready
+Kim ⇒ Metal
+Mộc ⇒ Wood
+Thổ ⇒ Earth
+Thủy ⇒ Water
+Hỏa ⇒ Fire
+Vô hệ ⇒ None
+chưa có ⇒ none
+đổi trang ⇒ switch page
+chọn ⇒ select
+Túi trống ⇒ Your bag is empty
+Đánh quái, hái hoa cỏ và đập đá để tìm nguyên liệu. ⇒ Fight monsters, pick plants and break rocks to find materials.
+Khảm ⇒ Inlay
+Sát thương ⇒ Damage
+Rèn món này ⇒ Forge this
+Nâng lên ⇒ Upgrade to
+mang món này ⇒ equip this
+đổi nguyên tố khảm ⇒ change inlay
+Pha một phần ⇒ Brew one
+gán vào phím ⇒ assign to a key
+Đang có ⇒ You have
+Tìm ở ⇒ Found in
+Đã đạt bậc cao nhất ⇒ Highest tier reached
+Tới lò rèn của Kiem hoặc đền phép đã dựng lại để chế tạo ⇒ Craft at Kiem's forge or at a shrine you have rebuilt
+Đã mang đủ ⇒ Carrying the maximum
+còn thiếu nguyên liệu ⇒ not enough materials
+đóng ⇒ close
+Đóng ⇒ Close
+Bậc ⇒ Tier
+Chưa rèn ⇒ Not forged
+Đã lưu ⇒ Saved
+có ⇒ have
+PHÁ GIÁP! ⇒ ARMOR BREAK!
+đổi vùng và khu ⇒ switch region and area
+hoặc ⇒ or
+để đóng ⇒ to close
+Thung Lũng Lõi ⇒ Core Valley
+Chưa tới ⇒ Not yet reached
+Có những chỗ chỉ hiện ra khi mình đặt chân tới. ⇒ Some places only appear once you set foot in them.
+Đã khám phá ⇒ Explored
+Đền dựng lại ⇒ Shrines rebuilt
+Mảnh Hồi Ức ⇒ Memory Shards
+Còn ⇒ Remaining:
+cổng khóa đã thấy, màu của ghim là hệ mở được nó. ⇒ locked gates seen. A pin's color is the element that opens it.
+Ghim to là cổng đá: sáng thì bước qua được, tối thì còn thiếu điều gì đó. ⇒ Large pins are stone gates: lit ones can be entered, dark ones still need something.
+Hải đồ chỉ ra ⇒ The chart shows
+Hạt Sương Lõi chưa lấy. ⇒ Core Dew left to collect.
+Có Bacterian mang hai hệ đang chiếm chỗ này. ⇒ A Bacterian with two elements has taken over this place.
+hoặc chuột để chọn ⇒ or mouse to select
+để xác nhận ⇒ to confirm
+để quay lại ⇒ to go back
+Tiếp tục ⇒ Continue
+Chơi mới ⇒ New Game
+Chọn khu (bản thử) ⇒ Choose Area (test build)
+Cài đặt ⇒ Settings
+Thoát ⇒ Quit
+Chơi mới? ⇒ Start a new game?
+Bản lưu hiện tại sẽ bị thay thế khi SON chạm Đài Hoa Nhụy đầu tiên. ⇒ Your current save will be replaced when SON touches the first flower shrine.
+Bắt đầu lại từ đầu ⇒ Start from the beginning
+Quay lại ⇒ Back
+Chọn chương ⇒ Choose a chapter
+Dành cho lúc thử game: vào thẳng một khu với đủ kỹ năng của đoạn đó. Không đụng tới bản lưu cho tới khi chạm đài hoa. ⇒ For testing: jump straight into an area with every skill you would have by then. Your save is untouched until you touch a flower shrine.
+Âm lượng chung ⇒ Master volume
+Nhạc nền ⇒ Music
+Hiệu ứng ⇒ Effects
+Lồng tiếng ⇒ Voices
+Rung màn hình ⇒ Screen shake
+Toàn màn hình ⇒ Fullscreen
+Ngôn ngữ ⇒ Language
+Bật ⇒ On
+Tắt ⇒ Off
+Phím điều khiển ⇒ Controls
+Chọn một việc rồi bấm phím mới. Bấm {ESC} khi đang chờ thì giữ phím cũ. Hai việc trùng phím sẽ đổi chỗ cho nhau. ⇒ Choose an action, then press the new key. Press {ESC} while waiting to keep the old one. If two actions share a key, they swap.
+tụt qua bệ mỏng ⇒ drop through thin platforms
+tạm dừng ⇒ pause
+Chuột trái cũng là đánh ⇒ Left click also attacks
+Di chuyển ⇒ Movement
+Chiến đấu và đồ nghề ⇒ Combat and tools
+Về phím mặc định ⇒ Reset to defaults
+Đã trả mọi phím về mặc định ⇒ All keys are back to their defaults
+tay cầm ⇒ gamepad
+bàn phím ⇒ keyboard
+bấm phím mới... ⇒ press a new key...
+Trang bị và túi đồ ⇒ Equipment and Bag
+Bản đồ ⇒ Map
+Sổ tay ⇒ Journal
+Về đền gần nhất ⇒ Return to Last Shrine
+Về menu chờ ⇒ Main Menu
+Tạm dừng ⇒ Paused
+Việc đã xong ⇒ Finished quests
+Mảnh này còn nằm đâu đó. Mở bản đồ để xem khu nào còn thiếu bia. ⇒ This shard is still out there somewhere. Open the map to see which areas have unread tablets.
+Mảnh sau ⇒ Next shard
+Mảnh trước ⇒ Previous shard
+Chưa xong việc nào. Không sao, còn sớm. ⇒ Nothing finished yet. That's all right, it's early.
+Danh hiệu ⇒ Titles
+Thời gian chơi ⇒ Time played
+Thời gian ⇒ Time
+phút ⇒ min
+giây ⇒ sec
+Ngã xuống ⇒ Falls
+lần ⇒ times
+Dịch chuyển ⇒ Travel
+Ở lại ⇒ Stay
+Cánh hoa đã sáng ⇒ Petals lit
+Bình Nhựa Hoa ⇒ Nectar Flasks
+Ở lại đi tiếp ⇒ Stay and keep exploring
+Hết Chương 1 ⇒ End of Chapter 1
+Hết Chương 2 ⇒ End of Chapter 2
+Hết Chương 3 ⇒ End of Chapter 3
+Hết Chương 4 ⇒ End of Chapter 4
+Hết Chương 5 ⇒ End of Chapter 5
+Hết Chương cuối ⇒ End of the Final Chapter
+Hết chương 1 ⇒ End of Chapter 1
+Hết chương 2 ⇒ End of Chapter 2
+Hết chương 3 ⇒ End of Chapter 3
+Hết chương 4 ⇒ End of Chapter 4
+Hết chương 5 ⇒ End of Chapter 5
+Hết chương cuối ⇒ End of the Final Chapter
+Chương ⇒ Chapter
+chương ⇒ chapter
+Chương cuối ⇒ Final Chapter
+chương cuối ⇒ final chapter
+Giữ {ESC} để bỏ qua ⇒ Hold {ESC} to skip
+Qua chặng ⇒ Stage cleared:
+còn ⇒ remaining:
+điểm yếu ⇒ weak points
+Giáp Hỗn Mang chuyển sang hệ ⇒ The Chaos armor shifts to
+Goblin Thép Khổng Lồ ⇒ Giant Steel Goblin
+Giáp quá dày ⇒ Armor too thick
+Phá hết các tinh thể xanh trên người nó ⇒ Break all the blue crystals on its body
+Nó gục rồi! Lõi lò đang mở, xả hết đòn đi ⇒ It's down! The furnace core is open, hit it with everything
+Goblin Thép đã ngã ⇒ The Steel Goblin has fallen
+Nhận Tim Goblin Thép ⇒ Received the Steel Goblin's Heart
+Cự Viên Cổ Thụ ⇒ Ancient Great Ape
+Vỏ cây quá dày ⇒ Bark too thick
+Phá hết các nụ độc mọc trên người nó ⇒ Break all the poison buds growing on his body
+Nó gục rồi! Tim cây đang hở, xả hết đòn đi ⇒ He's down! The tree heart is open, hit it with everything
+Cự Viên đã ngủ yên ⇒ The Great Ape sleeps in peace
+Nhận Tim Cự Viên ⇒ Received the Great Ape's Heart
+Cự Rết Lòng Núi ⇒ Great Centipede of the Mountain
+Đốt giáp quá cứng ⇒ Plates too hard
+Đập vỡ các khớp hổ phách trên mình nó ⇒ Smash the amber joints on its body
+Nó gục rồi! Lõi đất đang hở, xả hết đòn đi ⇒ It's down! The earth core is open, hit it with everything
+Cự Rết đã nằm yên ⇒ The Great Centipede lies still
+Nhận Tim Cự Rết ⇒ Received the Great Centipede's Heart
+Megalodon Thành Chìm ⇒ Megalodon of the Sunken City
+Da cá trơn tuột ⇒ Skin too slippery
+Bẻ các ngạnh san hô mọc trên người nó ⇒ Break the coral spikes growing on her body
+Nó mắc cạn rồi! Lõi nước đang hở, xả hết đòn đi ⇒ She's stranded! The water core is open, hit it with everything
+Megalodon đã lặng ⇒ The Megalodon is still
+Nhận Tim Megalodon ⇒ Received the Megalodon's Heart
+Hỏa Phượng ⇒ The Phoenix
+Lông lửa hất văng đòn đánh ⇒ Burning feathers throw your blow aside
+Dập các hòn than đen bám trên lông nó ⇒ Put out the black coals clinging to her feathers
+Lửa nó tắt rồi! Tim phượng đang hở, xả hết đòn đi ⇒ Her fire is out! The phoenix heart is open, hit it with everything
+Hỏa Phượng đã khép cánh ⇒ The Phoenix has folded her wings
+Nhận Tim Hỏa Phượng ⇒ Received the Phoenix's Heart
+Hỗn Mang Lõi ⇒ The Core Chaos
+Giáp Hỗn Mang nuốt mất đòn đánh ⇒ The Chaos armor swallows your blow
+Phá các mắt hỗn mang trên người nó. Nó đang đổi nguyên tố ⇒ Break the chaos eyes on its body. It keeps changing element
+Giáp vỡ rồi! Dùng hệ khắc nó, xả hết đòn đi ⇒ The armor is broken! Use the element that overcomes it, hit it with everything
+Hỗn Mang Lõi đã tan ⇒ The Core Chaos has dissolved
+Nhận Lõi Địa Cầu ⇒ Received the Core of the World
+Boss lạ ⇒ Unknown boss
+Hết Bình Nhựa Hoa. Tìm Đài Hoa Nhụy để nạp lại ⇒ Out of Nectar Flasks. Find a flower shrine to refill
+Lò rèn của Kiem ⇒ Kiem's forge
+Lòng Than (mở đầu) ⇒ Ember Hollow (opening)
+Lòng Than ⇒ Ember Hollow
+Vùng Đất Hoang ⇒ The Wasteland
+Ngoại Ô Đổ Nát ⇒ Ruined Outskirts
+Ngoại Ô ⇒ Outskirts
+Xưởng Giả Kim ⇒ Alchemy Works
+Xưởng ⇒ Works
+Thư Viện Công Thức ⇒ Library of Formulas
+Thư Viện ⇒ Library
+Kho Vũ Khí ⇒ Armory
+Đại Tàn Tích ⇒ Great Ruin
+Lò Phản Ứng ⇒ The Reactor
+Boss Goblin Thép ⇒ Boss: Steel Goblin
+Đất Hoang đã hồi sinh ⇒ Wasteland, restored
+Đất Hoang ⇒ Wasteland
+Thử hết vũ khí và chế tạo ⇒ Try every weapon and crafting
+Đồng Cỏ Lớn (chương 2) ⇒ Great Meadow (chapter 2)
+Đồng Cỏ Lớn ⇒ The Great Meadow
+Bìa Rừng ⇒ Forest Edge
+Rừng Già ⇒ The Old Forest
+Rễ Cổ Thụ ⇒ The Ancient Roots
+Lòng Cây ⇒ The Tree's Heart
+Boss Cự Viên Cổ Thụ ⇒ Boss: Ancient Great Ape
+Đồng Cỏ đã hồi sinh ⇒ Meadow, restored
+Hẻm Núi (chương 3) ⇒ Canyon (chapter 3)
+Hẻm Núi ⇒ The Canyon
+Sa Mạc ⇒ The Desert
+Sa Mạc Nuốt Tiếng ⇒ The Desert That Swallows Sound
+Mỏ Quặng ⇒ Ore Mine
+Mỏ Quặng Bỏ Hoang ⇒ Abandoned Ore Mine
+Lòng Núi ⇒ The Mountain's Heart
+Boss Cự Rết Lòng Núi ⇒ Boss: Great Centipede
+Bờ Suối (chương 4) ⇒ Streamside (chapter 4)
+Bờ Suối ⇒ Streamside
+Thác Nước ⇒ The Waterfall
+Đáy Sâu ⇒ The Deep
+Thành Phố Chìm ⇒ The Sunken City
+Rừng Cháy (chương 5) ⇒ Burned Forest (chapter 5)
+Rừng Cháy ⇒ The Burned Forest
+Đồng Tro ⇒ The Ash Fields
+Sườn Lửa ⇒ The Fire Slope
+Miệng Lửa ⇒ The Mouth of Fire
+Boss Hỏa Phượng ⇒ Boss: Phoenix
+Hành Lang Vực Sâu (chương cuối) ⇒ Hall of the Abyss (final chapter)
+Hành Lang Vực Sâu ⇒ Hall of the Abyss
+Tâm Lõi ⇒ The Core's Heart
+Đền Từ Trường ⇒ Temple of the Lodestone
+Đền Gai ⇒ Temple of Thorns
+Đền Lở ⇒ Temple of the Fall
+Đền Triều ⇒ Temple of the Tide
+Đền Dung Nham ⇒ Temple of Lava
+Thử Thách Đền Từ Trường ⇒ Trial: Temple of the Lodestone
+Thử Thách Đền Gai ⇒ Trial: Temple of Thorns
+Thử Thách Đền Lở ⇒ Trial: Temple of the Fall
+Thử Thách Đền Triều ⇒ Trial: Temple of the Tide
+Thử Thách Đền Dung Nham ⇒ Trial: Temple of Lava
+Đột Kích Thung Lũng lần một ⇒ Valley Raid, first
+Đột Kích Thung Lũng lần hai ⇒ Valley Raid, second
+Boss Hỗn Mang Lõi ⇒ Boss: Core Chaos
+Boss Megalodon Thành Chìm ⇒ Boss: Megalodon
+Boss Megalodon ⇒ Boss: Megalodon
+Xong nhiệm vụ ⇒ Quest complete
+Nhiệm vụ mới ⇒ New quest
+Đã mở Khảm Nguyên Tố: tới đền phép đã dựng lại để chọn nguyên tố cho từng vũ khí ⇒ Element Inlay unlocked: go to a rebuilt shrine to choose an element for each weapon
+Mở đầu ⇒ Prologue
+Hái ⇒ Pick
+Sang trái ⇒ Move left
+Sang phải ⇒ Move right
+Nhìn lên, leo lên ⇒ Look up, climb up
+Nhìn xuống, leo xuống ⇒ Look down, climb down
+Nhảy ⇒ Jump
+Lướt ⇒ Dash
+Bám tường, lượn ⇒ Cling, glide
+Kỹ năng di chuyển ⇒ Movement skill
+Đánh ⇒ Attack
+Kỹ năng 1 ⇒ Skill 1
+Kỹ năng 2 ⇒ Skill 2
+Kỹ năng ⇒ Skill
+Đổi vũ khí ⇒ Switch weapon
+Uống Bình Nhựa Hoa ⇒ Drink a Nectar Flask
+Đồ nghề 1 ⇒ Tool 1
+Đồ nghề 2 ⇒ Tool 2
+Đồ nghề 3 ⇒ Tool 3
+Đồ nghề 4 ⇒ Tool 4
+Tương tác, nói chuyện ⇒ Interact, talk
+Hỏi Lép ⇒ Ask Lep
+Rèn Lõi Kim ⇒ Forge the Metal Core
+nện khi vòng lửa chạm vòng bạc ⇒ strike when the ring of fire meets the silver ring
+Nói chuyện với ⇒ Talk to
+người lạ ⇒ a stranger
+Để tôi nghĩ thêm ⇒ Let me think about it
+Mầm héo rồi. Gieo lại nhé ⇒ The sprout has withered. Let's plant it again
+Lạc dòng rồi. Thử lại nhé ⇒ You lost the current. Let's try again
+Lửa tắt rồi. Thắp lại nhé ⇒ The flame went out. Let's light it again
+Tiếng chuông vang lên rồi tắt. Có lẽ ai đó gần đây biết cách dùng nó ⇒ The chime rings and fades. Maybe someone nearby knows how to use it
+Sai nhịp rồi, đánh lại từ đầu ⇒ Wrong order, start again
+Đứng vững trước sóng địa chấn ⇒ Stand firm against the shockwaves
+Trượt ⇒ Missed
+Rời vòng rồi. Đứng lại vào giữa nhé ⇒ You left the circle. Step back into the middle
+Đất hất ngã rồi. Thử lại nhé ⇒ The ground knocked you down. Let's try again
+Leo theo mầm cây ⇒ Climb with the sprout
+Thuận theo dòng nước ⇒ Go with the current
+Mang lửa lên núi ⇒ Carry the flame up the mountain
+Tiếng Vang Kim Loại ⇒ The Echo of Metal
+Chương 1 ⇒ Chapter 1
+Chương 2 ⇒ Chapter 2
+Chương 3 ⇒ Chapter 3
+Chương 4 ⇒ Chapter 4
+Chương 5 ⇒ Chapter 5
+Lõi Kim vẫn còn ở phía sau ⇒ The Metal Core is still behind you
+Lõi Kim đã trở về. Cánh hoa đầu tiên lại sáng. ⇒ The Metal Core has come home. The first petal shines again.
+Lõi Mộc vẫn còn ở phía sau ⇒ The Wood Core is still behind you
+Lõi Mộc đã trở về. Khu rừng nhớ lại bốn mùa của nó. ⇒ The Wood Core has come home. The forest remembers its four seasons.
+Lõi Thổ vẫn còn ở phía sau ⇒ The Earth Core is still behind you
+Lõi Thổ đã trở về. Ngọn núi thôi run, và đứng thẳng lại. ⇒ The Earth Core has come home. The mountain has stopped shaking, and stands tall again.
+Lõi Thủy vẫn còn ở phía sau ⇒ The Water Core is still behind you
+Lõi Thủy đã trở về. Dòng sông nhớ ra đường ra biển. ⇒ The Water Core has come home. The river remembers its way to the sea.
+Lõi Hỏa vẫn còn ở phía sau ⇒ The Fire Core is still behind you
+Lõi Hỏa đã trở về. Ngọn lửa cũ học lại cách sưởi ấm. ⇒ The Fire Core has come home. The old flame learns again how to keep others warm.
+Lõi Địa Cầu vẫn còn ở phía sau ⇒ The Core of the World is still behind you
+Năm cánh hoa đã nở cùng lúc. Trái Đất thở lại. ⇒ Five petals opened at once. The Earth breathes again.
+Thêm một Bình Nhựa Hoa ⇒ One more Nectar Flask
+Nhận ⇒ Received
+Gieo hạt ⇒ Plant a seed
+Đền phép ⇒ Flower Shrine
+Dựng lại ngôi đền ⇒ Rebuild the shrine
+Chế tạo và trang bị ⇒ Crafting and Equipment
+Rời đi ⇒ Leave
+Khảm nguyên tố: mở Chế tạo, chọn vũ khí rồi bấm {E}. ⇒ To inlay an element, open Crafting, choose a weapon and press {E}.
+Đền đã sập. Dựng lại thì dịch chuyển, chế tạo và khảm nguyên tố được ở đây. ⇒ The shrine has collapsed. Rebuild it to travel, craft and inlay elements here.
+Ngôi đền đổ nát ⇒ Ruined Shrine
+Dựng lại ⇒ Rebuild
+Đền phép đã dựng lại ⇒ Shrine Rebuilt
+Giờ có thể dịch chuyển giữa các đền, chế tạo, đổi trang bị và khảm nguyên tố ở đây. ⇒ You can now travel between shrines, craft, change equipment and inlay elements here.
+Đánh chuông, giữ lấy thung lũng ⇒ Ring the bell and defend the valley
+Đài Hoa Lõi sắp tắt! Kéo chúng ra xa! ⇒ The Core Calyx is about to go out! Lure them away!
+Đài Hoa Lõi đã tắt. Thở một nhịp, rồi đánh chuông lại. ⇒ The Core Calyx went out. Take a breath, then ring the bell again.
+Đài Hoa Lõi ⇒ Core Calyx
+Đợt ⇒ Wave
+Đọc bảng ⇒ Read the sign
+Đọc bia ký ức ⇒ Read the memory tablet
+Đã ghi lại ký ức vào Sổ Tay ⇒ Memory recorded in the Journal
+Bước qua ⇒ Step through to
+Xem cổng đá ⇒ Look at the stone gate
+Hết ⇒ Out of
+Phải đứng trên đất mới đặt được bẫy ⇒ You must be on the ground to set a trap
+Dịch độc đang dâng. Leo nhanh lên! ⇒ The poison is rising. Climb, fast!
+Bật! ⇒ Deflected!
+MIỄN NHIỄM ⇒ IMMUNE
+CHẶN! ⇒ BLOCKED!
+CHOÁNG ⇒ STUNNED
+Thiếu Spirit ⇒ Not enough Spirit
+Nộ Hoa chưa đầy ⇒ Bloom Fury is not full
+Đang hồi chiêu ⇒ On cooldown
+SON ngã xuống… ⇒ SON has fallen…
+Hồi sinh ở Đài Hoa Nhụy ⇒ Revived at a flower shrine
+Hồi sinh ⇒ Revived
+Hỏa Thiêu Lâm ⇒ Burning Grove
+Dung Nham Kết Thạch ⇒ Lava to Stone
+Tinh Luyện Bạc Sắc ⇒ Refined Silver
+Ngưng Sương Hồi Năng ⇒ Reviving Dew
+Tưới Mầm Hồi Sinh ⇒ Watered Sprout
+Đã hạ ⇒ Defeated
+Đã hạ Boss! ⇒ Boss defeated!
+KẾT LIỄU! ⇒ FINISH!
+Đổi hệ ⇒ Element shift
+VỠ VỎ! ⇒ SHELL BROKEN!
+Tài nguyên ⇒ Resource
+Tàn Tích ⇒ Relic
+Bạc Rèn ⇒ Forged Silver
+Ngọc Rễ ⇒ Root Jade
+Tinh Thạch ⇒ Crystal
+Ngọc Trai ⇒ Pearl
+Hắc Diện ⇒ Obsidian
+Thần Hoa ⇒ Divine Bloom
+Bám Tường Từ Tính ⇒ Magnetic Grip
+Móc Dây Leo ⇒ Vine Swing
+Nhảy Kép Nở Hoa ⇒ Blossom Jump
+Đập Đất Địa Chấn ⇒ Quake Slam
+Dựng Cột Hổ Phách ⇒ Amber Pillar
+Lặn Sâu & Lướt Nước ⇒ Deep Dive & Tidal Glide
+Lướt Khí Nóng ⇒ Thermal Glide
+Chân Hỏa Hoàn Mỹ ⇒ Perfect True Fire
+Cổng đã mở! ⇒ The gate is open!
+Cần Đập Đất Địa Chấn (Thổ) ⇒ Needs Quake Slam (Earth)
+Cần hệ ⇒ Needs
+Dung nham nguội thành đá! ⇒ The lava cooled into stone!
+Bỏng dung nham! ⇒ Lava burn!
+Không dựng cột trên cột ⇒ You can't raise a pillar on a pillar
+Trần quá thấp ⇒ The ceiling is too low
+Đã lưu ở đền phép ⇒ Saved at the shrine
+Hồi đầy ⇒ Fully restored
+Cắt đứt dây xích! ⇒ The chain is cut!
+Nung chảy chốt thép! ⇒ The steel bolt has melted!
+Cắt đứt bụi gai! ⇒ The brambles are cut!
+Rễ cây tách đôi tảng đá! ⇒ Roots split the rock in two!
+Nền đá sụp xuống! ⇒ The stone floor caves in!
+Đất đá chặn đứng cột nước! ⇒ Earth and stone hold back the water!
+Dập tắt bức tường lửa! ⇒ The wall of fire is out!
+Phục kích! ⇒ Ambush!
+Mãng Xà Ngọc trườn khỏi đống đổ nát ⇒ The Jade Serpent slithers out of the rubble
+Heo Rừng Rễ cày tung đồng cỏ ⇒ The Rootboar plows up the meadow
+Người Đá bước ra từ vách mỏ ⇒ The Stone Golem steps out of the mine wall
+Kẻ canh kho đã tỉnh giấc ⇒ The guardian of the Armory has awakened
+Hiệp Sĩ Rỗng mang hai màu ⇒ The Hollow Knight of two colors
+Hươu Rễ đang canh khu phố ⇒ The Root Stag guards the street
+Cú Thư Viện mở mắt ⇒ The Library Owl opens its eyes
+Cua Lò bò ra khỏi lò nung ⇒ The Furnace Crab crawls out of the kiln
+Bướm Nguyệt mang hai màu ⇒ The Moon Moth of two colors
+Bướm Nguyệt xòe đôi cánh ⇒ The Moon Moth spreads its wings
+Bọ Ngựa Lá rời khỏi tán cây ⇒ The Leaf Mantis leaves the canopy
+Rùa Núi thức giấc, cả sườn đồi rung lên ⇒ The Mountain Tortoise wakes, and the whole hillside shakes
+Người Đá mang hai màu ⇒ The Stone Golem of two colors
+Giun Cát trồi lên khỏi cồn cát ⇒ The Sandworm rises from the dunes
+Cá Lồng Đèn tắt đèn trong bóng tối ⇒ The Lanternfish puts out its light in the dark
+Bạch Tuộc Rối buông tám sợi chỉ ⇒ The Puppet Octopus lets down eight threads
+Bạch Tuộc mang hai màu ⇒ The Octopus of two colors
+Giao Long Non giữ cổng thành ⇒ The Young Sea Dragon holds the city gate
+Tê Giác Than húc tung đồng tro ⇒ The Coal Rhino tears up the ash fields
+Rồng Than xé màn khói lao xuống ⇒ The Coal Dragon dives through the smoke
+Đao Phủ Tro mang hai màu ⇒ The Ash Executioner of two colors
+Đao Phủ Tro kéo lê lưỡi rìu ⇒ The Ash Executioner drags its axe
+Hai Màu ⇒ (Two-Colored)
+Bạch Tuộc Rối ⇒ Puppet Octopus
+Bacterian Vảy Bạc ⇒ Silverscale Bacterian
+Bọ Cạp Đá ⇒ Stone Scorpion
+Bọ Hung Đá ⇒ Stone Beetle
+Bọ Ngựa Lá ⇒ Leaf Mantis
+Bọ Pháo ⇒ Cannon Beetle
+Bướm Nguyệt ⇒ Moon Moth
+Cá Chuồn Kiếm ⇒ Bladefin Flyer
+Cá Lồng Đèn ⇒ Lanternfish
+Cáo Tro ⇒ Ash Fox
+Cầu Gai ⇒ Sea Urchin
+Chim Lưỡi Dao ⇒ Razorbird
+Cóc Rêu ⇒ Moss Toad
+Cú Thư Viện ⇒ Library Owl
+Cua Lò ⇒ Furnace Crab
+Dơi Đèn ⇒ Lamp Bat
+Đao Phủ Tro ⇒ Ash Executioner
+Đột Biến Kim–Mộc ⇒ Metal–Wood Mutant
+Giao Long Non ⇒ Young Sea Dragon
+Giun Cát ⇒ Sandworm
+Goblin Vảy Bạc ⇒ Silverscale Goblin
+Goblin Thép ⇒ Steel Goblin
+Heo Rừng Rễ ⇒ Rootboar
+Hiệp Sĩ Rỗng ⇒ Hollow Knight
+Hoa Nuốt ⇒ Gulpflower
+Hươu Rễ ⇒ Root Stag
+Kền Kền Cát ⇒ Sand Vulture
+Kỳ Giông Than ⇒ Coal Salamander
+Ký Sinh Thiết Lân ⇒ Ironscale Parasite
+Phase 2 — Thiết Lân trồi gai! ⇒ Phase 2 — Ironscale spikes!
+Phase 3 — Cuồng nộ! ⇒ Phase 3 — Rage!
+Mãng Xà Ngọc ⇒ Jade Serpent
+Mảnh Vỡ Hỗn Mang ⇒ Chaos Fragment
+Máy Gác Lò Hơi ⇒ Boiler Sentry
+Nấm Phun ⇒ Spitting Mushroom
+Ngài Than ⇒ Coal Moth
+Người Đá ⇒ Stone Golem
+Nhện Rễ ⇒ Root Spider
+Nhím Gai ⇒ Thorn Hedgehog
+Ốc Pha Lê ⇒ Crystal Snail
+Ong Kén ⇒ Husk Wasp
+Rết Thiết Lân ⇒ Ironscale Centipede
+Rồng Than ⇒ Coal Dragon
+Rùa Núi ⇒ Mountain Tortoise
+Sam Giáp ⇒ Armored Horseshoe Crab
+Sói Than ⇒ Coal Wolf
+Tê Giác Than ⇒ Coal Rhino
+Tê Tê Lăn ⇒ Rolling Pangolin
+Tinh Anh Khiên Thiết ⇒ Iron Shield Elite
+Tôm Tít ⇒ Mantis Shrimp
+Vệ Binh Lõi ⇒ Core Guard
+Xương Rồng Sống ⇒ Living Cactus
+Thỏ Tro ⇒ Ash Hare
+Cò Gỉ ⇒ Rust Stork
+Cự Viên ⇒ Great Ape
+Cự Rết ⇒ Great Centipede
+Kiếm ⇒ Sword
+Cân bằng, ba nhát chém nối liền nhau. ⇒ Balanced, three slashes in one flowing chain.
+Lướt Trảm ⇒ Dash Slash
+Lướt tới, chém xuyên mọi thứ trên đường. ⇒ Dash forward and cut through everything in the way.
+Vòng Kiếm Nở Hoa ⇒ Blooming Blade Circle
+Xoay người chém quanh thân bốn vòng. ⇒ Spin and slash all around you four times.
+Đao ⇒ Glaive
+Nặng và chậm, phá giáp giỏi nhất. ⇒ Heavy and slow, the best at breaking armor.
+Bổ Giáp ⇒ Armor Splitter
+Bổ thẳng xuống, giáp vỡ nhanh gấp ba. ⇒ A straight chop down that breaks armor three times as fast.
+Sóng Đất ⇒ Earth Wave
+Chém xuống đất, sóng chạy dài về phía trước. ⇒ Slash the ground and send a wave racing forward.
+Giáo ⇒ Spear
+Tầm dài nhất trong các món cận chiến. ⇒ The longest reach of all melee weapons.
+Xuyên Hàng ⇒ Line Piercer
+Một mũi đâm dài xuyên cả hàng địch. ⇒ One long thrust through a whole line of enemies.
+Long Giáng ⇒ Dragon Drop
+Bật lên cao rồi cắm giáo xuống đất. ⇒ Leap high, then drive the spear into the ground.
+Song Kiếm Ngắn ⇒ Twin Short Swords
+Hai lưỡi thay nhau chém không nghỉ. ⇒ Two blades that take turns and never rest.
+Xoáy Lưỡi ⇒ Whirling Blades
+Vừa lướt vừa xoáy hai lưỡi. ⇒ Dash while spinning both blades.
+Thập Tự Liên Trảm ⇒ Cross Flurry
+Mười nhát chém chéo trước mặt. ⇒ Ten crossing slashes straight ahead.
+Dao Găm ⇒ Dagger
+Nhanh, ngắn, mạnh nhất khi đánh từ sau lưng. ⇒ Quick and short, strongest from behind.
+Lách Bóng ⇒ Shadow Slip
+Biến ra sau lưng kẻ gần nhất, đâm chí mạng. ⇒ Appear behind the nearest enemy and land a critical stab.
+Quạt Dao ⇒ Knife Fan
+Phóng bảy con dao xòe như quạt. ⇒ Throw seven knives spread like a fan.
+Khiên ⇒ Shield
+Đánh chậm mà chắc. Đỡ đúng lúc thì đòn dội ngược lại. ⇒ Slow but solid. Block at the right moment and the blow bounces back.
+Đỡ Phản Đòn ⇒ Counter Block
+Giơ khiên: chặn đòn, dội lại và làm choáng. ⇒ Raise the shield: block, reflect and stun.
+Húc Khiên ⇒ Shield Charge
+Lao cả người vào, hất văng và làm choáng. ⇒ Throw your whole body forward, knocking back and stunning.
+Găng Đấm ⇒ Gauntlets
+Rất nhanh, phải áp sát. ⇒ Very fast, but you have to get close.
+Liên Hoàn Quyền ⇒ Fist Flurry
+Tám cú đấm liền tay. ⇒ Eight punches without a pause.
+Móc Hất Trời ⇒ Skyward Hook
+Cú móc hất tung mục tiêu, để lại nó choáng. ⇒ An uppercut that launches the target and leaves it stunned.
+Côn Nhị Khúc ⇒ Nunchaku
+Hai đốt nối xích, đánh cả trước lẫn sau. ⇒ Two rods on a chain that hit in front and behind.
+Múa Côn ⇒ Nunchaku Dance
+Múa côn chặn đòn từ mọi phía, đánh dội lại. ⇒ Whirl to block blows from every side and send them back.
+Vòng Quật Cuồng Phong ⇒ Gale Whirl
+Quật sáu vòng rất rộng. ⇒ Six very wide swings.
+Cung ⇒ Bow
+Bắn xa, chính xác, nhịp cuối ba mũi. ⇒ Long range and precise, with three arrows on the last beat.
+Tên Xuyên ⇒ Piercing Arrow
+Một mũi tên xuyên qua mọi mục tiêu. ⇒ One arrow that goes through every target.
+Mưa Tên ⇒ Arrow Rain
+Mười hai mũi tên rơi xuống phía trước. ⇒ Twelve arrows fall in front of you.
+Nỏ ⇒ Crossbow
+Mũi tên ngắn mà nặng, trừ giáp tốt. ⇒ Short, heavy bolts that are good against armor.
+Tên Ghim ⇒ Pinning Bolt
+Mũi tên ghim chân mục tiêu xuống đất. ⇒ A bolt that pins the target to the ground.
+Chùm Ba ⇒ Triple Shot
+Ba mũi cùng lúc, tách ra ba hướng. ⇒ Three bolts at once, in three directions.
+Súng ⇒ Pistol
+Bắn nhanh, từng viên nhẹ. ⇒ Rapid fire, light shots.
+Phát Ngắm ⇒ Aimed Shot
+Ngắm kỹ rồi bắn một viên xuyên giáp. ⇒ Take careful aim and fire one armor-piercing shot.
+Sáu Viên Nhanh ⇒ Quick Six
+Xả sáu viên liên tiếp. ⇒ Fire six shots in a row.
+Đại Bác ⇒ Cannon
+Chậm nhất, mỗi phát nổ lan. ⇒ The slowest, but every shot explodes.
+Giật Lùi ⇒ Recoil
+Bắn sát người, sức giật đẩy SON bật ra sau. ⇒ A point-blank shot whose recoil throws SON backward.
+Đạn Nổ Lớn ⇒ Big Blast
+Một quả đạn nổ rất rộng. ⇒ One shell with a very wide explosion.
+Bão Kiếm Cánh Bạc ⇒ Silverwing Blade Storm
+Liên Trảm Bạc ⇒ Silver Flurry
+Cầu Dung Nham ⇒ Lava Orb
+Nhật Thực Nở Hoa ⇒ Blooming Eclipse
+Cổ Thụ Nở Rộ ⇒ Ancient Tree in Bloom
+Rễ Đâm Xuyên Địa ⇒ Earthpiercing Roots
+Địa Chấn Hổ Phách ⇒ Amber Quake
+Thiên Thạch Tinh Thể ⇒ Crystal Meteor
+Hải Lưu Tịnh Hóa ⇒ Cleansing Current
+Thác Cuốn Xoáy ⇒ Whirling Cascade
+Giáp Đầu ⇒ Helmet
+Giáp Người ⇒ Chestplate
+Giáp Tay ⇒ Vambraces
+Găng Tay ⇒ Gloves
+Quần ⇒ Leggings
+Giày ⇒ Boots
+Giảm lực hất ⇒ Knockback taken -
+Giảm sát thương nhận ⇒ Damage taken -
+Hồi Dash nhanh hơn ⇒ Dash recharges faster by
+Máu tối đa ⇒ Max health
+Spirit tối đa ⇒ Max Spirit
+Linh Lực tối đa ⇒ Max Spirit
+Linh Lực ⇒ Spirit
+Cao Hồi Máu ⇒ Healing Salve
+Hồi ngay 45% máu tối đa. ⇒ Instantly restores 45% of max health.
+Thuốc Sương ⇒ Dew Potion
+Hồi 6 Spirit mỗi giây trong 15 giây. ⇒ Restores 6 Spirit per second for 15 seconds.
+Thuốc Cuồng Lực ⇒ Frenzy Tonic
+Sát thương +35% trong 25 giây. ⇒ Damage +35% for 25 seconds.
+Thuốc Da Đá ⇒ Stoneskin Potion
+Giảm 35% sát thương nhận trong 25 giây. ⇒ Take 35% less damage for 25 seconds.
+Bẫy Gai ⇒ Spike Trap
+Đặt xuống đất. Quái giẫm vào thì bị gai đâm và choáng 1,2 giây. ⇒ Place it on the ground. Monsters that step on it are pierced and stunned for 1.2 seconds.
+Bẫy Nhựa ⇒ Resin Trap
+Đặt xuống đất. Quái giẫm vào thì dính chân 4 giây. ⇒ Place it on the ground. Monsters that step on it are stuck for 4 seconds.
+Lọ Bào Tử ⇒ Spore Jar
+Ném đi, vỡ thành vùng độc trong 5 giây, quái ở trong bị chậm. ⇒ Throw it to make a poison cloud for 5 seconds that slows monsters inside.
+Đài Khảm Hổ Phách ⇒ Amber Inlay Table
+Lò Chân Hỏa ⇒ True Fire Hearth
+Lò Rèn Bạc ⇒ Silver Forge
+Tháp Hải Đồ ⇒ Chart Tower
+Vườn Giả Kim ⇒ Alchemy Garden
+Kiem muốn nhóm lại lò rèn ngay giữa thung lũng. ⇒ Kiem wants to light a forge again, right in the middle of the valley.
+Mien đã chọn chỗ này để trồng lại hoa thuốc. ⇒ Mien picked this spot to grow medicinal flowers again.
+Thạch bảo hổ phách nằm đúng chỗ thì tự biết ngân. ⇒ Boulder says amber hums by itself when it lies in the right place.
+Từ trên cao, Lưu vẽ được cả những nơi mình lỡ đi qua. ⇒ From up high, Luu can chart even the places you walked right past.
+Nhật giữ một mồi lửa không bao giờ tắt cho thung lũng. ⇒ Nhat keeps a flame that never goes out for the valley.
+Bản đồ chỉ ra bia, cổng, đền và Hạt Sương Lõi còn sót ở mọi khu đã tới ⇒ The map shows every tablet, gate, shrine and Core Dew you missed in areas you have visited
+Bình Nhựa Hoa hồi thêm ⇒ Nectar Flasks heal more:
+Kỹ năng vũ khí hồi nhanh hơn ⇒ Weapon skills recharge faster by
+Sát thương vũ khí ⇒ Weapon damage
+Bụi Sao Đất ⇒ Earthstar Dust
+Cá Dung Nham ⇒ Lava Fish
+Cá Hang Trắng ⇒ White Cavefish
+Cá Lá ⇒ Leaf Fish
+Cá Mù Cống ⇒ Blind Sewer Fish
+Càng Lò ⇒ Furnace Claw
+Càng Tôm Tít ⇒ Mantis Shrimp Claw
+Cánh Hoa Nuốt ⇒ Gulpflower Petal
+Cỏ Cát ⇒ Sandgrass
+Cỏ Tro ⇒ Ashgrass
+Đá Đền ⇒ Shrine Stone
+Da Kỳ Giông ⇒ Salamander Hide
+Da Mềm ⇒ Soft Hide
+Da Rêu ⇒ Moss Hide
+Đèn Vực Sâu ⇒ Abyss Lantern
+Địa Y Bạc ⇒ Silver Lichen
+Đồng Thau ⇒ Brass
+Đuôi Cáo Tro ⇒ Ash Fox Tail
+Đuôi Sam ⇒ Horseshoe Crab Tail
+Dương Xỉ Bạc ⇒ Silver Fern
+Gạc Rễ ⇒ Root Antler
+Gai Cầu ⇒ Urchin Spine
+Gai Gỗ ⇒ Wooden Thorn
+Gai Xương Rồng ⇒ Cactus Spine
+Giáp Vệ Binh Lõi ⇒ Core Guard Plate
+Hái Lá ⇒ Leaf Scythe
+Hổ Phách ⇒ Amber
+Hoa Gỉ ⇒ Rustbloom
+Hoa Tàn Lửa ⇒ Emberflower
+Kim Ong ⇒ Wasp Stinger
+Lan Đêm ⇒ Night Orchid
+Lõi Địa Cầu ⇒ Core of the World
+Lõi Người Đá ⇒ Golem Core
+Lõi Quái Đột Biến ⇒ Mutant Core
+Lông Kền Kền ⇒ Vulture Feather
+Lông Mực ⇒ Ink Feather
+Lông Vũ ⇒ Feather
+Mai Rùa Núi ⇒ Mountain Tortoise Shell
+Màng Đèn ⇒ Lamp Membrane
+Mảnh Giáp Rỗng ⇒ Hollow Armor Shard
+Mảnh Giáp Thiết Lân ⇒ Ironscale Shard
+Mảnh Rìu Đao Phủ ⇒ Executioner's Axe Shard
+Mảnh Tàn Linh ⇒ Spirit Remnant
+Mực Bạch Tuộc ⇒ Octopus Ink
+Nanh Rồng Than ⇒ Coal Dragon Fang
+Nanh Than ⇒ Coal Fang
+Ngà Rễ ⇒ Root Tusk
+Ngọc Biển Sâu ⇒ Deep Sea Pearl
+Ngòi Bọ Cạp ⇒ Scorpion Stinger
+Nhựa Hóa Thạch ⇒ Fossil Resin
+Phấn Ngài Than ⇒ Coal Moth Dust
+Phấn Nguyệt ⇒ Moon Dust
+Quặng Bạc ⇒ Silver Ore
+Quặng Sâu ⇒ Deep Ore
+Răng Giun Cát ⇒ Sandworm Tooth
+Rêu Than ⇒ Coal Moss
+Rong Sáng ⇒ Glowweed
+San Hô Thép ⇒ Steel Coral
+Sắt Rễ ⇒ Root Iron
+Sen Mưa ⇒ Rain Lotus
+Sứa Kính ⇒ Glass Jellyfish
+Sừng Đá ⇒ Stone Horn
+Sừng Tê Giác Than ⇒ Coal Rhino Horn
+Than Lõi Đỏ ⇒ Red Core Coal
+Thép Cổ ⇒ Ancient Steel
+Thép Nguyên Sinh ⇒ Primal Steel
+Thủy Tinh Dung Nham ⇒ Lava Glass
+Tim Cự Rết ⇒ Great Centipede's Heart
+Tim Cự Viên ⇒ Great Ape's Heart
+Tim Goblin Thép ⇒ Steel Goblin's Heart
+Tim Hỏa Phượng ⇒ Phoenix's Heart
+Tim Megalodon ⇒ Megalodon's Heart
+Tinh Chất Tinh Anh ⇒ Elite Essence
+Tơ Rễ ⇒ Root Silk
+Tôm Kính ⇒ Glass Shrimp
+Túi Bào Tử ⇒ Spore Pouch
+Túi Pháo ⇒ Powder Sac
+Vây Cá Chuồn ⇒ Flyer Fin
+Vảy Giao Long ⇒ Sea Dragon Scale
+Vảy Ngọc ⇒ Jade Scale
+Vảy Tê Tê ⇒ Pangolin Scale
+Vỏ Pha Lê ⇒ Crystal Shell
+Xương Rồng Hoa ⇒ Flowering Cactus
+Đầm lầy ở Bìa Rừng và Rừng Già ⇒ Swamps in the Forest Edge and the Old Forest
+Hồ độc dưới cống Ngoại Ô ⇒ Poison pools in the Outskirts sewer
+Hồ độc ở Đại Tàn Tích ⇒ Poison pools in the Great Ruin
+Hồ dung nham ⇒ Lava pools
+Hồ ngầm ở Mỏ Quặng và Lòng Núi ⇒ Underground pools in the Ore Mine and the Mountain's Heart
+Mọi khu của chương 1 ⇒ Every area of chapter 1
+Mọi khu của vùng Hỏa ⇒ Every area of the Fire region
+Mọi khu của vùng Mộc ⇒ Every area of the Wood region
+Mọi khu của vùng Thổ ⇒ Every area of the Earth region
+Mọi khu của vùng Thủy ⇒ Every area of the Water region
+Tâm Địa Cầu ⇒ The Core of the World
+Tiếng Việt ⇒ Tiếng Việt
+Vũ khí gần ⇒ Melee weapon
+Vũ khí xa ⇒ Ranged weapon
+Trang bị ⇒ Gear
+Quặng Bạc Rèn ⇒ Forged Silver Ore

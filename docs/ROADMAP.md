@@ -170,7 +170,7 @@ Spec: §6, §7, §9.1, §9.3, §10, §8.4.
 - [x] P4-11 (xong 29/12/2026: hai trận Đột Kích và năm công trình căn cứ, mỗi cái dựng bằng nguyên liệu của vùng và cho một công dụng vĩnh viễn; Đài Hoa Lõi lớn dần theo số vùng hồi sinh) Nâng cấp căn cứ + cơ chế Đột Kích Căn Cứ (NPC hỗ trợ bị động): hai trận ở Vùng Đất Hoang sau chương 2 và chương 4, ba đợt mỗi trận, Đài Hoa Lõi bị hút khi quái còn sống; Kiem làm chậm, Mien hồi máu, Thạch cho khiên, Lưu đẩy lùi (`SiegeCore`, số liệu `Data/World/SiegeTuning.asset`)
 
 **Hệ thống**
-- [ ] P4-12 (menu chính, cài đặt, tay cầm đã có; còn đổi phím, icon theo thiết bị, bản tiếng Anh) Menu chính, cài đặt, đổi phím, tay cầm + Steam Deck, icon nút theo thiết bị; khung Localization Việt/Anh
+- [x] P4-12 (29/12/2026) Menu chính, cài đặt, đổi phím cho bàn phím và tay cầm (trùng phím thì đổi chỗ, lưu lại), tên và icon nút theo bàn phím / Xbox / PlayStation / Switch (`KeyMap`, `KeyBadge`), bản tiếng Anh đổi được ngay khi đang chơi (`Lang`, soạn ở `Tools/son-lang`). Chưa thử trên Steam Deck và tay cầm thật; lồng tiếng tạm vẫn chỉ có một bản
 - [x] P4-13 Âm thanh động 3 lớp (nền / đánh nhau / đã khôi phục) trong `AudioDirector`; 208 file hiệu ứng, 60 lớp nhạc cho cả 6 vùng, lồng tiếng tạm cho mọi câu thoại, tất cả tổng hợp bằng `Tools/son-audio`. Phi thả file cùng tên vào `Audio/Source` là thay
 
 **Xong khi:** chơi trọn vòng lặp khám phá → đánh → nhặt → rèn → lưu → mở đường mới trên greybox, không cần đồ họa thật.

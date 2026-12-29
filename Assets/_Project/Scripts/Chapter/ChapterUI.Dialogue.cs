@@ -57,6 +57,10 @@ namespace SON.Chapter
             return TMP_Settings.defaultFontAsset;
         }
 
+        readonly System.Collections.Generic.List<(TextMeshProUGUI label, string raw)> _liveTmp = new System.Collections.Generic.List<(TextMeshProUGUI, string)>(4);
+        /// <summary>Dòng TMP cố định có tên phím: viết lại khi đổi thiết bị, đổi phím, đổi ngôn ngữ.</summary>
+        void Live(TextMeshProUGUI t, string raw) { _liveTmp.Add((t, raw)); t.text = Story.Keys(raw); }
+
         TextMeshProUGUI Tmp(Transform parent, string n, TMP_FontAsset f, float size, TextAlignmentOptions align, Color c)
         {
             var go = new GameObject(n, typeof(RectTransform));
@@ -101,8 +105,7 @@ namespace SON.Chapter
             _talkText.rectTransform.offsetMin = new Vector2(46f, 30f); _talkText.rectTransform.offsetMax = new Vector2(-46f, -48f);
             _talkNext = Tmp(p.transform, "Next", _tmpSans, 25f, TextAlignmentOptions.BottomRight, Gold);
             Place(_talkNext, new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(-26f, 14f), new Vector2(200f, 32f));
-            _talkNext.text = KeyMap.Resolve("{F}");
-            KeyMap.Changed += () => { if (_talkNext != null) _talkNext.text = KeyMap.Resolve("{F}"); };
+            Live(_talkNext, "{F}");
 
             var c = new Vector2(0.5f, 0.5f);
             _readGroup = Group(_modalLayer, "Read");
@@ -174,7 +177,7 @@ namespace SON.Chapter
             f.Used = true;
             f.Hop = 1f;
             _faces[1 - slot].Open = false;
-            _talkName.text = l.who;
+            _talkName.text = Lang.T(l.who);
             float w = Mathf.Max(200f, _talkName.GetPreferredValues(l.who).x + 64f);
             _namePlate.sizeDelta = new Vector2(w, 62f);
             _namePlate.anchoredPosition = new Vector2(son ? 572f - w : -572f, 296f);

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Chapter1
   m_EditorClassIdentifier: SON.Gameplay::SON.Chapter.ChapterContentSO
   story: {fileID: 4900000, guid: 87094ba9aed0cc3429521afff771d739, type: 3}
+  english: {fileID: 4900000, guid: 100120641a4f0be43ab1d5943b7559a4, type: 3}
   enemies:
   - kind: soi
     prefab: {fileID: 1298993389736969265, guid: 3efbd76c2a07a894081828472e0427c7, type: 3}

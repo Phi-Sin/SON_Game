@@ -315,9 +315,9 @@ namespace SON.EditorTools.Chapter
             {
                 Site(ElementType.Kim, "Lò Rèn Bạc", "Kiem muốn nhóm lại lò rèn ngay giữa thung lũng.", "Sát thương vũ khí +{0:0}%", 100f, 0.1f, "dong_thau 3, kim_ore 3, thep_co 2"),
                 Site(ElementType.Moc, "Vườn Giả Kim", "Mien đã chọn chỗ này để trồng lại hoa thuốc.", "Bình Nhựa Hoa hồi thêm {0:0}%", 100f, 0.5f, "nhua_hoa_thach 3, duong_xi_bac 3, sat_re 2"),
-                Site(ElementType.Tho, "Đài Khảm Hổ Phách", "Thach bảo hổ phách nằm đúng chỗ thì tự biết ngân.", "Kỹ năng vũ khí hồi nhanh hơn {0:0}%", 100f, 0.15f, "ho_phach 3, quang_sau 4, co_cat 2"),
-                Site(ElementType.Thuy, "Tháp Hải Đồ", "Từ trên cao, Luu vẽ được cả những nơi mình lỡ đi qua.", "Bản đồ chỉ ra bia, cổng, đền và Hạt Sương Lõi còn sót ở mọi khu đã tới", 1f, 1f, "ngoc_bien_sau 2, san_ho_thep 4, sen_mua 2"),
-                Site(ElementType.Hoa, "Lò Chân Hỏa", "Nhat giữ một mồi lửa không bao giờ tắt cho thung lũng.", "Linh Lực tối đa +{0:0}", 1f, 40f, "thuy_tinh_dung_nham 2, than_loi_do 4, reu_than 2"),
+                Site(ElementType.Tho, "Đài Khảm Hổ Phách", "Thạch bảo hổ phách nằm đúng chỗ thì tự biết ngân.", "Kỹ năng vũ khí hồi nhanh hơn {0:0}%", 100f, 0.15f, "ho_phach 3, quang_sau 4, co_cat 2"),
+                Site(ElementType.Thuy, "Tháp Hải Đồ", "Từ trên cao, Lưu vẽ được cả những nơi mình lỡ đi qua.", "Bản đồ chỉ ra bia, cổng, đền và Hạt Sương Lõi còn sót ở mọi khu đã tới", 1f, 1f, "ngoc_bien_sau 2, san_ho_thep 4, sen_mua 2"),
+                Site(ElementType.Hoa, "Lò Chân Hỏa", "Nhật giữ một mồi lửa không bao giờ tắt cho thung lũng.", "Linh Lực tối đa +{0:0}", 1f, 40f, "thuy_tinh_dung_nham 2, than_loi_do 4, reu_than 2"),
             };
             c.toolMax = 3;
             c.tools = new[]

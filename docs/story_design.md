@@ -81,6 +81,6 @@ Nguồn: `Tools/son-story/vay.mjs`, đứng sau mọi chương để nhiệm v�
 - **MQ-04B Tiếng Gọi Thung Lũng**: mở sau khi nói chuyện với Mien cuối chương 2. Về Vùng Đất Hoang, xem phân cảnh `siege1_call`, đánh chuông bên phải đài hoa để bắt đầu. Đài tắt thì về đền gần nhất và đánh chuông lại được.
 - **MQ-06B Tất Cả Cùng Đứng Dậy**: mở sau khi nói chuyện với Lưu cuối chương 4, đợt quái bốn hệ, thêm Thạch và Lưu giúp.
 - **SQ-30 Năm Con Hai Màu**: Lão Oru kể sau trận đầu. Mỗi vùng một con, chờ ở phòng khóa cũ khi vùng đó đã hồi sinh: Kho Vũ Khí (Kim, Thủy), Rễ Cổ Thụ (Mộc, Hỏa), Mỏ Quặng (Thổ, Kim), Thác Nước (Thủy, Mộc), Sườn Lửa (Hỏa, Thổ). Ghim đỏ trên bản đồ.
-- **SQ-31 Điều Người Cha Giấu**: đọc đủ 18 Mảnh Hồi Ức rồi nói chuyện với Lép ở Vùng Đất Hoang sau khi xong chương cuối, mở đoạn kết `that`.
+- **SQ-31 Điều Người Gieo Hạt Giấu**: đọc đủ 18 Mảnh Hồi Ức rồi nói chuyện với Lép ở Vùng Đất Hoang sau khi xong chương cuối, mở đoạn kết `that`.
 
-Điều Claude tự quyết, chờ Phi xem: SON và Lép là anh em (than và hạt lép cùng một người cha), số mảnh là 18 thay vì 15, Bacterian canh cho mầm cây ở đoạn kết thật.
+Điều Claude tự quyết, chờ Phi xem: SON và Lép là anh em (than và hạt lép cùng một người mẹ, em gái Oru), số mảnh là 18 thay vì 15, Bacterian canh cho mầm cây ở đoạn kết thật.

@@ -93,7 +93,7 @@ namespace SON.Chapter
             _fade.enabled = false;
         }
 
-        void OnKeys() { LiveText.RefreshAll(); if (_promptShown != null) LayPrompt(); }
+        void OnKeys() { LiveText.RefreshAll(); for (int i = 0; i < _liveTmp.Count; i++) _liveTmp[i].label.text = Story.Keys(_liveTmp[i].raw); if (_promptShown != null) LayPrompt(); }
         void OnDestroy() { KeyMap.Changed -= OnKeys; if (_bag != null) _bag.Changed -= OnBag; if (s_ui == this) s_ui = null; for (int i = 0; i < _danger.Length; i++) if (_danger[i] != null) Destroy(_danger[i].gameObject); }
 
         // ---------- dựng khối ----------

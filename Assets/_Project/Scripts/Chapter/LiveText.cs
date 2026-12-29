@@ -17,12 +17,13 @@ namespace SON.Chapter
         public override string text
         {
             get => base.text;
-            set { _raw = value ?? ""; base.text = Show(_raw); }
+            set { value ??= ""; if (value == _raw) return; _raw = value; base.text = Show(_raw); }
         }
 
-        static string Show(string s) => KeyMap.Resolve(s);
+        static string Show(string s) => KeyMap.Resolve(Lang.T(s));
         protected override void OnEnable() { base.OnEnable(); s_all.Add(this); string t = Show(_raw); if (base.text != t) base.text = t; }
         protected override void OnDisable() { s_all.Remove(this); base.OnDisable(); }
-        public static void RefreshAll() { for (int i = 0; i < s_all.Count; i++) s_all[i].text = s_all[i]._raw; }
+        public static void RefreshAll() { for (int i = 0; i < s_all.Count; i++) s_all[i].Rewrite(); }
+        void Rewrite() { base.text = Show(_raw); }
     }
 }

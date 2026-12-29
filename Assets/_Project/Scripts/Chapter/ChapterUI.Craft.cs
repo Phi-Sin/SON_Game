@@ -67,6 +67,8 @@ namespace SON.Chapter
             _craftShine = Img(g, "Shine", _white, new Color(1f, 1f, 1f, 0f));
             _craftBody = Txt(g, "Body", _sans, 24, TextAnchor.UpperLeft, Paper);
             _craftBody.lineSpacing = 1.12f;
+            // câu dài (nhất là tiếng Anh) thì chữ nhỏ lại, không tràn xuống danh sách nguyên liệu
+            _craftBody.resizeTextForBestFit = true; _craftBody.resizeTextMinSize = 17; _craftBody.resizeTextMaxSize = 24; _craftBody.verticalOverflow = VerticalWrapMode.Truncate;
             Place(_craftBody, c, new Vector2(0f, 1f), new Vector2(92f, 72f), new Vector2(690f, 180f));
             for (int i = 0; i < CraftCosts; i++)
             {
