@@ -83,3 +83,13 @@ Không nguyên tố nào nhận bằng cách chạm vào. Mỗi thử thách dù
 | Thổ | Trụ vững | Đứng giữa trận động đất, không được rời bệ: đỡ và dậm trả từng đợt sóng đất. | Chương 3 |
 | Thủy | Thuận dòng | Không đánh. Thả mình theo dòng xoáy, bơi ngược thì bị đẩy ra, đọc dòng nước mà tới tâm. | Chương 4 |
 | Hỏa | Chịu lửa | Mang ngọn lửa lên đỉnh núi. Máu cháy dần, càng gần đỉnh sức càng mạnh. Dập lửa thì an toàn nhưng phải châm lại. | Chương 5 |
+
+## Ấn Ngũ Hành (29/12/2026)
+
+Trang "Ấn" trong màn chế tạo, rèn ở lò của Kiem hoặc đền phép. Ấn tác động lên mọi vũ khí đang khảm nguyên tố đó.
+
+- **Bậc 1:** có ngay khi chinh phục nguyên tố, khảm được vào vũ khí.
+- **Bậc 2** (nguyên liệu của vùng): chiêu tốn ít Linh Lực hơn 20%, tầm chiêu rộng thêm 15%.
+- **Bậc 3** (nguyên liệu của vùng, và đã hạ con hai màu của vùng đó): Kim chém vỡ đạn của quái; Mộc hồi 5% máu mỗi chiêu trúng; Thổ làm choáng 0,6 giây; Thủy hoàn lại 10 Linh Lực mỗi chiêu trúng, và phản ứng Ngưng Sương tạo hai giọt Bash cùng lúc; Hỏa thiêu cháy mục tiêu.
+
+Số liệu ở `ArsenalTable.cs`.

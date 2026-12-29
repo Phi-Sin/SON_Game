@@ -686,3 +686,24 @@ Vũ khí gần ⇒ Melee weapon
 Vũ khí xa ⇒ Ranged weapon
 Trang bị ⇒ Gear
 Quặng Bạc Rèn ⇒ Forged Silver Ore
+Ấn ⇒ Seals
+Rèn ấn ⇒ Forge seal
+Chưa chinh phục nguyên tố này ⇒ You have not mastered this element yet
+Khảm được vào vũ khí ⇒ Can be inlaid into weapons
+Chiêu tốn ít Linh Lực hơn ⇒ Skills cost less Spirit:
+tầm chiêu rộng thêm ⇒ skill range up by
+Cần hạ Bacterian mang hai hệ ở ⇒ Defeat the two-element Bacterian in
+chưa hạ con hai màu ⇒ the two-colored one still stands
+Ấn Kim ⇒ Seal of Metal
+Ấn Mộc ⇒ Seal of Wood
+Ấn Thổ ⇒ Seal of Earth
+Ấn Thủy ⇒ Seal of Water
+Ấn Hỏa ⇒ Seal of Fire
+Mọi nhát chém hệ Kim chém vỡ đạn của quái ⇒ Every Metal slash shatters enemy shots
+Chiêu trúng đích hồi ⇒ Skill hits heal
+% máu ⇒ % health
+Chiêu trúng đích làm choáng ⇒ Skill hits stun for
+Chiêu trúng đích hoàn lại ⇒ Skill hits give back
+Chiêu trúng đích thiêu cháy mục tiêu, mỗi giây ⇒ Skill hits set targets on fire, each second dealing
+% sát thương gốc ⇒ % base damage
+Linh Lực, Ngưng Sương tạo hai giọt ⇒ Spirit, and Reviving Dew makes two drops

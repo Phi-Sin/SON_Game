@@ -54,6 +54,21 @@ namespace SON.Progression
         public Recipe recipe;
     }
 
+    /// <summary>Một Ấn Ngũ Hành: bậc 1 có khi chinh phục nguyên tố, bậc 2 và 3 rèn ở lò hoặc đền phép.</summary>
+    [Serializable]
+    public struct SealLine
+    {
+        public SON.Core.ElementType element;
+        public string title;
+        /// <summary>Hiệu ứng riêng của bậc 3; {0} là <see cref="value"/> × <see cref="shown"/>.</summary>
+        public string perk;
+        /// <summary>Nơi con hai màu của vùng đang đứng.</summary>
+        public string source;
+        public float shown, value;
+        public Recipe second, third;
+        public string PerkText => string.Format(perk, value * shown);
+    }
+
     /// <summary>Một công trình ở căn cứ: giá dựng và điều có ích nó cho mãi về sau.</summary>
     [Serializable]
     public struct ValleySite
@@ -99,6 +114,11 @@ namespace SON.Progression
         [Tooltip("Mang tối đa bao nhiêu mỗi loại.")]
         public int toolMax = 3;
         public ValleySite[] sites = Array.Empty<ValleySite>();
+        [Header("Ấn Ngũ Hành (spec §6.2 nhánh 3)")]
+        public SealLine[] seals = Array.Empty<SealLine>();
+        [Tooltip("Bậc 2: phần Linh Lực được bớt và phần tầm chiêu được thêm")]
+        public float sealThrift = 0.2f, sealReach = 0.15f;
+        public const int SealMax = 3;
 
         static CraftingSO s_current;
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -112,6 +132,9 @@ namespace SON.Progression
         }
 
         public ResourceSO Trait(WeaponSO w) { int i = Array.IndexOf(weapons, w); return i >= 0 && i < weaponTraits.Length ? weaponTraits[i] : null; }
+        public SealLine Seal(SON.Core.ElementType e) { for (int i = 0; i < seals.Length; i++) if (seals[i].element == e) return seals[i]; return default; }
+        /// <summary>Cờ đã hạ Bacterian hai hệ của vùng: điều kiện rèn ấn lên bậc 3.</summary>
+        public static string SealTrophy(SON.Core.ElementType e) => "mutant_" + e.ToString().ToLowerInvariant();
         public static string SiteFlag(SON.Core.ElementType e) => "site_" + e.ToString().ToLowerInvariant();
         public ValleySite Site(SON.Core.ElementType e) { for (int i = 0; i < sites.Length; i++) if (sites[i].element == e) return sites[i]; return default; }
         public Recipe Shrine(string area) { for (int i = 0; i < shrines.Length; i++) if (shrines[i].area == area) return shrines[i].recipe; return default; }

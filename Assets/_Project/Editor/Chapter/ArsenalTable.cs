@@ -230,6 +230,9 @@ namespace SON.EditorTools.Chapter
         static ValleySite Site(ElementType e, string title, string text, string perk, float shown, float value, string cost) =>
             new ValleySite { element = e, title = title, description = text, perk = perk, shown = shown, value = value, recipe = R(cost) };
 
+        static SealLine Seal(ElementType e, string title, string perk, string source, float shown, float value, string second, string third) =>
+            new SealLine { element = e, title = title, perk = perk, source = source, shown = shown, value = value, second = R(second), third = R(third) };
+
         static ToolItem Tool(string id, string name, string about, ToolKind kind, int rgb, float value, float duration, float life, string cost) => new ToolItem
         {
             id = id, displayName = name, description = about, kind = kind, value = value, duration = duration, lifetime = life, recipe = R(cost),
@@ -318,6 +321,14 @@ namespace SON.EditorTools.Chapter
                 Site(ElementType.Tho, "Đài Khảm Hổ Phách", "Thạch bảo hổ phách nằm đúng chỗ thì tự biết ngân.", "Kỹ năng vũ khí hồi nhanh hơn {0:0}%", 100f, 0.15f, "ho_phach 3, quang_sau 4, co_cat 2"),
                 Site(ElementType.Thuy, "Tháp Hải Đồ", "Từ trên cao, Lưu vẽ được cả những nơi mình lỡ đi qua.", "Bản đồ chỉ ra bia, cổng, đền và Hạt Sương Lõi còn sót ở mọi khu đã tới", 1f, 1f, "ngoc_bien_sau 2, san_ho_thep 4, sen_mua 2"),
                 Site(ElementType.Hoa, "Lò Chân Hỏa", "Nhật giữ một mồi lửa không bao giờ tắt cho thung lũng.", "Linh Lực tối đa +{0:0}", 1f, 40f, "thuy_tinh_dung_nham 2, than_loi_do 4, reu_than 2"),
+            };
+            c.seals = new[]
+            {
+                Seal(ElementType.Kim, "Ấn Kim", "Mọi nhát chém hệ Kim chém vỡ đạn của quái", "Kho Vũ Khí", 1f, 1f, "kim_ore 6, thep_co 3", "kim_ore 8, thep_co 5, dia_y_bac 3"),
+                Seal(ElementType.Moc, "Ấn Mộc", "Chiêu trúng đích hồi {0:0}% máu", "Rễ Cổ Thụ", 100f, 0.05f, "sat_re 6, nhua_hoa_thach 3", "sat_re 8, nhua_hoa_thach 4, lan_dem 3"),
+                Seal(ElementType.Tho, "Ấn Thổ", "Chiêu trúng đích làm choáng {0:0.0} giây", "Mỏ Quặng", 1f, 0.6f, "quang_sau 6, ho_phach 3", "quang_sau 8, ho_phach 5, xuong_rong_hoa 2"),
+                Seal(ElementType.Thuy, "Ấn Thủy", "Chiêu trúng đích hoàn lại {0:0} Linh Lực, Ngưng Sương tạo hai giọt", "Thác Nước", 1f, 10f, "san_ho_thep 6, rong_sang 3", "san_ho_thep 8, ngoc_bien_sau 3, sen_mua 2"),
+                Seal(ElementType.Hoa, "Ấn Hỏa", "Chiêu trúng đích thiêu cháy mục tiêu, mỗi giây {0:0}% sát thương gốc", "Sườn Lửa", 100f, 0.5f, "than_loi_do 6, reu_than 3", "than_loi_do 8, thuy_tinh_dung_nham 3, hoa_tan_lua 3"),
             };
             c.toolMax = 3;
             c.tools = new[]

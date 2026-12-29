@@ -798,3 +798,116 @@ MonoBehaviour:
       - item: {fileID: 11400000, guid: 74a8afd82dbf4ba4387f4acbe43f6b66, type: 2}
         count: 2
       keep: {fileID: 0}
+  seals:
+  - element: 1
+    title: "\u1EA4n Kim"
+    perk: "M\u1ECDi nh\xE1t ch\xE9m h\u1EC7 Kim ch\xE9m v\u1EE1 \u0111\u1EA1n c\u1EE7a qu\xE1i"
+    source: "Kho V\u0169 Kh\xED"
+    shown: 1
+    value: 1
+    second:
+      costs:
+      - item: {fileID: 11400000, guid: 4aeeefda7594c05409f3a68b75e735ca, type: 2}
+        count: 6
+      - item: {fileID: 11400000, guid: ea7e6892c315eb94fbb873604888ea65, type: 2}
+        count: 3
+      keep: {fileID: 0}
+    third:
+      costs:
+      - item: {fileID: 11400000, guid: 4aeeefda7594c05409f3a68b75e735ca, type: 2}
+        count: 8
+      - item: {fileID: 11400000, guid: ea7e6892c315eb94fbb873604888ea65, type: 2}
+        count: 5
+      - item: {fileID: 11400000, guid: 47fe52f694749074ea2f9e456c944ffc, type: 2}
+        count: 3
+      keep: {fileID: 0}
+  - element: 2
+    title: "\u1EA4n M\u1ED9c"
+    perk: "Chi\xEAu tr\xFAng \u0111\xEDch h\u1ED3i {0:0}% m\xE1u"
+    source: "R\u1EC5 C\u1ED5 Th\u1EE5"
+    shown: 100
+    value: 0.05
+    second:
+      costs:
+      - item: {fileID: 11400000, guid: 874fc36f66ea170428bb8a203edb412e, type: 2}
+        count: 6
+      - item: {fileID: 11400000, guid: 6bb04774388d65e458940809a21f6eb7, type: 2}
+        count: 3
+      keep: {fileID: 0}
+    third:
+      costs:
+      - item: {fileID: 11400000, guid: 874fc36f66ea170428bb8a203edb412e, type: 2}
+        count: 8
+      - item: {fileID: 11400000, guid: 6bb04774388d65e458940809a21f6eb7, type: 2}
+        count: 4
+      - item: {fileID: 11400000, guid: 842383c60ddbe5149864723d4080443f, type: 2}
+        count: 3
+      keep: {fileID: 0}
+  - element: 3
+    title: "\u1EA4n Th\u1ED5"
+    perk: "Chi\xEAu tr\xFAng \u0111\xEDch l\xE0m cho\xE1ng {0:0.0} gi\xE2y"
+    source: "M\u1ECF Qu\u1EB7ng"
+    shown: 1
+    value: 0.6
+    second:
+      costs:
+      - item: {fileID: 11400000, guid: ce719f80b743da645a766eee776eb975, type: 2}
+        count: 6
+      - item: {fileID: 11400000, guid: d17cde28f6556184ea07cc8683ebc9d9, type: 2}
+        count: 3
+      keep: {fileID: 0}
+    third:
+      costs:
+      - item: {fileID: 11400000, guid: ce719f80b743da645a766eee776eb975, type: 2}
+        count: 8
+      - item: {fileID: 11400000, guid: d17cde28f6556184ea07cc8683ebc9d9, type: 2}
+        count: 5
+      - item: {fileID: 11400000, guid: b31a5891fdc046b4fb140f8dde565977, type: 2}
+        count: 2
+      keep: {fileID: 0}
+  - element: 4
+    title: "\u1EA4n Th\u1EE7y"
+    perk: "Chi\xEAu tr\xFAng \u0111\xEDch ho\xE0n l\u1EA1i {0:0} Linh L\u1EF1c, Ng\u01B0ng S\u01B0\u01A1ng t\u1EA1o hai gi\u1ECDt"
+    source: "Th\xE1c N\u01B0\u1EDBc"
+    shown: 1
+    value: 10
+    second:
+      costs:
+      - item: {fileID: 11400000, guid: 9c8f1195260940d4e98904bc10f8a7bd, type: 2}
+        count: 6
+      - item: {fileID: 11400000, guid: 58fffce4f08aea544b203034998e6a48, type: 2}
+        count: 3
+      keep: {fileID: 0}
+    third:
+      costs:
+      - item: {fileID: 11400000, guid: 9c8f1195260940d4e98904bc10f8a7bd, type: 2}
+        count: 8
+      - item: {fileID: 11400000, guid: c70fd303cd08d414fa3b93538db4b68e, type: 2}
+        count: 3
+      - item: {fileID: 11400000, guid: 2715a45cd5d9e6644b486bdaa1495611, type: 2}
+        count: 2
+      keep: {fileID: 0}
+  - element: 5
+    title: "\u1EA4n H\u1ECFa"
+    perk: "Chi\xEAu tr\xFAng \u0111\xEDch thi\xEAu ch\xE1y m\u1EE5c ti\xEAu, m\u1ED7i gi\xE2y {0:0}% s\xE1t th\u01B0\u01A1ng g\u1ED1c"
+    source: "S\u01B0\u1EDDn L\u1EEDa"
+    shown: 100
+    value: 0.5
+    second:
+      costs:
+      - item: {fileID: 11400000, guid: 235861e7d031c404dbd87acb6ab9c7ae, type: 2}
+        count: 6
+      - item: {fileID: 11400000, guid: 74a8afd82dbf4ba4387f4acbe43f6b66, type: 2}
+        count: 3
+      keep: {fileID: 0}
+    third:
+      costs:
+      - item: {fileID: 11400000, guid: 235861e7d031c404dbd87acb6ab9c7ae, type: 2}
+        count: 8
+      - item: {fileID: 11400000, guid: 82092822828d97046898c2ae754196c6, type: 2}
+        count: 3
+      - item: {fileID: 11400000, guid: c0046639831728e43b40bac72e5158f8, type: 2}
+        count: 3
+      keep: {fileID: 0}
+  sealThrift: 0.2
+  sealReach: 0.15

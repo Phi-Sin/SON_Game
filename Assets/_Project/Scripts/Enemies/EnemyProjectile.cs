@@ -68,6 +68,15 @@ namespace SON.Enemies
             for (int i = s_live.Count - 1; i >= 0; i--) s_live[i].Release();
         }
 
+        /// <summary>Chém vỡ mọi viên trong vùng. Trả về số viên.</summary>
+        public static int Cut(Rect area)
+        {
+            int n = 0;
+            for (int i = s_live.Count - 1; i >= 0; i--)
+                if (area.Contains(s_live[i].transform.position)) { s_live[i].Break(s_live[i].transform.position); n++; }
+            return n;
+        }
+
         static EnemyProjectile Create()
         {
             var go = new GameObject("EnemyShot");

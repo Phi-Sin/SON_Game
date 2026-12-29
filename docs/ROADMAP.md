@@ -222,7 +222,7 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 - [x] P7-06 Nhạc nền động 3 lớp cho Hub + Kim; SFX Phá Giáp / Trung tính / Hấp thụ (xem P4-13). Còn chờ Phi nghe thử
 - [ ] P7-07 (đo 29/12/2026 trên RTX 4060 Laptop, 1080p: khoảng 1 ms CPU và 1,5 ms GPU mỗi khung; chưa đo trên GTX 1060, batches và VRAM) Hiệu năng: 60 FPS GTX 1060, < 150 batches, VRAM < 512 MB
 - [ ] P7-08 (**chờ Phi chơi thử**, 27/12/2026) Vùng Mộc (Rừng Nguyên Sinh Cổ Thụ) + quái Mộc (cây ăn thịt, côn trùng, bò sát) + Boss **Cự Viên Cổ Thụ**; NPC Mien + Vườn Giả Kim; Đột Kích #1 (MQ-04). Đã có trên nhánh `feat/P7-08-moc`: 5 khu (Đồng Cỏ Lớn, Bìa Rừng, Rừng Già, Rễ Cổ Thụ, Lồng Cây), 4 loài quái nhỏ, 3 mini boss, boss Cự Viên Cổ Thụ, Móc Dây Leo, Nhảy Kép, thử thách leo mầm cây, 5 NPC, 5 nhiệm vụ; máy chơi thử đi hết từ Đồng Cỏ tới lúc rừng hồi sinh. Đột Kích #1 có từ 28/12/2026 (P4-11). **Chưa có**: Vườn Giả Kim nâng cấp được
-- [ ] P7-09 (**đang làm**, 29/12/2026: menu `SON/Build/Windows Demo` xuất ra `Builds/SON_Windows`, bản chạy đi qua đủ 27 khu không lỗi. Đo lại bằng `SON.exe -sontour <thư mục> -vsync`) Demo: build Windows, playtest 5–10 người, sửa lỗi, trang Steam / itch.io (trailer, ảnh chụp)
+- [ ] P7-09 (**đang làm**, 29/12/2026: menu `SON/Build/Windows Demo` xuất ra `Builds/SON_Windows`, bản chạy đi qua đủ 32 khu (27 khu và 5 đền) không lỗi. Đo lại bằng `SON.exe -sontour <thư mục> -vsync`) Demo: build Windows, playtest 5–10 người, sửa lỗi, trang Steam / itch.io (trailer, ảnh chụp)
 
 **Xong khi:** demo 1.5–2 giờ được người ngoài chơi hết không cần hướng dẫn.
 
@@ -237,7 +237,7 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 - [ ] P8-03 (**chờ Phi chơi thử**) Vùng Hỏa — Đỉnh Hỏa Diệm (Boss **Hỏa Phượng** giữ Tinh Linh Hỏa, NPC Nhat): khói che tầm nhìn, tro, tia lửa
 - [ ] P8-04 (**chờ Phi chơi thử**) Tầng Đáy + Trùm cuối Hỗn Mang Lõi (luân phiên 5 lớp giáp)
 - [ ] P8-05 (**chờ Phi chơi thử**, 29/12/2026: đủ cả 5 lối tắt hai chiều, 5 Thử Thách Đền rượt đuổi bốn chặng, 5 Bacterian Đột Biến, 18 Mảnh Hồi Ức, True Ending) Lối tắt Tương Sinh (vòng ngoài), 5 Thử Thách Đền Nguyên Tố, 5 Bacterian Đột Biến, 15 Mảnh Hồi Ức, True Ending
-- [ ] P8-06 Nội dung Ấn Ngũ Hành Bậc 1–3, Vũ Khí Lõi Tier III–V, Lá Chắn Nhụy Tier III–V
+- [ ] P8-06 (**chờ Phi chơi thử**, 29/12/2026) Ấn Ngũ Hành bậc 1–3 (`CraftingSO.seals`, `PlayerCombat.Seals`): bậc 1 khảm được, bậc 2 chiêu rẻ hơn 20% và rộng hơn 15%, bậc 3 có hiệu ứng riêng và cần hạ con hai màu của vùng. Vũ Khí Lõi và Lá Chắn Nhụy Tier III–V đã thay bằng 12 vũ khí và 6 món giáp bảy bậc (P4-02)
 - [ ] P8-07 Cân bằng độ khó, thành tựu Steam, cloud save, phát hành
 
 ---

@@ -82,6 +82,42 @@ namespace SON.Tests
             return t;
         }
 
+        /// <summary>P8-06: rèn Ấn Mộc hai lần; bậc 3 bị khóa tới khi hạ con hai màu, rồi chiêu rẻ hơn và hồi máu.</summary>
+        [UnityTest]
+        public IEnumerator SealsMakeSkillsCheaperThenHeal()
+        {
+            SON.Traversal.PlayerAbilities.Current.Set.Grant(SON.Traversal.Ability.None, Elements.Bit(ElementType.Moc));
+            Assert.AreEqual(1, Loadout.SealTier(ElementType.Moc));
+            Assert.AreEqual(0, Loadout.SealTier(ElementType.Thuy), "chưa chinh phục");
+            Assert.IsFalse(Loadout.UpgradeSeal(ElementType.Moc), "túi trống");
+            Give(Loadout.SealCost(ElementType.Moc));
+            Assert.IsTrue(Loadout.UpgradeSeal(ElementType.Moc));
+            Assert.AreEqual(80f, Combat.SkillCost(100f, ElementType.Moc), 0.01f);
+            Assert.AreEqual(100f, Combat.SkillCost(100f, ElementType.Hoa), 0.01f);
+            Give(Loadout.SealCost(ElementType.Moc));
+            Assert.IsFalse(Loadout.UpgradeSeal(ElementType.Moc), "chưa hạ con hai màu");
+            WorldState.Set(CraftingSO.SealTrophy(ElementType.Moc));
+            Assert.IsTrue(Loadout.UpgradeSeal(ElementType.Moc));
+            Assert.AreEqual(3, Loadout.SealTier(ElementType.Moc));
+            Assert.IsFalse(Loadout.SealCost(ElementType.Moc).Exists, "bậc cuối");
+
+            WeaponSO sword = Craft.Weapon("kiem");
+            WorldState.Set(WorldState.Inlay); // chưa mở khảm thì kiếm bị giữ ở Tàn Hỏa
+            WorldState.Data.Weapon("kiem").element = (int)ElementType.Moc;
+            Loadout.Equip(sword);
+            Loadout.Apply();
+            yield return null;
+            Dummy(2f);
+            Son.Vitals.TakeDamage(60f);
+            Son.Vitals.GainSpirit(999f);
+            float hp = Son.Vitals.Hp;
+            if (Combat.Held.weapon != sword) Combat.Swap();
+            yield return new WaitForSeconds(0.5f);
+            Assert.IsTrue(Combat.CastWeapon(false));
+            yield return new WaitForSeconds(1f);
+            Assert.AreEqual(hp + Son.Vitals.MaxHp * Craft.Seal(ElementType.Moc).value, Son.Vitals.Hp, 0.5f, "hồi đúng một lần mỗi chiêu");
+        }
+
         [UnityTest]
         public IEnumerator UpgradingASwordSpendsMaterialsOnceAndSurvivesSaving()
         {

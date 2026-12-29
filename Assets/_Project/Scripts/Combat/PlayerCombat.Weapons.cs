@@ -215,8 +215,9 @@ namespace SON.Combat
             return new Rect(c.x - size.x * 0.5f, c.y - size.y * 0.5f, size.x, size.y);
         }
 
-        void Fire(in ProjectileSpec shot, float angle, float damage, float armor, bool fromSkill)
+        void Fire(ProjectileSpec shot, float angle, float damage, float armor, bool fromSkill)
         {
+            if (fromSkill) { float k = 1f + _seals[(int)Held.element].reach; shot.range *= k; shot.blastRadius *= k; }
             int dir = Facing;
             float ahead = BodySize.x * 0.5f + 0.4f;
             Vector2 muzzle = (Vector2)transform.position + new Vector2(dir * ahead, shot.muzzleHeight);
@@ -237,12 +238,13 @@ namespace SON.Combat
             int cool = HeldIndex * 2 + (burst ? 1 : 0);
             float wait = _cooldown[cool];
             if (wait > 0f) { Feed(FeedKind.Denied, wait, OnCooldown); return false; }
-            if (burst ? !Vitals.SpendBloom(s.cost) : !Vitals.SpendSpirit(s.cost)) { Feed(FeedKind.Denied, s.cost, burst ? NoBloom : NoSpirit); return false; }
+            if (burst ? !Vitals.SpendBloom(s.cost) : !Vitals.SpendSpirit(SkillCost(s.cost, Held.element))) { Feed(FeedKind.Denied, s.cost, burst ? NoBloom : NoSpirit); return false; }
             _cooldown[cool] = s.cooldown * CooldownScale;
 
             _cast = s;
             _castBurst = burst;
             _castHits = 0;
+            _sealSpent = false;
             _castNext = s.delay;
             _castChained = false;
             _dived = false;
@@ -305,6 +307,7 @@ namespace SON.Combat
             ElementType e = Held.element;
             int dir = Facing;
             Rect area;
+            Vector2 reach = SealReach(_cast.reach, e);
             switch (_cast.kind)
             {
                 case WeaponSkillKind.Shot:
@@ -316,14 +319,14 @@ namespace SON.Combat
                     _rain = _cast; _rainElement = e; _rainLeft = _cast.hits; _rainNext = 0.18f;
                     Fired?.Invoke((Vector2)transform.position + new Vector2(dir * 0.6f, BodySize.y));
                     return;
-                case WeaponSkillKind.Spin: area = AroundArea(_cast.reach); break;
+                case WeaponSkillKind.Spin: area = AroundArea(reach); break;
                 case WeaponSkillKind.Leap:
-                    area = GroundArea(new Vector2(transform.position.x, GroundY(transform.position.x, transform.position.y)), _cast.reach.x, _cast.reach.y);
+                    area = GroundArea(new Vector2(transform.position.x, GroundY(transform.position.x, transform.position.y)), reach.x, reach.y);
                     CombatFx.Play(SlamVfx, area.min + new Vector2(area.width * 0.5f, 0.3f));
                     break;
                 case WeaponSkillKind.Dash:
-                    area = AroundArea(_cast.reach); break;
-                default: area = FrontArea(_cast.reach, dir); break;
+                    area = AroundArea(reach); break;
+                default: area = FrontArea(reach, dir); break;
             }
             LastAttackArea = area;
             Streak(_cast.streak);
@@ -332,6 +335,7 @@ namespace SON.Combat
             int n = Strike(area, e, _cast.damage, _cast.armorScale, _cast.kind == WeaponSkillKind.Blink ? 1f : 0f, _cast.knockback, around ? 0 : dir, out _);
             _groundWave = false;
             for (int i = 0; i < n; i++) { if (_cast.stun > 0f) _hits[i].ApplyStun(_cast.stun); if (_cast.root > 0f) _hits[i].ApplyRoot(_cast.root); }
+            SealHit(e, n);
             if (n > 0 && !_castChained) { _castChained = true; RegisterSynergy(e, n); }
         }
 
@@ -395,6 +399,7 @@ namespace SON.Combat
             int n = Strike(area, Held.element, _cast.damage, _cast.armorScale, 0f, _cast.knockback, 0, out _);
             for (int i = 0; i < n; i++) _hits[i].ApplyStun(_cast.stun);
             Vitals.GainSpirit(_cast.cost * 0.5f);
+            SealHit(Held.element, n);
             if (n > 0) RegisterSynergy(Held.element, n);
             Guarded?.Invoke();
             return true;

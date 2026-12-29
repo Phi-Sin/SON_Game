@@ -299,6 +299,7 @@ namespace SON.Combat
             // P3-01: cổng nguyên tố trong vùng đánh (đúng hệ thì mở, sai hệ hiện "Cần hệ ...")
             SON.Traversal.ElementGate.Strike(area, e);
             SON.World.StrikeReceivers.Strike(area, e);
+            SealCut(area, e);
             int n = CombatTarget.Overlap(area, _hits);
             for (int i = 0; i < n; i++)
             {
@@ -373,6 +374,7 @@ namespace SON.Combat
             if (p.FromSkill) { if (Armed) OnWeaponShotHit(p, t); else OnSkillProjectileHit(p, t); }
             else Vitals.GainSpirit(tuning.spiritPerHit);
             _hits[0] = t;
+            if (p.FromSkill && Armed) SealHit(p.Element, 1);
             RegisterSynergy(p.Element, 1);
         }
 
@@ -406,6 +408,7 @@ namespace SON.Combat
                 case SynergyReaction.Condense:
                     Vitals.GainSpirit(Vitals.MaxSpirit * tuning.condenseSpiritPercent);
                     SpawnDew(at + Vector3.up * 2.2f);
+                    if (_seals[(int)ElementType.Thuy].special > 0f) SpawnDew(at + Vector3.up * 5.2f); // Ấn Thủy bậc 3: hai giọt nối nhau để Bash tiếp lên cao
                     Feed(FeedKind.Spirit, Vitals.MaxSpirit * tuning.condenseSpiritPercent);
                     CombatFx.Reaction(reaction, (Vector2)at + Vector2.up * 1.6f);
                     break;

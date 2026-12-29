@@ -111,6 +111,28 @@ namespace SON.Chapter
             return true;
         }
 
+        // ---------- ấn ngũ hành ----------
+
+        /// <summary>Bậc ấn của một nguyên tố; 0 = chưa chinh phục.</summary>
+        public static int SealTier(ElementType e) => Conquered(e) ? Mathf.Clamp(WorldState.Data.seals[(int)e], 1, CraftingSO.SealMax) : 0;
+
+        /// <summary>Bậc 3 cần đã hạ con hai màu của vùng đó.</summary>
+        public static bool SealReady(ElementType e) => SealTier(e) != 2 || WorldState.Has(CraftingSO.SealTrophy(e));
+
+        public static Recipe SealCost(ElementType e)
+        {
+            SealLine s = CraftingSO.Current.Seal(e);
+            return SealTier(e) switch { 1 => s.second, 2 => s.third, _ => default };
+        }
+
+        public static bool UpgradeSeal(ElementType e)
+        {
+            if (!SealReady(e) || !Pay(SealCost(e))) return false;
+            WorldState.Data.seals[(int)e]++;
+            Apply();
+            return true;
+        }
+
         // ---------- thuốc và bẫy ----------
 
         public static bool Brew(int tool)
@@ -148,6 +170,12 @@ namespace SON.Chapter
             p.KnockbackTaken = 1f - V(GearSlot.Legs) * 0.01f;
             combat.GearDamage = (1f + V(GearSlot.Gloves) * 0.01f) * (1f + Perk(ElementType.Kim));
             combat.CooldownScale = 1f - Perk(ElementType.Tho);
+            for (int i = 0; i < c.seals.Length; i++)
+            {
+                SealLine s = c.seals[i];
+                int t = SealTier(s.element);
+                combat.SetSeal(s.element, new SealPower { thrift = t >= 2 ? c.sealThrift : 0f, reach = t >= 2 ? c.sealReach : 0f, special = t >= 3 ? s.value : 0f });
+            }
             // "hồi nhanh hơn 25%" = thời gian chờ chia cho 1,25
             if (p.Motor != null) p.Motor.DashCooldownScale = 1f / (1f + V(GearSlot.Boots) * 0.01f);
         }

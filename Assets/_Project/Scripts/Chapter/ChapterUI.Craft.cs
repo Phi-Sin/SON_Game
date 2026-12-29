@@ -18,7 +18,11 @@ namespace SON.Chapter
         public enum CraftMode { View, Forge, Shrine }
 
         const int CraftTiles = 48, CraftCosts = 5;
-        static readonly string[] CraftTabs = { "Vũ khí", "Giáp", "Thuốc và bẫy", "Túi đồ" };
+        static readonly string[] CraftTabs = { "Vũ khí", "Giáp", "Thuốc và bẫy", "Túi đồ", "Ấn" };
+        const int SealTab = 4;
+        static readonly ElementType[] SealOrder = { ElementType.Kim, ElementType.Moc, ElementType.Tho, ElementType.Thuy, ElementType.Hoa };
+        /// <summary>Màu khung của ba bậc ấn, mượn từ bảy màu bậc.</summary>
+        static readonly int[] SealFrame = { 1, 2, 4, 6 };
         CanvasGroup _craftGroup;
         bool _craftOpen;
         CraftMode _craftMode;
@@ -26,7 +30,7 @@ namespace SON.Chapter
         int _craftTab, _craftSel, _craftCount, _craftCols, _craftFrame;
         float _craftSize, _craftFlash, _craftPunch, _craftDenied;
         readonly ItemTile[] _craftTiles = new ItemTile[CraftTiles];
-        readonly Text[] _craftTabText = new Text[4];
+        readonly Text[] _craftTabText = new Text[5];
         readonly ItemTile[] _craftCost = new ItemTile[CraftCosts];
         readonly Text[] _craftCostText = new Text[CraftCosts];
         ItemTile _craftNow, _craftNext;
@@ -43,7 +47,7 @@ namespace SON.Chapter
             Stretch(shade.rectTransform);
             var c = new Vector2(0.5f, 0.5f);
             Place(Panel(g, "Panel"), c, c, new Vector2(0f, 14f), new Vector2(1640f, 900f));
-            for (int i = 0; i < 4; i++)
+            for (int i = 0; i < CraftTabs.Length; i++)
             {
                 _craftTabText[i] = Txt(g, "Tab" + i, _serif, 38, TextAnchor.MiddleCenter, Dim);
                 Place(_craftTabText[i], c, c, new Vector2(-600f + i * 300f, 406f), new Vector2(290f, 60f));
@@ -120,10 +124,10 @@ namespace SON.Chapter
             _craftFrame = Time.frameCount;
             CraftingSO c = CraftingSO.Current;
             PlayerInventory bag = PlayerInventory.Current;
-            _craftCount = tab == 0 ? c.weapons.Length : tab == 1 ? 6 : tab == 2 ? c.tools.Length : 0;
+            _craftCount = tab == 0 ? c.weapons.Length : tab == 1 ? 6 : tab == 2 ? c.tools.Length : tab == SealTab ? SealOrder.Length : 0;
             if (tab == 3 && bag != null) for (int i = 0; i < bag.KindCount; i++) if (bag.CountAt(i) > 0 && _craftCount < CraftTiles) _craftCount++;
-            _craftCols = tab == 3 ? 7 : tab == 1 ? 3 : 4;
-            _craftSize = tab == 3 ? 86f : tab == 1 ? 180f : 150f;
+            _craftCols = tab == 3 ? 7 : tab == 1 || tab == SealTab ? 3 : 4;
+            _craftSize = tab == 3 ? 86f : tab == 1 || tab == SealTab ? 180f : 150f;
             _craftSel = Mathf.Clamp(sel, 0, Mathf.Max(0, _craftCount - 1));
             float gap = _craftSize + (tab == 3 ? 14f : 24f), left = -430f - (_craftCols - 1) * 0.5f * gap;
             for (int i = 0; i < CraftTiles; i++)
@@ -136,7 +140,7 @@ namespace SON.Chapter
                 float y = 268f - row * gap - (_craftTab == 0 && row == 2 ? 34f : 0f);
                 _craftTiles[i].Place(new Vector2(0.5f, 0.5f), new Vector2(left + i % _craftCols * gap, y - (_craftSize - 86f) * 0.5f), _craftSize);
             }
-            for (int i = 0; i < 4; i++) _craftTabText[i].color = i == tab ? Gold : Dim;
+            for (int i = 0; i < CraftTabs.Length; i++) _craftTabText[i].color = i == tab ? Gold : Dim;
             RefreshCraft();
         }
 
@@ -194,6 +198,16 @@ namespace SON.Chapter
                         t.Frame.Set(1, 5f, n == 0);
                         break;
                     }
+                    case SealTab:
+                    {
+                        ElementType e = SealOrder[i];
+                        int tier = Loadout.SealTier(e);
+                        t.Show(SealIcon(e, tier));
+                        t.Icon.color = tier > 0 ? Color.white : night;
+                        t.Frame.Set(SealFrame[tier], 7f, tier == 0);
+                        if (Loadout.SealReady(e) && Loadout.CanPay(Loadout.SealCost(e))) { t.Badge.text = "Nâng được"; t.Badge.color = new Color(0.56f, 0.88f, 0.5f); }
+                        break;
+                    }
                     default:
                     {
                         ResourceSO r = BagItem(i, out int n);
@@ -209,6 +223,7 @@ namespace SON.Chapter
 
         static readonly string[] GearSheets = { "head", "body", "arms", "gloves", "legs", "boots" };
         static Sprite GearIcon(GearSlot s, int tier) => SpriteBankSO.Frame("gear_" + GearSheets[(int)s], Mathf.Clamp(tier, 1, Tiers.Max) - 1);
+        static Sprite SealIcon(ElementType e, int tier) => SpriteBankSO.Frame("gear_seal_" + e.ToString().ToLowerInvariant(), Mathf.Clamp(tier, 1, CraftingSO.SealMax) - 1);
         static string Hex(Color c) => ColorUtility.ToHtmlStringRGB(c);
         static string ElementName(ElementType e) => e switch { ElementType.Kim => "Kim", ElementType.Moc => "Mộc", ElementType.Tho => "Thổ", ElementType.Thuy => "Thủy", ElementType.Hoa => "Hỏa", _ => "chưa có" };
 
@@ -270,6 +285,27 @@ namespace SON.Chapter
                 main = WorldState.Data.tools[_craftSel] >= c.toolMax ? null : "Pha một phần";
                 foot += "1 2 3 4  gán vào phím     ";
             }
+            else if (_craftTab == SealTab)
+            {
+                ElementType e = SealOrder[_craftSel];
+                SealLine s = c.Seal(e);
+                int tier = Loadout.SealTier(e);
+                _craftName.text = s.title;
+                _craftName.color = tier > 0 ? Color.Lerp(Elements.Color(e), Color.white, 0.25f) : Dim;
+                _craftTier.text = tier == 0 ? "Chưa chinh phục nguyên tố này" : "Bậc " + tier + "/" + CraftingSO.SealMax;
+                Pair(tier);
+                pair = tier > 0 && tier < CraftingSO.SealMax;
+                _craftNow.Show(SealIcon(e, tier));
+                _craftNow.Frame.Set(SealFrame[tier], 7f, tier == 0);
+                if (pair) { _craftNext.Show(SealIcon(e, tier + 1)); _craftNext.Frame.Set(SealFrame[tier + 1], 7f); }
+                string on = "<color=#8fe07f>", off = "<color=#9d94aa>";
+                b.Append(tier >= 1 ? on : off).Append("Bậc 1").Append("</color>  ").Append("Khảm được vào vũ khí");
+                b.Append("\n").Append(tier >= 2 ? on : off).Append("Bậc 2").Append("</color>  ").Append("Chiêu tốn ít Linh Lực hơn ").Append(Percent(c.sealThrift)).Append(", ").Append("tầm chiêu rộng thêm ").Append(Percent(c.sealReach));
+                b.Append("\n").Append(tier >= 3 ? on : off).Append("Bậc 3").Append("</color>  ").Append(s.PerkText);
+                if (tier == 2 && !Loadout.SealReady(e)) b.Append("\n<color=#ff9a86>").Append("Cần hạ Bacterian mang hai hệ ở ").Append(s.source).Append("</color>");
+                cost = Loadout.SealCost(e);
+                main = "Rèn ấn";
+            }
             else
             {
                 ResourceSO r = BagItem(_craftSel, out int n);
@@ -292,10 +328,11 @@ namespace SON.Chapter
             if (cost.keep != null) Cost(rows++, cost.keep, 1, true);
             if (cost.costs != null) foreach (ItemCost x in cost.costs) if (rows < CraftCosts) Cost(rows++, x.item, x.count, false);
             for (int i = rows; i < CraftCosts; i++) { _craftCost[i].Root.gameObject.SetActive(false); _craftCostText[i].enabled = false; }
-            can = open && main != null && Loadout.CanPay(cost);
-            bool top = !cost.Exists && _craftTab < 2;
-            _craftMain.text = top ? "Đã đạt bậc cao nhất" : _craftTab == 3 ? "" : !open ? "Tới lò rèn của Kiem hoặc đền phép đã dựng lại để chế tạo"
-                : main == null ? "Đã mang đủ" : can ? "{OK}  " + main : main + ": còn thiếu nguyên liệu";
+            can = open && main != null && Loadout.CanPay(cost) && (_craftTab != SealTab || Loadout.SealReady(SealOrder[_craftSel]));
+            bool top = !cost.Exists && _craftTab < 2, seal = _craftTab == SealTab;
+            int own = seal ? Loadout.SealTier(SealOrder[_craftSel]) : 0;
+            _craftMain.text = seal && own == 0 ? "" : top || own == CraftingSO.SealMax ? "Đã đạt bậc cao nhất" : _craftTab == 3 ? "" : !open ? "Tới lò rèn của Kiem hoặc đền phép đã dựng lại để chế tạo"
+                : main == null ? "Đã mang đủ" : can ? "{OK}  " + main : main + (seal && !Loadout.SealReady(SealOrder[_craftSel]) ? ": chưa hạ con hai màu" : ": còn thiếu nguyên liệu");
             _craftMain.color = can ? Gold : Dim;
             _craftMainBack.enabled = _craftMain.text.Length > 0;
             _craftFoot.text = foot + "{ESC}  đóng";
@@ -353,8 +390,8 @@ namespace SON.Chapter
 
             if (GameInput.Cancel) { CloseCraft(); return; }
             int tab = _craftTab, s = _craftSel;
-            if (GameInput.NextTab) tab = (tab + 1) % 4;
-            if (GameInput.PreviousTab) tab = (tab + 3) % 4;
+            if (GameInput.NextTab) tab = (tab + 1) % CraftTabs.Length;
+            if (GameInput.PreviousTab) tab = (tab + CraftTabs.Length - 1) % CraftTabs.Length;
             if (GameInput.Left && s > 0) s--;
             if (GameInput.Right && s < _craftCount - 1) s++;
             if (GameInput.Up && s >= _craftCols) s -= _craftCols;
@@ -364,7 +401,7 @@ namespace SON.Chapter
             if (mouse != null && click)
             {
                 Vector2 mp = mouse.position.ReadValue();
-                for (int i = 0; i < 4; i++) if (RectTransformUtility.RectangleContainsScreenPoint(_craftTabText[i].rectTransform, mp)) tab = i;
+                for (int i = 0; i < CraftTabs.Length; i++) if (RectTransformUtility.RectangleContainsScreenPoint(_craftTabText[i].rectTransform, mp)) tab = i;
                 for (int i = 0; i < _craftCount; i++) if (RectTransformUtility.RectangleContainsScreenPoint(_craftTiles[i].Root, mp)) s = i;
                 if (_craftMainBack.enabled && RectTransformUtility.RectangleContainsScreenPoint(_craftMainBack.rectTransform, mp)) press = true;
             }
@@ -387,6 +424,7 @@ namespace SON.Chapter
                 0 => Loadout.UpgradeWeapon(CraftingSO.Current.weapons[_craftSel]),
                 1 => Loadout.UpgradeGear((GearSlot)_craftSel),
                 2 => Loadout.Brew(_craftSel),
+                SealTab => Loadout.UpgradeSeal(SealOrder[_craftSel]),
                 _ => false,
             };
             if (!ok) { _craftDenied = 1f; AudioDirector.Play("ui_move", 0.5f); return false; }

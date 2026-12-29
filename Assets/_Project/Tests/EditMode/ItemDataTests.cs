@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using NUnit.Framework;
 using SON.Chapter;
+using SON.Core;
 using SON.Combat;
 using SON.Progression;
 using UnityEditor;
@@ -36,6 +37,22 @@ namespace SON.Tests
                 Assert.IsNotEmpty(s.description, s.title);
                 StringAssert.DoesNotContain("{", s.PerkText);
                 Assert.AreEqual(1, placed.Count(k => k == s.element.ToString()), s.title + ": chỗ đứng trên bản đồ");
+            }
+        }
+
+        /// <summary>P8-06: mỗi nguyên tố một ấn, bậc 2 và 3 có giá, có hình, bậc 3 cần đúng con hai màu có thật trong nhiệm vụ.</summary>
+        [Test]
+        public void FiveSealsWithTwoUpgradesEach()
+        {
+            CraftingSO c = CraftingSO.Current;
+            CollectionAssert.AreEquivalent(new[] { ElementType.Kim, ElementType.Moc, ElementType.Tho, ElementType.Thuy, ElementType.Hoa }, c.seals.Select(s => s.element));
+            foreach (SealLine s in c.seals)
+            {
+                Assert.IsTrue(s.second.Exists && s.third.Exists, s.title);
+                foreach (ItemCost x in s.second.costs.Concat(s.third.costs)) { Assert.IsNotNull(x.item, s.title); Assert.IsNotEmpty(x.item.source, x.item.id); }
+                Assert.Greater(s.value, 0f, s.title);
+                for (int t = 0; t < CraftingSO.SealMax; t++) Assert.IsNotNull(SpriteBankSO.Frame("gear_seal_" + s.element.ToString().ToLowerInvariant(), t), s.title + " bậc " + (t + 1));
+                StringAssert.Contains(CraftingSO.SealTrophy(s.element), ChapterContentSO.Current.story.text);
             }
         }
 

@@ -52,6 +52,21 @@ const I = {
 };
 for (const [n, f] of Object.entries(I)) def('tool_' + n, cell(28, 28, 14, 24), 1, 1, f);
 
+// ---- năm Ấn Ngũ Hành: nụ → hoa hé → hoa nở rực, mỗi hệ một dấu ở giữa ----
+const SEALS = {
+  kim: [STEEL, (c) => c.poly([[-1.2, 5], [-1.2, 11], [0, 14], [1.2, 11], [1.2, 5]], WHITE, { round: 1 })],
+  moc: [GREEN, (c) => { c.poly([[0, 5], [-3.4, 9], [0, 14], [3.4, 9]], WHITE, { round: 3 }); c.line([0, 5], [0, 12], GREEN[1]); }],
+  tho: [AMBER, (c) => c.poly([[-3.4, 6], [0, 13], [3.4, 6]], WHITE, { round: 1 })],
+  thuy: [SEA, (c) => c.poly([[0, 14], [-3, 8.4], [-1.8, 5.6], [1.8, 5.6], [3, 8.4]], WHITE, { round: 3 })],
+  hoa: [LAVA, (c) => c.poly([[-2.6, 5.4], [-3, 9], [-0.8, 10], [0.4, 14], [3, 9.4], [2.4, 5.4]], WHITE, { round: 2 })],
+};
+for (const [n, [k, mark]] of Object.entries(SEALS)) def('seal_' + n, cell(28, 28, 14, 24), 3, 1, (c, _, t) => {
+  const o = [0, 9.4], L = [7, 9, 11.4][t];
+  if (t > 1) for (let i = 0; i < 5; i++) c.poly([o, add(o, pol(126 + i * 72 - 14, 9)), add(o, pol(126 + i * 72, 11.6)), add(o, pol(126 + i * 72 + 14, 9))], GOLD, { round: 2 });
+  for (let i = 0; i < 5; i++) { const a = 90 + i * 72, w = [17, 24, 29][t]; c.poly([o, add(o, pol(a - w, L * 0.68)), add(o, pol(a, L)), add(o, pol(a + w, L * 0.68))], k, { round: 3, glow: t > 1 ? 1 : 0, bias: t * 0.08 - 0.08 }); }
+  c.ball(o, 5.4, 5.4, t ? GOLD : DARK, { bias: -0.1 }); c.ball(o, 4.4, 4.4, k, { bias: -0.35, noEdge: true }); mark(c);
+});
+
 // ---- chín loại kỹ năng: trắng, giao diện tự nhuộm màu nguyên tố ----
 const arrow = (c, a, b, w = 1.3) => { c.limb(a, b, w * 0.4, w, WHITE); const q = Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI; c.poly([add(b, pol(q, 4)), add(b, pol(q + 125, 3.4)), add(b, pol(q - 125, 3.4))], WHITE, { round: 2 }); };
 const arc = (c, o, r, a0, a1, w0, w1) => { let p = add(o, pol(a0, r)); for (let i = 1; i <= 12; i++) { const u = i / 12, n = add(o, pol(lerp(a0, a1, u), r)); c.limb(p, n, lerp(w0, w1, (i - 1) / 12), lerp(w0, w1, u), WHITE, { noEdge: true }); p = n; } };

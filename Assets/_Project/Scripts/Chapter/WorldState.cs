@@ -40,6 +40,8 @@ namespace SON.Chapter
         public string ranged = "cung";
         /// <summary>Bậc sáu món giáp theo thứ tự GearSlot.</summary>
         public int[] gear = { 1, 1, 1, 1, 1, 1 };
+        /// <summary>Bậc năm Ấn Ngũ Hành, theo số của ElementType.</summary>
+        public int[] seals = { 1, 1, 1, 1, 1, 1 };
         /// <summary>Số thuốc và bẫy đang mang, theo thứ tự CraftingSO.tools.</summary>
         public int[] tools = new int[ToolKinds];
         /// <summary>Món nằm ở phím 1..4.</summary>
@@ -62,6 +64,7 @@ namespace SON.Chapter
             if (fog == null) fog = new List<AreaFog>();
             if (weapons == null) weapons = new List<WeaponSave>();
             if (gear == null || gear.Length != 6) gear = new[] { 1, 1, 1, 1, 1, 1 };
+            if (seals == null || seals.Length != 6) seals = new[] { 1, 1, 1, 1, 1, 1 };
             if (tools == null || tools.Length != ToolKinds) tools = new int[ToolKinds];
             if (quick == null || quick.Length != 4) quick = new[] { 0, 1, 4, 6 };
             if (Weapon("kiem") == null)
