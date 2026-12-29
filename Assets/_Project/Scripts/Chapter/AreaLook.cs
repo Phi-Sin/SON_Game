@@ -25,7 +25,7 @@ namespace SON.Chapter
         {
             WorldState.FlagSet += OnFlag;
             var area = GetComponent<Area>();
-            _flag = Realms.Of(area != null ? area.areaName : "").RestoredFlag;
+            _flag = Realms.LookFlag(area != null ? area.areaName : "");
             Apply(WorldState.Has(_flag));
         }
 

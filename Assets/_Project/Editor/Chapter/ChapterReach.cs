@@ -192,6 +192,7 @@ namespace SON.EditorTools.Chapter
             readonly Dictionary<long, List<(long from, float cost)>> _into = new Dictionary<long, List<(long, float)>>();
             Dictionary<long, float> _value;
             readonly Dictionary<long, int> _visits = new Dictionary<long, int>();
+            readonly Dictionary<long, long> _from = new Dictionary<long, long>();
             Action<Vector2, float, int, int> _reach;
 
             public Route(LevelFile l, bool wall) : this(l, wall ? Ability.Dash | Ability.WallCling : Ability.Dash) { }
@@ -344,6 +345,7 @@ namespace SON.EditorTools.Chapter
                 var open = new SortedSet<(float t, long key)>();
                 Nodes.Clear();
                 _into.Clear();
+                _from.Clear();
                 long k0 = Key(start, 0);
                 Nodes[k0] = new NodeData { P = start };
                 open.Add((0f, k0));
@@ -364,11 +366,25 @@ namespace SON.EditorTools.Chapter
                         float t = nd.T + cost;
                         if (Nodes.TryGetValue(k, out NodeData o)) { if (o.T <= t) return; open.Remove((o.T, k)); }
                         Nodes[k] = new NodeData { P = p, T = t, Side = side };
+                        _from[k] = top.key;
                         open.Add((t, k));
                     };
                     foreach (Macro m in For(nd.Side)) Run(nd.P, nd.Side, m);
                 }
                 return this;
+            }
+
+            /// <summary>Đường nhanh nhất tới một vùng: các chỗ dừng và thời điểm tới đó. Rỗng nếu không tới được.</summary>
+            internal List<NodeData> Path(Rect goal)
+            {
+                var path = new List<NodeData>();
+                long best = 0;
+                float t = float.PositiveInfinity;
+                foreach (var n in Nodes) if (n.Value.Side == 0 && goal.Contains(n.Value.P) && n.Value.T < t) { t = n.Value.T; best = n.Key; }
+                if (float.IsInfinity(t)) return path;
+                for (long k = best, prev; ; k = prev) { path.Add(Nodes[k]); if (!_from.TryGetValue(k, out prev)) break; }
+                path.Reverse();
+                return path;
             }
 
             /// <summary>Đặt đích: tính thời gian còn lại từ mọi chỗ đứng. Trả về false nếu không chỗ nào tới được đích.</summary>
@@ -484,7 +500,7 @@ namespace SON.EditorTools.Chapter
             return string.Join(" ", Flood(l, "start", Of(wall)).Values.Where(n => n.P.x >= x0 && n.P.x <= x1 && n.P.y >= y0 && n.P.y <= y1).OrderBy(n => n.P.x).Select(n => $"{n.P.x:0.#},{n.P.y:0.#}"));
         }
 
-        static readonly HashSet<string> Targets = new HashSet<string> { "exit", "shrine", "npc", "relic", "chime", "event", "forge", "ability", "dew", "hammer", "core", "ore", "plant", "mineral", "stele", "sign", "gate", "zone", "entry", "enemy", "tree", "seed" };
+        static readonly HashSet<string> Targets = new HashSet<string> { "exit", "door", "shrine", "npc", "relic", "chime", "event", "forge", "ability", "dew", "hammer", "core", "ore", "plant", "mineral", "stele", "sign", "gate", "zone", "entry", "enemy", "tree", "seed" };
 
         /// <summary>Báo cáo một khu: vật không tới được, và thời gian tới lối ra.</summary>
         public static string Check(string area, bool wall, out List<string> missing, out float exitTime) => Check(area, Of(wall), out missing, out exitTime);
@@ -507,6 +523,40 @@ namespace SON.EditorTools.Chapter
                 else if (e.t == "shrine" || e.t == "ability") sb.Append($" {e.id}={t:0}s");
             }
             return $"{area}: {nodes.Length} chỗ đứng, tới lối ra {exitTime:0.0}s, mốc{sb}; KHÔNG TỚI: {(missing.Count == 0 ? "không có" : string.Join(" ", missing))}";
+        }
+
+        /// <summary>
+        /// Chạy thử màn rượt đuổi trên giấy: đi theo đường nhanh nhất với nhân vật yếu hơn thật (<see cref="Handicap"/>), cho thứ đuổi theo chạy đúng luật
+        /// của <see cref="ChaseTrial"/>, trả về khoảng cách hẹp nhất (u). Âm là không ai thoát nổi, quá lớn là chẳng có gì phải chạy.
+        /// </summary>
+        public static float ChaseMargin(string area, Ability ab, ChaseTuningSO tune, out float time, out float slack)
+        {
+            LevelFile l = Load(area);
+            LevelEnt e = l.ents.First(x => x.t == "chase"), dew = l.ents.First(x => x.t == "dew");
+            List<NodeData> path = Explore(area, ab).Path(new Rect(dew.x - 2f, dew.y - 0.5f, 4f, 3f));
+            time = path.Count > 0 ? path[path.Count - 1].T : -1f;
+            slack = 0f;
+            if (path.Count == 0) return -999f;
+            var dir = new Vector2(e.dx, e.dy);
+            var r = new Rect(e.x - e.w, e.y, e.w * 2f, e.h * 2f);
+            float first = dir.x + dir.y > 0f ? Vector2.Dot(r.min, dir) : Vector2.Dot(r.max, dir), last = dir.x + dir.y > 0f ? Vector2.Dot(r.max, dir) : Vector2.Dot(r.min, dir);
+            float level = first, run = -1f, min = float.PositiveInfinity, sum = 0f, n = 0f;
+            for (int i = 1; i < path.Count; i++)
+                for (float t = path[i - 1].T; t < path[i].T; t += Dt)
+                {
+                    Vector2 c = Vector2.Lerp(path[i - 1].P, path[i].P, Mathf.InverseLerp(path[i - 1].T, path[i].T, t)) + new Vector2(0f, H * 0.5f);
+                    float at = Vector2.Dot(c, dir);
+                    bool inside = r.Contains(c);
+                    if (run < 0f) { if (!inside || at < first + e.phase) continue; run = 0f; }
+                    run += Dt;
+                    level = Mathf.Min(Mathf.Max(level + e.speed * Mathf.Clamp01(0.35f + run / tune.rampUp) * Dt, inside ? at - tune.Leash(dir) : level), last);
+                    if (!inside) continue;
+                    float gap = at - level - (dir.x != 0f ? W : H) * 0.5f;
+                    min = Mathf.Min(min, gap);
+                    sum += gap; n++;
+                }
+            slack = n > 0f ? sum / n : 0f;
+            return min;
         }
 
         [MenuItem("SON/Chapter 1/Check Reachability")]

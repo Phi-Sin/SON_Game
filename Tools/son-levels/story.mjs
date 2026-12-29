@@ -7,6 +7,7 @@ const bells = { done: 'bells', need: 'tictac_ask', text: 'bells_done' }, sun = {
 const siege = (id, text, need, waves) => ['siege', 94, 12, { id, done: id, text, need, waves, dx: -12, w: 42, h: 14 }];
 // quái hai màu chờ đúng chỗ phòng khóa cũ, khi vùng đã hồi sinh và đã qua trận giữ thung lũng đầu tiên
 const MUTANTS = { KhoVuKhi: ['zone_elite', 'kiemsi_x', 'kim'], ReCo: ['zone_buom', 'buom_x', 'moc'], MoQuang: ['zone_da', 'nguoida_x', 'tho'], ThacNuoc: ['zone_thac', 'bachtuoc_x', 'thuy'], SuonLua: ['zone_dao', 'daophu_x', 'hoa'] };
+import { DOORS } from './den.mjs';
 export const STORY = {
   LongThan: [npc('lep', 30, 9, { done: 'lep_met' }), ev('lep', 27, 9, 7), npc('vui', 151, 21), ev('wonder_than', 165, 41)],
   DatHoang: [ev('wonder_hoang', 53, 12), npc('mien', 69, 13, { done: 'visit_DongCo' }), npc('thepcon', 99, 12, { need: 'kim_restored|thepcon_ask' }), npc('lep', 105, 13, { need: 'loi_restored' }), ev('siege1_call', 82, 12, 44, { need: 'moc_restored|mien_mocend' }), ev('siege2_call', 82, 12, 44, { need: 'siege_1|thuy_restored|luu_thuyend' }),
@@ -23,6 +24,12 @@ export function addStory(j) {
   for (const [t, x, y, o] of STORY[j.name] ?? []) {
     if (j.rows[y][x] === '#' || j.rows[y - 1][x] !== '#') throw new Error(`${j.name}: ${t} ${o.id} ở ${x},${y} không đứng trên sàn`);
     j.ents.push({ t, x: (x + 0.5) * 2, y: y * 2, ...o });
+  }
+  // cổng đá: mỗi cổng kèm một lối vào đứng ngay trước nó, để bên kia bước về đúng chỗ
+  for (const [a, [t, x, y, { back, ...o }]] of DOORS) {
+    if (a !== j.name) continue;
+    if (j.rows[y][x] === '#' || j.rows[y - 1][x] !== '#') throw new Error(`${j.name}: ${o.id} ở ${x},${y} không đứng trên sàn`);
+    j.ents.push({ t, x: (x + 0.5) * 2, y: y * 2, ...o }, { t: 'entry', id: back, x: (x + 0.5) * 2, y: y * 2 });
   }
   const m = MUTANTS[j.name];
   if (m) { const z = j.ents.find((e) => e.id === m[0]); j.ents.push({ ...z, id: 'mutant_' + m[2], waves: m[1], need: `siege_1|${m[2]}_restored|${z.done || `zone_${j.name}_${z.id}`}`, done: 'mutant_' + m[2] }); }

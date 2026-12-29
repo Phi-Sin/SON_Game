@@ -12,6 +12,7 @@ namespace SON.Chapter
         public string Id, Title, Subtitle;
         public int Chapter;
         public ElementType Element;
+        /// <summary>Các khu theo thứ tự đi; đền thử thách đứng áp chót, sân boss luôn ở cuối.</summary>
         public string[] Areas = Array.Empty<string>();
         /// <summary>Boss vùng đã ngã.</summary>
         public string BossFlag;
@@ -36,7 +37,7 @@ namespace SON.Chapter
         public static readonly Realm Kim = new Realm
         {
             Id = "kim", Chapter = 1, Title = "Tiếng Vang Kim Loại", Subtitle = "Chương 1", Element = ElementType.Kim,
-            Areas = new[] { "LongThan", "DatHoang", "NgoaiO", "XuongGiaKim", "ThuVien", "KhoVuKhi", "DaiTanTich", "LoPhanUng" },
+            Areas = new[] { "LongThan", "DatHoang", "NgoaiO", "XuongGiaKim", "ThuVien", "KhoVuKhi", "DaiTanTich", "DenKim", "LoPhanUng" },
             BossFlag = "boss_goblin", CoreFlag = "core_kim", RestoredFlag = "kim_restored", EndDialog = "oru_5",
             CoreLeft = "Lõi Kim vẫn còn ở phía sau", EndText = "Lõi Kim đã trở về. Cánh hoa đầu tiên lại sáng.",
         };
@@ -44,7 +45,7 @@ namespace SON.Chapter
         public static readonly Realm Moc = new Realm
         {
             Id = "moc", Chapter = 2, Title = "Khu Rừng Quên Mùa", Subtitle = "Chương 2", Element = ElementType.Moc,
-            Areas = new[] { "DongCo", "BiaRung", "RungGia", "ReCo", "LongCay" },
+            Areas = new[] { "DongCo", "BiaRung", "RungGia", "ReCo", "DenMoc", "LongCay" },
             BossFlag = "boss_vien", CoreFlag = "core_moc", RestoredFlag = "moc_restored", EndDialog = "mien_moc_end",
             CoreLeft = "Lõi Mộc vẫn còn ở phía sau", EndText = "Lõi Mộc đã trở về. Khu rừng nhớ lại bốn mùa của nó.",
         };
@@ -52,7 +53,7 @@ namespace SON.Chapter
         public static readonly Realm Tho = new Realm
         {
             Id = "tho", Chapter = 3, Title = "Dãy Núi Vạn Động", Subtitle = "Chương 3", Element = ElementType.Tho,
-            Areas = new[] { "HemNui", "SaMac", "MoQuang", "LongNui" },
+            Areas = new[] { "HemNui", "SaMac", "MoQuang", "DenTho", "LongNui" },
             BossFlag = "boss_ret", CoreFlag = "core_tho", RestoredFlag = "tho_restored", EndDialog = "thach_tho_end",
             CoreLeft = "Lõi Thổ vẫn còn ở phía sau", EndText = "Lõi Thổ đã trở về. Ngọn núi thôi run, và đứng thẳng lại.",
         };
@@ -60,7 +61,7 @@ namespace SON.Chapter
         public static readonly Realm Thuy = new Realm
         {
             Id = "thuy", Chapter = 4, Title = "Dòng Sông Quên Biển", Subtitle = "Chương 4", Element = ElementType.Thuy,
-            Areas = new[] { "BoSuoi", "ThacNuoc", "DaySau", "ThanhPhoChim" },
+            Areas = new[] { "BoSuoi", "ThacNuoc", "DaySau", "DenThuy", "ThanhPhoChim" },
             BossFlag = "boss_megalo", CoreFlag = "core_thuy", RestoredFlag = "thuy_restored", EndDialog = "luu_thuy_end",
             CoreLeft = "Lõi Thủy vẫn còn ở phía sau", EndText = "Lõi Thủy đã trở về. Dòng sông nhớ ra đường ra biển.",
         };
@@ -68,7 +69,7 @@ namespace SON.Chapter
         public static readonly Realm Hoa = new Realm
         {
             Id = "hoa", Chapter = 5, Title = "Ngọn Núi Giữ Lửa", Subtitle = "Chương 5", Element = ElementType.Hoa,
-            Areas = new[] { "RungChay", "DongTro", "SuonLua", "MiengLua" },
+            Areas = new[] { "RungChay", "DongTro", "SuonLua", "DenHoa", "MiengLua" },
             BossFlag = "boss_phuong", CoreFlag = "core_hoa", RestoredFlag = "hoa_restored", EndDialog = "nhat_hoa_end",
             CoreLeft = "Lõi Hỏa vẫn còn ở phía sau", EndText = "Lõi Hỏa đã trở về. Ngọn lửa cũ học lại cách sưởi ấm.",
         };
@@ -99,6 +100,9 @@ namespace SON.Chapter
             foreach (Realm r in All) if (Array.IndexOf(flags.Split('|'), r.RestoredFlag) >= 0) n = r.Chapter;
             return n;
         }
+
+        /// <summary>Cờ làm một khu nở hoa trở lại: cả vùng theo Lõi, riêng đền thử thách đợi người vượt qua nó.</summary>
+        public static string LookFlag(string area) => area.StartsWith("Den") ? "dew_" + Of(area).Id : Of(area).RestoredFlag;
 
         public static Realm OfCore(string flag)
         {

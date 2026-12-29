@@ -113,5 +113,20 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/Chapter6/Ch6_TamLoi.unity
     guid: e48c389b24bbe99409649e9d92221baf
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter1/Ch1_DenKim.unity
+    guid: 56ae093338d719b42b8cc3f355bae6f7
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter2/Ch2_DenMoc.unity
+    guid: 658ec2aaa720cf24f8842ddd505daceb
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter3/Ch3_DenTho.unity
+    guid: 265ffc605afd50b42a2c25a03906b184
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter4/Ch4_DenThuy.unity
+    guid: ae7e33021a7d173458ddcdd51b91f9f7
+  - enabled: 1
+    path: Assets/_Project/Scenes/Chapter5/Ch5_DenHoa.unity
+    guid: 7fa7ebce8b173b547a493c3f81805a16
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

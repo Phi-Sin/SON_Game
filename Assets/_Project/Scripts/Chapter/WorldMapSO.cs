@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace SON.Chapter
 {
-    public enum MapPinKind { Shrine, Stele, Gate, Exit, Mutant }
+    public enum MapPinKind { Shrine, Stele, Gate, Exit, Mutant, Door }
 
     [Serializable]
     public struct MapPin

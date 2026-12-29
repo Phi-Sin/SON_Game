@@ -236,7 +236,7 @@ Spec: §3.2, §2.4, §6.3, §7, §8.
 - [ ] P8-02 (**chờ Phi chơi thử**; khác spec: Megalodon đánh trong một vòm còn không khí, không phải dưới nước) Vùng Thủy — Lưu Vực Mưa & Thành Phố Chìm (Boss **Megalodon Thành Chìm**, NPC Luu): mưa bất chợt, lặn + dưỡng khí từ giữa chương + Đột Kích #2
 - [ ] P8-03 (**chờ Phi chơi thử**) Vùng Hỏa — Đỉnh Hỏa Diệm (Boss **Hỏa Phượng** giữ Tinh Linh Hỏa, NPC Nhat): khói che tầm nhìn, tro, tia lửa
 - [ ] P8-04 (**chờ Phi chơi thử**) Tầng Đáy + Trùm cuối Hỗn Mang Lõi (luân phiên 5 lớp giáp)
-- [ ] P8-05 (đã có 5 Bacterian Đột Biến, 18 Mảnh Hồi Ức, True Ending; **còn** lối tắt vòng ngoài và 5 Thử Thách Đền) Lối tắt Tương Sinh (vòng ngoài), 5 Thử Thách Đền Nguyên Tố, 5 Bacterian Đột Biến, 15 Mảnh Hồi Ức, True Ending
+- [ ] P8-05 (**chờ Phi chơi thử**, 29/12/2026: đủ cả 5 lối tắt hai chiều, 5 Thử Thách Đền rượt đuổi bốn chặng, 5 Bacterian Đột Biến, 18 Mảnh Hồi Ức, True Ending) Lối tắt Tương Sinh (vòng ngoài), 5 Thử Thách Đền Nguyên Tố, 5 Bacterian Đột Biến, 15 Mảnh Hồi Ức, True Ending
 - [ ] P8-06 Nội dung Ấn Ngũ Hành Bậc 1–3, Vũ Khí Lõi Tier III–V, Lá Chắn Nhụy Tier III–V
 - [ ] P8-07 Cân bằng độ khó, thành tựu Steam, cloud save, phát hành
 

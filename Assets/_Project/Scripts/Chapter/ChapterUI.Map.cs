@@ -38,7 +38,7 @@ namespace SON.Chapter
 
         public static bool MapOpen => s_ui != null && s_ui._mapOpen;
         public static string MapPicked => MapOpen ? s_ui._mapAreas[s_ui._mapSel].name : "";
-        static Color Hue(ElementType e) => s_hue[Mathf.Clamp((int)e, 0, 5)];
+        public static Color Hue(ElementType e) => s_hue[Mathf.Clamp((int)e, 0, 5)];
 
         void BuildMap()
         {
@@ -208,16 +208,17 @@ namespace SON.Chapter
             _mapScale = new Vector2(k, k);
             _mapView.rectTransform.sizeDelta = new Vector2(a.w * k, a.h * k);
 
-            int n = 0, shrines = 0, built = 0, steles = 0, read = 0, locks = 0;
+            int n = 0, shrines = 0, built = 0, steles = 0, read = 0, locks = 0, doors = 0;
             bool mutant = false;
             foreach (MapPin p in a.pins)
             {
-                bool got = WorldState.Has(p.flag);
+                bool got = p.kind == MapPinKind.Door ? Story.Match(p.flag, null) : WorldState.Has(p.flag);
                 if (p.kind == MapPinKind.Shrine) { shrines++; if (got) built++; }
                 else if (p.kind == MapPinKind.Stele) { steles++; if (got) read++; }
                 if (!string.IsNullOrEmpty(p.need) && !Story.Match(p.need, null)) continue;
                 if (!MapFog.Seen(a, fog, Mathf.Clamp((int)p.at.x, 0, a.w - 1), Mathf.Clamp((int)p.at.y, 0, a.h - 1)) && p.kind != MapPinKind.Mutant) continue;
                 if (p.kind == MapPinKind.Gate) { if (got) continue; locks++; }
+                if (p.kind == MapPinKind.Door) doors++;
                 if (p.kind == MapPinKind.Mutant) { if (got) continue; mutant = true; }
                 if (n >= MapPins) break;
                 Color c = p.kind switch
@@ -226,9 +227,10 @@ namespace SON.Chapter
                     MapPinKind.Stele => got ? new Color(0.62f, 0.56f, 0.72f) : new Color(0.78f, 0.7f, 1f),
                     MapPinKind.Gate => Hue(p.element),
                     MapPinKind.Mutant => new Color(1f, 0.24f, 0.3f),
+                    MapPinKind.Door => Color.Lerp(Hue(p.element), got ? Color.white : new Color(0.3f, 0.28f, 0.36f), got ? 0.25f : 0.62f),
                     _ => new Color(1f, 1f, 1f, 0.75f),
                 };
-                MapPinAt(_mapPins[n++], p.at, k, p.kind == MapPinKind.Shrine ? 20f : p.kind == MapPinKind.Exit ? 11f : 16f, c);
+                MapPinAt(_mapPins[n++], p.at, k, p.kind == MapPinKind.Shrine ? 20f : p.kind == MapPinKind.Exit ? 11f : p.kind == MapPinKind.Door ? 22f : 16f, c);
             }
             PlayerHealth son = PlayerHealth.Current;
             if (a.name == here && son != null)
@@ -243,6 +245,7 @@ namespace SON.Chapter
             if (steles > 0) b.Append("     <color=#c8b4ff>●</color> Mảnh Hồi Ức ").Append(read).Append('/').Append(steles);
             b.Append('\n');
             if (locks > 0) b.Append("Còn ").Append(locks).Append(" cổng khóa đã thấy, màu của ghim là hệ mở được nó.\n");
+            if (doors > 0) b.Append("Ghim to là cổng đá: sáng thì bước qua được, tối thì còn thiếu điều gì đó.\n");
             if (mutant) b.Append("<color=#ff5c66>● Có Bacterian mang hai hệ đang chiếm chỗ này.</color>\n");
             _mapInfo.text = b.ToString();
         }

@@ -239,6 +239,7 @@ MonoBehaviour:
   audio: {fileID: 11400000, guid: aac1ca04f5076c94baa2d5d4cdddfc32, type: 2}
   map: {fileID: 11400000, guid: b3477fbb99dd825449aadaede05bbacd, type: 2}
   siege: {fileID: 11400000, guid: 2c5dd1120a8864146be893223cebad51, type: 2}
+  chase: {fileID: 11400000, guid: 682bd975d4b5c8d4dbc15a020d26cdee, type: 2}
   flaskHeal: 40
   flaskTime: 0.55
   tier2Ore: 8

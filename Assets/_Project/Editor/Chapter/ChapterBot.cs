@@ -288,6 +288,11 @@ namespace SON.EditorTools.Chapter
                     Use("stele_2", "stele_2"); Zone("zone_kiem", "kiem_free"); Use("kiem", "kiem_talk"); Open("gate_xuong", ElementType.Hoa); Exit(); break;
                 case "ThuVien": Use("ab_wall", "ab_wall"); Zone("zone_tv", "zone_ThuVien_zone_tv"); Exit(); break;
                 case "KhoVuKhi": Get("hammer"); Zone("zone_elite", "elite_down"); Use("ab_kim", "ab_kim"); Use("stele_3", "stele_3"); Open("gate_kho1", ElementType.Kim); Open("gate_kho2", ElementType.Kim); Exit(); break;
+                case "DenKim": Get("dew_kim"); Exit(); break;
+                case "DenMoc": Get("dew_moc"); Exit(); break;
+                case "DenTho": Get("dew_tho"); Exit(); break;
+                case "DenThuy": Get("dew_thuy"); Exit(); break;
+                case "DenHoa": Get("dew_hoa"); Exit(); break;
                 case "DaiTanTich": Get("dew_trial"); Open("gate_boss", ElementType.Kim); Exit(); break;
                 case "DongCo":
                     if (WorldState.Has(Realms.Moc.RestoredFlag)) { Open("gate_tho", ElementType.Moc); Exit("HemNui"); break; }

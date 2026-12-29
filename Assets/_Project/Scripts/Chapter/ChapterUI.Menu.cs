@@ -327,6 +327,15 @@ namespace SON.Chapter
             return b.Length == 0 ? "Chưa xong việc nào. Không sao, còn sớm." : "<color=#8fce7a>" + b + "</color>";
         }
 
+        static readonly string[] s_titles = { "dew_kim", "dew_moc", "dew_tho", "dew_thuy", "dew_hoa", "den_done" };
+        /// <summary>Danh hiệu nhận được từ năm Thử Thách Đền.</summary>
+        static string Titles()
+        {
+            var b = new StringBuilder(128);
+            foreach (string f in s_titles) if (WorldState.Has(f)) b.Append(b.Length > 0 ? "  ·  " : "").Append(Story.Text("title." + f));
+            return b.ToString();
+        }
+
         static string QuestLog(bool full)
         {
             var b = new StringBuilder(512);
@@ -342,6 +351,8 @@ namespace SON.Chapter
                 b.Append('\n');
             }
             if (!full) return b.ToString();
+            string titles = Titles();
+            if (titles.Length > 0) b.Append("<color=#ffd36a>Danh hiệu:</color> ").Append(titles).Append('\n');
             b.Append('\n');
             int t = Mathf.RoundToInt(WorldState.Data.playTime);
             b.Append("Thời gian chơi: ").Append(t / 60).Append(" phút ").Append(t % 60).Append(" giây   ·   Ngã xuống: ").Append(WorldState.Data.deaths).Append(" lần   ·   Vũ khí: Bậc ").Append(WorldState.Data.Weapon(WorldState.Data.melee)?.tier ?? 1);

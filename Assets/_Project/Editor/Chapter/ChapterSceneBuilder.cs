@@ -666,6 +666,8 @@ namespace SON.EditorTools.Chapter
                     g.AddComponent<ToxicTrial>().Configure(new Rect(e.x - w * 0.5f, e.y, w, e.h * T), e.speed > 0f ? e.speed : 3.1f, s, "dew_trial", new Vector2(e.x, e.y - 16f + 0.1f));
                     break;
                 }
+                case "chase": Chase(e); break;
+                case "door": Door(e); break;
                 case "tree": break; // cây do AreaDecor trồng
                 case "stop": break; // mốc của thử thách do bệ ấn dựng
                 case "vista": Obj("Vista", s_actors, e.x, e.y).AddComponent<VistaZoneTrigger>().Configure(new Rect(e.x - e.w * 0.5f, e.y, e.w, e.h), Mathf.Max(0.25f, e.zoom)); break;

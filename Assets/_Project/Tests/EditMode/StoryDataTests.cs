@@ -30,7 +30,7 @@ namespace SON.Tests
             foreach (string area in ChapterSceneBuilder.Areas)
             {
                 // vùng mới tính theo cả vùng (test dưới); khu của Kim và Mộc thì khu nào cũng phải có người
-                if (System.Array.IndexOf(Realms.Kim.Areas, area) < 0 && System.Array.IndexOf(Realms.Moc.Areas, area) < 0) continue;
+                if (area.StartsWith("Den") || System.Array.IndexOf(Realms.Kim.Areas, area) < 0 && System.Array.IndexOf(Realms.Moc.Areas, area) < 0) continue; // đền thử thách: chỉ có SON và thứ đuổi theo
                 int n = ChapterReach.Load(area).ents.Where(e => e.t == "npc" && (area != "DatHoang" || e.id != "lep")).Select(e => e.id).Distinct().Count();
                 Assert.That(n, Is.InRange(2, 3), area);
             }

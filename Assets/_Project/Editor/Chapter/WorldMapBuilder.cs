@@ -37,6 +37,11 @@ namespace SON.EditorTools.Chapter
                     case "shrine": p.kind = MapPinKind.Shrine; p.flag = $"rebuilt_{l.name}|{e.id}"; break;
                     case "stele": p.kind = MapPinKind.Stele; p.flag = "stele_" + e.text.Substring(5); if (p.flag == "stele_0") continue; break;
                     case "exit": p.kind = MapPinKind.Exit; p.flag = "visit_" + e.to; p.need = ""; break;
+                    case "door":
+                        // luôn hiện khi đã thấy; sáng hay tối tùy đã đủ cờ chưa
+                        p.kind = MapPinKind.Door; p.flag = e.need; p.need = "";
+                        System.Enum.TryParse(e.kind, out p.element);
+                        break;
                     case "gate":
                         if (e.kind == "arena") continue;
                         p.kind = MapPinKind.Gate; p.flag = e.id;

@@ -204,6 +204,18 @@ namespace SON.EditorTools.Chapter
             return r;
         }
 
+        /// <summary>Tấm phẳng đặt tay (màn sáng trong cổng đá).</summary>
+        public static Renderer Quad(Transform p, string n, Material m, int order) => Sheet(p, n, m, order);
+
+        /// <summary>Một tấm luôn che kín khung hình ở độ sâu z.</summary>
+        public static GameObject Cover(Transform p, string n, Material m, float z, int order)
+        {
+            var g = new GameObject(n);
+            g.transform.SetParent(p, false);
+            g.AddComponent<CameraSheets>().Configure(new[] { Sheet(g.transform, "Sheet", m, order) }, new[] { z });
+            return g;
+        }
+
         static Material Ground(string theme, string part, bool alive, Style s, float kind, float grow, float haze, float tint, float cover)
         {
             string tex = alive && s.alive != null ? s.alive : s.ground;

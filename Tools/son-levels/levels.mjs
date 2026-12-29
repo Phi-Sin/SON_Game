@@ -1,6 +1,6 @@
 // Tám khu của chương 1. Đơn vị ô = 2 u. Giới hạn: trước Bám Tường, bậc <= 2 ô, hố <= 3 ô (nhảy) hoặc <= 6 ô (nhảy + dash).
 import { Canvas, hash } from './canvas.mjs';
-import * as moc from './moc.mjs'; import * as tho from './tho.mjs'; import * as thuy from './thuy.mjs'; import * as hoa from './hoa.mjs'; import * as loi from './loi.mjs';
+import * as moc from './moc.mjs'; import * as tho from './tho.mjs'; import * as thuy from './thuy.mjs'; import * as hoa from './hoa.mjs'; import * as loi from './loi.mjs'; import { DEN } from './den.mjs';
 const REGIONS = [moc, tho, thuy, hoa, loi], all = (key) => Object.assign({}, ...REGIONS.map((r) => r[key]));
 export function LongThan() {
   const c = new Canvas('LongThan', 176, 56, { theme: 'Than', backdrop: 'Than', title: 'Lòng Than', music: 'music_prologue', air: ' ', tint: '#ffd9c4', ambient: 0.7 });
@@ -171,7 +171,7 @@ function wild(c) {
   for (const [x, y, n] of c.floorRuns()) for (let i = 2; i < n - 2; i++) if (c.headroom(x + i, y) >= 5 && c.headroom(x + i - 1, y) >= 3 && c.headroom(x + i + 1, y) >= 3) floors.push([x + i, y, n]);
   for (let y = -19; y < c.h - 20; y++) for (let x = -99; x < c.w - 100; x++) if (c.at(x, y) === '~' && c.at(x, y + 1) !== '~') { let n = 0; while (c.at(x + n, y) === '~') n++; if (n >= 3) pools.push([x + n / 2 - 0.5, y + 1]); x += n; }
   let k = 0;
-  for (const [kind, n] of Object.entries(WILD[c.name])) {
+  for (const [kind, n] of Object.entries(WILD[c.name] ?? {})) {
     k++; const water = WATER.includes(kind);
     const list = (water ? pools : floors.filter(([x, y, len]) => !hot(x, y, 3) && !inZone(x, y) && (kind !== 'tho' || len >= 14))).slice().sort((p, q) => p[0] - q[0] || p[1] - q[1]);
     if (list.length < n) throw new Error(`${c.name}: không đủ chỗ cho ${kind} (${list.length}/${n})`);
@@ -185,4 +185,6 @@ function wild(c) {
   return c;
 }
 const chapter = (n, list) => list.map((f) => () => Object.assign(wild(cast(f())), { chapter: n }));
-export const AREAS = [...chapter(1, [LongThan, DatHoang, NgoaiO, XuongGiaKim, ThuVien, KhoVuKhi, DaiTanTich, LoPhanUng]), ...REGIONS.flatMap((r, i) => chapter(i + 2, r.AREAS))];
+// đền thử thách đứng ngay trước khu boss của vùng (khu cuối bảng luôn là sân boss)
+const withDen = (n, list) => chapter(n, DEN[n] ? [...list.slice(0, -1), DEN[n], list[list.length - 1]] : list);
+export const AREAS = [...withDen(1, [LongThan, DatHoang, NgoaiO, XuongGiaKim, ThuVien, KhoVuKhi, DaiTanTich, LoPhanUng]), ...REGIONS.flatMap((r, i) => withDen(i + 2, r.AREAS))];

@@ -94,6 +94,11 @@ namespace SON.Chapter
             new TestStart("Sườn Lửa", "SuonLua", "start", Glide, AllFive, Slope, 9, 40),
             new TestStart("Boss Hỏa Phượng", "MiengLua", "start", Solar, AllFive, Crater, 9, 42),
             new TestStart("Hành Lang Vực Sâu (chương cuối)", "HanhLang", "start", Solar, AllFive, Abyss, 10, 44),
+            new TestStart("Thử Thách Đền Từ Trường", "DenKim", "start", Solar, AllFive, Abyss, 10, 44),
+            new TestStart("Thử Thách Đền Gai", "DenMoc", "start", Solar, AllFive, Abyss, 10, 44),
+            new TestStart("Thử Thách Đền Lở", "DenTho", "start", Solar, AllFive, Abyss, 10, 44),
+            new TestStart("Thử Thách Đền Triều", "DenThuy", "start", Solar, AllFive, Abyss, 10, 44),
+            new TestStart("Thử Thách Đền Dung Nham", "DenHoa", "start", Solar, AllFive, Abyss, 10, 44),
             new TestStart("Đột Kích Thung Lũng lần một", "DatHoang", "hub", Bloom, HoaKimMoc, North, 5, 26),
             new TestStart("Đột Kích Thung Lũng lần hai", "DatHoang", "hub", Bash, AllFive, Burnt + "scene_siege1_call|siege_1|mutant_ask|", 9, 38),
             new TestStart("Boss Hỗn Mang Lõi", "TamLoi", "start", Solar, AllFive, Abyss + "visit_HanhLang|", 10, 46),
@@ -417,7 +422,7 @@ namespace SON.Chapter
         void Begin(Area area, bool title = true)
         {
             Realm realm = Realms.Of(area.areaName);
-            bool restored = WorldState.Has(realm.RestoredFlag);
+            bool restored = WorldState.Has(Realms.LookFlag(area.areaName));
             AudioDirector.Restored = restored;
             AudioDirector.PlayMusic(restored && !string.IsNullOrEmpty(area.restoredMusic) ? area.restoredMusic : area.music);
             AudioDirector.PlayAmbience(restored && !string.IsNullOrEmpty(area.restoredAmbience) ? area.restoredAmbience : area.ambience);

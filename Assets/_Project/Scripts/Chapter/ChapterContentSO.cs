@@ -22,6 +22,7 @@ namespace SON.Chapter
         public AudioLibrarySO audio;
         public WorldMapSO map;
         public SiegeTuningSO siege;
+        public ChaseTuningSO chase;
 
         [Header("Bình Nhựa Hoa")]
         public float flaskHeal = 40f;

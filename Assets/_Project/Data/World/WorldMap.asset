@@ -71,6 +71,16 @@ MonoBehaviour:
       flag: visit_XuongGiaKim
       need: 
       element: 0
+    - kind: 5
+      at: {x: 27.5, y: 10}
+      flag: ab_dive|visit_BoSuoi
+      need: 
+      element: 4
+    - kind: 5
+      at: {x: 44.5, y: 31}
+      flag: ab_wall|visit_HemNui
+      need: 
+      element: 1
   - name: XuongGiaKim
     title: "X\u01B0\u1EDFng Gi\u1EA3 Kim"
     w: 226
@@ -190,6 +200,27 @@ MonoBehaviour:
       flag: visit_LoPhanUng
       need: 
       element: 0
+    - kind: 5
+      at: {x: 145.5, y: 14}
+      flag: ab_glide|kim_restored
+      need: 
+      element: 1
+  - name: DenKim
+    title: "\u0110\u1EC1n T\u1EEB Tr\u01B0\u1EDDng"
+    w: 340
+    h: 45
+    solid: ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff03f8ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3f80ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff07fe0ff803f8ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fe0ff803f80ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff07fe0ff803f8ffffffffffffffffffffffffffffff3f0000ffffffffffffffffffffffffffffffffffff7fe0ff803f80ffffffffffffffffffffffffffffffff0300f0ffffffffffffffffffffffffffffffff7f000080000000000000fcffffffff0fffffffffffffff3f0000ffffffffffffffffffffffffffffffffff070000080000000000c0fffffffffff0ffffffffff7ff00300f0ffffffffffffffffffffffffffffffff7f000000000000000000fcffffffff0fff07ffffffff073f0000ffffffffffffffffffffffc1ffffffffff070000000000000000c0fffffffffff07ff01ff8ff7ff00300f0ffffff7f0000fcffffff1ffcff1ffeff7f000000000000000000fc3f00000000c007ff81ffff073f0000ffffffff0700c0ffff83ffc107e0e1ffff070000000000000000c0ff03000000007cf01ff8ff0300000000fcffff7f0000fcff3ff81f7c001efeff7f000000000000000000fc3f000000000000e081ff3f00000000c0ff3fe00700c0ffff830f0000e0e11ffc070000000000000000c0ff030000000000001ef8ff030000000080e0037e0000fcff3ff800000000e0c17f000000000000000000fc3f000000000000000000000000000000083ee00700c01f000000000000001efc070000000000000000c0ff03000000000000000000000000000000e0037e0000fc01000000000000e0c17f000000000000000000fc3f000000000000000000000000000000000000000000000000000000000000c007f8ffffff3f000000c0ff030000000000000000000000000000000000000000000000000000000000007c80ffffffff03000000fc3f000000000000000000000000000000000000000000000000000000000000c007f8ffffffffffffffffff030000000000000000000000000000000000000000000000000000000000000080ffffffffffffffffff3f0000000000000000000000000000000000000000000000000000000000000000f8ffffffffffffffffff030000000000000000000000000000000000000000000000000000000000000080ffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000f8ffffffffffffffffffffffffffff03000000000000000000000000000000000000000000e00100000080ffffffffffffffffffffffffffff3f00000000c0ff3f0000000000000000000000000000f81f00000000f8ffffffffffffffffffffffffffffffff010000fcff030000000000000000000000000080ff0100000080ffffffffffffffffffffffffffffffff1f0000c0ffffffff3f000000000000000000f0ffffffff010000f8ffffffffffffffffffffffffffffffffffffffffffffffff03000000000000000000ffffffff1f000080ffffffffffffffffffffffffffffffffffffffffffffffffffff0100000000e0ffffffffffffff010000f8ffffffffffffffffffffffffffffffffffffffffffffffffff1f0000000000feffffffffffffffff0380ffffffffffffffffffffffffffffffffffffffffffffffffffff0100f8ffffffffffffffffffffff3f00f8ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0380ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0fy
+    pins:
+    - kind: 3
+      at: {x: 9.5, y: 19}
+      flag: visit_DaiTanTich
+      need: 
+      element: 0
+    - kind: 3
+      at: {x: 329.5, y: 14}
+      flag: visit_DaiTanTich
+      need: 
+      element: 0
   - name: LoPhanUng
     title: "L\xF2 Ph\u1EA3n \u1EE8ng"
     w: 116
@@ -242,6 +273,16 @@ MonoBehaviour:
       flag: visit_BiaRung
       need: 
       element: 0
+    - kind: 5
+      at: {x: 227.5, y: 39}
+      flag: ab_vine|visit_BoSuoi
+      need: 
+      element: 2
+    - kind: 5
+      at: {x: 204.5, y: 37}
+      flag: ab_glide|visit_RungChay
+      need: 
+      element: 5
   - name: BiaRung
     title: "B\xECa R\u1EEBng"
     w: 371
@@ -289,6 +330,11 @@ MonoBehaviour:
       flag: visit_ReCo
       need: 
       element: 0
+    - kind: 5
+      at: {x: 260.5, y: 14}
+      flag: ab_glide|moc_restored
+      need: 
+      element: 2
   - name: ReCo
     title: "R\u1EC5 C\u1ED5 Th\u1EE5"
     w: 189
@@ -329,6 +375,22 @@ MonoBehaviour:
       at: {x: 105.5, y: 10}
       flag: mutant_moc
       need: siege_1|moc_restored|zone_ReCo_zone_buom
+      element: 0
+  - name: DenMoc
+    title: "\u0110\u1EC1n Gai"
+    w: 287
+    h: 44
+    solid: ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff83ffffffffffffffffffffffffffffffffffffffffffffffffffffffff1f000080ffffffc1ffffffffffffffffffffffffffffffffffffffffffffffffff3ff8ff0f0000c0ffffffe003000000ffffffffffffffffffffffffffffffffffffffffff1ffcff070000e007fe7ff001000080ffffffff03f8ffffffffffffffffffffffffffffff0ffeff030000f003ff0100000000c0ffffffff01fcffffffff0000f8ffffffffffffffff07ffff010000f881ff0000000000e0ffffffff007ef0ffff7f0000fcffffffffffffff000010fc000000fcc0070000000000f0ffffff7f003ff8ffff3f0000feffffffffffff7f0000087e0000007ee0030000000000f8ffffff3f801ffc07fe1f0000ffffffffffffff3f000000000000000000000000000000fcffffff1fc00ffe03ff0f0080ffffffffffffff1f000000000000000000000000000000fe1f0000000000f081ff0700c0ffffffffff1f7c00000000000000000000000000000000ff0f0000000000f8c0ff0300e07fe03f00fe0f3e00000000000000000000000000000080ff0700000000000000040000003ef01f00ff071f000000000000000000000000000000c0ff0300000000000000020000001ff80f80ff830f000000000000000000000000000000e0ff0100000000000000010000800ffc07c00f0000000000000000000000000000000000f0ff00000000000000000000000000c003e0070000000000000000000000000000000000f87f00000000000000000000000000e001f00300000000000000000000000000f0ffffffff3f00000000000000000000000000f000f80100000000000000000000000000f8ffffffff1f00000000000000000000000000000000000000000000000000000000f8ffffffffffff0f00000000000000000000000000000000000000000000000000000000fcffffffffffff070000000000000000000000000000000000007c0000000000000000e0ffffffffffffff030000000000000000000000000000000000003e0000000000000000f0ffffffffffffff01000000000000000000000000000000000000ffffff03000000fcffffffffffffffffff00000000000000000000000000000000000080ffffff01000000feffffffffffffffffffffffff7f0000000000000000000000000000feffffffffffffffffffffffffffffffffffffffffffff1f000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffff0f00000000c007000000000080ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff030000000000c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff01000000c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000e0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f0000f0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3f0000f8ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0fy
+    pins:
+    - kind: 3
+      at: {x: 277.5, y: 10}
+      flag: visit_RungGia
+      need: 
+      element: 0
+    - kind: 3
+      at: {x: 10.5, y: 18}
+      flag: visit_RungGia
+      need: 
       element: 0
   - name: LongCay
     title: "L\xF2ng C\xE2y"
@@ -382,6 +444,16 @@ MonoBehaviour:
       flag: visit_SaMac
       need: 
       element: 0
+    - kind: 5
+      at: {x: 89.5, y: 34}
+      flag: ab_slam|visit_RungChay
+      need: 
+      element: 3
+    - kind: 5
+      at: {x: 130.5, y: 37}
+      flag: ab_wall|visit_NgoaiO
+      need: 
+      element: 1
   - name: SaMac
     title: "Sa M\u1EA1c Nu\u1ED1t Ti\u1EBFng"
     w: 364
@@ -444,10 +516,31 @@ MonoBehaviour:
       flag: visit_LongNui
       need: 
       element: 0
+    - kind: 5
+      at: {x: 108.5, y: 12}
+      flag: ab_glide|tho_restored
+      need: 
+      element: 3
     - kind: 4
       at: {x: 125.5, y: 14}
       flag: mutant_tho
       need: siege_1|tho_restored|zone_MoQuang_zone_da
+      element: 0
+  - name: DenTho
+    title: "\u0110\u1EC1n L\u1EDF"
+    w: 90
+    h: 180
+    solid: ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff07feffffffffffffffffff1ff8ffffffffffffffffff7fe0ffffffffffffffffffff81ffffffffffff3f00000000000000fcffffff00000000000000f0ffffff03000000000000c0ffffff0f00000000000000ffffff3f00000000000000fcffffff00000000000000f0ffffff03000000000000c0ffffff0f00000000000000ffffff3f00000000000000fcffffff000000ffff0000f0ffffff030000fcff0300c0ffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffffffff3ff8ffffffffffffffffffffe0ffffffffffffffff031000fcffffffffffffff0f4000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff3ff8ffffffffffffffffffffe0ffffffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffffff7ff0ffffffffffffffffffffc1ffffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff1ffcffffffffffffffffff7ff0ffffffffffffffffffff000200ffffffffffffffff030800fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffffffffffe0ffffffffffffffffffff83ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffffff83ffffffffffffffffffff0ffeffffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff1ffcffffffffffffffffff7ff0ffffffffffffffffff3f0002c0ffffffffffffffff000800ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffffffff0ffeffffffffffffffffff3ff8ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffffff0ffeffffffffffffffffff3ff8ffffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffffff1ffcffffffffffffffffff7ff0ffffffffffffffff0f0800f0ffffffffffffff3f2000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff07ffffffffffffffffffff1ffcffffffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffffffff3ff8ffffffffffffffffffffe0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffffffffe0ffffffffffffffffffff83ffffffffffffffffff030010fcffffffffffffff0f0040f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff07ffffffffffffffffffff1ffcffffffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffffffff83ffffffffffffffffffff0ffeffffffffffffff3f0000c0ffffffffffffffff000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffff3f0000c0ffffffffffffffff7f0000ffffffffffff0000000000fcffffffffff0300000000f0ffffffffff0f00000000c0ffffffffff3f0000000000ffffffffffff0000000000fcffffffffff0300000000f0ffffffffff0f00000000c0ffffffffff3f0000000000ffffffffffff0000000000fcffffffffff0300000000f0ffffffffff0f00000000c0ffffffffff3f0000000000ffffffffffffffff030000fcffffffffffffff0f0000f0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffy
+    pins:
+    - kind: 3
+      at: {x: 9.5, y: 162}
+      flag: visit_MoQuang
+      need: 
+      element: 0
+    - kind: 3
+      at: {x: 79.5, y: 12}
+      flag: visit_MoQuang
+      need: 
       element: 0
   - name: LongNui
     title: "L\xF2ng N\xFAi"
@@ -496,6 +589,16 @@ MonoBehaviour:
       flag: visit_ThacNuoc
       need: 
       element: 0
+    - kind: 5
+      at: {x: 131.5, y: 20}
+      flag: ab_dive|visit_NgoaiO
+      need: 
+      element: 4
+    - kind: 5
+      at: {x: 65.5, y: 18}
+      flag: ab_vine|visit_DongCo
+      need: 
+      element: 2
   - name: ThacNuoc
     title: "Th\xE1c N\u01B0\u1EDBc"
     w: 313
@@ -522,6 +625,11 @@ MonoBehaviour:
       flag: visit_DaySau
       need: 
       element: 0
+    - kind: 5
+      at: {x: 110.5, y: 19}
+      flag: ab_glide|thuy_restored
+      need: 
+      element: 4
     - kind: 4
       at: {x: 141.5, y: 19}
       flag: mutant_thuy
@@ -561,6 +669,22 @@ MonoBehaviour:
     - kind: 3
       at: {x: 268.5, y: 28}
       flag: visit_ThanhPhoChim
+      need: 
+      element: 0
+  - name: DenThuy
+    title: "\u0110\u1EC1n Tri\u1EC1u"
+    w: 76
+    h: 128
+    solid: ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0300000000fcffffff3f00000000c0ffffffff0300000000fcffffff3f00000000c0ffffffff0300000000fcffffff3f00000000c0ffffffff0300000000fcffffff3f00000000c0ffffffff0300000000fcffffff3f00000000c0ffffffff0300000000fcffffff3f0000e007c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0700c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff00fff8ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffffe007c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0700c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff00fff8ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffffe007c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0700c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff00fff8ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000fcffffffffffff0000c0ffffffffffff0f0000000000fcffffff0000000000c0ffffff0f0000000000fcffffff0000000000c0ffffff0f0000000000fcffffff0000000000c0ffffff0f0000000000fcffffff0000000000c0ffffff0f0000000000fcffffff0000000000c0ffffff0f0000000000fcffffff0000000000c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffy
+    pins:
+    - kind: 3
+      at: {x: 9.5, y: 8}
+      flag: visit_ThacNuoc
+      need: 
+      element: 0
+    - kind: 3
+      at: {x: 65.5, y: 112}
+      flag: visit_ThacNuoc
       need: 
       element: 0
   - name: ThanhPhoChim
@@ -605,6 +729,16 @@ MonoBehaviour:
       flag: visit_DongTro
       need: 
       element: 0
+    - kind: 5
+      at: {x: 103.5, y: 13}
+      flag: ab_glide|visit_DongCo
+      need: 
+      element: 5
+    - kind: 5
+      at: {x: 143.5, y: 15}
+      flag: ab_slam|visit_HemNui
+      need: 
+      element: 3
   - name: DongTro
     title: "\u0110\u1ED3ng Tro"
     w: 308
@@ -631,6 +765,11 @@ MonoBehaviour:
       flag: visit_SuonLua
       need: 
       element: 0
+    - kind: 5
+      at: {x: 133.5, y: 16}
+      flag: ab_glide|hoa_restored
+      need: 
+      element: 5
   - name: SuonLua
     title: "S\u01B0\u1EDDn L\u1EEDa"
     w: 267
@@ -671,6 +810,22 @@ MonoBehaviour:
       at: {x: 137.5, y: 46}
       flag: mutant_hoa
       need: siege_1|hoa_restored|zone_SuonLua_zone_dao
+      element: 0
+  - name: DenHoa
+    title: "\u0110\u1EC1n Dung Nham"
+    w: 80
+    h: 145
+    solid: ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3f0000000000fcffffff3f0000000000fcffffff3f0000000000fcffffff3f0000000000fcffffff3f0000000000fcffffff3f0000000000fcffffff3f0000000000fcffffff3f0000000000fcffffff3f00000000e0fdffffff3f0000000000fcffffff3f0000000000fcffffff3f0000003f00fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff0f0000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff003f00fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff0000e0fdffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffffff01feffffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffffff0ff8ffffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff3fe0ffffffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff1e0000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff1e0000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff1e0000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000fcffffffffffff000000000000fcffffff000000000000fcffffff000000000000fcffffff000000000000fcffffff000000000000fcffffff000000000000fcffffff000000000000fcffffff000000000000fcffffff000000000000fcffffff000000000000fcffffff000000000000fcffffff000000000000fcffffff000000fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffy
+    pins:
+    - kind: 3
+      at: {x: 9.5, y: 8}
+      flag: visit_DongTro
+      need: 
+      element: 0
+    - kind: 3
+      at: {x: 69.5, y: 128}
+      flag: visit_DongTro
+      need: 
       element: 0
   - name: MiengLua
     title: "Mi\u1EC7ng L\u1EEDa"

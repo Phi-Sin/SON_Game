@@ -221,6 +221,31 @@ MonoBehaviour:
   - key: chapter_end
     clips:
     - {fileID: 8300000, guid: 51b30ea0cb014cf469ffd3b3f726bd81, type: 3}
+  - key: chase_cave
+    clips:
+    - {fileID: 8300000, guid: f3bc22d50ac8da4498d45008e7c475b0, type: 3}
+    - {fileID: 8300000, guid: b01adf8f5f2361046abd08fff2078152, type: 3}
+    - {fileID: 8300000, guid: 298c6c9aab6c969448e28b6690dac9e8, type: 3}
+  - key: chase_lava
+    clips:
+    - {fileID: 8300000, guid: 230e9e5c288d6e14c8e87ac1cef22dc8, type: 3}
+    - {fileID: 8300000, guid: 7d5fb6776afbc994480a470c61febb37, type: 3}
+    - {fileID: 8300000, guid: e56aa6f9d253c37448616b63a3e7e219, type: 3}
+  - key: chase_storm
+    clips:
+    - {fileID: 8300000, guid: 6a18281a6f639384d88f908275c6eb66, type: 3}
+    - {fileID: 8300000, guid: 6a7fab178b1cfde4cbaecf2d9b5f9923, type: 3}
+    - {fileID: 8300000, guid: 9567de5d7141c0b4a936f86eb5a491b2, type: 3}
+  - key: chase_thorn
+    clips:
+    - {fileID: 8300000, guid: 3bb2cbb181fde944a8364ca614c713cb, type: 3}
+    - {fileID: 8300000, guid: 1d8f048b6968cc048b77fa3320ed3e18, type: 3}
+    - {fileID: 8300000, guid: e1b384fdeee803c4981cbec64afd8a69, type: 3}
+  - key: chase_tide
+    clips:
+    - {fileID: 8300000, guid: b158204dd3abf504c991970b98224c1d, type: 3}
+    - {fileID: 8300000, guid: e32913b093796d0439a6f11a8e76bcc7, type: 3}
+    - {fileID: 8300000, guid: 50d4ddba35e34d54d8090a2488805425, type: 3}
   - key: chuot_1_l0
     clips:
     - {fileID: 8300000, guid: 295e923a88bfb4c4c8118de6f69bdd7f, type: 3}
@@ -334,6 +359,21 @@ MonoBehaviour:
   - key: den_4_l2
     clips:
     - {fileID: 8300000, guid: b585fe69cb4be00499588360d450a78b, type: 3}
+  - key: den_done_l0
+    clips:
+    - {fileID: 8300000, guid: c67f60498e3f7184fa13248ed9130a3e, type: 3}
+  - key: den_done_l1
+    clips:
+    - {fileID: 8300000, guid: d4f4f9abcb47c9a4c9a26cf6107923fa, type: 3}
+  - key: den_done_l2
+    clips:
+    - {fileID: 8300000, guid: 2e150925cdb79db45abd0bb6d9d464dc, type: 3}
+  - key: den_done_l3
+    clips:
+    - {fileID: 8300000, guid: d10d0b2bd13dc7544b060baa59234f55, type: 3}
+  - key: den_done_l4
+    clips:
+    - {fileID: 8300000, guid: 2584df0652d2454419a6f2fd84cb025b, type: 3}
   - key: den_wait_l0
     clips:
     - {fileID: 8300000, guid: efda6ffda43f8104aafab62674b300dc, type: 3}
@@ -2498,6 +2538,21 @@ MonoBehaviour:
   - key: tip_daysau1
     clips:
     - {fileID: 8300000, guid: a821ae534f781794997d06c6c835ed45, type: 3}
+  - key: tip_den_hoa
+    clips:
+    - {fileID: 8300000, guid: 1bb2cd0ebf6157445a711b8d53f509a5, type: 3}
+  - key: tip_den_kim
+    clips:
+    - {fileID: 8300000, guid: af7b350507697fc4c8ca8a3f62d816f2, type: 3}
+  - key: tip_den_moc
+    clips:
+    - {fileID: 8300000, guid: 28f5875703e18934f8a0e75b3220d741, type: 3}
+  - key: tip_den_tho
+    clips:
+    - {fileID: 8300000, guid: b5cbe5b896bf53e4f970460fdcda67e9, type: 3}
+  - key: tip_den_thuy
+    clips:
+    - {fileID: 8300000, guid: f1e1a31a91f2bf04b95ffc7c4251d61d, type: 3}
   - key: tip_died1
     clips:
     - {fileID: 8300000, guid: 98a5d03ddcc54274da7f553f37dee115, type: 3}

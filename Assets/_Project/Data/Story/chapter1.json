@@ -587,6 +587,114 @@
   {
    "id": "shrine.truochonmang",
    "text": "Trước Tâm Lõi"
+  },
+  {
+   "id": "sign_denkim",
+   "text": "ĐỀN TỪ TRƯỜNG. Người thợ rèn đầu tiên xây chỗ này để thử đôi chân, không phải để thử thanh kiếm. Bão tới thì chạy."
+  },
+  {
+   "id": "sign_denmoc",
+   "text": "ĐỀN GAI. Rừng không ghét ai cả. Rừng chỉ khép lại sau lưng người đi chậm."
+  },
+  {
+   "id": "sign_dentho",
+   "text": "ĐỀN LỞ. Núi nói: rơi cũng là một cách đi. Miễn là mình chọn chỗ mà rơi."
+  },
+  {
+   "id": "sign_denthuy",
+   "text": "ĐỀN TRIỀU. Nước dâng không vội, nhưng nước không bao giờ nghỉ."
+  },
+  {
+   "id": "sign_denhoa",
+   "text": "ĐỀN DUNG NHAM. Hơi nóng đi lên. Lửa cũng đi lên. Hãy đi lên trước lửa."
+  },
+  {
+   "id": "chase.storm",
+   "text": "Bão từ kéo tới sau lưng. Chạy!"
+  },
+  {
+   "id": "chase.thorn",
+   "text": "Rừng gai đang khép lại. Chạy!"
+  },
+  {
+   "id": "chase.cave",
+   "text": "Trần hang sập xuống rồi. Rơi nhanh hơn nó!"
+  },
+  {
+   "id": "chase.tide",
+   "text": "Nước xoáy đang dâng. Leo lên!"
+  },
+  {
+   "id": "chase.lava",
+   "text": "Dung nham đang dâng. Cưỡi khí nóng mà lên!"
+  },
+  {
+   "id": "title.dew_kim",
+   "text": "Người Chạy Trước Bão"
+  },
+  {
+   "id": "title.dew_moc",
+   "text": "Kẻ Gai Không Níu Được"
+  },
+  {
+   "id": "title.dew_tho",
+   "text": "Người Rơi Đẹp Nhất"
+  },
+  {
+   "id": "title.dew_thuy",
+   "text": "Bạn Của Con Nước"
+  },
+  {
+   "id": "title.dew_hoa",
+   "text": "Đốm Lửa Đi Trước Lửa"
+  },
+  {
+   "id": "title.den_done",
+   "text": "Đôi Chân Năm Mùa"
+  },
+  {
+   "id": "door.far",
+   "text": "Cổng này dẫn tới một nơi mình chưa từng đặt chân. Nó chỉ mở cho người biết mặt cả hai đầu."
+  },
+  {
+   "id": "door.ab_glide",
+   "text": "Trong cổng là một luồng hơi nóng dựng đứng. Phải biết lượn trên khí nóng mới qua được."
+  },
+  {
+   "id": "door.ab_dive",
+   "text": "Bên kia cổng ngập nước tới nóc. Phải biết lướt dưới nước mới qua được."
+  },
+  {
+   "id": "door.ab_vine",
+   "text": "Bên kia cổng là khoảng không, chỉ có nụ hoa treo lơ lửng. Phải có dây leo mới qua được."
+  },
+  {
+   "id": "door.ab_slam",
+   "text": "Lối đi sau cổng bị một phiến đá bịt kín. Phải biết dậm vỡ nền mới qua được."
+  },
+  {
+   "id": "door.ab_wall",
+   "text": "Sau cổng là một vách đứng. Phải biết bám tường mới qua được."
+  },
+  {
+   "id": "door.kim_restored",
+   "text": "Cổng im lìm. Có lẽ nó đợi Lõi Kim trở về."
+  },
+  {
+   "id": "door.moc_restored",
+   "text": "Cổng im lìm. Có lẽ nó đợi Lõi Mộc trở về."
+  },
+  {
+   "id": "door.tho_restored",
+   "text": "Cổng im lìm. Có lẽ nó đợi Lõi Thổ trở về."
+  },
+  {
+   "id": "door.thuy_restored",
+   "text": "Cổng im lìm. Có lẽ nó đợi Lõi Thủy trở về."
+  },
+  {
+   "id": "door.hoa_restored",
+   "text": "Cổng im lìm. Có lẽ nó đợi Lõi Hỏa trở về."
   }
  ],
  "dialogs": [
@@ -4696,6 +4804,31 @@
      "text": "Ngày mai tụi mình trồng gì? Không cần cứu ai hết. Chỉ trồng thôi."
     }
    ]
+  },
+  {
+   "id": "den_done",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Năm giọt sương. Cậu có biết không, người thợ rèn xây năm ngôi đền ấy cho sáu đứa con chạy chơi."
+    },
+    {
+     "who": "SON",
+     "text": "Chạy chơi. Với dung nham?"
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Ông ấy là một người cha rất tệ trong khoản chọn đồ chơi. Nhưng lần nào cũng đứng đợi ở cửa ra."
+    },
+    {
+     "who": "Lép",
+     "text": "Vậy lúc tụi mình ra tới nơi, có ai đứng đợi không?"
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Hôm nay thì có. Tôi đây."
+    }
+   ]
   }
  ],
  "npcs": [
@@ -4704,6 +4837,13 @@
    "name": "Lão Oru",
    "voice": 0.72,
    "talks": [
+    {
+     "need": "dew_kim|dew_moc|dew_tho|dew_thuy|dew_hoa",
+     "unless": "den_done",
+     "dialog": "den_done",
+     "set": "den_done",
+     "gift": "flask 1"
+    },
     {
      "need": "mutant_kim|mutant_moc|mutant_tho|mutant_thuy|mutant_hoa",
      "unless": "mutant_done",
@@ -6713,6 +6853,44 @@
      "hint": "Tớ đợi ở đầu Vùng Đất Hoang."
     }
    ]
+  },
+  {
+   "id": "SQ-32",
+   "title": "Năm Ngôi Đền",
+   "giver": "Lép",
+   "start": "ab_glide",
+   "steps": [
+    {
+     "text": "Vượt Đền Từ Trường, cổng ở Đại Tàn Tích",
+     "done": "dew_kim",
+     "hint": "Giờ mình biết lượn rồi, mấy cái cổng đá chắc chịu mở. Có một cái giữa Đại Tàn Tích đó."
+    },
+    {
+     "text": "Vượt Đền Gai, cổng ở Rừng Già",
+     "done": "dew_moc",
+     "hint": "Cổng nằm ngay đầu Rừng Già, chỗ mình đi từ Bìa Rừng vào."
+    },
+    {
+     "text": "Vượt Đền Lở, cổng ở Mỏ Quặng",
+     "done": "dew_tho",
+     "hint": "Cổng ở tầng đáy Mỏ Quặng, giữa đền và phòng Người Đá."
+    },
+    {
+     "text": "Vượt Đền Triều, cổng ở Thác Nước",
+     "done": "dew_thuy",
+     "hint": "Cổng ở chân thác, qua khỏi cái hồ một chút."
+    },
+    {
+     "text": "Vượt Đền Dung Nham, cổng ở Đồng Tro",
+     "done": "dew_hoa",
+     "hint": "Cổng ở giữa Đồng Tro. Phải đưa Lõi Hỏa về trước nha."
+    },
+    {
+     "text": "Kể cho Lão Oru nghe",
+     "done": "den_done",
+     "hint": "Ông ấy biết ai xây mấy ngôi đền này đó."
+    }
+   ]
   }
  ],
  "tips": [
@@ -7394,6 +7572,56 @@
    "area": "DatHoang",
    "when": "",
    "wait": 8,
+   "repeat": false
+  },
+  {
+   "id": "den_kim",
+   "text": "Tóc cậu dựng lên hết rồi kìa! Bệ mục thì đạp một cái rồi đi luôn, đừng đứng lại ngắm.",
+   "need": "",
+   "unless": "dew_kim",
+   "area": "DenKim",
+   "when": "",
+   "wait": 3,
+   "repeat": false
+  },
+  {
+   "id": "den_moc",
+   "text": "Có nụ hoa treo trên kia. Móc vào, đu qua, đừng nhìn xuống.",
+   "need": "",
+   "unless": "dew_moc",
+   "area": "DenMoc",
+   "when": "",
+   "wait": 3,
+   "repeat": false
+  },
+  {
+   "id": "den_tho",
+   "text": "Khe hở đổi bên liên tục. Nhìn tầng dưới trước khi rơi khỏi tầng này!",
+   "need": "",
+   "unless": "dew_tho",
+   "area": "DenTho",
+   "when": "",
+   "wait": 3,
+   "repeat": false
+  },
+  {
+   "id": "den_thuy",
+   "text": "Bệ rộng thì chắc chân, bệ hẹp thì nhanh. Nhảy kép giữa trời cũng tính là đường đó.",
+   "need": "",
+   "unless": "dew_thuy",
+   "area": "DenThuy",
+   "when": "",
+   "wait": 3,
+   "repeat": false
+  },
+  {
+   "id": "den_hoa",
+   "text": "Chỗ nào không khí rung rung là khí nóng. Giữ {CTRL} cho nó bế mình lên.",
+   "need": "",
+   "unless": "dew_hoa",
+   "area": "DenHoa",
+   "when": "",
+   "wait": 3,
    "repeat": false
   }
  ],

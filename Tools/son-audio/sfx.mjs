@@ -143,6 +143,12 @@ export const SFX = {
   prop_leaves: A(0.7, 3, 0.4, (s) => s.sprinkle(0, 0.5, 14, (t, i, r) => s.burst(t, 0.035, 4200, 0.4 * r)), W),
   platform_crumble: A(1, 2, 0.75, (s) => { s.burst(0, 0.7, 600, 0.8, 4); s.sprinkle(0, 0.7, 15, (t, i, r) => s.wood(t, 240 + 560 * r, 24, 0.3)); }, W),
   trial_start: A(2.2, 1, 0.8, (s) => s.thump(0, 90, 40, 1.2, 0.8, 3).bell(0, 220, 1.6, 0.5).bell(0.25, 233, 1.6, 0.4).air(0, 1.8, 240, 700, 0.9, 0.35, 'rise').room(0.45, 0.88), W),
+  // năm thứ đuổi theo trong các đền: gầm một nhịp dài, trò chơi lặp lại nhanh dần khi nó áp sát
+  chase_storm: A(1.9, 3, 0.85, (s) => { s.air(0, 1.8, 260, 900, 0.7, 1).air(0.1, 1.5, 1800, 3600, 0.9, 0.4).tone(0, 62, 74, 1.7, 0.5, { fm: 2.4, ratio: 3, atk: 0.2, k: 1 }); s.sprinkle(0.1, 1.4, 14, (t, i, r) => s.burst(t, 0.03, 6000, 0.5 * r)); }, W),
+  chase_thorn: A(1.7, 3, 0.85, (s) => { s.sprinkle(0, 1.5, 34, (t, i, r) => s.wood(t, 120 + 420 * r, 20, 0.42)); s.burst(0, 1.5, 520, 0.7, 2).thump(0, 74, 40, 1.2, 0.6, 2); s.sprinkle(0, 1.4, 14, (t, i, r) => s.burst(t, 0.04, 4200, 0.5 * r)); }, W),
+  chase_cave: A(1.9, 3, 0.95, (s) => { s.burst(0, 1.8, 190, 1.3, 2).thump(0, 56, 32, 1.6, 0.7, 1); s.sprinkle(0, 1.4, 9, (t, i, r) => s.thump(t, 150, 40, 0.3, 0.5 + 0.4 * r, 12).burst(t, 0.18, 900, 0.6)); }, W),
+  chase_tide: A(1.9, 3, 0.85, (s) => { s.air(0, 1.8, 200, 620, 0.6, 1).air(0.2, 1.5, 1100, 2100, 0.7, 0.45).burst(0, 1.7, 340, 0.7, 2); s.sprinkle(0.1, 1.5, 16, (t, i, r) => s.tone(t, 260 + 420 * r, 520 + 700 * r, 0.06, 0.16)); }, W),
+  chase_lava: A(1.9, 3, 0.9, (s) => { s.burst(0, 1.8, 240, 1.1, 2).air(0, 1.7, 3400, 1800, 0.7, 0.35); s.sprinkle(0, 1.5, 13, (t, i, r) => s.tone(t, 70 + 80 * r, 150 + 140 * r, 0.14, 0.5)); }, W),
   crate_hit: A(0.24, 4, 0.7, (s) => s.wood(0, 230, 24, 0.8).burst(0, 0.05, 2400, 0.7), W),
   crate_break: A(0.7, 3, 0.8, (s) => { s.burst(0, 0.14, 2600, 1).thump(0, 180, 70, 0.14, 0.5); s.sprinkle(0, 0.36, 10, (t, i, r) => s.wood(t, 260 + 600 * r, 24, 0.45)); }, W),
   forge: A(0.9, 3, 0.8, (s) => s.steel(0, 980, 6, 0.7).burst(0, 0.04, 5200, 0.8).thump(0, 190, 90, 0.1, 0.4), W),

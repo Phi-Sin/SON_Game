@@ -45,6 +45,49 @@ namespace SON.Tests
             Assert.IsEmpty(ChapterReach.Traps(area, ab), "hố kẹt");
         }
 
+        /// <summary>P8-05: đền thử thách đi được bằng SON yếu, và thứ đuổi theo luôn chừa một khoảng thở.</summary>
+        [TestCase("DenKim")]
+        [TestCase("DenMoc")]
+        [TestCase("DenTho")]
+        [TestCase("DenThuy")]
+        [TestCase("DenHoa")]
+        public void TempleCanBeOutrun(string area)
+        {
+            ChapterReach.Handicap = true;
+            Ability ab = ChapterReach.AbilityAt(area);
+            var tune = AssetDatabase.LoadAssetAtPath<SON.Chapter.ChaseTuningSO>("Assets/_Project/Data/World/ChaseTuning.asset");
+            ChapterReach.Check(area, ab, out List<string> missing, out _);
+            Assert.IsEmpty(missing, "không tới được");
+            Assert.IsEmpty(ChapterReach.Traps(area, ab), "hố kẹt");
+            float margin = ChapterReach.ChaseMargin(area, ab, tune, out float time, out _);
+            Assert.That(time, Is.InRange(30f, 120f), "độ dài đường chạy (giây)");
+            Assert.Greater(margin, 3f, "SON yếu bị bắt trên đường đi tốt nhất");
+        }
+
+        /// <summary>Cổng đá nào cũng dẫn tới một khu có thật, có lối quay lại, và mọi lý do khóa đều có lời.</summary>
+        [Test]
+        public void StoneDoorsLeadSomewhereAndBack()
+        {
+            int doors = 0;
+            foreach (string area in Realms.All.SelectMany(r => r.Areas))
+            {
+                foreach (LevelEnt d in ChapterReach.Load(area).ents.Where(e => e.t == "door"))
+                {
+                    doors++;
+                    LevelFile there = ChapterReach.Load(d.to);
+                    Assert.IsTrue(there.ents.Any(e => e.t == "entry" && e.id == d.entry), $"{area}: {d.to} không có lối vào {d.entry}");
+                    Assert.IsTrue(there.ents.Any(e => (e.t == "door" || e.t == "exit") && e.to == area), $"{d.to} không có đường về {area}");
+                    foreach (string f in d.need.Split('|'))
+                    {
+                        string key = f.StartsWith("visit_") ? "door.far" : "door." + f;
+                        Assert.AreNotEqual(key, Story.Text(key), $"{area}: thiếu lời cho cổng khóa bởi {f}");
+                        Assert.IsNotEmpty(Story.Text(key));
+                    }
+                }
+            }
+            Assert.AreEqual(15, doors, "5 cửa đền và 5 lối tắt hai chiều");
+        }
+
         /// <summary>Khu có bệ ấn: với kỹ năng lúc mới vào phải tới được bệ và không kẹt trên đường tới đó; có kỹ năng rồi thì tới được mọi thứ.</summary>
         [TestCase("BiaRung", "ab_vine", Ability.VineGrapple)]
         [TestCase("RungGia", "ab_bloom", Ability.BloomJump)]

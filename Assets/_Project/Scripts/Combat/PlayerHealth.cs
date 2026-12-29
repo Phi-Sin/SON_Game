@@ -128,6 +128,16 @@ namespace SON.Combat
             DamageNumbers.Spawn(Center + Vector2.up * 1.2f, Vitals.MaxHp * Tuning.fallDamagePercent, HurtColor, false, '-');
         }
 
+        /// <summary>Đưa về một chỗ đứng mà không mất máu (thử thách bắt làm lại).</summary>
+        public void ReturnTo(Vector2 position)
+        {
+            if (IsDead) return;
+            _controller.Teleport(position);
+            _combat.Interrupt();
+            Fell?.Invoke();
+            _invulnerable = Mathf.Max(_invulnerable, Tuning.hurtInvulnerability);
+        }
+
         /// <summary>Ngã xuống ngay (test, debug).</summary>
         public void Kill()
         {
