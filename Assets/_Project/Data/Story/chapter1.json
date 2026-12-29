@@ -695,6 +695,10 @@
   {
    "id": "door.hoa_restored",
    "text": "Cổng im lìm. Có lẽ nó đợi Lõi Hỏa trở về."
+  },
+  {
+   "id": "title.cancu_done",
+   "text": "Người Dựng Nhà"
   }
  ],
  "dialogs": [
@@ -4829,6 +4833,31 @@
      "text": "Hôm nay thì có. Tôi đây."
     }
    ]
+  },
+  {
+   "id": "cancu_done",
+   "lines": [
+    {
+     "who": "Lão Oru",
+     "text": "Lò rèn đỏ lửa. Vườn thơm mùi thuốc. Tháp sáng đèn. Tôi cứ tưởng mình ngủ quên."
+    },
+    {
+     "who": "SON",
+     "text": "Mọi người cùng dựng. Tôi chỉ đi nhặt đá."
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Ngày xưa người ta cũng nói vậy, rồi mỗi người giữ một ngọn lửa cho riêng mình. Vì thế Lõi mới tắt."
+    },
+    {
+     "who": "Lép",
+     "text": "Còn bây giờ thì năm ngọn lửa chung một sân!"
+    },
+    {
+     "who": "Lão Oru",
+     "text": "Ừ. Bấy nhiêu là đủ để một nơi được gọi là nhà. Cầm lấy, SON. Chủ nhà thì phải khỏe."
+    }
+   ]
   }
  ],
  "npcs": [
@@ -4837,6 +4866,13 @@
    "name": "Lão Oru",
    "voice": 0.72,
    "talks": [
+    {
+     "need": "site_kim|site_moc|site_tho|site_thuy|site_hoa",
+     "unless": "cancu_done",
+     "dialog": "cancu_done",
+     "set": "cancu_done",
+     "gift": "flask 1"
+    },
     {
      "need": "dew_kim|dew_moc|dew_tho|dew_thuy|dew_hoa",
      "unless": "den_done",
@@ -6891,6 +6927,44 @@
      "hint": "Ông ấy biết ai xây mấy ngôi đền này đó."
     }
    ]
+  },
+  {
+   "id": "SQ-33",
+   "title": "Một Nơi Gọi Là Nhà",
+   "giver": "Lão Oru",
+   "start": "kim_restored",
+   "steps": [
+    {
+     "text": "Dựng Lò Rèn Bạc ở Vùng Đất Hoang",
+     "done": "site_kim",
+     "hint": "Có nền móng mới hiện ra cạnh Đài Hoa Lõi kìa. Kiem gom sẵn gạch rồi, chỉ thiếu quặng thôi."
+    },
+    {
+     "text": "Dựng Vườn Giả Kim",
+     "done": "site_moc",
+     "hint": "Phải đưa Lõi Mộc về thì cây thuốc mới chịu mọc ở thung lũng."
+    },
+    {
+     "text": "Dựng Đài Khảm Hổ Phách",
+     "done": "site_tho",
+     "hint": "Thach cần hổ phách và quặng sâu, ở Dãy Núi Vạn Động có đó."
+    },
+    {
+     "text": "Dựng Tháp Hải Đồ",
+     "done": "site_thuy",
+     "hint": "Leo lên tháp là thấy hết. Luu nói vậy, mà Luu thì chưa leo bao giờ."
+    },
+    {
+     "text": "Dựng Lò Chân Hỏa",
+     "done": "site_hoa",
+     "hint": "Nhat xin một chỗ thật thoáng, kẻo cháy mất râu Lão Oru."
+    },
+    {
+     "text": "Cùng Lão Oru ngắm thung lũng",
+     "done": "cancu_done",
+     "hint": "Đủ năm ngọn lửa rồi! Đi khoe với Lão Oru đi!"
+    }
+   ]
   }
  ],
  "tips": [
@@ -7622,6 +7696,16 @@
    "area": "DenHoa",
    "when": "",
    "wait": 3,
+   "repeat": false
+  },
+  {
+   "id": "site_kim",
+   "text": "Có một nền móng dở dang cạnh Đài Hoa Lõi kìa. Lại gần bấm F xem nó cần gì đi!",
+   "need": "kim_restored",
+   "unless": "site_kim",
+   "area": "DatHoang",
+   "when": "",
+   "wait": 6,
    "repeat": false
   }
  ],

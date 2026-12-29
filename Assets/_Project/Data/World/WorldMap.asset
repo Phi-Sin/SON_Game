@@ -30,6 +30,11 @@ MonoBehaviour:
     h: 46
     solid: ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe1ffffffff07ffffffffffffffffffffffffffffffffffffffffffffffffe1ffffffff07ffffffffffffffffffffffff0f0000fcffffffffffffff0100f0ffffff07ffffffffffffffffffffffff0f000000feff030000c0ff0100f0ffffff07ffffffffffffffffffffffff0f00000000000000000000000000fe0100000000ffffffffffffffffffff0f00000000000000000000000000fe0100000000ff7f00000000fcffffff0f00000000000000000000000000000000000000000000000000fcffffff0f00000000000000000000000000000000000000000000000000fcffffff0f00000000000000000000000000000000000000000000000000fcffffff0f00000000000000000000000000000000000000000000000000fcffffff0f00000000000000000000000000000000000000000000f8ffffffffffff0f00000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffff3f00000000000000000000000000000000000000000000000000f8ffffffffffff0f00000000000000000000000000000000000000000000f8ffffffffffff0f00000000000000000000000000000000000000000000f8ffffffffffffffffff0300000000000000feff0f000000000000000000f8ffffffffffffffffffff0100fcffff3f00feff0f000000000000000000f8ffffffffffffffffffffffffffffffffffffffff01feffffffff000000f8ffffffffffffffffffffffffffffffffffffffff01feffffffff0080ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffy
     pins:
+    - kind: 6
+      at: {x: 22.5, y: 22}
+      flag: dew_hoang
+      need: 
+      element: 0
     - kind: 3
       at: {x: 9.5, y: 22}
       flag: visit_DongCo
@@ -185,6 +190,11 @@ MonoBehaviour:
       flag: rebuilt_DaiTanTich|tantich
       need: 
       element: 0
+    - kind: 6
+      at: {x: 115.5, y: 110}
+      flag: dew_trial
+      need: 
+      element: 0
     - kind: 0
       at: {x: 239.5, y: 14}
       flag: rebuilt_DaiTanTich|truocboss
@@ -214,6 +224,11 @@ MonoBehaviour:
     - kind: 3
       at: {x: 9.5, y: 19}
       flag: visit_DaiTanTich
+      need: 
+      element: 0
+    - kind: 6
+      at: {x: 321.5, y: 14}
+      flag: dew_kim
       need: 
       element: 0
     - kind: 3
@@ -315,6 +330,11 @@ MonoBehaviour:
       flag: rebuilt_RungGia|runggia
       need: 
       element: 0
+    - kind: 6
+      at: {x: 104.5, y: 42}
+      flag: dew_gia
+      need: 
+      element: 0
     - kind: 1
       at: {x: 78.5, y: 75}
       flag: stele_6
@@ -351,6 +371,11 @@ MonoBehaviour:
       flag: rebuilt_ReCo|buongan
       need: 
       element: 0
+    - kind: 6
+      at: {x: 133.5, y: 27}
+      flag: dew_moc
+      need: 
+      element: 0
     - kind: 2
       at: {x: 131.5, y: 10}
       flag: gate_re
@@ -385,6 +410,11 @@ MonoBehaviour:
     - kind: 3
       at: {x: 277.5, y: 10}
       flag: visit_RungGia
+      need: 
+      element: 0
+    - kind: 6
+      at: {x: 18.5, y: 18}
+      flag: dew_moc
       need: 
       element: 0
     - kind: 3
@@ -537,6 +567,11 @@ MonoBehaviour:
       flag: visit_MoQuang
       need: 
       element: 0
+    - kind: 6
+      at: {x: 71.5, y: 12}
+      flag: dew_tho
+      need: 
+      element: 0
     - kind: 3
       at: {x: 79.5, y: 12}
       flag: visit_MoQuang
@@ -615,6 +650,11 @@ MonoBehaviour:
       flag: stele_12
       need: 
       element: 0
+    - kind: 6
+      at: {x: 176.5, y: 31}
+      flag: dew_thac
+      need: 
+      element: 0
     - kind: 0
       at: {x: 248.5, y: 77}
       flag: rebuilt_ThacNuoc|dinhthac
@@ -656,6 +696,11 @@ MonoBehaviour:
       flag: rebuilt_DaySau|buongthuy
       need: 
       element: 0
+    - kind: 6
+      at: {x: 196.5, y: 8}
+      flag: dew_thuy
+      need: 
+      element: 0
     - kind: 2
       at: {x: 214.5, y: 30}
       flag: gate_ngoc
@@ -680,6 +725,11 @@ MonoBehaviour:
     - kind: 3
       at: {x: 9.5, y: 8}
       flag: visit_ThacNuoc
+      need: 
+      element: 0
+    - kind: 6
+      at: {x: 57.5, y: 112}
+      flag: dew_thuy
       need: 
       element: 0
     - kind: 3
@@ -781,6 +831,11 @@ MonoBehaviour:
       flag: rebuilt_SuonLua|suonlua
       need: 
       element: 0
+    - kind: 6
+      at: {x: 62.5, y: 30}
+      flag: dew_hoa
+      need: 
+      element: 0
     - kind: 0
       at: {x: 151.5, y: 46}
       flag: rebuilt_SuonLua|lungnui
@@ -820,6 +875,11 @@ MonoBehaviour:
     - kind: 3
       at: {x: 9.5, y: 8}
       flag: visit_DongTro
+      need: 
+      element: 0
+    - kind: 6
+      at: {x: 61.5, y: 128}
+      flag: dew_hoa
       need: 
       element: 0
     - kind: 3

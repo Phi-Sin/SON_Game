@@ -275,7 +275,6 @@ namespace SON.EditorTools.Chapter
             foreach (LevelEnt e in s_l.ents)
                 if (e.t == "shrine")
                 {
-                    Still(s_alive, "SilverArch", "prop_silver_arch", e.x - 16f, e.y, 1.6f, SortOrder.BackProps);
                     Still(s_alive, "SilverArch", "prop_silver_arch", e.x + 26f, e.y, 1.6f, SortOrder.BackProps);
                 }
         }
@@ -440,6 +439,7 @@ namespace SON.EditorTools.Chapter
                 }
                 case "zone": Zone(e, e.x).Gate(e.need, false); break;
                 case "siege": Siege(e); break;
+                case "site": Site(e); break;
                 case "gate": GateObj(e); break;
                 case "ability": Altar(e); break;
                 case "ore":
@@ -702,8 +702,8 @@ namespace SON.EditorTools.Chapter
             var g = Obj("BloomShrine_" + e.id, s_actors, e.x, e.y);
             if (e.big)
             {
-                Still(s_barren, "GreatBud", "prop_core_bud", e.x, e.y, 2.2f, SortOrder.BackProps);
-                Still(s_alive, "GreatBud_Silver", "prop_core_bud_silver", e.x, e.y, 2.2f, SortOrder.BackProps);
+                Heart(e, Still(s_barren, "GreatBud", "prop_core_bud", e.x, e.y, 2.2f, SortOrder.BackProps).transform,
+                    Still(s_alive, "GreatBud_Silver", "prop_core_bud_silver", e.x, e.y, 2.2f, SortOrder.BackProps).transform);
                 Glow(s_barren, e.x, e.y + 6f, 30f, new Color(1f, 0.5f, 0.3f, 0.3f), 0.1f, SortOrder.BackProps - 1);
                 Glow(s_alive, e.x, e.y + 6f, 40f, new Color(1f, 0.85f, 0.95f, 0.5f), 0.1f, SortOrder.BackProps - 1);
                 Light(e.x, e.y + 5f, 30f, Rose, 0.4f);

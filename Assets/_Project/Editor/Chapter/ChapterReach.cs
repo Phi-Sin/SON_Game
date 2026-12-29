@@ -500,7 +500,7 @@ namespace SON.EditorTools.Chapter
             return string.Join(" ", Flood(l, "start", Of(wall)).Values.Where(n => n.P.x >= x0 && n.P.x <= x1 && n.P.y >= y0 && n.P.y <= y1).OrderBy(n => n.P.x).Select(n => $"{n.P.x:0.#},{n.P.y:0.#}"));
         }
 
-        static readonly HashSet<string> Targets = new HashSet<string> { "exit", "door", "shrine", "npc", "relic", "chime", "event", "forge", "ability", "dew", "hammer", "core", "ore", "plant", "mineral", "stele", "sign", "gate", "zone", "entry", "enemy", "tree", "seed" };
+        static readonly HashSet<string> Targets = new HashSet<string> { "exit", "door", "site", "shrine", "npc", "relic", "chime", "event", "forge", "ability", "dew", "hammer", "core", "ore", "plant", "mineral", "stele", "sign", "gate", "zone", "entry", "enemy", "tree", "seed" };
 
         /// <summary>Báo cáo một khu: vật không tới được, và thời gian tới lối ra.</summary>
         public static string Check(string area, bool wall, out List<string> missing, out float exitTime) => Check(area, Of(wall), out missing, out exitTime);

@@ -1,3 +1,4 @@
+using SON.Core;
 using SON.Combat;
 using SON.Player;
 using SON.VFX;
@@ -32,7 +33,7 @@ namespace SON.Chapter
                 if ((_t -= Time.deltaTime) > 0f) return;
                 Drinking = false;
                 Count--;
-                float heal = ChapterContentSO.Current.flaskHeal;
+                float heal = ChapterContentSO.Current.flaskHeal * (1f + Loadout.Perk(ElementType.Moc));
                 _health.Vitals.Heal(heal);
                 DamageNumbers.Spawn(_health.Center + Vector2.up * 1.4f, heal, new Color(0.96f, 0.55f, 0.75f), false, '+');
                 VfxPool.Play(SpriteBankSO.Fx("react_bloom"), _health.Center, false, 0f, _health.transform);

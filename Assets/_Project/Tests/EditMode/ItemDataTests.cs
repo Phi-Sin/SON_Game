@@ -20,6 +20,23 @@ namespace SON.Tests
             foreach (GearLine g in Craft.gear) for (int i = 1; i < g.recipes.Length; i++) yield return (g.displayName + " bậc " + (i + 1), g.recipes[i]);
             foreach (ToolItem t in Craft.tools) yield return (t.displayName, t.recipe);
             foreach (ShrineCost s in Craft.shrines) yield return ("đền " + s.area, s.recipe);
+            foreach (ValleySite s in Craft.sites) yield return (s.title, s.recipe);
+        }
+
+        /// <summary>P4-11: năm công trình căn cứ, mỗi hệ một cái, đủ giá, công dụng, lời tả và có chỗ đứng ở Vùng Đất Hoang.</summary>
+        [Test]
+        public void FiveValleySitesOnePerElement()
+        {
+            CollectionAssert.AreEquivalent(Realms.All.Where(r => r.Element != SON.Core.ElementType.None).Select(r => r.Element), Craft.sites.Select(s => s.element));
+            var placed = SON.EditorTools.Chapter.ChapterReach.Load("DatHoang").ents.Where(e => e.t == "site").Select(e => e.kind).ToList();
+            foreach (ValleySite s in Craft.sites)
+            {
+                Assert.IsTrue(s.recipe.Exists, s.title);
+                Assert.Greater(s.value, 0f, s.title);
+                Assert.IsNotEmpty(s.description, s.title);
+                StringAssert.DoesNotContain("{", s.PerkText);
+                Assert.AreEqual(1, placed.Count(k => k == s.element.ToString()), s.title + ": chỗ đứng trên bản đồ");
+            }
         }
 
         [Test]

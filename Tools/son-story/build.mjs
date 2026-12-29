@@ -1,9 +1,9 @@
 // node Tools/son-story/build.mjs → ghi NPC, nhiệm vụ, câu đố, lời Lép và phân cảnh vào Assets/_Project/Data/Story/chapter1.json.
 // Phần gốc (intro, ending, texts, dialogs cũ) giữ nguyên; mục cùng id thì thay. Sửa lời thoại mới ở story.mjs rồi chạy lại.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
-import * as K from './story.mjs'; import * as moc from './moc.mjs'; import * as tho from './tho.mjs'; import * as thuy from './thuy.mjs'; import * as hoa from './hoa.mjs'; import * as loi from './loi.mjs'; import * as vay from './vay.mjs'; import * as den from './den.mjs';
+import * as K from './story.mjs'; import * as moc from './moc.mjs'; import * as tho from './tho.mjs'; import * as thuy from './thuy.mjs'; import * as hoa from './hoa.mjs'; import * as loi from './loi.mjs'; import * as vay from './vay.mjs'; import * as den from './den.mjs'; import * as cancu from './cancu.mjs';
 // chương 1 giữ ở story.mjs, mỗi vùng sau một file cùng dạng; gộp theo đúng thứ tự chương
-const R = [K, moc, tho, thuy, hoa, loi, vay, den], obj = (k) => Object.assign({}, ...R.map((r) => r[k] ?? {})), arr = (k) => R.flatMap((r) => r[k] ?? []);
+const R = [K, moc, tho, thuy, hoa, loi, vay, den, cancu], obj = (k) => Object.assign({}, ...R.map((r) => r[k] ?? {})), arr = (k) => R.flatMap((r) => r[k] ?? []);
 const S = { texts: obj('texts'), dialogs: obj('dialogs'), scenes: obj('scenes'), npcs: K.npcs.map((n) => { const more = R.slice(1).reverse().flatMap((r) => r.moreTalks?.[n.id] ?? []); return { ...n, talks: [...more, ...n.talks] }; }).concat(R.slice(1).flatMap((r) => r.npcs ?? [])), quests: arr('quests'), tips: arr('tips'), quizzes: arr('quizzes') };
 const file = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../Assets/_Project/Data/Story/chapter1.json');
 const j = JSON.parse(fs.readFileSync(file, 'utf8'));

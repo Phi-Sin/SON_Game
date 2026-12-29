@@ -120,6 +120,31 @@ namespace SON.Tests
             yield return Wait(() => Bell("siege_1").Available, "đánh chuông lại được");
         }
 
+        /// <summary>Căn cứ: thiếu nguyên liệu thì không dựng được, đủ thì công trình mọc lên, trừ đúng giá và công dụng vào người ngay.</summary>
+        [UnityTest]
+        public IEnumerator ValleySitesAreBuiltAndHelpForever()
+        {
+            yield return Go(Late("DatHoang", "hub", "thuy_restored|hoa_restored"));
+            var sites = UnityEngine.Object.FindObjectsByType<BaseSite>(FindObjectsInactive.Exclude).ToDictionary(s => s.Element);
+            Assert.AreEqual(5, sites.Count);
+            var craft = SON.Progression.CraftingSO.Current;
+            var bag = SON.Progression.PlayerInventory.Current;
+            var combat = PlayerHealth.Current.GetComponent<PlayerCombat>();
+            foreach (var s in craft.sites) foreach (var c in s.recipe.costs) bag.Spend(c.item, Loadout.Have(c.item));
+            float power = combat.GearDamage, spirit = PlayerHealth.Current.Vitals.MaxSpirit;
+            foreach (BaseSite s in sites.Values) Assert.IsFalse(s.Build(), s.Element + ": chưa có nguyên liệu");
+            foreach (var s in craft.sites) foreach (var c in s.recipe.costs) bag.Add(c.item, c.count);
+            foreach (BaseSite s in sites.Values) Assert.IsTrue(s.Build(), s.Element.ToString());
+            foreach (var s in craft.sites) foreach (var c in s.recipe.costs) Assert.AreEqual(0, Loadout.Have(c.item), c.item.displayName);
+            Assert.AreEqual(power * 1.1f, combat.GearDamage, 0.001f);
+            Assert.AreEqual(spirit + 40f, PlayerHealth.Current.Vitals.MaxSpirit, 0.01f);
+            Assert.Less(combat.CooldownScale, 1f);
+            Assert.IsFalse(sites[ElementType.Kim].Build(), "không dựng hai lần");
+            yield return new WaitForSeconds(3f);
+            Assert.IsTrue(sites.Values.All(s => s.Built));
+            Assert.AreEqual(6, UnityEngine.Object.FindFirstObjectByType<HeartBloom>().Level);
+        }
+
         [UnityTest]
         public IEnumerator SiegeScenesPlayToTheEnd()
         {

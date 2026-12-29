@@ -122,6 +122,8 @@ namespace SON.Chapter
             return 999;
         }
 
+        public static Realm Of(ElementType e) { foreach (Realm r in All) if (r.Element == e) return r; return null; }
+
         /// <summary>Số cánh hoa đã sáng lại (0..5).</summary>
         public static int Petals
         {

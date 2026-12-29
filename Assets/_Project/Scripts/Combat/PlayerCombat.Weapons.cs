@@ -56,6 +56,8 @@ namespace SON.Combat
 
         /// <summary>Trang bị và thuốc: nhân sát thương gây ra / nhận vào.</summary>
         public float GearDamage { get; set; } = 1f;
+        /// <summary>Thời gian hồi kỹ năng nhân với số này (Đài Khảm Hổ Phách).</summary>
+        public float CooldownScale { get; set; } = 1f;
         public float BuffDamage { get; set; } = 1f;
 
         /// <summary>Bắt đầu một động tác: (clip, tốc độ, có kéo vệt chém không).</summary>
@@ -236,7 +238,7 @@ namespace SON.Combat
             float wait = _cooldown[cool];
             if (wait > 0f) { Feed(FeedKind.Denied, wait, OnCooldown); return false; }
             if (burst ? !Vitals.SpendBloom(s.cost) : !Vitals.SpendSpirit(s.cost)) { Feed(FeedKind.Denied, s.cost, burst ? NoBloom : NoSpirit); return false; }
-            _cooldown[cool] = s.cooldown;
+            _cooldown[cool] = s.cooldown * CooldownScale;
 
             _cast = s;
             _castBurst = burst;

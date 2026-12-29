@@ -167,7 +167,7 @@ Spec: §6, §7, §9.1, §9.3, §10, §8.4.
 - [x] P4-08 Bản đồ Đóa Hoa (phím M, nút Select, hoặc menu tạm dừng): 27 khu quanh đóa hoa, hình khu chỉ hiện phần đã đi qua, tự ghim đền, bia, cổng còn khóa theo màu hệ, quái hai màu (`ChapterUI.Map`, `MapFog`, dữ liệu `Data/World/WorldMap.asset` sinh từ `Data/Levels`)
 - [ ] P4-09 Streaming phòng: Addressables + additive scene, preload phòng kề (`SceneStreamer`)
 - [ ] P4-10 `RestorationController` + `_RestorationFactor` (phần dữ liệu; phần hình ở GĐ7)
-- [ ] P4-11 (Đột Kích xong 28/12/2026, còn nâng cấp căn cứ) Nâng cấp căn cứ + cơ chế Đột Kích Căn Cứ (NPC hỗ trợ bị động): hai trận ở Vùng Đất Hoang sau chương 2 và chương 4, ba đợt mỗi trận, Đài Hoa Lõi bị hút khi quái còn sống; Kiem làm chậm, Mien hồi máu, Thạch cho khiên, Lưu đẩy lùi (`SiegeCore`, số liệu `Data/World/SiegeTuning.asset`)
+- [x] P4-11 (xong 29/12/2026: hai trận Đột Kích và năm công trình căn cứ, mỗi cái dựng bằng nguyên liệu của vùng và cho một công dụng vĩnh viễn; Đài Hoa Lõi lớn dần theo số vùng hồi sinh) Nâng cấp căn cứ + cơ chế Đột Kích Căn Cứ (NPC hỗ trợ bị động): hai trận ở Vùng Đất Hoang sau chương 2 và chương 4, ba đợt mỗi trận, Đài Hoa Lõi bị hút khi quái còn sống; Kiem làm chậm, Mien hồi máu, Thạch cho khiên, Lưu đẩy lùi (`SiegeCore`, số liệu `Data/World/SiegeTuning.asset`)
 
 **Hệ thống**
 - [ ] P4-12 (menu chính, cài đặt, tay cầm đã có; còn đổi phím, icon theo thiết bị, bản tiếng Anh) Menu chính, cài đặt, đổi phím, tay cầm + Steam Deck, icon nút theo thiết bị; khung Localization Việt/Anh

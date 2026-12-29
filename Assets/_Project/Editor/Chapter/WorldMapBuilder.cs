@@ -36,6 +36,7 @@ namespace SON.EditorTools.Chapter
                 {
                     case "shrine": p.kind = MapPinKind.Shrine; p.flag = $"rebuilt_{l.name}|{e.id}"; break;
                     case "stele": p.kind = MapPinKind.Stele; p.flag = "stele_" + e.text.Substring(5); if (p.flag == "stele_0") continue; break;
+                    case "dew": p.kind = MapPinKind.Dew; p.flag = e.id; break;
                     case "exit": p.kind = MapPinKind.Exit; p.flag = "visit_" + e.to; p.need = ""; break;
                     case "door":
                         // luôn hiện khi đã thấy; sáng hay tối tùy đã đủ cờ chưa

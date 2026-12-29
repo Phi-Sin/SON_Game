@@ -327,7 +327,7 @@ namespace SON.Chapter
             return b.Length == 0 ? "Chưa xong việc nào. Không sao, còn sớm." : "<color=#8fce7a>" + b + "</color>";
         }
 
-        static readonly string[] s_titles = { "dew_kim", "dew_moc", "dew_tho", "dew_thuy", "dew_hoa", "den_done" };
+        static readonly string[] s_titles = { "dew_kim", "dew_moc", "dew_tho", "dew_thuy", "dew_hoa", "den_done", "cancu_done" };
         /// <summary>Danh hiệu nhận được từ năm Thử Thách Đền.</summary>
         static string Titles()
         {

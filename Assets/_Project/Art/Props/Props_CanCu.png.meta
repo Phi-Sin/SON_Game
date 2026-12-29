@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: 6fbabe9f3ea33624fae33fca8706c9a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4150427415821125082
+    second: Props_CanCu_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: site_hoa_0
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 18
+        width: 420
+        height: 163
+      alignment: 9
+      pivot: {x: 0.4595238, y: 0.024539877}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e448453501aec56499725e097089a75c
+      internalID: 1004977740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: site_hoa_1
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 896
+        width: 651
+        height: 510
+      alignment: 9
+      pivot: {x: 0.49615976, y: 0.02745098}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d27814091328174cb8067da32d64778
+      internalID: 124522461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: site_kim_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 17
+        width: 421
+        height: 164
+      alignment: 9
+      pivot: {x: 0.45843232, y: 0.0121951215}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0f1f946d6c249f41b3ebf081f0d6696
+      internalID: -2131326041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: site_kim_1
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 928
+        width: 627
+        height: 478
+      alignment: 9
+      pivot: {x: 0.5247209, y: 0.0041841003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdf3c366378799647b380db947741025
+      internalID: -51920069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: site_moc_0
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 19
+        width: 423
+        height: 162
+      alignment: 9
+      pivot: {x: 0.45626476, y: 0.0061728396}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52687ee05f77b7b46a20b541937d94d7
+      internalID: 1038256259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: site_moc_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 185
+        width: 755
+        height: 465
+      alignment: 9
+      pivot: {x: 0.4807947, y: 0.010752688}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c677e6d71456cb49a98ea75a5252a0f
+      internalID: -1112889472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: site_tho_0
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 485
+        width: 422
+        height: 165
+      alignment: 9
+      pivot: {x: 0.45734596, y: 0.024242423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9628e6a6a8008149af7826353c40b16
+      internalID: -1167286231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: site_tho_1
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 198
+        width: 671
+        height: 452
+      alignment: 9
+      pivot: {x: 0.49925485, y: 0.0044247787}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2db6e8232ec42940bc91dc045dd79e1
+      internalID: -1731985715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: site_thuy_0
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 17
+        width: 420
+        height: 164
+      alignment: 9
+      pivot: {x: 0.4595238, y: 0.024390243}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43f5e3410f290f2428e462db980dfc23
+      internalID: 1334304903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: site_thuy_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 654
+        width: 475
+        height: 752
+      alignment: 9
+      pivot: {x: 0.5242105, y: 0.005319149}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ab833f0f8f253149af881bb58d92361
+      internalID: 1422059599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 380aa7b8d0d481e4298c9a12ab74b61c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      site_hoa_0: 1004977740
+      site_hoa_1: 124522461
+      site_kim_0: -2131326041
+      site_kim_1: -51920069
+      site_moc_0: 1038256259
+      site_moc_1: -1112889472
+      site_tho_0: -1167286231
+      site_tho_1: -1731985715
+      site_thuy_0: 1334304903
+      site_thuy_1: 1422059599
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: props:be001ba18fddafa4b6a512abb58fc2c0
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

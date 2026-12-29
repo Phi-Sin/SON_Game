@@ -131,7 +131,10 @@ namespace SON.Chapter
 
         // ---------- đưa vào nhân vật ----------
 
-        /// <summary>Đưa vũ khí và chỉ số giáp trong save vào SON.</summary>
+        /// <summary>Phần thưởng của một công trình căn cứ: 0 khi chưa dựng.</summary>
+        public static float Perk(ElementType e) => CraftingSO.Current != null && WorldState.Has(CraftingSO.SiteFlag(e)) ? CraftingSO.Current.Site(e).value : 0f;
+
+        /// <summary>Đưa vũ khí, chỉ số giáp và phần thưởng căn cứ trong save vào SON.</summary>
         public static void Apply()
         {
             GameFlow.ApplyWeapon();
@@ -140,10 +143,11 @@ namespace SON.Chapter
             if (p == null || p.Vitals == null || c == null) return;
             var combat = p.GetComponent<PlayerCombat>();
             float V(GearSlot s) => c.GearValue(s, GearTier(s));
-            p.Vitals.SetCaps(combat.Tuning.playerMaxHp + V(GearSlot.Body), combat.Tuning.playerMaxSpirit + V(GearSlot.Head));
+            p.Vitals.SetCaps(combat.Tuning.playerMaxHp + V(GearSlot.Body), combat.Tuning.playerMaxSpirit + V(GearSlot.Head) + Perk(ElementType.Hoa));
             p.DamageTaken = 1f - V(GearSlot.Arms) * 0.01f;
             p.KnockbackTaken = 1f - V(GearSlot.Legs) * 0.01f;
-            combat.GearDamage = 1f + V(GearSlot.Gloves) * 0.01f;
+            combat.GearDamage = (1f + V(GearSlot.Gloves) * 0.01f) * (1f + Perk(ElementType.Kim));
+            combat.CooldownScale = 1f - Perk(ElementType.Tho);
             // "hồi nhanh hơn 25%" = thời gian chờ chia cho 1,25
             if (p.Motor != null) p.Motor.DashCooldownScale = 1f / (1f + V(GearSlot.Boots) * 0.01f);
         }

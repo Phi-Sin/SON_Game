@@ -54,6 +54,22 @@ namespace SON.Progression
         public Recipe recipe;
     }
 
+    /// <summary>Một công trình ở căn cứ: giá dựng và điều có ích nó cho mãi về sau.</summary>
+    [Serializable]
+    public struct ValleySite
+    {
+        public SON.Core.ElementType element;
+        public string title;
+        [TextArea] public string description;
+        [Tooltip("Lời tả công dụng, {0} là con số.")]
+        public string perk;
+        [Tooltip("Số viết trong lời tả nhân với chừng này (0,1 thành 10%).")]
+        public float shown;
+        public float value;
+        public Recipe recipe;
+        public string PerkText => string.Format(perk, value * shown);
+    }
+
     [Serializable]
     public struct ShrineCost
     {
@@ -82,6 +98,7 @@ namespace SON.Progression
         public ToolItem[] tools;
         [Tooltip("Mang tối đa bao nhiêu mỗi loại.")]
         public int toolMax = 3;
+        public ValleySite[] sites = Array.Empty<ValleySite>();
 
         static CraftingSO s_current;
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -95,6 +112,8 @@ namespace SON.Progression
         }
 
         public ResourceSO Trait(WeaponSO w) { int i = Array.IndexOf(weapons, w); return i >= 0 && i < weaponTraits.Length ? weaponTraits[i] : null; }
+        public static string SiteFlag(SON.Core.ElementType e) => "site_" + e.ToString().ToLowerInvariant();
+        public ValleySite Site(SON.Core.ElementType e) { for (int i = 0; i < sites.Length; i++) if (sites[i].element == e) return sites[i]; return default; }
         public Recipe Shrine(string area) { for (int i = 0; i < shrines.Length; i++) if (shrines[i].area == area) return shrines[i].recipe; return default; }
         public GearLine Gear(GearSlot s) { for (int i = 0; i < gear.Length; i++) if (gear[i].slot == s) return gear[i]; return default; }
         public float GearValue(GearSlot s, int tier) { GearLine g = Gear(s); return g.values == null ? 0f : g.values[Mathf.Clamp(tier, 1, Tiers.Max) - 1]; }

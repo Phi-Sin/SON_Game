@@ -1,6 +1,7 @@
 // NPC, vật nhiệm vụ, chuông câu đố và phân cảnh đặt lên bản đồ đã dựng xong (ô của file JSON, y = ô ngay trên sàn). Không đổi địa hình.
 // npc: need = chỉ có mặt khi đủ cờ, done = có cờ thì đi khỏi. event: id = phân cảnh trong Tools/son-story/story.mjs, w × h theo đơn vị u.
 const npc = (id, x, y, o = {}) => ['npc', x, y, { id, ...o }], ev = (id, x, y, w = 12, o = {}) => ['event', x, y, { id, w, h: 9, ...o }], relic = (id, kind, x, y, text) => ['relic', x, y, { id, kind, text }];
+const site = (kind, x, y) => ['site', x, y, { id: 'site_' + kind.toLowerCase(), kind }];
 const chime = (kind, order, x, y, o) => ['chime', x, y, { id: `${o.done}_${order}`, kind, order, ...o }];
 const bells = { done: 'bells', need: 'tictac_ask', text: 'bells_done' }, sun = { done: 'sun', need: 'dongcon_ask', text: 'sun_done', time: 7 };
 // hai trận giữ thung lũng dùng chung một cái chuông bên phải đài hoa; dx = tâm phòng khóa so với chuông (u), w × h theo ô
@@ -10,7 +11,7 @@ const MUTANTS = { KhoVuKhi: ['zone_elite', 'kiemsi_x', 'kim'], ReCo: ['zone_buom
 import { DOORS } from './den.mjs';
 export const STORY = {
   LongThan: [npc('lep', 30, 9, { done: 'lep_met' }), ev('lep', 27, 9, 7), npc('vui', 151, 21), ev('wonder_than', 165, 41)],
-  DatHoang: [ev('wonder_hoang', 53, 12), npc('mien', 69, 13, { done: 'visit_DongCo' }), npc('thepcon', 99, 12, { need: 'kim_restored|thepcon_ask' }), npc('lep', 105, 13, { need: 'loi_restored' }), ev('siege1_call', 82, 12, 44, { need: 'moc_restored|mien_mocend' }), ev('siege2_call', 82, 12, 44, { need: 'siege_1|thuy_restored|luu_thuyend' }),
+  DatHoang: [site('Hoa', 44, 11), site('Tho', 61, 13), site('Moc', 70, 13), site('Kim', 78, 12), site('Thuy', 107, 13), ev('wonder_hoang', 53, 12), npc('mien', 69, 13, { done: 'visit_DongCo' }), npc('thepcon', 99, 12, { need: 'kim_restored|thepcon_ask' }), npc('lep', 105, 13, { need: 'loi_restored' }), ev('siege1_call', 82, 12, 44, { need: 'moc_restored|mien_mocend' }), ev('siege2_call', 82, 12, 44, { need: 'siege_1|thuy_restored|luu_thuyend' }),
     siege('siege_1', 'siege1_end', 'moc_restored|scene_siege1_call', 'soi+nhim+soi+nhim|doi+ong+bo+nhen|nhim+soi+heo'), siege('siege_2', 'siege2_end', 'siege_1|scene_siege2_call', 'bocap+sam+nhen+soi|kenken+cachuon+ong+tete|tomtit+bocap+nguoida')],
   NgoaiO: [npc('badong', 8, 9), relic('pearl', 'relic_pearl', 53, 11, 'item.pearl'), ev('danger_ngoaio', 122, 13, 7), npc('rii', 134, 11), relic('wheel', 'relic_wheel', 157, 29, 'item.wheel'), ev('wonder_ngoaio', 148, 11)],
   XuongGiaKim: [ev('wonder_xuong', 41, 67, 8), npc('tictac', 99, 11), chime('chime', 1, 81, 11, bells), chime('chime', 2, 86, 11, bells), chime('chime', 0, 91, 11, bells)],

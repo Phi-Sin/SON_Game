@@ -209,14 +209,16 @@ namespace SON.Chapter
             _mapView.rectTransform.sizeDelta = new Vector2(a.w * k, a.h * k);
 
             int n = 0, shrines = 0, built = 0, steles = 0, read = 0, locks = 0, doors = 0;
-            bool mutant = false;
+            bool mutant = false, tower = Loadout.Perk(ElementType.Thuy) > 0f; // Tháp Hải Đồ: hiện cả thứ chưa thấy
+            int dews = 0;
             foreach (MapPin p in a.pins)
             {
                 bool got = p.kind == MapPinKind.Door ? Story.Match(p.flag, null) : WorldState.Has(p.flag);
                 if (p.kind == MapPinKind.Shrine) { shrines++; if (got) built++; }
                 else if (p.kind == MapPinKind.Stele) { steles++; if (got) read++; }
                 if (!string.IsNullOrEmpty(p.need) && !Story.Match(p.need, null)) continue;
-                if (!MapFog.Seen(a, fog, Mathf.Clamp((int)p.at.x, 0, a.w - 1), Mathf.Clamp((int)p.at.y, 0, a.h - 1)) && p.kind != MapPinKind.Mutant) continue;
+                if (p.kind == MapPinKind.Dew) { if (got || !tower) continue; dews++; }
+                if (!(tower && p.kind != MapPinKind.Exit) && !MapFog.Seen(a, fog, Mathf.Clamp((int)p.at.x, 0, a.w - 1), Mathf.Clamp((int)p.at.y, 0, a.h - 1)) && p.kind != MapPinKind.Mutant) continue;
                 if (p.kind == MapPinKind.Gate) { if (got) continue; locks++; }
                 if (p.kind == MapPinKind.Door) doors++;
                 if (p.kind == MapPinKind.Mutant) { if (got) continue; mutant = true; }
@@ -226,6 +228,7 @@ namespace SON.Chapter
                     MapPinKind.Shrine => got ? new Color(1f, 0.6f, 0.82f) : new Color(0.62f, 0.56f, 0.72f),
                     MapPinKind.Stele => got ? new Color(0.62f, 0.56f, 0.72f) : new Color(0.78f, 0.7f, 1f),
                     MapPinKind.Gate => Hue(p.element),
+                    MapPinKind.Dew => new Color(0.45f, 0.95f, 1f),
                     MapPinKind.Mutant => new Color(1f, 0.24f, 0.3f),
                     MapPinKind.Door => Color.Lerp(Hue(p.element), got ? Color.white : new Color(0.3f, 0.28f, 0.36f), got ? 0.25f : 0.62f),
                     _ => new Color(1f, 1f, 1f, 0.75f),
@@ -246,6 +249,7 @@ namespace SON.Chapter
             b.Append('\n');
             if (locks > 0) b.Append("Còn ").Append(locks).Append(" cổng khóa đã thấy, màu của ghim là hệ mở được nó.\n");
             if (doors > 0) b.Append("Ghim to là cổng đá: sáng thì bước qua được, tối thì còn thiếu điều gì đó.\n");
+            if (dews > 0) b.Append("<color=#72f2ff>●</color> Hải đồ chỉ ra ").Append(dews).Append(" Hạt Sương Lõi chưa lấy.\n");
             if (mutant) b.Append("<color=#ff5c66>● Có Bacterian mang hai hệ đang chiếm chỗ này.</color>\n");
             _mapInfo.text = b.ToString();
         }

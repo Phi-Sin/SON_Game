@@ -218,6 +218,21 @@ MonoBehaviour:
   - key: cage_break
     clips:
     - {fileID: 8300000, guid: 8976adcfa2f40444d8b0fa59f46f6597, type: 3}
+  - key: cancu_done_l0
+    clips:
+    - {fileID: 8300000, guid: 9b28cc89b6942a243964a2c86891f420, type: 3}
+  - key: cancu_done_l1
+    clips:
+    - {fileID: 8300000, guid: 051771f5f32962d48b7defd31080a912, type: 3}
+  - key: cancu_done_l2
+    clips:
+    - {fileID: 8300000, guid: 01dfb3ead077f904eb85f16adfd7d4aa, type: 3}
+  - key: cancu_done_l3
+    clips:
+    - {fileID: 8300000, guid: d0d4dac47276b2141b804351ba60717c, type: 3}
+  - key: cancu_done_l4
+    clips:
+    - {fileID: 8300000, guid: 07d570152327e6440a1ca11a85751729, type: 3}
   - key: chapter_end
     clips:
     - {fileID: 8300000, guid: 51b30ea0cb014cf469ffd3b3f726bd81, type: 3}
@@ -2703,6 +2718,9 @@ MonoBehaviour:
   - key: tip_siege2_near
     clips:
     - {fileID: 8300000, guid: c53dedd3af3480343815f3e9ddd71276, type: 3}
+  - key: tip_site_kim
+    clips:
+    - {fileID: 8300000, guid: 0f65541b73ab8194c83a6ab4695669fd, type: 3}
   - key: tip_suonlua1
     clips:
     - {fileID: 8300000, guid: b67e9cfc871dffa45a306e574b8c48cc, type: 3}

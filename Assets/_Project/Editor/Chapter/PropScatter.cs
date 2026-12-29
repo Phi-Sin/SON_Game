@@ -92,7 +92,7 @@ namespace SON.EditorTools.Chapter
             foreach (LevelEnt e in _hot)
             {
                 if (!strict && (e.t == "enemy" || e.t == "zone" || e.t == "lamp" || e.t == "hang")) continue;
-                if (Mathf.Abs(e.x - x) < r && Mathf.Abs(e.y - y) < 9f) return false;
+                if (Mathf.Abs(e.x - x) < (e.t == "site" ? r + 8f : r) && Mathf.Abs(e.y - y) < 9f) return false; // công trình căn cứ chiếm cả một dải đất
             }
             return true;
         }
