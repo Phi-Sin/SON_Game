@@ -24,3 +24,4 @@ MonoBehaviour:
   fps: 14
   loop: 0
   source: son-sprites/prop_shrine_bloom
+  hands: []

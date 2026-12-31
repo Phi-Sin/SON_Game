@@ -21,34 +21,34 @@ MonoBehaviour:
   gripOffset: {x: 0, y: 0}
   scale: 1
   iconRects:
-  - x: 89
-    y: 65
-    width: 37
-    height: 12
-  - x: 345
-    y: 65
+  - x: 88
+    y: 64
     width: 40
-    height: 12
-  - x: 601
-    y: 65
+    height: 14
+  - x: 344
+    y: 64
     width: 42
-    height: 12
+    height: 14
+  - x: 600
+    y: 64
+    width: 44
+    height: 14
   - x: 856
-    y: 59
-    width: 45
-    height: 24
-  - x: 1112
     y: 58
-    width: 47
+    width: 46
     height: 26
-  - x: 1368
-    y: 57
-    width: 50
-    height: 28
-  - x: 1624
+  - x: 1112
+    y: 56
+    width: 48
+    height: 30
+  - x: 1366
     y: 56
     width: 52
     height: 30
+  - x: 1622
+    y: 54
+    width: 56
+    height: 34
   behind: 0
   beats:
   - clip: {fileID: 11400000, guid: d0f30df3c3246634b9fe58dc3006928c, type: 2}

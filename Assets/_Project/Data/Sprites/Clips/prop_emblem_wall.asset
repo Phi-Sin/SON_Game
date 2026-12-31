@@ -24,3 +24,4 @@ MonoBehaviour:
   fps: 9
   loop: 1
   source: son-sprites/prop_emblem_wall
+  hands: []

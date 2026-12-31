@@ -1,0 +1,30 @@
+{
+ "frames": [
+  {
+   "filename": "face_vien_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 672,
+    "h": 480
+   }
+  }
+ ],
+ "meta": {
+  "image": "face_vien.png",
+  "size": {
+   "w": 672,
+   "h": 480
+  },
+  "pixelfx": {
+   "id": "son-art/face_vien",
+   "fps": 1,
+   "loop": false,
+   "ppu": 64,
+   "pivot": [
+    336,
+    480
+   ]
+  }
+ }
+}

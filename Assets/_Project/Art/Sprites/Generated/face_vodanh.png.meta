@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 170.66667
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -107,10 +107,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 384
-        height: 384
+        width: 672
+        height: 480
       alignment: 9
-      pivot: {x: 2.6805556, y: -4.3333335}
+      pivot: {x: 0.5029762, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -119,50 +119,6 @@ TextureImporter:
       bones: []
       spriteID: 71182be964f0041479280cae2d1d762c
       internalID: 1179033428
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: face_vodanh_001
-      rect:
-        serializedVersion: 2
-        x: 384
-        y: 0
-        width: 384
-        height: 384
-      alignment: 9
-      pivot: {x: 2.6805556, y: -4.3333335}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 697a58a8aed5d5345a1e2f3107cf3f63
-      internalID: -11517763
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: face_vodanh_002
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 0
-        width: 384
-        height: 384
-      alignment: 9
-      pivot: {x: 2.6805556, y: -4.3333335}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 61060f421642c60418ac02ead56e6e69
-      internalID: -125030761
       vertices: []
       indices: 
       edges: []
@@ -182,11 +138,9 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       face_vodanh_000: 1179033428
-      face_vodanh_001: -11517763
-      face_vodanh_002: -125030761
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 7e034cd36c9af79e3197364fa5bbb7e2
+  userData: dfc4cfcc2a10a522f29e74eaee1479ce
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

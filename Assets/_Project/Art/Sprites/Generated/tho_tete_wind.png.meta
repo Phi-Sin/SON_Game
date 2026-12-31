@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 200
-        height: 120
+        height: 136
       alignment: 9
-      pivot: {x: 0.52, y: 0.06666667}
+      pivot: {x: 0.52, y: 0.1764706}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,9 +130,9 @@ TextureImporter:
         x: 200
         y: 0
         width: 200
-        height: 120
+        height: 136
       alignment: 9
-      pivot: {x: 0.52, y: 0.06666667}
+      pivot: {x: 0.52, y: 0.1764706}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,9 +152,9 @@ TextureImporter:
         x: 400
         y: 0
         width: 200
-        height: 120
+        height: 136
       alignment: 9
-      pivot: {x: 0.52, y: 0.06666667}
+      pivot: {x: 0.52, y: 0.1764706}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,9 +174,9 @@ TextureImporter:
         x: 600
         y: 0
         width: 200
-        height: 120
+        height: 136
       alignment: 9
-      pivot: {x: 0.52, y: 0.06666667}
+      pivot: {x: 0.52, y: 0.1764706}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -209,7 +209,7 @@ TextureImporter:
       tho_tete_wind_003: -241426673
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 21a92bd091a1d32223bd83d12df7a92b
+  userData: 7984f2aef70d25f5186a1be7150ecd7b
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

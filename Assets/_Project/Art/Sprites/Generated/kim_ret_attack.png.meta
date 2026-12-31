@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 272
-        height: 128
+        height: 148
       alignment: 9
-      pivot: {x: 0.5036765, y: 0.109375}
+      pivot: {x: 0.5036765, y: 0.0945946}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,9 +130,9 @@ TextureImporter:
         x: 272
         y: 0
         width: 272
-        height: 128
+        height: 148
       alignment: 9
-      pivot: {x: 0.5036765, y: 0.109375}
+      pivot: {x: 0.5036765, y: 0.0945946}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,9 +152,9 @@ TextureImporter:
         x: 544
         y: 0
         width: 272
-        height: 128
+        height: 148
       alignment: 9
-      pivot: {x: 0.5036765, y: 0.109375}
+      pivot: {x: 0.5036765, y: 0.0945946}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,9 +174,9 @@ TextureImporter:
         x: 816
         y: 0
         width: 272
-        height: 128
+        height: 148
       alignment: 9
-      pivot: {x: 0.5036765, y: 0.109375}
+      pivot: {x: 0.5036765, y: 0.0945946}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,9 +196,9 @@ TextureImporter:
         x: 1088
         y: 0
         width: 272
-        height: 128
+        height: 148
       alignment: 9
-      pivot: {x: 0.5036765, y: 0.109375}
+      pivot: {x: 0.5036765, y: 0.0945946}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -232,7 +232,7 @@ TextureImporter:
       kim_ret_attack_004: -1319444145
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: b1c8dcdc8a1ea49d3836c675cdc83dc6
+  userData: 4819bcef0d56adb2fabfa15019cf05ee
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

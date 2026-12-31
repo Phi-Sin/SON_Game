@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 230
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.4695652, y: 0.06153846}
+      pivot: {x: 0.4695652, y: 0.16438356}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,9 +130,9 @@ TextureImporter:
         x: 230
         y: 0
         width: 230
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.4695652, y: 0.06153846}
+      pivot: {x: 0.4695652, y: 0.16438356}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,9 +152,9 @@ TextureImporter:
         x: 460
         y: 0
         width: 230
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.4695652, y: 0.06153846}
+      pivot: {x: 0.4695652, y: 0.16438356}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -186,7 +186,7 @@ TextureImporter:
       thuy_tomtit_hurt_002: -827972354
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: f6659e1f653300cff74546b2f830bd52
+  userData: bda9ff9e6982b84bdb977e9018f94fe2
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

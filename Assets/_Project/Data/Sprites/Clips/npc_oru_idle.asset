@@ -26,3 +26,4 @@ MonoBehaviour:
   fps: 7
   loop: 1
   source: son-sprites/npc_oru_idle
+  hands: []

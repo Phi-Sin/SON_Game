@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 2038275938, guid: 5da5000aee35dc14faf2a8b5dfb3ee3f, type: 3}
-  - {fileID: 1337208329, guid: 5da5000aee35dc14faf2a8b5dfb3ee3f, type: 3}
-  - {fileID: -750863528, guid: 5da5000aee35dc14faf2a8b5dfb3ee3f, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_kiem
   hands: []

@@ -21,3 +21,4 @@ MonoBehaviour:
   fps: 10
   loop: 0
   source: son-sprites/kim_maygac_wind
+  hands: []

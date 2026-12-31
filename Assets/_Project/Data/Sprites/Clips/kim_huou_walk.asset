@@ -26,3 +26,4 @@ MonoBehaviour:
   fps: 13
   loop: 1
   source: son-art/kim_huou_walk
+  hands: []

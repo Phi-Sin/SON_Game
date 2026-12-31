@@ -347,7 +347,7 @@ TextureImporter:
       npc_vui_idle_009: -639231065
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: e0ca4f871c50e587411f5572a7a56598
+  userData: 88bf0ae60b49f96fe637db267a7c2b62
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

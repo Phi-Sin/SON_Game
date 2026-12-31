@@ -24,3 +24,4 @@ MonoBehaviour:
   fps: 7
   loop: 1
   source: son-sprites/goblin_idle
+  hands: []

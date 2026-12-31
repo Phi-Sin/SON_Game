@@ -6,7 +6,7 @@
     "x": 0,
     "y": 0,
     "w": 160,
-    "h": 288
+    "h": 272
    }
   }
  ],
@@ -14,7 +14,7 @@
   "image": "prop_gate_thorn.png",
   "size": {
    "w": 160,
-   "h": 288
+   "h": 272
   },
   "pixelfx": {
    "id": "son-sprites/prop_gate_thorn",
@@ -23,7 +23,7 @@
    "ppu": 32,
    "pivot": [
     81,
-    282
+    266
    ]
   }
  }

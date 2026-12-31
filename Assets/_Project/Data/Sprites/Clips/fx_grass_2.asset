@@ -20,3 +20,4 @@ MonoBehaviour:
   fps: 5
   loop: 1
   source: son-sprites/fx_grass_2
+  hands: []

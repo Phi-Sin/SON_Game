@@ -7,6 +7,7 @@ Shader "SON/Sprite"
         _Flash ("Flash", Color) = (1,1,1,0)
         _Lit ("Ăn sáng của khu", Range(0,1)) = 0
         _Haze ("Phủ sương của khu", Range(0,1)) = 0
+        [Toggle] _Column ("Cột nhiều khúc: dời và ăn sáng theo từng đỉnh", Float) = 0
         [Enum(UnityEngine.Rendering.BlendMode)] _Src ("Src", Float) = 5
         [Enum(UnityEngine.Rendering.BlendMode)] _Dst ("Dst", Float) = 10
         [HideInInspector] _Color ("Tint", Color) = (1,1,1,1)
@@ -49,6 +50,7 @@ Shader "SON/Sprite"
                 float _Dst;
                 float _Lit;
                 float _Haze;
+                float _Column;
             CBUFFER_END
             Varyings UnlitVertex(Attributes input)
             {
@@ -61,9 +63,11 @@ Shader "SON/Sprite"
                 {
                     // cả hình dời theo điểm bám đất của nó nên không bị méo; ánh sáng lấy quanh thân
                     float3 w = TransformObjectToWorld(input.positionOS); float2 pv = float2(UNITY_MATRIX_M._m03, UNITY_MATRIX_M._m13);
-                    float2 q = SonWarp(pv); float2 at = w.xy; w.xy += q - pv;
+                    float2 at = w.xy;
+                    if (_Column > 0.5) pv = at; // các khúc xếp chồng phải khớp nhau ở mối nối
+                    float2 q = SonWarp(pv); w.xy += q - pv;
                     o.positionCS = TransformWorldToHClip(w);
-                    half3 l = SonLitAt(lerp(pv + float2(0, 1.6), at, 0.45), w.xy);
+                    half3 l = SonLitAt(_Column > 0.5 ? at : lerp(pv + float2(0, 1.6), at, 0.45), w.xy);
                     o.color.rgb *= lerp(half3(1, 1, 1), min(l * 0.86 + 0.16, 1.12), _Lit);
                 }
                 return o;

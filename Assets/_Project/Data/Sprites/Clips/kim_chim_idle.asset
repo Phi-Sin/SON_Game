@@ -24,3 +24,4 @@ MonoBehaviour:
   fps: 14
   loop: 1
   source: son-sprites/kim_chim_idle
+  hands: []

@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 557836632, guid: 0b3b3770250e0264fbca58426570015d, type: 3}
-  - {fileID: 93545850, guid: 0b3b3770250e0264fbca58426570015d, type: 3}
-  - {fileID: 235304285, guid: 0b3b3770250e0264fbca58426570015d, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_bala
   hands: []

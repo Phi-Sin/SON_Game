@@ -792,6 +792,19 @@ namespace SON.EditorTools.Chapter
             c.Configure(ChapterContentSO.Current.siege, zone, e.need, e.done, e.text, "Đài Hoa Lõi", core.transform, gl);
         }
 
+        /// <summary>Chiều cao một khúc cửa (`STEP` trong Tools/son-sprites/lib/gates.mjs): xếp đúng khoảng này thì các khúc liền nhau.</summary>
+        const float GateStep = 8.25f;
+
+        /// <summary>Xếp các khúc `_up` từ đầu khúc gốc lên tới trần, cùng nhịp hoạt ảnh nên nước và lửa chảy liền.</summary>
+        static void GateColumn(SpriteActor root, LevelEnt e, string clip)
+        {
+            int tx = Mathf.FloorToInt(e.x / T), ty = Mathf.FloorToInt((e.y + 1f) / T);
+            while (ty < s_l.h && !s_l.Solid(tx, ty)) ty++;
+            Material m = SpriteSheets.Make("SpriteColumn", "SON/Sprite", k => { k.SetFloat("_Lit", 1f); k.SetFloat("_Column", 1f); });
+            root.Renderer.sharedMaterial = m;
+            for (float y = e.y + GateStep; y < ty * T && y < e.y + 30f; y += GateStep) Actor(root.transform, "Upper", clip, e.x, y, 0f, SortOrder.Hazard - 1).Renderer.sharedMaterial = m;
+        }
+
         static void GateObj(LevelEnt e)
         {
             if (e.kind == "arena") return; // cửa sau của boss: Boss() dựng
@@ -801,11 +814,7 @@ namespace SON.EditorTools.Chapter
             var g = Obj("Lock", wrap.transform, e.x, e.y);
             Box(g, new Vector2(2.6f, 24f), new Vector2(0f, 12f), WorldLayers.World);
             SpriteActor v = Actor(wrap.transform, "Sprite", steel ? "prop_gate_steel" : "prop_gate_chain", e.x, e.y, 0f, SortOrder.Hazard);
-            // phần cửa kéo lên tới trần
-            float ceil = e.y + 8.4f;
-            int tx = Mathf.FloorToInt(e.x / T), ty = Mathf.FloorToInt((e.y + 1f) / T);
-            while (ty < s_l.h && !s_l.Solid(tx, ty)) ty++;
-            for (float y = ceil; y < ty * T && y < e.y + 30f; y += 8.4f) Still(v.transform, "Upper", steel ? "prop_gate_steel" : "prop_gate_chain", e.x, y, 0.05f, SortOrder.Hazard - 1);
+            GateColumn(v, e, steel ? "prop_gate_steel_up" : "prop_gate_chain_up");
             g.AddComponent<ElementGate>().Configure(GateKey.ElementStrike, steel ? ElementType.Hoa : ElementType.Kim, steel ? "Nung chảy chốt thép!" : "Cắt đứt dây xích!", PixelfxImporter.LoadClip(steel ? "hoa_impact" : "shatter_kim"), PixelfxImporter.LoadClip("guard_block"));
             wrap.AddComponent<Gate>().Configure(e.id, v, steel ? SpriteSheets.Clip("prop_gate_melt") : null);
             Light(e.x, e.y + 4f, 13f, steel ? Fire : Blue, 0.4f);

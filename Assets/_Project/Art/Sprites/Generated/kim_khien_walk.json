@@ -5,79 +5,79 @@
    "frame": {
     "x": 0,
     "y": 0,
-    "w": 272,
-    "h": 240
+    "w": 304,
+    "h": 276
    }
   },
   {
    "filename": "kim_khien_walk_1",
    "frame": {
-    "x": 272,
+    "x": 304,
     "y": 0,
-    "w": 272,
-    "h": 240
+    "w": 304,
+    "h": 276
    }
   },
   {
    "filename": "kim_khien_walk_2",
    "frame": {
-    "x": 544,
+    "x": 608,
     "y": 0,
-    "w": 272,
-    "h": 240
+    "w": 304,
+    "h": 276
    }
   },
   {
    "filename": "kim_khien_walk_3",
    "frame": {
-    "x": 816,
+    "x": 912,
     "y": 0,
-    "w": 272,
-    "h": 240
+    "w": 304,
+    "h": 276
    }
   },
   {
    "filename": "kim_khien_walk_4",
    "frame": {
-    "x": 1088,
+    "x": 1216,
     "y": 0,
-    "w": 272,
-    "h": 240
+    "w": 304,
+    "h": 276
    }
   },
   {
    "filename": "kim_khien_walk_5",
    "frame": {
-    "x": 1360,
+    "x": 1520,
     "y": 0,
-    "w": 272,
-    "h": 240
+    "w": 304,
+    "h": 276
    }
   },
   {
    "filename": "kim_khien_walk_6",
    "frame": {
-    "x": 1632,
+    "x": 1824,
     "y": 0,
-    "w": 272,
-    "h": 240
+    "w": 304,
+    "h": 276
    }
   },
   {
    "filename": "kim_khien_walk_7",
    "frame": {
-    "x": 1904,
+    "x": 2128,
     "y": 0,
-    "w": 272,
-    "h": 240
+    "w": 304,
+    "h": 276
    }
   }
  ],
  "meta": {
   "image": "kim_khien_walk.png",
   "size": {
-   "w": 2176,
-   "h": 240
+   "w": 2432,
+   "h": 276
   },
   "pixelfx": {
    "id": "son-sprites/kim_khien_walk",
@@ -85,8 +85,8 @@
    "loop": true,
    "ppu": 32,
    "pivot": [
-    125,
-    222
+    149,
+    258
    ]
   }
  }

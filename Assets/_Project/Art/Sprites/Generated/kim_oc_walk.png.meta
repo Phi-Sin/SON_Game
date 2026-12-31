@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,9 +130,9 @@ TextureImporter:
         x: 170
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,9 +152,9 @@ TextureImporter:
         x: 340
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,9 +174,9 @@ TextureImporter:
         x: 510
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,9 +196,9 @@ TextureImporter:
         x: 680
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -218,9 +218,9 @@ TextureImporter:
         x: 850
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -240,9 +240,9 @@ TextureImporter:
         x: 1020
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -262,9 +262,9 @@ TextureImporter:
         x: 1190
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -301,7 +301,7 @@ TextureImporter:
       kim_oc_walk_007: -1609083258
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: aa42fb077413fc752005229cc2a9086c
+  userData: 17529308aa15736f88b9797f7e3b0e9d
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

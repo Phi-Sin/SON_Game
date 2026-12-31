@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 400
-        height: 260
+        height: 276
       alignment: 9
-      pivot: {x: 0.4, y: 0.03846154}
+      pivot: {x: 0.4, y: 0.0942029}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,9 +130,9 @@ TextureImporter:
         x: 400
         y: 0
         width: 400
-        height: 260
+        height: 276
       alignment: 9
-      pivot: {x: 0.4, y: 0.03846154}
+      pivot: {x: 0.4, y: 0.0942029}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,9 +152,9 @@ TextureImporter:
         x: 800
         y: 0
         width: 400
-        height: 260
+        height: 276
       alignment: 9
-      pivot: {x: 0.4, y: 0.03846154}
+      pivot: {x: 0.4, y: 0.0942029}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -186,7 +186,7 @@ TextureImporter:
       kim_ran_hurt_002: 1943900605
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: b971b690f910110f00b0688ac4825dca
+  userData: dd2d65ffc640d73de300008febdb7916
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -1,0 +1,75 @@
+{
+ "frames": [
+  {
+   "filename": "prop_gate_flame_up_0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 272
+   }
+  },
+  {
+   "filename": "prop_gate_flame_up_1",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 160,
+    "h": 272
+   }
+  },
+  {
+   "filename": "prop_gate_flame_up_2",
+   "frame": {
+    "x": 320,
+    "y": 0,
+    "w": 160,
+    "h": 272
+   }
+  },
+  {
+   "filename": "prop_gate_flame_up_3",
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 160,
+    "h": 272
+   }
+  },
+  {
+   "filename": "prop_gate_flame_up_4",
+   "frame": {
+    "x": 640,
+    "y": 0,
+    "w": 160,
+    "h": 272
+   }
+  },
+  {
+   "filename": "prop_gate_flame_up_5",
+   "frame": {
+    "x": 800,
+    "y": 0,
+    "w": 160,
+    "h": 272
+   }
+  }
+ ],
+ "meta": {
+  "image": "prop_gate_flame_up.png",
+  "size": {
+   "w": 960,
+   "h": 272
+  },
+  "pixelfx": {
+   "id": "son-sprites/prop_gate_flame_up",
+   "fps": 11,
+   "loop": true,
+   "ppu": 32,
+   "pivot": [
+    81,
+    266
+   ]
+  }
+ }
+}

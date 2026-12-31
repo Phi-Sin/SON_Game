@@ -6,7 +6,7 @@ const { solid, box, circ, seg, poly, uni, both, turn, rough, T_, lit } = A, W = 
 const BK = ramp(0x130e10, 0x32241e, 0x5e4632, 0x977450, 0xd8b684), RT = ramp(0x1a100e, 0x44291c, 0x7c5030, 0xbc8850, 0xf0cc90), FC = ramp(0x1c1614, 0x42362e, 0x76624e, 0xae9676, 0xe6d2a8), MO = ramp(0x10261a, 0x244e2a, 0x528636, 0xa4c652, 0xecf29c), TK = ramp(0x40382c, 0x8a7856, 0xd2bc8a, 0xfff4d4), AM = ramp(0x5a1c08, 0xb4560e, 0xf4a426, 0xffe07a, 0xfffbe0);
 const GR = hex(0xa8f860), GO = hex(0xffd060), RO = hex(0xff8cc4), wd = (a = 1.5, s = 3) => T_.wood(a, s), { add, publish } = parts({ moss: MO, rim: hex(0xf0ffc0) });
 /** Nhựa phát sáng rịn trong khe vỏ. */
-const sap = (s, k = 0.016, w = 0.028) => (c, x, y) => { const r = ridge(x * k, y * k * 0.6, s, 3), m = fbm(x * 0.006, y * 0.006, s + 3, 2), q = clamp((r - 0.87 + w + (m - 0.5) * 0.12) / w); return q > 0 ? mix(c, mix(hex(0x5cb83a), mix(GR, GO, 0.4), clamp(q * 1.2 - 0.3)), q) : null; };
+const sap = (s, k = 0.016, w = 0.028) => (c, x, y) => { const r = ridge(x * k, y * k * 0.6, s, 3), m = fbm(x * 0.006, y * 0.006, s + 3, 2), q = clamp((r - 0.87 + w + (m - 0.5) * 0.12) / w); return q > 0 ? mix(c, mix(hex(0x5cb83a), mix(GR, GO, 0.15), clamp(q * 0.9 - 0.3)), q) : null; };
 const mir = (cx, pts) => pts.map(([x, y]) => [2 * cx - x, y]).reverse();
 /** Rễ uốn: chuỗi điểm, thon dần. */
 const root = (b, all, pts, r0, r1, pal = RT, s = 1) => {

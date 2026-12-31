@@ -301,7 +301,7 @@ TextureImporter:
       npc_sao_talk_007: -1835359355
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 200a1f92847b99902c4211480ca1a767
+  userData: 1546a9259cb48081502cd892a20ae504
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -140,7 +140,7 @@ TextureImporter:
       gear_skill_spin_000: -1928387531
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 61c151acc7b8cacc09101bb2580d8061
+  userData: 65f72cf6d296c4c75e0395f247ef8ce3
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

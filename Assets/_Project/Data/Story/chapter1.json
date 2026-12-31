@@ -4864,7 +4864,7 @@
   {
    "id": "oru",
    "name": "Lão Oru",
-   "voice": 0.72,
+   "beat": 3,
    "talks": [
     {
      "need": "site_kim|site_moc|site_tho|site_thuy|site_hoa",
@@ -4935,7 +4935,7 @@
   {
    "id": "kiem",
    "name": "Kiem",
-   "voice": 0.95,
+   "beat": 2,
    "talks": [
     {
      "unless": "kiem_free",
@@ -4987,7 +4987,7 @@
   {
    "id": "lep",
    "name": "Lép",
-   "voice": 1.65,
+   "beat": 2,
    "talks": [
     {
      "need": "lep_loiend|memory_all",
@@ -5014,7 +5014,7 @@
   {
    "id": "vui",
    "name": "Ông Vùi",
-   "voice": 0.62,
+   "beat": 4,
    "talks": [
     {
      "unless": "vui_ask",
@@ -5040,7 +5040,7 @@
   {
    "id": "mien",
    "name": "Mien",
-   "voice": 1.22,
+   "beat": 2,
    "talks": [
     {
      "need": "visit_HanhLang|mien_mocend",
@@ -5128,7 +5128,7 @@
   {
    "id": "badong",
    "name": "Bà Đong",
-   "voice": 0.86,
+   "beat": 2,
    "talks": [
     {
      "unless": "dong_ask",
@@ -5154,7 +5154,7 @@
   {
    "id": "rii",
    "name": "Rỉ",
-   "voice": 1.4,
+   "beat": 2,
    "talks": [
     {
      "unless": "ri_ask1",
@@ -5195,7 +5195,7 @@
   {
    "id": "tictac",
    "name": "Tích Tắc",
-   "voice": 1.12,
+   "beat": 2,
    "talks": [
     {
      "unless": "tictac_ask",
@@ -5221,7 +5221,7 @@
   {
    "id": "muc",
    "name": "Cô Mực",
-   "voice": 1.05,
+   "beat": 3,
    "talks": [
     {
      "unless": "muc_ask1",
@@ -5258,7 +5258,7 @@
   {
    "id": "hac",
    "name": "Hạc Giấy",
-   "voice": 1.5,
+   "beat": 3,
    "talks": [
     {
      "unless": "hac_done",
@@ -5274,7 +5274,7 @@
   {
    "id": "khien",
    "name": "Khiên Già",
-   "voice": 0.6,
+   "beat": 3,
    "talks": [
     {
      "unless": "khien_ask|elite_down",
@@ -5300,7 +5300,7 @@
   {
    "id": "vodanh",
    "name": "Vô Danh",
-   "voice": 0.9,
+   "beat": 3,
    "talks": [
     {
      "unless": "vodanh_ask",
@@ -5326,7 +5326,7 @@
   {
    "id": "dongcon",
    "name": "Đồng",
-   "voice": 1.55,
+   "beat": 2,
    "talks": [
     {
      "unless": "dongcon_ask",
@@ -5352,7 +5352,7 @@
   {
    "id": "thach",
    "name": "Thạch",
-   "voice": 0.5,
+   "beat": 4,
    "talks": [
     {
      "need": "visit_HanhLang|thach_thoend",
@@ -5417,7 +5417,7 @@
   {
    "id": "vong",
    "name": "Tiếng Vọng",
-   "voice": 0.55,
+   "beat": 3,
    "talks": [
     {
      "unless": "vong_ask|boss_goblin",
@@ -5443,7 +5443,7 @@
   {
    "id": "thepcon",
    "name": "Thép Con",
-   "voice": 1.85,
+   "beat": 2,
    "talks": [
     {
      "unless": "thepcon_ask",
@@ -5468,7 +5468,7 @@
   {
    "id": "sao",
    "name": "Sáo Tre",
-   "voice": 0.98,
+   "beat": 2,
    "talks": [
     {
      "need": "moc_restored",
@@ -5498,7 +5498,7 @@
   {
    "id": "hat",
    "name": "Bé Hạt",
-   "voice": 1.55,
+   "beat": 2,
    "talks": [
     {
      "need": "moc_restored",
@@ -5528,7 +5528,7 @@
   {
    "id": "domdom",
    "name": "Đom Đóm Út",
-   "voice": 1.7,
+   "beat": 2,
    "talks": [
     {
      "unless": "ut_ask",
@@ -5560,7 +5560,7 @@
   {
    "id": "cureu",
    "name": "Cụ Rêu",
-   "voice": 0.56,
+   "beat": 4,
    "talks": [
     {
      "need": "moc_restored",
@@ -5590,7 +5590,7 @@
   {
    "id": "bala",
    "name": "Bà Lá",
-   "voice": 0.9,
+   "beat": 3,
    "talks": [
     {
      "need": "boss_vien",
@@ -5623,7 +5623,7 @@
   {
    "id": "chuot",
    "name": "Chuột Đào Hầm",
-   "voice": 1.4,
+   "beat": 2,
    "talks": [
     {
      "need": "relic_map1|relic_map2",
@@ -5667,7 +5667,7 @@
   {
    "id": "bagom",
    "name": "Bà Gốm",
-   "voice": 0.86,
+   "beat": 2,
    "talks": [
     {
      "need": "tho_restored|gom_done",
@@ -5697,7 +5697,7 @@
   {
    "id": "luu",
    "name": "Lưu",
-   "voice": 1.06,
+   "beat": 2,
    "talks": [
     {
      "need": "relic_oar",
@@ -5751,7 +5751,7 @@
   {
    "id": "ngoctrai",
    "name": "Ngọc Trai",
-   "voice": 1.6,
+   "beat": 3,
    "talks": [
     {
      "need": "thuy_restored|trai_done",
@@ -5781,7 +5781,7 @@
   {
    "id": "gacden",
    "name": "Người Gác Đèn",
-   "voice": 0.74,
+   "beat": 3,
    "talks": [
     {
      "need": "relic_wick",
@@ -5811,7 +5811,7 @@
   {
    "id": "nhat",
    "name": "Nhật",
-   "voice": 1.12,
+   "beat": 2,
    "talks": [
     {
      "need": "relic_ember",
@@ -5865,7 +5865,7 @@
   {
    "id": "trobay",
    "name": "Tro Bay",
-   "voice": 0.8,
+   "beat": 3,
    "talks": [
     {
      "need": "boss_phuong|tro_done",
@@ -5895,7 +5895,7 @@
   {
    "id": "thophao",
    "name": "Thợ Pháo",
-   "voice": 1.02,
+   "beat": 2,
    "talks": [
     {
      "need": "hoa_restored|phao_done",
@@ -12761,6 +12761,48 @@
      "text": "SON tưới nước. Lép đứng bên cạnh, kể cho cái mầm nghe mọi chuyện từ đầu. Chuyện dài lắm. Không sao cả, tụi mình có thời gian."
     }
    ]
+  }
+ ],
+ "cast": [
+  {
+   "id": "son",
+   "name": "SON",
+   "beat": 2
+  },
+  {
+   "id": "ke",
+   "name": "",
+   "beat": 3
+  },
+  {
+   "id": "goblin",
+   "name": "Goblin Thép",
+   "beat": 2
+  },
+  {
+   "id": "vien",
+   "name": "Cự Viên",
+   "beat": 2
+  },
+  {
+   "id": "ret",
+   "name": "Cự Rết",
+   "beat": 2
+  },
+  {
+   "id": "megalo",
+   "name": "Megalodon",
+   "beat": 2
+  },
+  {
+   "id": "phuong",
+   "name": "Hỏa Phượng",
+   "beat": 2
+  },
+  {
+   "id": "than",
+   "name": "Hỗn Mang Lõi",
+   "beat": 2
   }
  ]
 }

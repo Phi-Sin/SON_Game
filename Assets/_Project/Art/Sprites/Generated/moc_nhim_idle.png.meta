@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 150
-        height: 110
+        height: 126
       alignment: 9
-      pivot: {x: 0.48, y: 0.07272727}
+      pivot: {x: 0.48, y: 0.1904762}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,9 +130,9 @@ TextureImporter:
         x: 150
         y: 0
         width: 150
-        height: 110
+        height: 126
       alignment: 9
-      pivot: {x: 0.48, y: 0.07272727}
+      pivot: {x: 0.48, y: 0.1904762}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,9 +152,9 @@ TextureImporter:
         x: 300
         y: 0
         width: 150
-        height: 110
+        height: 126
       alignment: 9
-      pivot: {x: 0.48, y: 0.07272727}
+      pivot: {x: 0.48, y: 0.1904762}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,9 +174,9 @@ TextureImporter:
         x: 450
         y: 0
         width: 150
-        height: 110
+        height: 126
       alignment: 9
-      pivot: {x: 0.48, y: 0.07272727}
+      pivot: {x: 0.48, y: 0.1904762}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,9 +196,9 @@ TextureImporter:
         x: 600
         y: 0
         width: 150
-        height: 110
+        height: 126
       alignment: 9
-      pivot: {x: 0.48, y: 0.07272727}
+      pivot: {x: 0.48, y: 0.1904762}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -218,9 +218,9 @@ TextureImporter:
         x: 750
         y: 0
         width: 150
-        height: 110
+        height: 126
       alignment: 9
-      pivot: {x: 0.48, y: 0.07272727}
+      pivot: {x: 0.48, y: 0.1904762}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -255,7 +255,7 @@ TextureImporter:
       moc_nhim_idle_005: -80121598
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: c5910e0d7d43e1eb7d4805abcb6fee69
+  userData: baf72a4230f05c610be07524a1b5962a
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

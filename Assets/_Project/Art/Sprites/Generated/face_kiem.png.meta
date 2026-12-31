@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 180.70589
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -107,10 +107,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 384
-        height: 384
+        width: 672
+        height: 480
       alignment: 9
-      pivot: {x: 2.8382351, y: -4.647059}
+      pivot: {x: 0.5029762, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -119,50 +119,6 @@ TextureImporter:
       bones: []
       spriteID: 81a909e5c757899459161725f89c3b50
       internalID: 2038275938
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: face_kiem_001
-      rect:
-        serializedVersion: 2
-        x: 384
-        y: 0
-        width: 384
-        height: 384
-      alignment: 9
-      pivot: {x: 2.8382351, y: -4.647059}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 40de13a1840b9ef41a78b0f208df7bc0
-      internalID: 1337208329
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: face_kiem_002
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 0
-        width: 384
-        height: 384
-      alignment: 9
-      pivot: {x: 2.8382351, y: -4.647059}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d84195f724199c64db70f2f92f6b6272
-      internalID: -750863528
       vertices: []
       indices: 
       edges: []
@@ -182,11 +138,9 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       face_kiem_000: 2038275938
-      face_kiem_001: 1337208329
-      face_kiem_002: -750863528
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 43ff5c0874099b33aa1777dd269c82bc
+  userData: fa62e560bf7e91f9483b846bd242b2d9
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

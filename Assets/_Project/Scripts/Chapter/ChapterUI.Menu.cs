@@ -221,6 +221,7 @@ namespace SON.Chapter
             return b.ToString();
         }
 
+        int _beepDemo;
         void Settings(Action back, int start = 0)
         {
             Open("Cài đặt", null, 9, i => i switch
@@ -228,7 +229,7 @@ namespace SON.Chapter
                 0 => "Âm lượng chung      " + Meter(AudioDirector.Master),
                 1 => "Nhạc nền                 " + Meter(AudioDirector.MusicVolume),
                 2 => "Hiệu ứng                 " + Meter(AudioDirector.SfxVolume),
-                3 => "Lồng tiếng               " + Meter(AudioDirector.VoiceVolume),
+                3 => "Tiếng tít lời thoại    " + Meter(AudioDirector.TalkVolume),
                 4 => "Rung màn hình       " + (ScreenShake.Enabled ? "Bật" : "Tắt"),
                 5 => "Toàn màn hình       " + (Screen.fullScreen ? "Bật" : "Tắt"),
                 6 => "Phím điều khiển",
@@ -246,7 +247,7 @@ namespace SON.Chapter
                 if (i == 0) AudioDirector.Master += d * 0.1f;
                 else if (i == 1) AudioDirector.MusicVolume += d * 0.1f;
                 else if (i == 2) AudioDirector.SfxVolume += d * 0.1f;
-                else if (i == 3) AudioDirector.VoiceVolume += d * 0.1f;
+                else if (i == 3) { AudioDirector.TalkVolume += d * 0.1f; AudioDirector.RefreshVolumes(); AudioDirector.Beep("lep", _beepDemo++, StoryTuningSO.Current.blipVolume); }
                 else if (i == 4) ScreenShake.Enabled = d > 0;
                 else if (i == 7) Lang.English = !Lang.English;
                 AudioDirector.RefreshVolumes();

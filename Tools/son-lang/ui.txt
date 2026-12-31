@@ -84,7 +84,7 @@ Dành cho lúc thử game: vào thẳng một khu với đủ kỹ năng của �
 Âm lượng chung ⇒ Master volume
 Nhạc nền ⇒ Music
 Hiệu ứng ⇒ Effects
-Lồng tiếng ⇒ Voices
+Tiếng tít lời thoại ⇒ Talking beeps
 Rung màn hình ⇒ Screen shake
 Toàn màn hình ⇒ Fullscreen
 Ngôn ngữ ⇒ Language

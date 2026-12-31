@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: -1239391067, guid: 47189e8bc30872246a188b1e51adde4f, type: 3}
-  - {fileID: -1103611530, guid: 47189e8bc30872246a188b1e51adde4f, type: 3}
-  - {fileID: 346128878, guid: 47189e8bc30872246a188b1e51adde4f, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_cureu
   hands: []

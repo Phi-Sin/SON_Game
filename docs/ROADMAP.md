@@ -171,7 +171,8 @@ Spec: §6, §7, §9.1, §9.3, §10, §8.4.
 
 **Hệ thống**
 - [x] P4-12 (29/12/2026) Menu chính, cài đặt, đổi phím cho bàn phím và tay cầm (trùng phím thì đổi chỗ, lưu lại), tên và icon nút theo bàn phím / Xbox / PlayStation / Switch (`KeyMap`, `KeyBadge`), bản tiếng Anh đổi được ngay khi đang chơi (`Lang`, soạn ở `Tools/son-lang`). Chưa thử trên Steam Deck và tay cầm thật; lồng tiếng tạm vẫn chỉ có một bản
-- [x] P4-13 Âm thanh động 3 lớp (nền / đánh nhau / đã khôi phục) trong `AudioDirector`; 208 file hiệu ứng, 60 lớp nhạc cho cả 6 vùng, lồng tiếng tạm cho mọi câu thoại, tất cả tổng hợp bằng `Tools/son-audio`. Phi thả file cùng tên vào `Audio/Source` là thay
+- [x] P4-13 Âm thanh động 3 lớp (nền / đánh nhau / đã khôi phục) trong `AudioDirector`; 208 file hiệu ứng, 60 lớp nhạc cho cả 6 vùng, tiếng tít riêng cho 37 người nói (31/12/2026, thay lồng tiếng theo ý Phi; bảng âm sắc ở `Tools/son-story/cast.mjs`), tất cả tổng hợp bằng `Tools/son-audio`. Phi thả file cùng tên vào `Audio/Source` là thay
+- [x] P4-14 (31/12/2026, **chờ Phi xem**) Vẽ lại toàn bộ nhân vật, quái, boss, vũ khí, vật phẩm, đồ vật theo kiểu pixel của Calamity (một điểm ảnh = 1/16 đơn vị, ít màu, viền tối, bóng ngả tím; `Tools/son-art/lib/pixel.mjs`), nền và hiệu ứng giữ nguyên. Khung thoại mới (`TalkPlate`) với 36 chân dung nửa người đứng yên. Sáu loại cửa nguyên tố vẽ lại thành cột liền tới trần (`Tools/son-sprites/lib/gates.mjs`). Bỏ lồng tiếng
 
 **Xong khi:** chơi trọn vòng lặp khám phá → đánh → nhặt → rèn → lưu → mở đường mới trên greybox, không cần đồ họa thật.
 

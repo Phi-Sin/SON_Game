@@ -301,7 +301,7 @@ TextureImporter:
       npc_bagom_talk_007: 449522396
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 85274d3178b7b1d31e2be1a04a5914dc
+  userData: f760e2c771f90034ce0bfa7ff20c8a49
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

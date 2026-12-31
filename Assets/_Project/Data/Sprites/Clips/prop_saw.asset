@@ -20,3 +20,4 @@ MonoBehaviour:
   fps: 24
   loop: 1
   source: son-sprites/prop_saw
+  hands: []

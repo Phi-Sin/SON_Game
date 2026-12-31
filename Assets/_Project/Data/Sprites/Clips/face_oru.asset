@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 1513096192, guid: 4b610f311f4abbd4490a1198c0cacac9, type: 3}
-  - {fileID: -805741344, guid: 4b610f311f4abbd4490a1198c0cacac9, type: 3}
-  - {fileID: -339963992, guid: 4b610f311f4abbd4490a1198c0cacac9, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_oru
   hands: []

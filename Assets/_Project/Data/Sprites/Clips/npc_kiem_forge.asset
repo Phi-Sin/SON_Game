@@ -26,3 +26,4 @@ MonoBehaviour:
   fps: 12
   loop: 1
   source: son-sprites/npc_kiem_forge
+  hands: []

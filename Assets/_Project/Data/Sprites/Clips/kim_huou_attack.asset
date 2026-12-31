@@ -23,3 +23,4 @@ MonoBehaviour:
   fps: 16
   loop: 0
   source: son-art/kim_huou_attack
+  hands: []

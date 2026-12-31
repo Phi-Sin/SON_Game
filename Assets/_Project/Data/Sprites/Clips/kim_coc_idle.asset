@@ -24,3 +24,4 @@ MonoBehaviour:
   fps: 8
   loop: 1
   source: son-art/kim_coc_idle
+  hands: []

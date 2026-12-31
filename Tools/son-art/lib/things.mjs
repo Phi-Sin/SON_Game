@@ -14,7 +14,20 @@ export const cutBy = (a, ...f) => (x, y) => { let d = a(x, y); for (const g of f
 export const both = (a, b) => (x, y) => Math.max(a(x, y), b(x, y));
 export const turn = (f, cx, cy, an) => { const c = Math.cos(an), s = Math.sin(an); return (x, y) => { const dx = x - cx, dy = y - cy; return f(cx + dx * c + dy * s, cy - dx * s + dy * c); }; };
 export const rough = (f, k, sc, seed = 1) => (x, y) => f(x, y) + (fbm(x * sc, y * sc, seed, 3) - 0.5) * k;
-// ---------- vân ----------
+/** Chế độ pixel art (quái, boss): vân thành cụm nét rõ mức sáng, mép có gờ sáng và bóng tiếp xúc. Công trình, nền không bật. */
+export const STYLE = { px: false };
+const cel3 = (v, a, b) => (v > b ? 1 : v < a ? -1 : 0), gloss = (x, y) => { const v = (x * 0.55 - y) * 0.03, q = v - Math.floor(v); return q > 0.6 && q < 0.74 ? 0.13 : q > 0.8 && q < 0.85 ? 0.1 : 0; };
+const PX = {
+  // đá: tảng đẽo có mặt sáng, mặt tối, khe sâu
+  stone: (s, k) => (x, y) => { const w = worley(x * 0.044 * k + fbm(x * 0.05, y * 0.05, s, 2) * 0.6, y * 0.056 * k, s); return w.e < 0.07 ? -0.3 : w.e < 0.16 && w.ax + w.ay < 0 ? 0.17 : (w.id - 0.5) * 0.26 - (w.ax + w.ay) * 0.24 + cel3(noise(x * 0.16, y * 0.2, s + 5), 0.24, 0.8) * 0.06; },
+  // kim loại: tối hơn, vệt bóng chéo, vết xước ngắn
+  metal: (s) => (x, y) => gloss(x, y) - 0.05 + cel3(noise((x + y) * 0.03, (x - y) * 0.24, s), 0.16, 0.9) * 0.13 + (fbm(x * 0.03, y * 0.03, s, 2) - 0.5) * 0.22,
+  wood: (an, s, pl) => { const c = Math.cos(an), n = Math.sin(an); return (x, y) => { const u = x * c + y * n, v = -x * n + y * c + (fbm(x * 0.03, y * 0.03, s + 2, 2) - 0.5) * 16; return cel3(noise(u * 0.035, v * 0.27, s), 0.32, 0.7) * 0.19 + (noise(u * 0.012, v * 0.09, s + 3) - 0.5) * 0.3 + (pl && mod(v, pl) < 2 ? -0.26 : 0); }; },
+  cloth: (s, k) => (x, y) => cel3(Math.sin(x * 0.17 * k + fbm(x * 0.02, y * 0.012, s, 2) * 8), -0.45, 0.5) * 0.13 + (fbm(x * 0.06, y * 0.03, s, 2) - 0.5) * 0.24,
+};
+/** Sợi lông, thớ cơ: nét dài theo hướng an, ba mức sáng. */
+export const strands = (an, s = 1, k = 0.34) => { const c = Math.cos(an), n = Math.sin(an); return (x, y) => { const w = (fbm(x * 0.035, y * 0.035, s + 9, 2) - 0.5) * 15, u = x * c + y * n, v = -x * n + y * c + w; return cel3(noise(u * 0.06, v * 0.25, s), 0.33, 0.69) * k * 0.56 + (noise(u * 0.022, v * 0.08, s + 4) - 0.5) * k * 0.9; }; };
+const pick = (n, f) => (...a) => { const p = STYLE.px ? PX[n](...(n === 'stone' ? [a[0] ?? 1, a[1] ?? 1] : n === 'wood' ? [a[0] ?? 0, a[1] ?? 1, a[2] ?? 0] : [a[0] ?? 1, a[1] ?? 1])) : f(...a); if (STYLE.px && n === 'metal') p.metal = true; return p; };
 export const T_ = {
   stone: (s = 1, k = 1) => (x, y) => { const w = worley(x * 0.035 * k + fbm(x * 0.05, y * 0.05, s, 2) * 0.7, y * 0.045 * k, s); return (fbm(x * 0.03 * k, y * 0.03 * k, s + 4, 4) - 0.5) * 0.62 + (w.e < 0.045 ? -0.2 : (w.id - 0.5) * 0.12) + grime(x, y, s) * 0.35; },
   brick: (h = 12, s = 1) => (x, y) => { const row = Math.floor(y / h), bx = x + (row & 1 ? h : 0) + noise(row, 3, s) * 6, m = Math.min(mod(y, h), mod(bx, h * 2)); return (m < 1.3 ? -0.2 : 0.02) + (noise(Math.floor(bx / (h * 2)) * 1.7, row * 1.3, s) - 0.5) * 0.26 + grime(x, y, s) * 0.6; },
@@ -23,12 +36,14 @@ export const T_ = {
   cloth: (s = 1, k = 1) => (x, y) => Math.sin(x * 0.16 * k + fbm(x * 0.02, y * 0.012, s, 2) * 8) * 0.13 + (fbm(x * 0.08, y * 0.03, s, 3) - 0.5) * 0.3,
   none: () => 0,
 };
+for (const n of ['stone', 'metal', 'wood', 'cloth']) T_[n] = pick(n, T_[n]);
 /** Khối đặc vát cạnh. o: { t nền sáng, bev bề rộng vát, tex, hi độ gắt, sh(x,y) cộng sáng, tint(c,x,y,d) } */
 export function solid(b, bb, sdf, pal, o = {}) {
-  const bev = o.bev ?? 6, t0 = o.t ?? 0.42, tex = o.tex ?? T_.none, hi = o.hi ?? 1, h = bb[3] - bb[1];
+  const bev = o.bev ?? 6, t0 = o.t ?? 0.42, tex = o.tex ?? T_.none, hi = o.hi ?? 1, h = bb[3] - bb[1], P = STYLE.px, metal = tex.metal, wide = P && bev >= 8;
   b.shape(bb[0], bb[1], bb[2], bb[3], sdf, (x, y, d) => {
     const gx = sdf(x + 1, y) - sdf(x - 1, y), gy = sdf(x, y + 1) - sdf(x, y - 1), k = clamp(1 + d / bev);
     let t = t0 + tex(x, y) * (o.tk ?? 1) + k * (-gx * 0.13 - gy * 0.2) * hi - ((y - bb[1]) / h - 0.4) * (o.fall ?? 0.16) - ((x - (bb[0] + bb[2]) / 2) / (bb[2] - bb[0])) * (o.side ?? 0.16);
+    if (P) { const up = -gx * 0.5 - gy * 0.85; if (metal && wide && d > -10 && d < -5.4) t += d > -7.6 ? -0.24 : up < 0 ? 0.15 : 0; if (d > -2.2) t = up > 0.55 ? Math.max(t, t0) + (metal ? 0.3 : 0.17) : up < 0.1 ? Math.min(t, t0) * 0.45 - 0.04 : t - 0.05; }
     if (o.sh) t += o.sh(x, y, d); let c = pal(clamp(t)); if (o.tint) c = o.tint(c, x, y, d) ?? c; return c;
   }, o.soft ?? 0.7); return b;
 }

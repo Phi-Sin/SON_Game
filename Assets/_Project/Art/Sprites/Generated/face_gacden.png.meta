@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 161.6842
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -107,10 +107,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 384
-        height: 384
+        width: 672
+        height: 480
       alignment: 9
-      pivot: {x: 2.5394738, y: -4.052632}
+      pivot: {x: 0.5029762, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -119,50 +119,6 @@ TextureImporter:
       bones: []
       spriteID: 8be870554eb4ec94689e0e0cf07ded05
       internalID: -908669299
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: face_gacden_001
-      rect:
-        serializedVersion: 2
-        x: 384
-        y: 0
-        width: 384
-        height: 384
-      alignment: 9
-      pivot: {x: 2.5394738, y: -4.052632}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6da7de8445a725a4ca41640622fd543c
-      internalID: -1235799564
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: face_gacden_002
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 0
-        width: 384
-        height: 384
-      alignment: 9
-      pivot: {x: 2.5394738, y: -4.052632}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 86be832ad2e789640bb465dd2321b4dc
-      internalID: -1861309073
       vertices: []
       indices: 
       edges: []
@@ -182,11 +138,9 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       face_gacden_000: -908669299
-      face_gacden_001: -1235799564
-      face_gacden_002: -1861309073
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: cdbaaec5888df1bef5e237ae7e592b43
+  userData: 6fc4292dbb01e6b7526260591333ec3b
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

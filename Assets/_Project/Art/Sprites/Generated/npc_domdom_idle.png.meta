@@ -347,7 +347,7 @@ TextureImporter:
       npc_domdom_idle_009: -1215869816
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 7217108e89f9ffa0bbb20d226f2da5ef
+  userData: 10a7e28e1af0ff465f1a275d2b2b3499
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

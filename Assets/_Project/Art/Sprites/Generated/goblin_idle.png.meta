@@ -301,7 +301,7 @@ TextureImporter:
       goblin_idle_007: 695425606
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 99d6fffb3ec39877ceb120dce6fb4c6c
+  userData: 1dd7d24cccbc74cf36eb498cb71f30bb
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

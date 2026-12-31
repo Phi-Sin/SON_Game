@@ -56,7 +56,7 @@ namespace SON.Tests
         }
 
         [UnityTest]
-        public IEnumerator MusicFollowsTheFightAndLinesAreSpoken()
+        public IEnumerator MusicFollowsTheFightAndTalkingBeeps()
         {
             Assert.AreEqual("music_title", AudioDirector.MusicKey);
             GameFlow.StartAt(GameFlow.TestStarts.First(t => t.Area == "NgoaiO"));
@@ -70,12 +70,14 @@ namespace SON.Tests
 
             bool done = false;
             ChapterUI.Talk(Story.Dialog("oru_1"), () => done = true);
-            yield return new WaitForSecondsRealtime(0.3f);
-            Assert.IsTrue(AudioDirector.Speaking, "câu thoại phải có tiếng");
+            end = Time.realtimeSinceStartup + 2f;
+            while (!AudioDirector.Beeping && Time.realtimeSinceStartup < end) yield return null;
+            Assert.IsTrue(AudioDirector.Beeping, "chữ hiện ra phải có tiếng tít");
             end = Time.realtimeSinceStartup + 20f;
             while (ChapterUI.Talking && Time.realtimeSinceStartup < end) { ChapterUI.Advance(); yield return null; }
             Assert.IsTrue(done);
-            Assert.IsFalse(AudioDirector.Speaking, "đóng hộp thoại thì tiếng phải dừng");
+            yield return new WaitForSecondsRealtime(0.4f);
+            Assert.IsFalse(AudioDirector.Beeping, "đóng hộp thoại thì tiếng phải dừng");
         }
     }
 }

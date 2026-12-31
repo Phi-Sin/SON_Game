@@ -22,3 +22,4 @@ MonoBehaviour:
   fps: 6
   loop: 1
   source: son-sprites/prop_core_bud
+  hands: []

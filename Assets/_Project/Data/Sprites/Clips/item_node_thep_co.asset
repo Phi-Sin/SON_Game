@@ -17,3 +17,4 @@ MonoBehaviour:
   fps: 1
   loop: 1
   source: son-sprites/item_node_thep_co
+  hands: []

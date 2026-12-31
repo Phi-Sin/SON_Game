@@ -22,3 +22,4 @@ MonoBehaviour:
   fps: 8
   loop: 0
   source: son-sprites/goblin_slam_wind
+  hands: []

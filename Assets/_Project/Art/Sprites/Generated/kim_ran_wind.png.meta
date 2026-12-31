@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 400
-        height: 260
+        height: 276
       alignment: 9
-      pivot: {x: 0.4, y: 0.03846154}
+      pivot: {x: 0.4, y: 0.0942029}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,9 +130,9 @@ TextureImporter:
         x: 400
         y: 0
         width: 400
-        height: 260
+        height: 276
       alignment: 9
-      pivot: {x: 0.4, y: 0.03846154}
+      pivot: {x: 0.4, y: 0.0942029}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,9 +152,9 @@ TextureImporter:
         x: 800
         y: 0
         width: 400
-        height: 260
+        height: 276
       alignment: 9
-      pivot: {x: 0.4, y: 0.03846154}
+      pivot: {x: 0.4, y: 0.0942029}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,9 +174,9 @@ TextureImporter:
         x: 1200
         y: 0
         width: 400
-        height: 260
+        height: 276
       alignment: 9
-      pivot: {x: 0.4, y: 0.03846154}
+      pivot: {x: 0.4, y: 0.0942029}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,9 +196,9 @@ TextureImporter:
         x: 1600
         y: 0
         width: 400
-        height: 260
+        height: 276
       alignment: 9
-      pivot: {x: 0.4, y: 0.03846154}
+      pivot: {x: 0.4, y: 0.0942029}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -218,9 +218,9 @@ TextureImporter:
         x: 2000
         y: 0
         width: 400
-        height: 260
+        height: 276
       alignment: 9
-      pivot: {x: 0.4, y: 0.03846154}
+      pivot: {x: 0.4, y: 0.0942029}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -255,7 +255,7 @@ TextureImporter:
       kim_ran_wind_005: 1875584777
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 0f1cd860b74860c9681c6edd8d5ef7bd
+  userData: c6ba15e7eee76e267d63fac9ee33272f
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

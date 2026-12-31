@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 153.6
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -107,10 +107,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 384
-        height: 384
+        width: 672
+        height: 480
       alignment: 9
-      pivot: {x: 2.4125001, y: -3.8}
+      pivot: {x: 0.5029762, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -119,50 +119,6 @@ TextureImporter:
       bones: []
       spriteID: d7b730165e0d4454491835d08d468c76
       internalID: 549946208
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: face_tictac_001
-      rect:
-        serializedVersion: 2
-        x: 384
-        y: 0
-        width: 384
-        height: 384
-      alignment: 9
-      pivot: {x: 2.4125001, y: -3.8}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 843e722ecce06fc41aa7b1fffb6efd6d
-      internalID: -936432882
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: face_tictac_002
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 0
-        width: 384
-        height: 384
-      alignment: 9
-      pivot: {x: 2.4125001, y: -3.8}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 9ded24fe9dedaab4ab6ceabb8a0387b5
-      internalID: 799761078
       vertices: []
       indices: 
       edges: []
@@ -182,11 +138,9 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       face_tictac_000: 549946208
-      face_tictac_001: -936432882
-      face_tictac_002: 799761078
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 0a29b4d6feeb1873fd71e0a7e9a1313e
+  userData: 5f000f8a71d96a42bfee92b8f380a4a7
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

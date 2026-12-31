@@ -21,3 +21,4 @@ MonoBehaviour:
   fps: 9
   loop: 0
   source: son-sprites/kim_khien_wind
+  hands: []

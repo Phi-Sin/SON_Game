@@ -255,7 +255,7 @@ TextureImporter:
       npc_kiem_bound_005: -2087290508
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 7d6bd2f72d595ce3e341d47633016147
+  userData: 7fda60eeca62b6f7c55a2af4846043be
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

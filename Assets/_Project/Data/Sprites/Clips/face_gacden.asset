@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: -908669299, guid: e4abfe23ebf1a5c449bf0476de7b2fde, type: 3}
-  - {fileID: -1235799564, guid: e4abfe23ebf1a5c449bf0476de7b2fde, type: 3}
-  - {fileID: -1861309073, guid: e4abfe23ebf1a5c449bf0476de7b2fde, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_gacden
   hands: []

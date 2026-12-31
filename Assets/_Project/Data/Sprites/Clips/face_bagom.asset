@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 626518360, guid: aeedf3811f94a5743a8ce8d6ba6e2bfd, type: 3}
-  - {fileID: -1964851276, guid: aeedf3811f94a5743a8ce8d6ba6e2bfd, type: 3}
-  - {fileID: -286832152, guid: aeedf3811f94a5743a8ce8d6ba6e2bfd, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_bagom
   hands: []

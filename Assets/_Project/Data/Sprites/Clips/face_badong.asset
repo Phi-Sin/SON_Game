@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: -350585806, guid: 564e523266a936348823e3be21e672a0, type: 3}
-  - {fileID: 804829075, guid: 564e523266a936348823e3be21e672a0, type: 3}
-  - {fileID: 325869370, guid: 564e523266a936348823e3be21e672a0, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_badong
   hands: []

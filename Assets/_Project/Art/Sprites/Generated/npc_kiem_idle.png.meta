@@ -301,7 +301,7 @@ TextureImporter:
       npc_kiem_idle_007: 192953614
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 0f7031fc11ad7c0f1a52b695fd235b12
+  userData: 41e3509340749c46db142b12efec7dc1
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

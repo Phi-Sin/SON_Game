@@ -12,6 +12,7 @@ namespace SON.Chapter
         [SerializeField] SpriteActor view;
         [SerializeField] VfxClipSO melt;
         ElementGate _gate;
+        SpriteRenderer[] _column; // khúc gốc và các khúc xếp lên tới trần
         float _t = -1f;
 
         public void Configure(string f, SpriteActor v, VfxClipSO m) { flag = f; view = v; melt = m; }
@@ -20,6 +21,7 @@ namespace SON.Chapter
         {
             _gate = GetComponentInChildren<ElementGate>(); // ổ khóa nằm ở con "Lock"
             _gate.Opened += OnOpened;
+            _column = view.GetComponentsInChildren<SpriteRenderer>(true);
         }
 
         void Start()
@@ -47,7 +49,7 @@ namespace SON.Chapter
             Color c = Color.white;
             if (melt == null) { view.transform.localPosition += Vector3.up * (Time.deltaTime * 9f); c.a = 1f - _t / len; }
             else c.a = Mathf.Clamp01((len + 0.35f - _t) / 0.35f);
-            view.Renderer.color = c;
+            for (int i = 0; i < _column.Length; i++) _column[i].color = c;
             if (_t < len + 0.4f) return;
             _t = -1f;
             view.gameObject.SetActive(false);

@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 153.6
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
@@ -107,10 +107,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 384
-        height: 384
+        width: 672
+        height: 480
       alignment: 9
-      pivot: {x: 2.4125001, y: -3.8}
+      pivot: {x: 0.5029762, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -119,50 +119,6 @@ TextureImporter:
       bones: []
       spriteID: 904c75309e41f124aa95d51a81ef609d
       internalID: 1012902422
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: face_luu_001
-      rect:
-        serializedVersion: 2
-        x: 384
-        y: 0
-        width: 384
-        height: 384
-      alignment: 9
-      pivot: {x: 2.4125001, y: -3.8}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 742559cb4c893c248907bb55499f4b60
-      internalID: 173273307
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: face_luu_002
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 0
-        width: 384
-        height: 384
-      alignment: 9
-      pivot: {x: 2.4125001, y: -3.8}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 427fa1390a866d14983dbf399913e256
-      internalID: -1335179632
       vertices: []
       indices: 
       edges: []
@@ -182,11 +138,9 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       face_luu_000: 1012902422
-      face_luu_001: 173273307
-      face_luu_002: -1335179632
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 0c3b1739409797c117c08b87bc964791
+  userData: 79ad57b618baaf2f163e51de7e6ab3c6
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

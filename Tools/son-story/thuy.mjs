@@ -92,13 +92,13 @@ export const dialogs = {
 };
 
 export const npcs = [
-  npc('luu', U, 1.06, [ { need: 'relic_oar', unless: 'luu_done', dialog: 'luu_2', set: 'luu_done', gift: 'san_ho_thep 4,cao 2' },
+  npc('luu', U, [ { need: 'relic_oar', unless: 'luu_done', dialog: 'luu_2', set: 'luu_done', gift: 'san_ho_thep 4,cao 2' },
     { need: 'visit_HanhLang|luu_thuyend', dialog: 'luu_loi' }, { need: 'thuy_restored', unless: 'luu_thuyend', dialog: 'luu_thuy_end', set: 'luu_thuyend' }, { need: 'luu_thuyend|luu_done', dialog: 'luu_7' }, { need: 'boss_megalo', dialog: 'luu_6' },
     { need: 'luu_here', unless: 'luu_told', dialog: 'luu_4', set: 'luu_told' }, { need: 'luu_told', dialog: 'luu_5' },
     { unless: 'luu_ask', dialog: 'luu_1', set: 'luu_ask' }, { unless: 'luu_done', dialog: 'luu_wait' }, { dialog: 'luu_3' }]),
-  npc('ngoctrai', T, 1.6, [
+  npc('ngoctrai', T, [
     { need: 'thuy_restored|trai_done', dialog: 'trai_4' }, { unless: 'trai_ask', dialog: 'trai_1', set: 'trai_ask' }, { need: 'sluices', unless: 'trai_done', dialog: 'trai_2', set: 'trai_done', gift: 'flask 1' }, { unless: 'trai_done', dialog: 'trai_wait' }, { dialog: 'trai_3' }]),
-  npc('gacden', D, 0.74, [ { need: 'relic_wick', unless: 'den_done', dialog: 'den_2', set: 'den_done', gift: 'ngoc_bien_sau 2,suong 2' },
+  npc('gacden', D, [ { need: 'relic_wick', unless: 'den_done', dialog: 'den_2', set: 'den_done', gift: 'ngoc_bien_sau 2,suong 2' },
     { need: 'boss_megalo|den_done', dialog: 'den_4' }, { unless: 'den_ask', dialog: 'den_1', set: 'den_ask' }, { unless: 'den_done', dialog: 'den_wait' }, { dialog: 'den_3' }]),
 ];
 export const moreTalks = {};

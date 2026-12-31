@@ -238,46 +238,46 @@ export const dialogs = {
   boss_end: [['Goblin Thép', 'LÕI... Ở...'], [S, 'Xong rồi. Nghỉ đi.']],
 };
 
-export const npc = (id, name, voice, talks) => ({ id, name, voice, talks });
+export const npc = (id, name, talks) => ({ id, name, talks });
 export const npcs = [
-  npc('oru', O, 0.72, [
+  npc('oru', O, [
     { need: 'kim_restored', unless: 'oru_end', dialog: 'oru_5', set: 'oru_end' },
     { need: 'stele_1|stele_2|stele_3', unless: 'memory_told', dialog: 'oru_memory', set: 'memory_told', gift: 'flask 1' },
     { need: 'oru_end', dialog: 'oru_6' }, { need: 'kiem_talk', dialog: 'oru_4' }, { need: 'gate_city', dialog: 'oru_3' }, { need: 'oru_met', dialog: 'oru_2' }, { dialog: 'oru_1', set: 'oru_met' }]),
-  npc('kiem', KI, 0.95, [
+  npc('kiem', KI, [
     { unless: 'kiem_free', dialog: 'kiem_cage' }, { unless: 'kiem_talk', dialog: 'kiem_1', set: 'kiem_talk' },
     { need: 'hammer', unless: 'sq01_done', dialog: 'kiem_hammer', set: 'sq01_done', gift: 'kim_ore 6' },
     { need: 'sq01_done', unless: 'kiem_ask', dialog: 'kiem_ask', set: 'kiem_ask' },
     { need: 'kiem_ask', unless: 'kiem_steel', cost: 'thep_co 2', dialog: 'kiem_steel', set: 'kiem_steel', gift: 'kim_ore 5,cuong 1' },
     { need: 'boss_goblin', dialog: 'kiem_5' }, { need: 'ab_kim', dialog: 'kiem_4' }, { need: 'ab_wall', dialog: 'kiem_3' }, { dialog: 'kiem_2' }]),
-  npc('lep', L, 1.65, []),
-  npc('vui', V, 0.62, [
+  npc('lep', L, []),
+  npc('vui', V, [
     { unless: 'vui_ask', dialog: 'vui_1', set: 'vui_ask' }, { unless: 'vui_done', cost: 'co_tro 1', dialog: 'vui_2', set: 'vui_done', gift: 'cao 1' }, { unless: 'vui_done', dialog: 'vui_wait' }, { dialog: 'vui_3' }]),
-  npc('mien', M, 1.22, [
+  npc('mien', M, [
     { unless: 'mien_ask1', dialog: 'mien_1', set: 'mien_ask1' }, { unless: 'mien_ask2', cost: 'co_tro 3', dialog: 'mien_2', set: 'mien_ask2', gift: 'cao 2' }, { unless: 'mien_ask2', dialog: 'mien_wait1' },
     { unless: 'mien_done', cost: 'hoa_gi 2,dia_y_bac 1', dialog: 'mien_3', set: 'mien_done', gift: 'da 2' }, { need: 'kim_restored', unless: 'mien_west', dialog: 'mien_5', set: 'mien_west' }, { unless: 'mien_done', dialog: 'mien_wait2' }, { dialog: 'mien_4' }]),
-  npc('badong', D, 0.86, [
+  npc('badong', D, [
     { unless: 'dong_ask', dialog: 'dong_1', set: 'dong_ask' }, { need: 'pearl', unless: 'dong_done', dialog: 'dong_2', set: 'dong_done', gift: 'flask 1' }, { unless: 'dong_done', dialog: 'dong_wait' }, { dialog: 'dong_3' }]),
-  npc('rii', R, 1.4, [
+  npc('rii', R, [
     { unless: 'ri_ask1', dialog: 'ri_1', set: 'ri_ask1' }, { need: 'wheel', unless: 'ri_ask2', dialog: 'ri_2', set: 'ri_ask2', gift: 'kim_ore 4' }, { unless: 'ri_ask2', dialog: 'ri_wait1' },
     { unless: 'ri_done', cost: 'dong_thau 2', dialog: 'ri_3', set: 'ri_done', gift: 'cuong 2' }, { unless: 'ri_done', dialog: 'ri_wait2' }, { need: 'vodanh_done', dialog: 'ri_5' }, { dialog: 'ri_4' }]),
-  npc('tictac', T, 1.12, [
+  npc('tictac', T, [
     { unless: 'tictac_ask', dialog: 'tictac_1', set: 'tictac_ask' }, { need: 'bells', unless: 'tictac_done', dialog: 'tictac_2', set: 'tictac_done', gift: 'kim_ore 5' }, { unless: 'tictac_done', dialog: 'tictac_wait' }, { dialog: 'tictac_3' }]),
-  npc('muc', C, 1.05, [
+  npc('muc', C, [
     { unless: 'muc_ask1', dialog: 'muc_1', set: 'muc_ask1' }, { need: 'page_1|page_2|page_3', unless: 'muc_ask2', dialog: 'muc_2', set: 'muc_ask2', gift: 'suong 2' }, { unless: 'muc_ask2', dialog: 'muc_wait' },
     { need: 'stele_3', unless: 'muc_done', dialog: 'muc_3', set: 'muc_done', gift: 'dia_y_bac 2,kim_ore 4' }, { unless: 'muc_done', dialog: 'muc_wait2' }, { dialog: 'muc_4' }]),
-  npc('hac', H, 1.5, [{ unless: 'hac_done', dialog: 'hac_1', set: 'hac_ask', quiz: 'hac' }, { dialog: 'hac_2' }]),
-  npc('khien', K, 0.6, [
+  npc('hac', H, [{ unless: 'hac_done', dialog: 'hac_1', set: 'hac_ask', quiz: 'hac' }, { dialog: 'hac_2' }]),
+  npc('khien', K, [
     { unless: 'khien_ask|elite_down', dialog: 'khien_1', set: 'khien_ask' }, { need: 'elite_down', unless: 'khien_done', dialog: 'khien_2', set: 'khien_done', gift: 'thep_co 2' }, { unless: 'khien_done', dialog: 'khien_wait' }, { dialog: 'khien_3' }]),
-  npc('vodanh', N, 0.9, [
+  npc('vodanh', N, [
     { unless: 'vodanh_ask', dialog: 'vodanh_1', set: 'vodanh_ask' }, { need: 'tag', unless: 'vodanh_done', dialog: 'vodanh_2', set: 'vodanh_done', gift: 'gai 2' }, { unless: 'vodanh_done', dialog: 'vodanh_wait' }, { dialog: 'vodanh_3' }]),
-  npc('dongcon', G, 1.55, [
+  npc('dongcon', G, [
     { unless: 'dongcon_ask', dialog: 'dongcon_1', set: 'dongcon_ask' }, { need: 'sun', unless: 'dongcon_done', dialog: 'dongcon_2', set: 'dongcon_done', gift: 'kim_ore 6' }, { unless: 'dongcon_done', dialog: 'dongcon_wait' }, { dialog: 'dongcon_3' }]),
-  npc('thach', A, 0.5, [
+  npc('thach', A, [
     { unless: 'thach_ask|zone_DaiTanTich_zone_ran', dialog: 'thach_1', set: 'thach_ask' }, { need: 'zone_DaiTanTich_zone_ran', unless: 'thach_done', dialog: 'thach_2', set: 'thach_done', gift: 'da_den 3,da 1' }, { unless: 'thach_done', dialog: 'thach_wait' }, { dialog: 'thach_3' }]),
-  npc('vong', E, 0.55, [
+  npc('vong', E, [
     { unless: 'vong_ask|boss_goblin', dialog: 'vong_1', set: 'vong_ask' }, { need: 'boss_goblin', unless: 'vong_done', dialog: 'vong_2', set: 'vong_done', gift: 'thep_co 2,kim_ore 6' }, { unless: 'vong_done', dialog: 'vong_wait' }, { dialog: 'vong_3' }]),
-  npc('thepcon', P, 1.85, [
+  npc('thepcon', P, [
     { unless: 'thepcon_ask', dialog: 'thepcon_1', set: 'thepcon_ask' }, { unless: 'kim_restored', dialog: 'thepcon_2' }, { unless: 'thepcon_done', dialog: 'thepcon_3', set: 'thepcon_done', gift: 'kim_ore 5' }, { dialog: 'thepcon_4' }]),
 ];
 

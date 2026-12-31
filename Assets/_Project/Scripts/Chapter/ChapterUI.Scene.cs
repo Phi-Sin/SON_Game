@@ -62,16 +62,18 @@ namespace SON.Chapter
             _whisperText = Tmp(wp.transform, "Text", font, 25f, TextAlignmentOptions.MidlineLeft, Paper);
             Stretch(_whisperText.rectTransform);
             _whisperText.rectTransform.offsetMin = new Vector2(52f, 10f); _whisperText.rectTransform.offsetMax = new Vector2(-24f, -10f);
-            _whisperFace = new Portrait { Frame = Panel(_whisper.transform, "Face") };
-            _whisperFace.Root = Place(_whisperFace.Frame, left, left, new Vector2(48f, 286f), new Vector2(138f, 138f));
+            _whisperFace = new Portrait();
+            Image frame = Panel(_whisper.transform, "Face");
+            Place(frame, left, left, new Vector2(48f, 286f), new Vector2(138f, 138f));
             var mask = new GameObject("Mask", typeof(RectTransform)).AddComponent<RectMask2D>();
-            mask.transform.SetParent(_whisperFace.Root, false);
+            mask.transform.SetParent(frame.transform, false);
             Stretch((RectTransform)mask.transform);
             ((RectTransform)mask.transform).offsetMin = new Vector2(8f, 8f); ((RectTransform)mask.transform).offsetMax = new Vector2(-8f, -8f);
             _whisperFace.Face = Img(mask.transform, "Img", null, Color.white);
             _whisperFace.Img = _whisperFace.Face.rectTransform;
-            SetFace(_whisperFace, "lep", false);
-            _whisperFace.Img.sizeDelta = new Vector2(126f, 126f);
+            _whisperFace.Face.sprite = SpriteBankSO.Frame("face_lep");
+            _whisperFace.Face.preserveAspect = true;
+            Place(_whisperFace.Face, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), Vector2.zero, new Vector2(168f, 122f));
         }
 
         /// <summary>Vòng tròn rỗng, nét dày <paramref name="k"/> lần bán kính.</summary>
@@ -109,23 +111,21 @@ namespace SON.Chapter
         public static void QteResult(bool ok) { if (s_ui == null) return; s_ui._qteFlash = 1f; s_ui._qteGood = ok; }
 
         /// <summary>Lép nói nhỏ bên góc màn hình, không khóa điều khiển.</summary>
-        public static void Whisper(string text, string voice = null)
+        public static void Whisper(string text)
         {
             ChapterUI u = s_ui;
             if (u == null || string.IsNullOrEmpty(text)) return;
             if (u._whisperRun != null) u.StopCoroutine(u._whisperRun);
-            u._whisperRun = u.StartCoroutine(u.WhisperRoutine(Story.Keys(text), voice));
+            u._whisperRun = u.StartCoroutine(u.WhisperRoutine(Story.Keys(text)));
         }
 
         public static bool Whispering => s_ui != null && s_ui._whisperRun != null;
-        public static void HushWhisper() { if (s_ui == null) return; if (s_ui._whisperRun != null) { s_ui.StopCoroutine(s_ui._whisperRun); AudioDirector.Hush(); } s_ui._whisperRun = null; s_ui._whisperHold = 0f; }
+        public static void HushWhisper() { if (s_ui == null) return; if (s_ui._whisperRun != null) s_ui.StopCoroutine(s_ui._whisperRun); s_ui._whisperRun = null; s_ui._whisperHold = 0f; }
 
-        System.Collections.IEnumerator WhisperRoutine(string text, string voice)
+        System.Collections.IEnumerator WhisperRoutine(string text)
         {
             _whisperHold = 1f;
-            StoryNpc lep = Story.Npc("lep");
-            yield return Type(_whisperText, text, _whisperFace, lep != null ? lep.voice : 1.6f, AudioDirector.Speak(voice) > 0f ? 0.2f : 0.6f);
-            while (AudioDirector.Speaking) yield return null;
+            yield return Type(_whisperText, text, _whisperFace, Story.Npc("lep"), 0.6f);
             yield return new WaitForSecondsRealtime(StoryTuningSO.Current.whisperHold);
             _whisperHold = 0f;
             _whisperRun = null;
@@ -168,13 +168,6 @@ namespace SON.Chapter
 
             bool quiet = _dialog == null && !_reading && _bannerTime < 0f && !_menuOpen;
             _whisper.alpha = Mathf.MoveTowards(_whisper.alpha, _whisperHold > 0f && quiet ? 1f : 0f, dt * 5f);
-            if (_whisper.alpha > 0f)
-            {
-                Portrait f = _whisperFace;
-                f.Blink -= dt;
-                if (f.Blink < -0.12f) f.Blink = 2.6f;
-                if (f.Clip != null) { Sprite s = f.Clip.frames[Mathf.Min(f.Clip.frames.Length - 1, f.Open ? 1 : f.Blink < 0f ? 2 : 0)]; if (f.Face.sprite != s) f.Face.sprite = s; }
-            }
         }
     }
 }

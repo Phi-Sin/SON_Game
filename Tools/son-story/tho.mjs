@@ -96,10 +96,10 @@ export const dialogs = {
 };
 
 export const npcs = [
-  npc('chuot', C, 1.4, [ { need: 'relic_map1|relic_map2', unless: 'chuot_done', dialog: 'chuot_2', set: 'chuot_done', gift: 'quang_sau 4,cuong 1' },
+  npc('chuot', C, [ { need: 'relic_map1|relic_map2', unless: 'chuot_done', dialog: 'chuot_2', set: 'chuot_done', gift: 'quang_sau 4,cuong 1' },
     { need: 'tho_restored|chuot_done', dialog: 'chuot_3' }, { need: 'boss_ret', dialog: 'chuot_6' }, { need: 'chuot_here', unless: 'chuot_told', dialog: 'chuot_4', set: 'chuot_told' }, { need: 'chuot_told', dialog: 'chuot_5' },
     { unless: 'chuot_ask', dialog: 'chuot_1', set: 'chuot_ask' }, { unless: 'chuot_done', dialog: 'chuot_wait' }, { dialog: 'chuot_3' }]),
-  npc('bagom', G, 0.86, [
+  npc('bagom', G, [
     { need: 'tho_restored|gom_done', dialog: 'gom_4' }, { unless: 'gom_ask', dialog: 'gom_1', set: 'gom_ask' },
     { need: 'relic_shard1|relic_shard2|relic_shard3', unless: 'gom_done', dialog: 'gom_2', set: 'gom_done', gift: 'flask 1' }, { unless: 'gom_done', dialog: 'gom_wait' }, { dialog: 'gom_3' }]),
 ];

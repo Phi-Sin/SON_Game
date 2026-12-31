@@ -3,7 +3,7 @@ using UnityEngine;
 namespace SON.Chapter
 {
     /// <summary>
-    /// Phát nhạc nền (hòa dần khi đổi khu), tiếng môi trường, hiệu ứng và lồng tiếng theo khóa trong <see cref="AudioLibrarySO"/>.
+    /// Phát nhạc nền (hòa dần khi đổi khu), tiếng môi trường, hiệu ứng và tiếng tít lời thoại theo khóa trong <see cref="AudioLibrarySO"/>.
     /// Mỗi bản nhạc có tối đa ba lớp chạy cùng nhịp: nền, <c>_combat</c> (to dần khi quái đuổi) và <c>_restored</c> (vùng đã khôi phục).
     /// Thiếu file thì bỏ qua, không báo lỗi. Âm lượng lưu ở PlayerPrefs.
     /// </summary>
@@ -21,20 +21,22 @@ namespace SON.Chapter
         readonly Deck[] _decks = new Deck[2];
         AudioLowPassFilter[] _dive;
         AudioSource[] _ambience, _voices;
-        AudioSource _blip, _speech;
+        AudioSource _blip;
         float _threatUntil, _cutoff = OpenCutoff;
-        AudioClip _blipClip;
+        AudioClip[] _beeps;
+        string _beepWho;
         int _m, _a, _v;
         string _musicKey, _ambienceKey;
-        float _duck = 1f, _duckTarget = 1f, _talk = 1f;
+        float _duck = 1f, _duckTarget = 1f;
 
         public static float Master { get => PlayerPrefs.GetFloat("son.vol.master", 1f); set => PlayerPrefs.SetFloat("son.vol.master", Mathf.Clamp01(value)); }
         public static float MusicVolume { get => PlayerPrefs.GetFloat("son.vol.music", 0.8f); set => PlayerPrefs.SetFloat("son.vol.music", Mathf.Clamp01(value)); }
         public static float SfxVolume { get => PlayerPrefs.GetFloat("son.vol.sfx", 0.9f); set => PlayerPrefs.SetFloat("son.vol.sfx", Mathf.Clamp01(value)); }
 
-        public static float VoiceVolume { get => PlayerPrefs.GetFloat("son.vol.voice", 0.9f); set => PlayerPrefs.SetFloat("son.vol.voice", Mathf.Clamp01(value)); }
+        /// <summary>Độ to của tiếng tít khi nhân vật nói.</summary>
+        public static float TalkVolume { get => PlayerPrefs.GetFloat("son.vol.voice", 0.9f); set => PlayerPrefs.SetFloat("son.vol.voice", Mathf.Clamp01(value)); }
 
-        float _master = 1f, _musicVol = 0.8f, _sfxVol = 0.9f, _voiceVol = 0.9f;
+        float _master = 1f, _musicVol = 0.8f, _sfxVol = 0.9f, _talkVol = 0.9f;
 
         void Awake()
         {
@@ -50,7 +52,6 @@ namespace SON.Chapter
             for (int i = 0; i < Voices; i++) _voices[i] = Source("Voice" + i, false);
             _blip = Source("Blip", false);
             _blip.volume = 1f;
-            _speech = Source("Speech", false);
             RefreshVolumes();
         }
 
@@ -85,7 +86,7 @@ namespace SON.Chapter
             s_current._master = Master;
             s_current._musicVol = MusicVolume;
             s_current._sfxVol = SfxVolume;
-            s_current._voiceVol = VoiceVolume;
+            s_current._talkVol = TalkVolume;
         }
 
         static AudioClip Pick(string key)
@@ -126,22 +127,6 @@ namespace SON.Chapter
         /// <summary>Độ to hiện tại của lớp nhạc đánh nhau (0..1).</summary>
         public static float CombatMix => s_current != null ? s_current._decks[s_current._m].Mix[1] : 0f;
 
-        /// <summary>Đọc một câu thoại. Trả về độ dài (giây); không có file hoặc đã tắt lồng tiếng thì 0.</summary>
-        public static float Speak(string key)
-        {
-            AudioDirector d = s_current;
-            if (d == null) return 0f;
-            d._speech.Stop();
-            AudioClip c = d._voiceVol * d._master > 0.001f ? Pick(key) : null;
-            d._speech.clip = c;
-            if (c == null) return 0f;
-            d._speech.volume = d._voiceVol * d._master;
-            d._speech.Play();
-            return c.length;
-        }
-        public static void Hush() { if (s_current != null) s_current._speech.Stop(); }
-        public static bool Speaking => s_current != null && s_current._speech.isPlaying;
-
         public static void PlayAmbience(string key)
         {
             AudioDirector d = s_current;
@@ -177,16 +162,25 @@ namespace SON.Chapter
             s.Play();
         }
 
-        /// <summary>Tiếng tít của một ký tự hội thoại, phát chồng lên nhau bằng PlayOneShot. Cao độ riêng cho từng nhân vật.</summary>
-        public static void Blip(float pitch, float volume)
+        /// <summary>
+        /// Một tiếng tít của nhân vật <paramref name="who"/>: nốt thứ <paramref name="step"/> trong giai điệu riêng (bộ file <c>talk_who_1..n</c>, dùng xoay vòng).
+        /// </summary>
+        public static void Beep(string who, int step, float volume)
         {
             AudioDirector d = s_current;
             if (d == null) return;
-            if (d._blipClip == null) d._blipClip = Pick("ui_talk");
-            if (d._blipClip == null) return;
-            d._blip.pitch = pitch;
-            d._blip.PlayOneShot(d._blipClip, volume * d._sfxVol * d._master);
+            if (d._beepWho != who)
+            {
+                ChapterContentSO c = ChapterContentSO.Current;
+                d._beepWho = who;
+                d._beeps = c != null && c.audio != null ? c.audio.Get("talk_" + who) : null;
+            }
+            if (d._beeps == null || d._beeps.Length == 0) return;
+            d._blip.PlayOneShot(d._beeps[step % d._beeps.Length], volume * d._talkVol * d._master);
         }
+
+        /// <summary>Có tiếng tít đang kêu (test dùng).</summary>
+        public static bool Beeping => s_current != null && s_current._blip.isPlaying;
 
         /// <summary>Như <see cref="Play"/> nhưng chọn được cao độ (chuông câu đố).</summary>
         public static void Tone(string key, float pitch, float volume = 1f)
@@ -207,8 +201,7 @@ namespace SON.Chapter
         {
             float dt = Time.unscaledDeltaTime;
             _duck = Mathf.MoveTowards(_duck, _duckTarget, dt * 2f);
-            _talk = Mathf.MoveTowards(_talk, _speech.isPlaying ? 0.62f : 1f, dt * 2.5f);
-            float music = _musicVol * _master * Mathf.Min(_duck, _talk);
+            float music = _musicVol * _master * _duck;
             bool fight = Time.unscaledTime < _threatUntil;
             for (int i = 0; i < 2; i++)
             {

@@ -64,14 +64,12 @@ Boss: `boss_weak_grow` điểm yếu mọc ra · `boss_weak_hit` chém trúng đ
 
 ## SFX/UI
 
-`ui_open` · `ui_close` · `ui_move` · `ui_confirm` · `ui_talk` (một tiếng tít ngắn dưới 0,05 giây, phát cho từng ký tự; mỗi nhân vật tự có cao độ riêng nên chỉ cần một file)
+`ui_open` · `ui_close` · `ui_move` · `ui_confirm`
 
 Phân cảnh: `lep_chirp` Lép gọi · `qte_show` nút bấm nhanh hiện ra · `qte_hit` bấm trúng · `qte_miss` bấm hụt · `scene_wonder` hiện tượng đẹp · `puzzle_chime` chuông câu đố (cao độ tự đổi theo từng chuông). Bảy khóa này đang có tiếng tạm tự tổng hợp trong `Audio/UI`, thả file cùng tên vào đây là thay.
 
-## Voice (lồng tiếng)
+## Talk (tiếng tít lời thoại)
 
-- Hội thoại: `<tên đoạn>_l<số câu tính từ 0>`, ví dụ câu đầu của đoạn `oru_1` là `oru_1_l0`. Tên đoạn xem trong `Data/Story/chapter1.json`.
-- Lời Lép tự nói: `tip_<tên câu>`.
-- Cutscene mở đầu và kết: `intro_petals` · `intro_fall` · `intro_ash` · `intro_ember` · `intro_wake` · `intro_light` · `intro_valley`.
+Game không lồng tiếng. Mỗi nhân vật có một bộ tiếng tít riêng `talk_<tên>_1`, `talk_<tên>_2`…: mỗi file là một nốt, game phát lần lượt theo chữ hiện ra. Tên là id nhân vật (`son`, `oru`, `kiem`, `lep`, `mien`…; boss: `goblin`, `vien`, `ret`, `megalo`, `phuong`, `than`; người kể: `ke`).
 
-Hiện mọi câu đang dùng giọng tạm do máy đọc. Sửa lời thoại xong thì chạy `node Tools/son-audio/build.mjs voice` để đọc lại. Âm lượng riêng ở Cài đặt, mục Lồng tiếng; kéo về 0 thì chỉ còn tiếng tít.
+Âm sắc, giai điệu, nhịp sửa ở `Tools/son-story/cast.mjs`, rồi chạy `node Tools/son-story/build.mjs` và `node Tools/son-audio/build.mjs talk`. Âm lượng riêng ở Cài đặt, mục Tiếng tít lời thoại.

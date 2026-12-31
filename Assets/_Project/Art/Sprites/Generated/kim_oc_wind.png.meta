@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,9 +130,9 @@ TextureImporter:
         x: 170
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,9 +152,9 @@ TextureImporter:
         x: 340
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,9 +174,9 @@ TextureImporter:
         x: 510
         y: 0
         width: 170
-        height: 130
+        height: 146
       alignment: 9
-      pivot: {x: 0.48235294, y: 0.07692308}
+      pivot: {x: 0.48235294, y: 0.1780822}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -209,7 +209,7 @@ TextureImporter:
       kim_oc_wind_003: -549891758
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 191c808b51d8d816a34fd663bd2b6a50
+  userData: 2c4ffe7b8ded5e9d6a228f471d377dc6
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

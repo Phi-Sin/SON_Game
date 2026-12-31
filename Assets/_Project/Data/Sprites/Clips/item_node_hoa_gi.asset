@@ -22,3 +22,4 @@ MonoBehaviour:
   fps: 6
   loop: 1
   source: son-sprites/item_node_hoa_gi
+  hands: []

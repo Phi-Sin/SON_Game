@@ -255,7 +255,7 @@ TextureImporter:
       prop_lamp_005: -445170461
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 61e5ab3a7a4c3681d08f318af7f94972
+  userData: c24b91388eb0b911ce4eec7b3c02e472
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

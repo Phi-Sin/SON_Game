@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 803422962, guid: c5964fb25ce2eba4e972c6606743341a, type: 3}
-  - {fileID: 1996528782, guid: c5964fb25ce2eba4e972c6606743341a, type: 3}
-  - {fileID: -1386916652, guid: c5964fb25ce2eba4e972c6606743341a, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_dongcon
   hands: []

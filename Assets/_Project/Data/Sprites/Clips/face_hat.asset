@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 1986959563, guid: 807b973b6a469244d810d14b2a77d65d, type: 3}
-  - {fileID: -361708653, guid: 807b973b6a469244d810d14b2a77d65d, type: 3}
-  - {fileID: 373038722, guid: 807b973b6a469244d810d14b2a77d65d, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_hat
   hands: []

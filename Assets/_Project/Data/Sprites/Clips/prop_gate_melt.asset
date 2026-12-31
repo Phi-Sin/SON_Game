@@ -22,3 +22,4 @@ MonoBehaviour:
   fps: 12
   loop: 0
   source: son-sprites/prop_gate_melt
+  hands: []

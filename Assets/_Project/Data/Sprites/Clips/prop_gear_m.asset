@@ -24,3 +24,4 @@ MonoBehaviour:
   fps: 10
   loop: 1
   source: son-sprites/prop_gear_m
+  hands: []

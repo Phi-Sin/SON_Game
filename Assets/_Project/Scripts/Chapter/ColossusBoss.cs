@@ -134,7 +134,6 @@ namespace SON.Chapter
         /// <summary>Boss của khu đang mở; mốc "head" và "core" cho máy quay phân cảnh.</summary>
         public static ColossusBoss Current { get; private set; }
         /// <summary>Hình cái đầu, làm chân dung trong hộp thoại.</summary>
-        public Sprite HeadSprite => head != null && head.TryGetComponent(out SpriteRenderer r) ? r.sprite : null;
         public Vector2 HeadPoint => (Vector2)head.position + new Vector2(0f, 5f);
         public Vector2 CorePoint => new Vector2(_cx + _lean, _floor + _hip + 18f);
         enum Act { None, Raise, Drop }

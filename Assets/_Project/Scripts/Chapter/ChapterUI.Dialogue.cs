@@ -1,7 +1,6 @@
 using System;
 using System.Collections;
 using SON.Player;
-using SON.VFX;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -9,26 +8,29 @@ using UnityEngine.UI;
 namespace SON.Chapter
 {
     /// <summary>
-    /// Hộp thoại: chân dung lớn (Image) hai bên, chữ TextMeshPro hiện từng ký tự bằng coroutine, mỗi ký tự một tiếng tít.
+    /// Hộp thoại: chân dung TĨNH nửa người của người đang nói đứng trên mép tấm nền, bảng tên vàng ở chân hình,
+    /// chữ TextMeshPro hiện từng ký tự bằng coroutine kèm tiếng tít riêng của từng nhân vật.
     /// Đếm theo thời gian thật nên vẫn chạy khi phân cảnh làm chậm game.
     /// </summary>
     public partial class ChapterUI
     {
-        /// <summary>Một khung chân dung: 0 bên trái (người đối diện), 1 bên phải (SON, lật mặt vào trong).</summary>
+        /// <summary>Chỗ hiện chân dung và đồng hồ gõ chữ của nó. Hình đứng yên, chỉ đổi khi đổi người nói.</summary>
         class Portrait
         {
             // mỗi chỗ gõ chữ có đồng hồ chờ riêng: dùng chung thì hai đoạn chữ chạy cùng lúc sẽ giữ chân nhau
             public readonly WaitForSecondsRealtime Char = new WaitForSecondsRealtime(0.03f), Pause = new WaitForSecondsRealtime(0.2f);
-            public RectTransform Root, Img;
-            public Image Face, Frame, Glow;
+            public RectTransform Img;
+            public Image Face;
             public string Id;
-            public VfxClipSO Clip;
-            public bool Used, Open;
-            public float Show, Lit, Blink, Hop;
         }
 
+        /// <summary>Tấm nền rộng, cao; mép trái của mọi thứ trong hộp thoại; chân chân dung thấp hơn mép trên tấm nền chừng nào.</summary>
+        const float TalkWidth = 1560f, TalkHeight = 236f, TalkLeft = -780f, TalkBottom = 44f, FaceSink = 26f, FaceHeight = 480f, NameHeight = 62f;
+        static readonly Color s_talkFill = new Color(0.055f, 0.1f, 0.23f, 0.93f), s_talkEdge = new Color(0.47f, 0.76f, 0.98f, 1f), s_nameFill = new Color(0.98f, 0.77f, 0.27f, 1f), s_nameEdge = new Color(0.36f, 0.19f, 0.08f, 1f), s_nameInk = new Color(0.17f, 0.09f, 0.07f, 1f);
+
         CanvasGroup _talkGroup; TextMeshProUGUI _talkName, _talkText, _talkNext;
-        readonly Portrait[] _faces = new Portrait[2];
+        readonly Portrait _face = new Portrait();
+        CanvasGroup _nextGroup;
         RectTransform _namePlate;
         StoryDialog _dialog; int _line; Action _talkDone; int _talkFrame;
         Coroutine _typing;
@@ -71,41 +73,45 @@ namespace SON.Chapter
             return t;
         }
 
+        static TalkPlate Plate(Transform parent, string n, Color fill)
+        {
+            var go = new GameObject(n, typeof(RectTransform));
+            go.transform.SetParent(parent, false);
+            var p = go.AddComponent<TalkPlate>();
+            p.color = fill; p.raycastTarget = false;
+            return p;
+        }
+
         void BuildDialogue()
         {
             _tmpSerif = TmpFont("Constantia", "Cambria", "Georgia", "Times New Roman");
             var bottom = new Vector2(0.5f, 0f);
             _talkGroup = Group(_modalLayer, "Talk");
-            Image p = Panel(_talkGroup.transform, "Panel");
-            Place(p, bottom, bottom, new Vector2(0f, 48f), new Vector2(1200f, 246f));
-            for (int i = 0; i < 2; i++)
-            {
-                var f = _faces[i] = new Portrait();
-                float side = i == 0 ? -1f : 1f;
-                f.Glow = Img(_talkGroup.transform, "FaceGlow" + i, SpriteBankSO.Frame("fx_glow"), new Color(1f, 0.8f, 0.5f, 0f));
-                f.Frame = Panel(_talkGroup.transform, "Face" + i);
-                f.Root = Place(f.Frame, bottom, bottom, new Vector2(side * 752f, 48f), new Vector2(284f, 284f));
-                Place(f.Glow, bottom, new Vector2(0.5f, 0.5f), new Vector2(side * 752f, 190f), new Vector2(560f, 560f));
-                var mask = new GameObject("Mask", typeof(RectTransform)).AddComponent<RectMask2D>();
-                mask.transform.SetParent(f.Root, false);
-                Stretch((RectTransform)mask.transform);
-                ((RectTransform)mask.transform).offsetMin = new Vector2(11f, 11f); ((RectTransform)mask.transform).offsetMax = new Vector2(-11f, -11f);
-                Image back = Img(mask.transform, "Back", SpriteBankSO.Frame("fx_glow"), new Color(0.5f, 0.42f, 0.75f, 0.55f));
-                Place(back, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0f, 10f), new Vector2(430f, 430f));
-                f.Face = Img(mask.transform, "Img", null, Color.white);
-                f.Img = f.Face.rectTransform;
-            }
-            Image plate = Panel(_talkGroup.transform, "NamePlate");
-            _namePlate = Place(plate, bottom, new Vector2(0f, 0.5f), new Vector2(-572f, 296f), new Vector2(300f, 62f));
-            _talkName = Tmp(plate.transform, "Name", _tmpSerif, 33f, TextAlignmentOptions.Center, Gold);
+            // chân dung vẽ trước nên chân hình chìm sau tấm nền
+            _face.Face = Img(_talkGroup.transform, "Face", null, Color.white);
+            _face.Img = _face.Face.rectTransform;
+            TalkPlate p = Plate(_talkGroup.transform, "Panel", s_talkFill);
+            p.Shape(0f, 74f, 3f, s_talkEdge);
+            Place(p, bottom, new Vector2(0f, 0f), new Vector2(TalkLeft, TalkBottom), new Vector2(TalkWidth, TalkHeight));
+            TalkPlate plate = Plate(_talkGroup.transform, "NamePlate", s_nameFill);
+            plate.Shape(0f, 26f, 3f, s_nameEdge);
+            _namePlate = Place(plate, bottom, new Vector2(0f, 0.5f), new Vector2(TalkLeft + 22f, TalkBottom + TalkHeight), new Vector2(300f, NameHeight));
+            _talkName = Tmp(plate.transform, "Name", _tmpSans, 35f, TextAlignmentOptions.MidlineLeft, s_nameInk);
+            _talkName.fontStyle = FontStyles.Bold;
             Stretch(_talkName.rectTransform);
-            _talkText = Tmp(p.transform, "Text", _tmpSans, 33f, TextAlignmentOptions.TopLeft, Paper);
-            _talkText.lineSpacing = 8f;
+            _talkName.rectTransform.offsetMin = new Vector2(26f, 0f);
+            _talkText = Tmp(p.transform, "Text", _tmpSans, 35f, TextAlignmentOptions.TopLeft, Color.white);
+            _talkText.lineSpacing = 6f;
             Stretch(_talkText.rectTransform);
-            _talkText.rectTransform.offsetMin = new Vector2(46f, 30f); _talkText.rectTransform.offsetMax = new Vector2(-46f, -48f);
-            _talkNext = Tmp(p.transform, "Next", _tmpSans, 25f, TextAlignmentOptions.BottomRight, Gold);
-            Place(_talkNext, new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(-26f, 14f), new Vector2(200f, 32f));
-            Live(_talkNext, "{F}");
+            _talkText.rectTransform.offsetMin = new Vector2(48f, 24f); _talkText.rectTransform.offsetMax = new Vector2(-170f, -50f);
+            // nút tròn ở góc dưới, sáng lên khi câu đã hiện hết
+            _nextGroup = Group(p.transform, "Next");
+            Place(_nextGroup, new Vector2(1f, 0f), new Vector2(0.5f, 0.5f), new Vector2(-128f, 46f), new Vector2(64f, 64f));
+            Image ring = Img(_nextGroup.transform, "Ring", Disc(96), s_talkEdge), core = Img(_nextGroup.transform, "Core", Disc(96), new Color(0.05f, 0.08f, 0.18f, 1f));
+            Place(ring, bottom, bottom, Vector2.zero, new Vector2(64f, 64f)); Place(core, bottom, bottom, new Vector2(0f, 4f), new Vector2(56f, 56f));
+            _talkNext = Tmp(_nextGroup.transform, "Key", _tmpSans, 30f, TextAlignmentOptions.Center, Color.white);
+            _talkNext.fontStyle = FontStyles.Bold; _talkNext.enableAutoSizing = true; _talkNext.fontSizeMin = 14f; _talkNext.fontSizeMax = 30f; _talkNext.textWrappingMode = TextWrappingModes.NoWrap;
+            Place(_talkNext, bottom, bottom, new Vector2(0f, 10f), new Vector2(50f, 44f));
 
             var c = new Vector2(0.5f, 0.5f);
             _readGroup = Group(_modalLayer, "Read");
@@ -145,7 +151,7 @@ namespace SON.Chapter
             s_ui._talkDone = done;
             s_ui._line = -1;
             HushWhisper();
-            foreach (Portrait f in s_ui._faces) { f.Used = false; f.Id = null; f.Show = 0f; }
+            s_ui._face.Id = null;
             PlayerControl.Set(ControlLock.Dialogue, true);
             AudioDirector.Duck(true);
             HudVisible(false);
@@ -160,7 +166,6 @@ namespace SON.Chapter
             if (_line >= _dialog.lines.Length)
             {
                 Action done = _talkDone;
-                AudioDirector.Hush();
                 _dialog = null;
                 _talkDone = null;
                 Release();
@@ -168,32 +173,19 @@ namespace SON.Chapter
                 return;
             }
             StoryLine l = _dialog.lines[_line];
-            StoryNpc npc = string.IsNullOrEmpty(l.face) ? Story.Named(l.who) : Story.Npc(l.face);
-            bool son = l.who == "SON";
-            string id = son ? "son" : npc != null ? npc.id : "goblin";
-            int slot = son ? 1 : 0;
-            Portrait f = _faces[slot];
-            if (f.Id != id) { SetFace(f, id, son); f.Id = id; f.Show = 0f; }
-            f.Used = true;
-            f.Hop = 1f;
-            _faces[1 - slot].Open = false;
+            StoryNpc npc = Story.Speaker(l);
+            string id = npc != null ? npc.id : "goblin";
+            if (_face.Id != id) { SetFace(_face, id); _face.Id = id; }
             _talkName.text = Lang.T(l.who);
-            float w = Mathf.Max(200f, _talkName.GetPreferredValues(l.who).x + 64f);
-            _namePlate.sizeDelta = new Vector2(w, 62f);
-            _namePlate.anchoredPosition = new Vector2(son ? 572f - w : -572f, 296f);
-            // có lồng tiếng thì tiếng tít lùi xuống làm nền
-            float speech = AudioDirector.Speak(VoiceKey(_dialog.id, _line));
-            _typing = StartCoroutine(Type(_talkText, Story.Keys(l.text), f, npc != null && npc.voice > 0f ? npc.voice : son ? 0.92f : 0.42f, speech > 0f ? 0.3f : 1f));
+            _namePlate.sizeDelta = new Vector2(Mathf.Max(190f, _talkName.GetPreferredValues(_talkName.text).x + 84f), NameHeight);
+            _typing = StartCoroutine(Type(_talkText, Story.Keys(l.text), _face, npc, 1f));
         }
 
-        /// <summary>Tên file lồng tiếng của một câu trong đoạn thoại: <c>oru_1_l0</c>.</summary>
-        public static string VoiceKey(string dialog, int line) => (dialog + "_l" + line).ToLowerInvariant();
-
         /// <summary>
-        /// Gõ từng ký tự: tăng maxVisibleCharacters, kêu một tiếng tít bằng AudioSource.PlayOneShot rồi chờ.
+        /// Gõ từng ký tự: tăng maxVisibleCharacters, cứ vài chữ lại kêu một nốt trong giai điệu của người nói rồi chờ.
         /// Khoảng trắng và dấu câu không kêu; sau dấu câu nghỉ lâu hơn cho ra nhịp nói.
         /// </summary>
-        IEnumerator Type(TextMeshProUGUI label, string text, Portrait face, float pitch, float volume)
+        IEnumerator Type(TextMeshProUGUI label, string text, Portrait face, StoryNpc who, float volume)
         {
             StoryTuningSO t = StoryTuningSO.Current;
             bool main = label == _talkText;
@@ -201,19 +193,17 @@ namespace SON.Chapter
             label.text = text;
             label.maxVisibleCharacters = 0;
             label.ForceMeshUpdate();
-            int n = label.textInfo.characterCount, spoken = 0;
+            int n = label.textInfo.characterCount, spoken = 0, beat = who != null ? Mathf.Max(1, who.beat) : 2;
+            string beep = who != null ? who.id : "goblin";
             for (int i = 0; i < n; i++)
             {
                 char c = label.textInfo.characterInfo[i].character;
                 label.maxVisibleCharacters = i + 1;
-                bool voice = char.IsLetterOrDigit(c);
-                if (voice && spoken++ % t.blipEvery == 0) AudioDirector.Blip(pitch + UnityEngine.Random.Range(-t.blipJitter, t.blipJitter), t.blipVolume * volume);
-                face.Open = voice && spoken % 6 < 3;
+                if (char.IsLetterOrDigit(c)) { if (spoken % beat == 0) AudioDirector.Beep(beep, spoken / beat, t.blipVolume * volume); spoken++; }
                 bool last = i == n - 1, stop = c == '.' || c == '!' || c == '?' || c == '…', comma = c == ',' || c == ':' || c == ';';
                 if (!last && (stop || comma) && label.textInfo.characterInfo[i + 1].character != '.') { face.Pause.waitTime = stop ? t.stopPause : t.commaPause; yield return face.Pause; }
                 else { face.Char.waitTime = t.charDelay; yield return face.Char; }
             }
-            face.Open = false;
             if (main) { _typed = true; _typing = null; }
         }
 
@@ -222,58 +212,19 @@ namespace SON.Chapter
         {
             if (_typing != null) { StopCoroutine(_typing); _typing = null; }
             _talkText.maxVisibleCharacters = int.MaxValue;
-            foreach (Portrait f in _faces) f.Open = false;
             _typed = true;
         }
 
-        static void SetFace(Portrait f, string id, bool flip)
+        /// <summary>Đặt hình tĩnh, chân hình nằm sau mép trên tấm nền.</summary>
+        static void SetFace(Portrait f, string id)
         {
-            f.Clip = SpriteBankSO.Get("face_" + id);
-            f.Blink = 2f;
-            f.Img.anchorMin = f.Img.anchorMax = new Vector2(0.5f, 0.5f);
-            f.Img.localScale = new Vector3(flip ? -1f : 1f, 1f, 1f);
-            f.Img.anchoredPosition = Vector2.zero;
-            if (f.Clip != null) { f.Face.sprite = f.Clip.frames[0]; f.Img.pivot = new Vector2(0.5f, 0.5f); f.Img.sizeDelta = new Vector2(262f, 262f); return; }
-            Sprite giant = ColossusBoss.Current != null ? ColossusBoss.Current.HeadSprite : null;
-            if (giant != null)
-            {
-                f.Face.sprite = giant;
-                f.Img.pivot = new Vector2(0.5f, 0.42f);
-                f.Img.sizeDelta = giant.rect.size * (460f / giant.rect.width);
-                return;
-            }
-            // boss chỉ có hình toàn thân: cắt lấy phần đầu
-            Sprite s = SpriteBankSO.Frame("goblin_roar");
+            f.Img.anchorMin = f.Img.anchorMax = new Vector2(0.5f, 0f);
+            f.Img.pivot = Vector2.zero;
+            f.Img.anchoredPosition = new Vector2(TalkLeft + 8f, TalkBottom + TalkHeight - FaceSink);
+            Sprite s = SpriteBankSO.Frame("face_" + id);
             f.Face.sprite = s;
-            if (s == null) return;
-            float d = s.pixelsPerUnit / 16f;
-            f.Img.sizeDelta = s.rect.size * (1.35f / d);
-            f.Img.pivot = new Vector2(330f * d / s.rect.width, 270f * d / s.rect.height);
-        }
-
-        void TickFaces(float dt)
-        {
-            int speaking = _dialog != null && _line >= 0 && _line < _dialog.lines.Length && _dialog.lines[_line].who == "SON" ? 1 : 0;
-            for (int i = 0; i < 2; i++)
-            {
-                Portrait f = _faces[i];
-                f.Show = Mathf.MoveTowards(f.Show, f.Used ? 1f : 0f, dt * 5f);
-                f.Lit = Mathf.MoveTowards(f.Lit, i == speaking ? 1f : 0f, dt * 5f);
-                f.Hop = Mathf.MoveTowards(f.Hop, 0f, dt * 4f);
-                float a = Mathf.SmoothStep(0f, 1f, f.Show), side = i == 0 ? -1f : 1f, tone = Mathf.Lerp(0.42f, 1f, f.Lit);
-                if (f.Root.gameObject.activeSelf != a > 0f) f.Root.gameObject.SetActive(a > 0f);
-                f.Root.anchoredPosition = new Vector2(side * (752f + 90f * (1f - a)), 48f + 12f * Mathf.Sin(f.Hop * Mathf.PI));
-                f.Root.localScale = Vector3.one * Mathf.Lerp(0.92f, 1f, f.Lit);
-                f.Frame.color = new Color(tone, tone, tone, a);
-                f.Face.color = new Color(tone, tone, tone, a);
-                f.Glow.color = new Color(1f, 0.78f, 0.5f, 0.28f * a * f.Lit);
-                if (f.Clip == null) continue;
-                f.Blink -= dt;
-                if (f.Blink < -0.12f) f.Blink = 1.8f + Mathf.Repeat(Time.unscaledTime * 1.7f, 2.6f);
-                bool open = f.Open || (_typed && i == speaking && AudioDirector.Speaking && Mathf.Repeat(Time.unscaledTime, 0.24f) < 0.12f);
-                Sprite s = f.Clip.frames[Mathf.Min(f.Clip.frames.Length - 1, open ? 1 : f.Blink < 0f ? 2 : 0)];
-                if (f.Face.sprite != s) f.Face.sprite = s;
-            }
+            f.Face.enabled = s != null;
+            if (s != null) f.Img.sizeDelta = s.rect.size * (FaceHeight / s.rect.height);
         }
 
         /// <summary>Đọc bảng / bia: một khung chữ, bấm F để đóng.</summary>
@@ -322,14 +273,15 @@ namespace SON.Chapter
             _talkGroup.alpha = Mathf.MoveTowards(_talkGroup.alpha, _dialog != null ? 1f : 0f, dt * 6f);
             _readGroup.alpha = Mathf.MoveTowards(_readGroup.alpha, _reading ? 1f : 0f, dt * 6f);
             _bannerGroup.alpha = Mathf.MoveTowards(_bannerGroup.alpha, _bannerTime >= 0f ? 1f : 0f, dt * 4f);
-            if (_talkGroup.alpha > 0f) TickFaces(dt);
             if (menu) return;
             bool press = (GameInput.Submit || s_press) && Time.frameCount > _talkFrame + 1;
             s_press = false;
 
             if (_dialog != null)
             {
-                _talkNext.enabled = _typed && Mathf.Repeat(Time.unscaledTime, 0.9f) < 0.6f;
+                _nextGroup.alpha = _typed ? 1f : 0.35f;
+                string key = KeyMap.Name(GameAct.Interact);
+                if (_talkNext.text != key) _talkNext.text = key;
                 if (!press) return;
                 if (!_typed) FinishLine();
                 else { AudioDirector.Play("ui_move", 0.5f); NextLine(); }

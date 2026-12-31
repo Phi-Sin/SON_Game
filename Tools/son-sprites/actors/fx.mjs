@@ -1,9 +1,10 @@
 // Quầng sáng, đạn quái, sóng nện, cỏ hoa và cây hồi sinh của chương 1.
-import { Cel, ramp, lerp, clamp } from '../lib/raster.mjs';
+import { RES, Cel, ramp, lerp, clamp } from '../lib/raster.mjs';
 import { STEEL, DARK, BRASS, RUST, HOT, INK, gear, rivet, grime, vnoise } from '../lib/metal.mjs';
 const TAU = Math.PI * 2, S = Math.sin, C = Math.cos;
 const cell = (w, h, ox = w / 2, oy = h - 4) => ({ w, h, ox: Math.round(ox), oy: Math.round(oy) });
-const P = {}; const def = (n, q, frames, fps, draw, o = {}) => { P[n] = { cell: q, fps, loop: o.loop ?? true, make: () => Array.from({ length: frames }, (_, i) => { const c = new Cel(q.w, q.h, q.ox, q.oy, o.k ?? 2); draw(c, i / frames, i); if (!o.raw) c.outline(INK); return c; }) }; };
+/** Vật thật trong cảnh thì vẽ pixel thô như nhân vật; còn lại là hiệu ứng mềm. */ const SOLID = /^(plat_|flower_big|tree_alive|grass_|stone)/;
+const P = {}; const def = (n, q, frames, fps, draw, o = {}) => { P[n] = { smooth: !SOLID.test(n), cell: q, fps, loop: o.loop ?? true, make: () => Array.from({ length: frames }, (_, i) => { const c = new Cel(q.w, q.h, q.ox, q.oy, o.k ?? RES.k); draw(c, i / frames, i); if (!o.raw) c.outline(INK); return c; }) }; };
 const h2 = (a, b = 0) => { const v = S(a * 127.1 + b * 311.7) * 43758.5453; return v - Math.floor(v); };
 // quầng sáng trắng (nhuộm màu khi dùng, vẽ kiểu cộng), chia nấc rõ cho đúng chất pixel
 def('glow', cell(128, 128, 64, 64), 1, 1, (c) => { for (let y = 0; y < 128; y++) for (let x = 0; x < 128; x++) { const d = Math.hypot(x - 63.5, y - 63.5) / 63; if (d >= 1) continue; const a = Math.round(Math.pow(1 - d, 2) * 255); if (a > 0) c.put(x, y, [255, 255, 255], a); } }, { raw: true, k: 1 });
@@ -29,4 +30,4 @@ const BK = ramp(0x1a1010, 0x382218, 0x5e3e26, 0x8e6238, 0xc4935a), LF = ramp(0x1
 def('thorn', cell(32, 20, 18, 10), 4, 16, (c, t, i) => { for (let k = 0; k < 4; k++) c.ball([-4 - k * 3, S(t * TAU + k) * 2], 2.6 - k * 0.5, 2.4 - k * 0.4, LF, { noEdge: true, glow: 1, bias: 0.1 }); c.poly([[-6, -3.6], [-7, 0], [-6, 3.6], [12, 0]], BK, { round: 3, bias: 0.1 }); for (const s of [-1, 1]) c.poly([[-3, s * 2.4], [-7, s * 7], [1, s * 2.6]], LF, { round: 2 }); });
 def('stone', cell(32, 24, 16, 12), 4, 14, (c, t, i) => { const p = []; for (let k = 0; k < 7; k++) { const a = k / 7 * TAU + t * TAU / 4; p.push([C(a) * (8 + (k % 3) * 1.2), S(a) * (8 + (k % 2) * 1.4)]); } c.poly(p, RK, { round: 5, bias: 0.05 }); c.ball([S(t * TAU) * 2, 1], 2.4, 2.4, HOT, { glow: 1, noEdge: true }); });
 def('drop', cell(32, 20, 18, 10), 4, 14, (c, t) => { for (let k = 0; k < 4; k++) c.ball([-5 - k * 3, S(t * TAU + k) * 1.6], 3 - k * 0.6, 2.8 - k * 0.6, SEA, { noEdge: true, glow: 1 }); c.poly([[-6, 0], [0, 5.4], [7, 4], [9, 0], [7, -4], [0, -5.4]], SEA, { round: 6, bias: 0.16, glow: 1 }); });
-export const CELL = cell(64, 64); export const CLIPS = P; export const PREVIEW = 1;
+export const SMOOTH = true; export const CELL = cell(64, 64); export const CLIPS = P; export const PREVIEW = 1;

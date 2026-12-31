@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 1245544603, guid: a9af885a27c8ddf4b819f87ba8824fa6, type: 3}
-  - {fileID: -1116274820, guid: a9af885a27c8ddf4b819f87ba8824fa6, type: 3}
-  - {fileID: -183160853, guid: a9af885a27c8ddf4b819f87ba8824fa6, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_mien
   hands: []

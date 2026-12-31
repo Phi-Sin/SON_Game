@@ -347,7 +347,7 @@ TextureImporter:
       npc_vong_idle_009: 239980551
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 80c1c40cdcc5030fd2a16a174a0cd097
+  userData: e9f4ba369d9a0d887e6f4d1fc60fce5f
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

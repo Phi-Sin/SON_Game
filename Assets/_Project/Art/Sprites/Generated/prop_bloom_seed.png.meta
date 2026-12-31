@@ -301,7 +301,7 @@ TextureImporter:
       prop_bloom_seed_007: 322337397
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 982e71aaf7358b528a35020c6b552032
+  userData: 83e121aba250fd636a951b3c6a2d5a16
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

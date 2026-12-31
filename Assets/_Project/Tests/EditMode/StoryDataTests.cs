@@ -43,23 +43,22 @@ namespace SON.Tests
         }
 
         [Test]
-        public void EveryCharacterHasPortraitSpriteAndVoice()
+        public void EveryCharacterHasStillPortraitAndSprite()
         {
             foreach (StoryNpc n in _f.npcs)
             {
                 Assert.IsNotNull(SpriteBankSO.Get("npc_" + n.id + "_idle"), "hình " + n.id);
-                VfxFrames("face_" + n.id);
-                Assert.Greater(n.voice, 0f, "giọng " + n.id);
+                StillFace(n.id);
             }
-            VfxFrames("face_son");
+            foreach (StoryNpc n in _f.cast.Where(n => n.id != "ke")) StillFace(n.id);
             foreach (LevelEnt e in ChapterSceneBuilder.Areas.SelectMany(a => ChapterReach.Load(a).ents).Where(e => e.t == "npc")) Assert.IsTrue(_f.npcs.Any(n => n.id == e.id), e.id);
         }
 
-        static void VfxFrames(string id)
+        static void StillFace(string id)
         {
-            var c = SpriteBankSO.Get(id);
+            var c = SpriteBankSO.Get("face_" + id);
             Assert.IsNotNull(c, id);
-            Assert.AreEqual(3, c.frames.Length, id + ": ngậm miệng, mở miệng, nhắm mắt");
+            Assert.AreEqual(1, c.frames.Length, "chân dung phải tĩnh: " + id);
         }
 
         [Test]

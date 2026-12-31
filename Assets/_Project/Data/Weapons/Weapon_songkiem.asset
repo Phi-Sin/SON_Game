@@ -22,33 +22,33 @@ MonoBehaviour:
   scale: 1
   iconRects:
   - x: 76
-    y: 64
-    width: 52
-    height: 16
+    y: 62
+    width: 54
+    height: 20
   - x: 332
     y: 64
-    width: 55
-    height: 17
-  - x: 588
+    width: 56
+    height: 18
+  - x: 586
     y: 60
-    width: 57
+    width: 62
     height: 22
-  - x: 844
-    y: 57
-    width: 60
-    height: 28
-  - x: 1099
+  - x: 842
     y: 56
     width: 64
     height: 30
-  - x: 1355
-    y: 55
+  - x: 1098
+    y: 56
     width: 68
-    height: 32
-  - x: 1611
-    y: 49
-    width: 74
-    height: 44
+    height: 30
+  - x: 1354
+    y: 54
+    width: 70
+    height: 34
+  - x: 1610
+    y: 48
+    width: 76
+    height: 46
   behind: 0
   beats:
   - clip: {fileID: 11400000, guid: 70cbd6608d921eb469817df7d51efa71, type: 2}

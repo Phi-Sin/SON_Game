@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 160
-        height: 288
+        height: 272
       alignment: 9
-      pivot: {x: 0.50625, y: 0.020833334}
+      pivot: {x: 0.50625, y: 0.022058824}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,9 +130,9 @@ TextureImporter:
         x: 160
         y: 0
         width: 160
-        height: 288
+        height: 272
       alignment: 9
-      pivot: {x: 0.50625, y: 0.020833334}
+      pivot: {x: 0.50625, y: 0.022058824}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,9 +152,9 @@ TextureImporter:
         x: 320
         y: 0
         width: 160
-        height: 288
+        height: 272
       alignment: 9
-      pivot: {x: 0.50625, y: 0.020833334}
+      pivot: {x: 0.50625, y: 0.022058824}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,9 +174,9 @@ TextureImporter:
         x: 480
         y: 0
         width: 160
-        height: 288
+        height: 272
       alignment: 9
-      pivot: {x: 0.50625, y: 0.020833334}
+      pivot: {x: 0.50625, y: 0.022058824}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,9 +196,9 @@ TextureImporter:
         x: 640
         y: 0
         width: 160
-        height: 288
+        height: 272
       alignment: 9
-      pivot: {x: 0.50625, y: 0.020833334}
+      pivot: {x: 0.50625, y: 0.022058824}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -218,9 +218,9 @@ TextureImporter:
         x: 800
         y: 0
         width: 160
-        height: 288
+        height: 272
       alignment: 9
-      pivot: {x: 0.50625, y: 0.020833334}
+      pivot: {x: 0.50625, y: 0.022058824}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -255,7 +255,7 @@ TextureImporter:
       prop_gate_tide_005: 475112840
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 2148e628b17d1a6c43e9003f3e37a35a
+  userData: 26f2bcb3fb3349e11e7c55f8ad976c72
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

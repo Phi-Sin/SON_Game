@@ -138,19 +138,19 @@ export const dialogs = {
 };
 
 export const npcs = [
-  npc('sao', T, 0.98, [
+  npc('sao', T, [
     { need: 'moc_restored', dialog: 'sao_4' }, { unless: 'sao_ask', dialog: 'sao_1', set: 'sao_ask' },
     { unless: 'sao_done', cost: 'duong_xi_bac 2', dialog: 'sao_2', set: 'sao_done', gift: 'sat_re 2,cuong 1' }, { unless: 'sao_done', dialog: 'sao_wait' }, { dialog: 'sao_3' }]),
-  npc('hat', H, 1.55, [
+  npc('hat', H, [
     { need: 'moc_restored', dialog: 'hat_4' }, { unless: 'hat_ask', dialog: 'hat_1', set: 'hat_ask' },
     { need: 'zone_BiaRung_zone_bia', unless: 'hat_done', dialog: 'hat_2', set: 'hat_done', gift: 'nhua_hoa_thach 2,nhua 1' }, { unless: 'hat_done', dialog: 'hat_wait' }, { dialog: 'hat_3' }]),
-  npc('domdom', U, 1.7, [
+  npc('domdom', U, [
     { unless: 'ut_ask', dialog: 'ut_1', set: 'ut_ask' }, { need: 'ut_lantern', unless: 'ut_done', dialog: 'ut_2', set: 'ut_done', gift: 'sat_re 2,suong 2' }, { unless: 'ut_done', dialog: 'ut_wait' },
     { unless: 'ut_home', dialog: 'ut_3', set: 'ut_home', gift: 'lan_dem 2' }, { dialog: 'ut_4' }]),
-  npc('cureu', R, 0.56, [
+  npc('cureu', R, [
     { need: 'moc_restored', dialog: 'reu_4' }, { unless: 'reu_ask', dialog: 'reu_1', set: 'reu_ask' },
     { need: 'seasons', unless: 'reu_done', dialog: 'reu_2', set: 'reu_done', gift: 'flask 1' }, { unless: 'reu_done', dialog: 'reu_wait' }, { dialog: 'reu_3' }]),
-  npc('bala', B, 0.9, [
+  npc('bala', B, [
     { need: 'boss_vien', dialog: 'bala_5' }, { need: 'bala_here', unless: 'bala_told', dialog: 'bala_3', set: 'bala_told' }, { need: 'bala_told', dialog: 'bala_4' },
     { need: 'ab_moc', dialog: 'bala_2' }, { need: 'bala_met', dialog: 'bala_wait' }, { dialog: 'bala_1', set: 'bala_met' }]),
 ];

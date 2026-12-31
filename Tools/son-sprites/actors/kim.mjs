@@ -2,7 +2,7 @@
 import { Cel, add, pol, rot, ik, lerp, clamp } from '../lib/raster.mjs';
 import { STEEL, DARK, BRASS, RUST, VERD, FLESH, HOT, INK, gear, rivet, eye, grime } from '../lib/metal.mjs';
 const TAU = Math.PI * 2, S = Math.sin, C = Math.cos;
-const cells = { vaybac: { w: 104, h: 72, ox: 50, oy: 64 }, ret: { w: 136, h: 64, ox: 68, oy: 56 }, chim: { w: 96, h: 80, ox: 48, oy: 44 }, maygac: { w: 88, h: 88, ox: 42, oy: 80 }, khien: { w: 136, h: 120, ox: 62, oy: 110 } };
+const cells = { vaybac: { w: 104, h: 72, ox: 50, oy: 64 }, ret: { w: 136, h: 74, ox: 68, oy: 66 }, chim: { w: 96, h: 80, ox: 48, oy: 44 }, maygac: { w: 88, h: 88, ox: 42, oy: 80 }, khien: { w: 152, h: 138, ox: 74, oy: 128 } };
 const cel = (k) => { const q = cells[k]; return new Cel(q.w, q.h, q.ox, q.oy); };
 const mix = (a, b, t) => a.map((v, i) => lerp(v, b[i], t));
 

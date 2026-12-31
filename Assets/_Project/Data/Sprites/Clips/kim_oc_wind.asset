@@ -20,3 +20,4 @@ MonoBehaviour:
   fps: 10
   loop: 0
   source: son-art/kim_oc_wind
+  hands: []

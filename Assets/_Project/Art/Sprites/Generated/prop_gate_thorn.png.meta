@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 160
-        height: 288
+        height: 272
       alignment: 9
-      pivot: {x: 0.50625, y: 0.020833334}
+      pivot: {x: 0.50625, y: 0.022058824}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -140,7 +140,7 @@ TextureImporter:
       prop_gate_thorn_000: 244527326
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 2130dbd5cf546055f950acf9b5ba597c
+  userData: 8ce179ce4262cdf5ecae76c78793470a
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

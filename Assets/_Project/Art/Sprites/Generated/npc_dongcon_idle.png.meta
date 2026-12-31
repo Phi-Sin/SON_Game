@@ -347,7 +347,7 @@ TextureImporter:
       npc_dongcon_idle_009: -1518620071
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: d61d5d17e6502337e7c8beaa8f651d40
+  userData: 05ef28e1f3d354621ba65ee9f0b73112
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

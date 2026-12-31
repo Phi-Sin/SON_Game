@@ -301,7 +301,7 @@ TextureImporter:
       prop_sun_mirror_007: 1901000862
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 30ffcfc9ad5e96aaf54f1c68063c569e
+  userData: c1b4cbfba2d0a30f6d3c26846c8434e4
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

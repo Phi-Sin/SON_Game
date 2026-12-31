@@ -9,17 +9,24 @@ export const DEG = Math.PI / 180;
 
 const L = (() => { const v = [0.42, 0.78, 0.46]; const n = Math.hypot(...v); return v.map((c) => c / n); })();
 
+/** Ramp kim loại (metal.mjs khai): mặt lớn có nét khắc chạy theo mép, vệt bóng chéo và gờ sáng gắt. */
+export const METAL = new Set();
+/** Vệt bóng chéo trên kim loại. */
+const gloss = (x, y) => { const v = (x * 0.55 + y) * 0.075, q = v - Math.floor(v); return q > 0.62 && q < 0.78 ? 0.15 : q > 0.84 && q < 0.89 ? 0.12 : 0; };
+
 const fine = new Map();
 /** Chèn sắc trung gian vào ramp để chuyển sáng tối mượt hơn ở độ phân giải cao. */
 function refine(cs, k) {
-  if (k < 2 || cs.length < 2) return cs;
+  if (k < 2 || !RES.smooth || cs.length < 2) return cs;
   let r = fine.get(cs); if (r) return r;
   r = []; cs.forEach((c, i) => { r.push(c); if (i + 1 < cs.length) for (let q = 1; q < 4; q++) r.push(c.map((v, j) => Math.round(v + (cs[i + 1][j] - v) * q / 4))); });
   fine.set(cs, r); return r;
 }
 
+/** Số điểm vẽ cho mỗi pixel gốc. 1 = vẽ thẳng trên lưới pixel nghệ thuật, lúc xuất mới nhân đôi. smooth: kiểu cũ, chèn sắc trung gian (chỉ còn hiệu ứng dùng). */
+export const RES = { k: 1, smooth: false };
 export class Cel {
-  constructor(w, h, ox, oy, k = 2) {
+  constructor(w, h, ox, oy, k = RES.k) {
     this.k = k; this.w = w * k; this.h = h * k; this.ox = (ox + 0.5) * k - 0.5; this.oy = (oy + 0.5) * k - 0.5; // ox, oy: ô pixel của gốc (y từ trên xuống)
     w = this.w; h = this.h;
     this.data = new Uint8Array(w * h * 4);
@@ -46,20 +53,23 @@ export class Cel {
 
   /** Vẽ một hình: sdf(x,y) < 0 ở trong; tone(x,y,nx,ny,d) → 0..1; edge: viền tối của chính bộ phận. */
   shape(sdf, box, colors, o = {}) {
-    const id = ++this.next, K = this.k, base = colors.length; colors = refine(colors, K); const n = colors.length, e = 0.6 / K;
+    const id = ++this.next, K = this.k, base = colors.length, src = colors; colors = refine(colors, K); const n = colors.length, e = 0.6 / K;
     const x0 = Math.max(0, Math.floor(this.ox + (box[0] - 2) * K)), x1 = Math.min(this.w - 1, Math.ceil(this.ox + (box[2] + 2) * K));
     const y0 = Math.max(0, Math.floor(this.oy - (box[3] + 2) * K)), y1 = Math.min(this.h - 1, Math.ceil(this.oy - (box[1] - 2) * K));
-    const round = o.round ?? 3, bias = o.bias ?? 0, edge = (o.edge ?? 0.9) * (K > 1 ? 0.62 : 1);
+    const round = o.round ?? 3, bias = o.bias ?? 0, edge = (o.edge ?? 0.9) * (K > 1 ? 0.62 : 1), metal = METAL.has(src) && !o.glow, span = Math.min(box[2] - box[0], box[3] - box[1]), carve = metal && span > 22, rim = !o.glow && !o.noEdge && span > 7;
     for (let py = y0; py <= y1; py++) for (let px = x0; px <= x1; px++) {
       const x = (px - this.ox) / K, y = (this.oy - py) / K, d = sdf(x, y);
       if (d > 0) continue;
       let gx = sdf(x + e, y) - sdf(x - e, y), gy = sdf(x, y + e) - sdf(x, y - e);
       const gl = Math.hypot(gx, gy) || 1; gx /= gl; gy /= gl;
       const k = clamp(1 + d / round, 0, 1), nz = Math.sqrt(Math.max(0, 1 - k * k));
-      let t = (gx * k * L[0] + gy * k * L[1] + nz * L[2]) * 0.62 + 0.36 + bias;
-      if (o.tone) t += o.tone(x, y, d);
-      let c = K > 1 ? clamp(Math.round((t * base - 0.5) * 4), 0, n - 1) : clamp(Math.floor(t * n), 0, n - 1);
-      if (d > -edge && !o.noEdge) { if (gy < 0.35 || gx < -0.2) c = 0; else c = Math.min(c, n - 1); }
+      let t = (gx * k * L[0] + gy * k * L[1] + nz * L[2]) * 0.62 + (metal ? 0.3 : 0.36) + bias;
+      if (o.tone) t += o.tone(x, y, d) * (metal ? 0.4 : 1);
+      const up = gx * L[0] + gy * L[1];
+      if (metal && span > 12) t += gloss(x, y);
+      if (carve && d > -4.7 && d < -2.7) t += d > -3.7 ? -0.26 : up < 0 ? 0.16 : 0; // nét khắc quanh tấm giáp
+      let c = K > 1 && RES.smooth ? clamp(Math.round((t * base - 0.5) * 4), 0, n - 1) : clamp(Math.floor(t * n), 0, n - 1);
+      if (d > -edge && !o.noEdge) { if (gy < 0.35 || gx < -0.2) c = 0; else if (rim) c = Math.min(n - 1, c + (metal ? Math.ceil(n / 3) : 1)); }
       this.set(px, py, colors[c], 255, id, o.glow ?? 0);
     }
     return id;

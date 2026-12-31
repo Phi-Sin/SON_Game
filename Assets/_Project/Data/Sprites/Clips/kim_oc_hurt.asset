@@ -19,3 +19,4 @@ MonoBehaviour:
   fps: 12
   loop: 0
   source: son-art/kim_oc_hurt
+  hands: []

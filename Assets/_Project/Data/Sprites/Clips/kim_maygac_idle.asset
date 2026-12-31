@@ -22,3 +22,4 @@ MonoBehaviour:
   fps: 7
   loop: 1
   source: son-sprites/kim_maygac_idle
+  hands: []

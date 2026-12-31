@@ -22,3 +22,4 @@ MonoBehaviour:
   fps: 16
   loop: 0
   source: son-art/kim_ran_attack
+  hands: []

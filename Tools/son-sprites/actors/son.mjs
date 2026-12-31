@@ -67,6 +67,7 @@ function torso(c, R, p) {
   c.line(R([2.6, 13.6 + b]), R([5, 13.2 + b]), l, id);
   // Tàn Hỏa ở ngực
   const e = R([3, 12 + b]);
+  if (view) { for (let i = 0; i < 6; i++) { const q = add(e, pol(90 + i * 60, 1.5)); c.poly([add(e, pol(60 + i * 60, 0.7)), add(e, pol(90 + i * 60, 3)), add(e, pol(120 + i * 60, 0.7))], EMB, { round: 1.2, bias: 0.12, noEdge: true, glow: 1 }); c.ball(q, 0.5, 0.5, [EMB[3]], { noEdge: true, glow: 1 }); } c.ball(e, 1, 1, [EMB[4]], { noEdge: true, glow: 1 }); return; }
   for (const [x, y, k] of [[0, 0, 4], [1, 0, 3], [-1, 0, 3], [0, 1, 3], [0, -1, 2], [1, 1, 2], [-1, -1, 1], [1, -1, 1], [-1, 1, 2], [2, 0, 1], [-2, 0, 1], [0, 2, 1]]) c.dot(e[0] + x, e[1] + y, EMB[k], 1);
 }
 function leg(c, hip, L, col, p, far) {
@@ -85,13 +86,26 @@ function foot(c, a, ang, far) {
   const o = add(a, [0, -1.6]), r = (v) => add(o, rot(v, ang));
   c.poly([r([-2.6, 1.8]), r([1.4, 1.8]), r([5.4, -0.2]), r([5.4, -1.5]), r([-2.8, -1.5])], SHOE, { round: 2, bias: far ? -0.1 : 0.08 });
 }
+/** Mặt nghiêng vẽ kỹ cho chân dung hộp thoại: sống mũi, môi, cằm, tai, mắt vàng có tròng. */
+function face(c, r) {
+  const L = (a, b, w0, w1, col) => c.limb(r(...a), r(...b), w0, w1, [col], { noEdge: true }), P = (l, col, o) => c.poly(l.map((q) => r(...q)), col, o);
+  P([[-3.6, 3.4], [3.2, 3.6], [3.5, 1.9], [3.25, 1.1], [4.9, -0.5], [4.5, -0.85], [3.85, -0.95], [4.05, -1.4], [3.7, -1.7], [3.95, -2.1], [3.45, -2.5], [3.6, -3.3], [3.1, -4], [2, -4.4], [-0.6, -3.1], [-1.8, -1.6], [-3.6, -1]], SKIN, { round: 2.6, bias: 0.16 });
+  P([[-0.8, -3], [2, -4.4], [3.1, -4], [1.6, -3.3], [-0.2, -2]], [SKIN[1]], { noEdge: true });
+  c.ball(r(-1.7, -0.1), 0.95, 1.3, SKIN, { bias: 0.05 }); L([-1.9, 0.4], [-1.6, -0.6], 0.16, 0.2, SKIN[1]);
+  P([[1.1, 0.8], [1.8, 1.35], [2.9, 1.25], [3.05, 0.5], [2.3, 0.05], [1.5, 0.25]], [hex(0xfff4e2)], { noEdge: true, glow: 1 });
+  c.ball(r(2.5, 0.68), 0.52, 0.66, [hex(0xb8560e), hex(0xff9a24), hex(0xffd768)], { noEdge: true, glow: 1, bias: 0.1 }); c.ball(r(2.58, 0.68), 0.2, 0.36, [INK], { noEdge: true }); c.ball(r(2.32, 0.98), 0.17, 0.17, [hex(0xffffff)], { noEdge: true, glow: 1 });
+  L([0.9, 0.85], [1.9, 1.5], 0.2, 0.26, INK); L([1.9, 1.5], [3.15, 1.3], 0.26, 0.18, INK); L([1.6, 0.2], [2.7, 0.1], 0.1, 0.12, SKIN[0]);
+  L([0.9, 2.35], [3.35, 1.95], 0.26, 0.3, HAIR[0]); L([2.7, -1.75], [3.75, -1.65], 0.1, 0.14, SKIN[0]); L([4.1, -0.75], [4.4, -0.7], 0.1, 0.1, SKIN[0]);
+}
 function drawHead(c, h, p) {
   const r = (x, y) => add(h, rot([x, y], -p.head - p.lean * 0.3));
+  if (view) face(c, r); else {
   c.poly([r(-3.6, 3.4), r(3.2, 3.6), r(3.9, 0.6), r(4.6, -0.6), r(3.6, -1.4), r(3.5, -3), r(1.6, -4.4), r(-1.4, -3.4), r(-3.6, -1)], SKIN, { round: 4, bias: 0.08 });
   c.dot(...r(-1.4, -0.4), SKIN[1]); c.dot(...r(-1.4, 0.6), SKIN[2]);
   if (p.eye) { c.dot(...r(2.6, 0.8), hex(0xffb347), 1); c.dot(...r(1.6, 0.8), INK); c.dot(...r(1.6, 1.8), HAIR[0]); c.dot(...r(2.6, 1.8), HAIR[0]); c.dot(...r(3.4, 1.6), HAIR[1]); }
   else { c.dot(...r(1.6, 0.6), SKIN[0]); c.dot(...r(2.6, 0.6), SKIN[0]); }
   c.dot(...r(2.8, -2.4), SKIN[1]); c.dot(...r(3.2, -2.4), SKIN[1]); if (p.mouth) { c.dot(...r(2.8, -2.9), SKIN[0]); c.dot(...r(3.2, -2.9), SKIN[0]); }
+  }
   // tóc ngắn rối: khối nền liền mảng, các mớ to gốc rộng chĩa ra sau; chỉ vài ngọn bén ánh tàn lửa
   const w = p.scarf, up = p.scarfLift;
   const lock = (a, t, b, bias, ember) => {
@@ -108,9 +122,9 @@ function drawHead(c, h, p) {
   lock([-2.4, 6], [-1, 9.8], [2, 6.4], 0.16, false);
   lock([0.4, 6.4], [4.2, 8.6], [4.2, 4.4], 0.12, false);
   lock([1.8, 5.4], [6.2, 4], [3.2, 3], 0.1, false);
-  lock([1.4, 5], [4.6, 1.2], [3.6, 4.6], 0.02, false);
-  lock([-1, 5], [1.4, 1], [1.8, 4.6], -0.02, false);
-  lock([-2.6, 4], [-1.4, -0.6], [-0.2, 4], 0, false);
+  lock([1.4, 5], view ? [4.9, 2.3] : [4.6, 1.2], [3.6, 4.6], 0.02, false);
+  lock([-1, 5], view ? [1, 2.1] : [1.4, 1], [1.8, 4.6], -0.02, false);
+  lock([-2.6, 4], view ? [-0.7, 0.9] : [-1.4, -0.6], [-0.2, 4], 0, false);
 }
 function collar(c, R, neck) {
   c.poly([R([-5, 15.4]), R([-4.4, 19]), R([0, 20.4]), R([4, 19.4]), R([5.2, 16.6]), R([2, 14.8]), R([-2, 14.4])], SCARF, { round: 3.2, bias: 0.02 });

@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 1566323883, guid: 6997bcc98cc22db48a449ada02348744, type: 3}
-  - {fileID: 901424515, guid: 6997bcc98cc22db48a449ada02348744, type: 3}
-  - {fileID: 71818369, guid: 6997bcc98cc22db48a449ada02348744, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_thepcon
   hands: []

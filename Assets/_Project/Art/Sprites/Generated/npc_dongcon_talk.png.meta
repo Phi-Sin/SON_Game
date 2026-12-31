@@ -301,7 +301,7 @@ TextureImporter:
       npc_dongcon_talk_007: -1125997249
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: bb7a226ea2f3c25d8d3dba7aeac16365
+  userData: a73df0fd23ff7fdfa47725fd73cbb9b8
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

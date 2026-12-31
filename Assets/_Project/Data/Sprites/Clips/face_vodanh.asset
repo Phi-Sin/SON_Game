@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 1179033428, guid: a1444b415f5311442ac09aa9a21413fe, type: 3}
-  - {fileID: -11517763, guid: a1444b415f5311442ac09aa9a21413fe, type: 3}
-  - {fileID: -125030761, guid: a1444b415f5311442ac09aa9a21413fe, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_vodanh
   hands: []

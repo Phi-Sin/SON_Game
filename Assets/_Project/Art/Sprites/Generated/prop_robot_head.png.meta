@@ -140,7 +140,7 @@ TextureImporter:
       prop_robot_head_000: 1008033207
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: be06c7e9754c2c298c5dccae1120dd49
+  userData: 7d12cb50f2f75b40c28c425428d54fb2
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

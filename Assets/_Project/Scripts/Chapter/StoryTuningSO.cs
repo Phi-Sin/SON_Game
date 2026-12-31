@@ -12,11 +12,8 @@ namespace SON.Chapter
         [Min(0.005f)] public float charDelay = 0.03f;
         [Tooltip("Dừng thêm sau dấu phẩy và sau dấu chấm (giây).")]
         [Min(0f)] public float commaPause = 0.14f, stopPause = 0.28f;
-        [Tooltip("Cứ mấy ký tự thì kêu một tiếng tít. 1 = ký tự nào cũng kêu.")]
-        [Min(1)] public int blipEvery = 1;
+        [Tooltip("Độ to tiếng tít. Âm sắc, giai điệu, nhịp của từng nhân vật nằm ở Tools/son-story/cast.mjs.")]
         [Range(0f, 1f)] public float blipVolume = 0.45f;
-        [Tooltip("Cao độ mỗi tiếng tít lệch ngẫu nhiên chừng này để nghe như đang nói.")]
-        [Range(0f, 0.3f)] public float blipJitter = 0.05f;
 
         [Header("Nút bấm nhanh")]
         [Tooltip("Mỗi nút có bao lâu để bấm (giây thật).")]

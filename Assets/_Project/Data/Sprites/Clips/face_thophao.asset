@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: -1607879990, guid: 38c6845556ebc074c8cd23847649311b, type: 3}
-  - {fileID: -2068084386, guid: 38c6845556ebc074c8cd23847649311b, type: 3}
-  - {fileID: 2034505476, guid: 38c6845556ebc074c8cd23847649311b, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_thophao
   hands: []

@@ -24,3 +24,4 @@ MonoBehaviour:
   fps: 12
   loop: 1
   source: son-sprites/kim_vaybac_walk
+  hands: []

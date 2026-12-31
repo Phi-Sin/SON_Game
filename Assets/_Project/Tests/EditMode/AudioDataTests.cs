@@ -56,16 +56,24 @@ namespace SON.Tests
         }
 
         [Test]
-        public void EveryLineIsVoiced()
+        public void EverySpeakerHasItsOwnBeeps()
         {
             var missing = new List<string>();
             var f = JsonUtility.FromJson<StoryFile>(AssetDatabase.LoadAssetAtPath<TextAsset>("Assets/_Project/Data/Story/chapter1.json").text);
-            foreach (StoryDialog d in f.dialogs)
-                for (int i = 0; i < d.lines.Length; i++)
-                    if (d.lines[i].text.Any(char.IsLetter) && _lib.Get(ChapterUI.VoiceKey(d.id, i)) == null) missing.Add(ChapterUI.VoiceKey(d.id, i));
-            foreach (StoryTip t in f.tips) if (_lib.Get("tip_" + t.id.ToLowerInvariant()) == null) missing.Add("tip_" + t.id);
-            foreach (StoryShot s in f.intro.Concat(f.ending).Concat(f.endings.SelectMany(e => e.shots))) if (_lib.Get("intro_" + s.shot) == null) missing.Add("intro_" + s.shot);
-            Assert.That(missing, Is.Empty, "Chạy lại: node Tools/son-audio/build.mjs voice");
+            foreach (StoryLine l in f.dialogs.SelectMany(d => d.lines)) if (Story.Speaker(l) == null) missing.Add("không rõ ai nói: " + l.who);
+            var tunes = new HashSet<string>();
+            foreach (StoryNpc n in f.npcs.Concat(f.cast))
+            {
+                AudioClip[] c = _lib.Get("talk_" + n.id);
+                if (c == null || c.Length < 2) { missing.Add("talk_" + n.id); continue; }
+                Assert.Greater(n.beat, 0, n.id);
+                Assert.Less(c.Max(x => x.length), 0.25f, n.id + " phải là tiếng ngắn");
+                Assert.AreEqual(c.Length, c.Distinct().Count(), n.id);
+                tunes.Add(n.id);
+            }
+            Assert.That(missing.Distinct(), Is.Empty, "Chạy lại: node Tools/son-audio/build.mjs talk");
+            Assert.AreEqual(f.npcs.Length + f.cast.Length, tunes.Count);
+            Assert.IsFalse(_lib.entries.Any(e => e.key.Contains("_l0")), "đã bỏ lồng tiếng");
         }
     }
 }

@@ -108,9 +108,9 @@ TextureImporter:
         x: 0
         y: 0
         width: 200
-        height: 120
+        height: 136
       alignment: 9
-      pivot: {x: 0.52, y: 0.06666667}
+      pivot: {x: 0.52, y: 0.1764706}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,9 +130,9 @@ TextureImporter:
         x: 200
         y: 0
         width: 200
-        height: 120
+        height: 136
       alignment: 9
-      pivot: {x: 0.52, y: 0.06666667}
+      pivot: {x: 0.52, y: 0.1764706}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,9 +152,9 @@ TextureImporter:
         x: 400
         y: 0
         width: 200
-        height: 120
+        height: 136
       alignment: 9
-      pivot: {x: 0.52, y: 0.06666667}
+      pivot: {x: 0.52, y: 0.1764706}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -186,7 +186,7 @@ TextureImporter:
       tho_tete_hurt_002: 1391362096
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: a5b00895c101edfd0b6bf2ab8c6562eb
+  userData: 4d5cfa5a5e4d30d26034ad32872a0ffb
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

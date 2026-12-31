@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 549946208, guid: 6cabedeacb995de4bbcecbe5edf0aead, type: 3}
-  - {fileID: -936432882, guid: 6cabedeacb995de4bbcecbe5edf0aead, type: 3}
-  - {fileID: 799761078, guid: 6cabedeacb995de4bbcecbe5edf0aead, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_tictac
   hands: []

@@ -16,16 +16,10 @@ const PED = (c, k) => { c.poly([[-22, 0], [-19, 7], [19, 7], [22, 0]], k, { roun
 export function regionProps(def, cell) {
   // ===== cổng: 80x144, gốc giữa đáy, thân cao 132 =====
   const G = cell(80, 144);
-  def('gate_thorn', G, 1, 1, (c) => {
-    for (const [x, a, k] of [[-22, 0, 0], [0, 2, 1], [22, 4, 0], [-10, 3, 1], [12, 1, 0]]) { const p = curve(12, (u) => [x + S(u * 7 + a) * 11, u * 132]); vine(c, p, 7 - k, 4.6, k ? R.bark : R.leaf.slice(0, 4)); p.forEach((q, i) => { if (i % 2) { const d = i % 4 === 1 ? 1 : -1; c.poly([add(q, [d * 3, -4]), add(q, [d * 15, 4]), add(q, [d * 3, 4])], STEEL, { round: 2, bias: 0.1 }); } }); }
-    for (const [x, y] of [[-18, 30], [16, 58], [-8, 92], [20, 114]]) { for (let i = 0; i < 5; i++) c.ball(add([x, y], pol(i * 72 + 18, 5)), 3.6, 3.6, R.rose); c.ball([x, y], 2.4, 2.4, HOT, { glow: 1 }); }
-  });
   def('gate_rock', G, 1, 1, (c) => {
     c.poly([[-34, 0], [-36, 40], [-30, 84], [-20, 122], [0, 134], [20, 124], [32, 88], [36, 42], [34, 0]], R.rock, { round: 22, tone: grime(0.3, 9) }); for (const [x, y, w, h] of [[-14, 26, 22, 26], [15, 34, 20, 30], [-9, 74, 22, 24], [14, 90, 16, 20]]) c.poly([[x - w / 2, y - h / 2], [x - w / 2 + 3, y + h / 2], [x + w / 2 - 2, y + h / 2 - 3], [x + w / 2, y - h / 2 + 4]], R.rock, { round: 7, bias: 0.05, tone: grime(0.24, 6) });
     for (const p of [[[0, 4], [-4, 30], [5, 52], [-3, 78], [6, 102], [0, 126]], [[5, 52], [22, 62], [30, 60]], [[-3, 78], [-20, 86], [-28, 84]]]) for (let i = 0; i + 1 < p.length; i++) c.limb(p[i], p[i + 1], 1.6, 1.6, R.amber, { glow: 1, noEdge: true }); for (let i = 0; i < 12; i++) lf(c, [-28 + i * 5, 88 + S(i / 11 * Math.PI) * 42], 100 - i * 2, 9 + (i % 3) * 3, 2.4, R.leaf);
   });
-  def('gate_tide', G, 6, 10, (c, t) => { c.poly([[-30, 0], [-31, 132], [31, 132], [30, 0]], R.sea, { round: 12, glow: 1, tone: (x, y) => S(x * 0.34) * 0.1 + S((y + t * 44) / 44 * TAU + x * 0.2) * 0.08 }); for (let i = 0; i < 9; i++) { const x = -26 + i * 6.5, y = 132 - ((i * 37 + t * 132) % 132); c.limb([x, y], [x, Math.max(2, y - 18)], 1.5, 0.7, R.foam, { noEdge: true, glow: 1 }); } for (let i = 0; i < 8; i++) c.ball([-28 + i * 8, 5 + S(t * TAU + i * 1.7) * 3], 8, 7, R.foam, { noEdge: true, glow: 1 }); });
-  def('gate_flame', G, 6, 11, (c, t) => { c.poly([[-34, 0], [-32, 8], [32, 8], [34, 0]], R.ash, { round: 4, tone: grime(0.2, 5) }); for (let k = 0; k < 3; k++) for (let i = 0; i < 5; i++) { const x = -26 + i * 13, h = (128 - k * 34) * (0.78 + 0.2 * S(t * TAU + i * 2.1 + k)), w = 11 - k * 2.6; c.poly([[x - w, 6], [x - w * 0.9, h * 0.4], [x + S(t * TAU + i) * 5, h], [x + w * 0.9, h * 0.36], [x + w, 6]], R.magma.slice(k ? 1 : 0), { round: w, noEdge: true, glow: 1, bias: -0.1 + k * 0.22 }); } });
 
   // ===== bia năng lực, lõi nguyên tố =====
   const bud = (c, y, k, o, t) => { for (const a of [152, 28, 128, 52]) lf(c, [0, y - 10], a, 17, 5, R.leaf); for (const [a, q] of [[-58, 0.8], [58, 0.8], [-30, 0.94], [30, 0.94], [0, 1]]) lf(c, [0, y - 9], 90 - a * lerp(0.35, 1, o), 25 * q, 6.4, k, { glow: 1 }); c.ball([0, y], 5 + S(t * TAU) * 0.6, 5, HOT, { glow: 1, bias: 0.2 }); };

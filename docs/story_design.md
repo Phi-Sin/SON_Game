@@ -70,7 +70,7 @@ Tên và việc nhờ có thể đổi khi dựng khu thật.
 ## Thêm một NPC mới
 
 1. Vẽ trong `Tools/son-sprites/lib/folk.mjs`, chạy `node Tools/son-sprites/build.mjs npc face`, rồi menu SON/Chapter 1/1. Import Sprites.
-2. Thêm lời, nhiệm vụ vào `Tools/son-story/story.mjs`, chạy `node Tools/son-story/build.mjs`.
+2. Thêm lời, nhiệm vụ vào `Tools/son-story/story.mjs` và một dòng âm sắc riêng vào `Tools/son-story/cast.mjs` (trùng người khác thì báo lỗi), chạy `node Tools/son-story/build.mjs`, rồi `node Tools/son-audio/build.mjs talk` và menu SON/Chapter 1/Refresh Audio Library. Chân dung là một hình đứng yên, không có khung miệng.
 3. Thêm chỗ đứng vào `Tools/son-levels/story.mjs`, chạy `node Tools/son-levels/build.mjs`, rồi menu SON/Chapter 1/4. Build All Areas.
 4. Chạy test `StoryDataTests` và `ChapterLevelTests`.
 

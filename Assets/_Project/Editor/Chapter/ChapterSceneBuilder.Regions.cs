@@ -19,7 +19,7 @@ namespace SON.EditorTools.Chapter
         static readonly Dictionary<string, GateLook> s_gates = new Dictionary<string, GateLook>
         {
             ["thorn"] = new GateLook { key = ElementType.Kim, clip = "prop_gate_thorn", notice = "Cắt đứt bụi gai!", openFx = "shatter_moc", glow = new Color(0.7f, 0.9f, 0.4f, 0.3f) },
-            ["rock"] = new GateLook { key = ElementType.Moc, clip = "prop_gate_rock", notice = "Rễ cây tách đôi tảng đá!", openFx = "shatter_tho", glow = new Color(1f, 0.8f, 0.45f, 0.3f) },
+            ["rock"] = new GateLook { key = ElementType.Moc, clip = "prop_gate_boulder", notice = "Rễ cây tách đôi tảng đá!", openFx = "shatter_tho", glow = new Color(1f, 0.8f, 0.45f, 0.3f) },
             ["tide"] = new GateLook { key = ElementType.Tho, clip = "prop_gate_tide", notice = "Đất đá chặn đứng cột nước!", openFx = "shatter_thuy", glow = new Color(0.4f, 0.8f, 1f, 0.35f) },
             ["flame"] = new GateLook { key = ElementType.Thuy, clip = "prop_gate_flame", notice = "Dập tắt bức tường lửa!", openFx = "shatter_hoa", glow = new Color(1f, 0.5f, 0.2f, 0.4f) },
             ["crack"] = new GateLook { key = ElementType.Tho, how = GateKey.SeismicSlam, clip = "prop_gate_rock", notice = "Nền đá sụp xuống!", openFx = "shatter_tho", glow = new Color(1f, 0.8f, 0.45f, 0.3f) },
@@ -51,12 +51,7 @@ namespace SON.EditorTools.Chapter
             else Box(g, new Vector2(2.6f, 24f), new Vector2(0f, 12f), WorldLayers.World);
             SpriteActor v = Actor(wrap.transform, "Sprite", look.clip, e.x, e.y - (floor ? 4.6f : 0f), 0f, SortOrder.Hazard);
             if (floor) v.transform.localScale = new Vector3(Mathf.Max(2f, e.w) * T / 5f, 0.55f, 1f);
-            else
-            {
-                int tx = Mathf.FloorToInt(e.x / T), ty = Mathf.FloorToInt((e.y + 1f) / T);
-                while (ty < s_l.h && !s_l.Solid(tx, ty)) ty++;
-                for (float y = e.y + 8.4f; y < ty * T && y < e.y + 30f; y += 8.4f) Still(v.transform, "Upper", look.clip, e.x, y, 0.05f, SortOrder.Hazard - 1);
-            }
+            else GateColumn(v, e, look.clip + "_up");
             g.AddComponent<ElementGate>().Configure(look.how, look.key, look.notice, PixelfxImporter.LoadClip(look.openFx), PixelfxImporter.LoadClip("guard_block"));
             wrap.AddComponent<Gate>().Configure(e.id, v, null);
             Light(e.x, e.y + 4f, 13f, look.glow, 0.4f);

@@ -14,8 +14,8 @@ namespace SON.Chapter
     /// (vd. "co_tro 2,da_den 1"). Nói xong: trừ cost, trao <see cref="gift"/>, bật cờ <see cref="set"/>, rồi hỏi <see cref="quiz"/> hoặc diễn <see cref="scene"/>.
     /// </summary>
     [Serializable] public class StoryTalk { public string need, unless, cost, dialog, set, gift, quiz, scene; }
-    /// <summary>Nhân vật: <see cref="id"/> cũng là tên sheet hình (npc_id_idle) và chân dung (face_id); <see cref="voice"/> là cao độ tiếng tít.</summary>
-    [Serializable] public class StoryNpc { public string id; public string name; public float voice = 1f; public StoryTalk[] talks; }
+    /// <summary>Nhân vật: <see cref="id"/> cũng là tên sheet hình (npc_id_idle) và chân dung (face_id) và bộ tiếng tít (talk_id); cứ <see cref="beat"/> chữ kêu một tiếng.</summary>
+    [Serializable] public class StoryNpc { public string id; public string name; public int beat = 2; public StoryTalk[] talks; }
     [Serializable] public class StoryStep { public string text; public string done; public string hint; }
     [Serializable] public class StoryQuest { public string id; public string title; public string giver; public string start; public StoryStep[] steps; }
     [Serializable] public class StoryShot { public string shot; public string text; }
@@ -35,6 +35,8 @@ namespace SON.Chapter
         public StoryText[] texts;
         public StoryDialog[] dialogs;
         public StoryNpc[] npcs;
+        /// <summary>Người nói không phải NPC: SON, người kể (<c>ke</c>) và các boss.</summary>
+        public StoryNpc[] cast;
         public StoryQuest[] quests;
         public StoryTip[] tips;
         public StoryQuiz[] quizzes;
@@ -92,6 +94,7 @@ namespace SON.Chapter
         public static StoryNpc Npc(string id)
         {
             if (File.npcs != null) foreach (var n in s_file.npcs) if (n.id == id) return n;
+            if (s_file.cast != null) foreach (var n in s_file.cast) if (n.id == id) return n;
             return null;
         }
 
@@ -99,8 +102,12 @@ namespace SON.Chapter
         public static StoryNpc Named(string name)
         {
             if (File.npcs != null) foreach (var n in s_file.npcs) if (n.name == name) return n;
+            if (s_file.cast != null) foreach (var n in s_file.cast) if (n.name == name) return n;
             return null;
         }
+
+        /// <summary>Ai nói câu này: <c>face</c> thắng tên hiển thị (nhân vật lạ hiện tên ???).</summary>
+        public static StoryNpc Speaker(StoryLine l) => string.IsNullOrEmpty(l.face) ? Named(l.who) : Npc(l.face);
 
         public static StoryQuiz Quiz(string id)
         {

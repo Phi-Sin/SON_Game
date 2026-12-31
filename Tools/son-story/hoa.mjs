@@ -86,13 +86,13 @@ export const dialogs = {
 };
 
 export const npcs = [
-  npc('nhat', N, 1.12, [ { need: 'relic_ember', unless: 'nhat_done', dialog: 'nhat_2', set: 'nhat_done', gift: 'loi_dia_cau 1,than_loi_do 2' },
+  npc('nhat', N, [ { need: 'relic_ember', unless: 'nhat_done', dialog: 'nhat_2', set: 'nhat_done', gift: 'loi_dia_cau 1,than_loi_do 2' },
     { need: 'visit_HanhLang|nhat_hoaend', dialog: 'nhat_loi' }, { need: 'hoa_restored', unless: 'nhat_hoaend', dialog: 'nhat_hoa_end', set: 'nhat_hoaend' }, { need: 'nhat_hoaend|nhat_done', dialog: 'nhat_7' }, { need: 'boss_phuong', dialog: 'nhat_6' },
     { need: 'nhat_here', unless: 'nhat_told', dialog: 'nhat_4', set: 'nhat_told' }, { need: 'nhat_told', dialog: 'nhat_5' },
     { unless: 'nhat_ask', dialog: 'nhat_1', set: 'nhat_ask' }, { unless: 'nhat_done', dialog: 'nhat_wait' }, { dialog: 'nhat_3' }]),
-  npc('trobay', T, 0.8, [
+  npc('trobay', T, [
     { need: 'boss_phuong|tro_done', dialog: 'tro_4' }, { unless: 'tro_ask', dialog: 'tro_1', set: 'tro_ask' }, { need: 'braziers', unless: 'tro_done', dialog: 'tro_2', set: 'tro_done', gift: 'flask 1' }, { unless: 'tro_done', dialog: 'tro_wait' }, { dialog: 'tro_3' }]),
-  npc('thophao', P, 1.02, [
+  npc('thophao', P, [
     { need: 'hoa_restored|phao_done', dialog: 'phao_4' }, { unless: 'phao_ask', dialog: 'phao_1', set: 'phao_ask' }, { need: 'relic_fuse', unless: 'phao_done', dialog: 'phao_2', set: 'phao_done', gift: 'gai 3,cuong 2' }, { unless: 'phao_done', dialog: 'phao_wait' }, { dialog: 'phao_3' }]),
 ];
 export const moreTalks = {};

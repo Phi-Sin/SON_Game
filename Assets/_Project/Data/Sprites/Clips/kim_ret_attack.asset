@@ -21,3 +21,4 @@ MonoBehaviour:
   fps: 16
   loop: 0
   source: son-sprites/kim_ret_attack
+  hands: []

@@ -301,7 +301,7 @@ TextureImporter:
       npc_vui_talk_007: -46721653
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 0045a551ef59680ac6ae467eb23c3411
+  userData: 400e130c77819f760c0a8addce64d52b
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

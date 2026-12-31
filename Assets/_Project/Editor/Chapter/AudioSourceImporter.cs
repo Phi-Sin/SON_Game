@@ -21,7 +21,7 @@ namespace SON.EditorTools.Chapter
         /// <summary>File do <c>Tools/son-audio</c> tự tổng hợp; file cùng khóa trong <see cref="Root"/> được ưu tiên.</summary>
         public const string Generated = "Assets/_Project/Audio/Generated";
         public const string LibraryPath = "Assets/_Project/Data/Audio/AudioLibrary.asset";
-        static readonly string[] Folders = { "Music", "Ambience", "SFX/Player", "SFX/Combat", "SFX/Enemies", "SFX/World", "SFX/UI", "Voice" };
+        static readonly string[] Folders = { "Music", "Ambience", "SFX/Player", "SFX/Combat", "SFX/Enemies", "SFX/World", "SFX/UI", "Talk" };
 
         /// <summary>Tiếng nền tạm đã có trong project, dùng khi folder nguồn chưa có file cùng khóa.</summary>
         static readonly (string key, string path)[] Fallback =
@@ -40,7 +40,6 @@ namespace SON.EditorTools.Chapter
             ("amb_hoa_alive", "Assets/_Project/Audio/Ambience/Amb_Hoa_Restored.wav"),
             ("amb_cave", "Assets/_Project/Audio/Ambience/Amb_Hoa.wav"),
             // tiếng tít hội thoại, QTE và phân cảnh: bản tự tổng hợp, Phi thả file cùng khóa vào Source là thay ngay
-            ("ui_talk", "Assets/_Project/Audio/UI/Talk_Blip.wav"),
             ("lep_chirp", "Assets/_Project/Audio/UI/Lep_Chirp.wav"),
             ("qte_show", "Assets/_Project/Audio/UI/Qte_Show.wav"),
             ("qte_hit", "Assets/_Project/Audio/UI/Qte_Hit.wav"),
@@ -53,11 +52,11 @@ namespace SON.EditorTools.Chapter
         {
             if (!Ours(assetPath)) return;
             var ai = (AudioImporter)assetImporter;
-            bool voice = assetPath.Contains("/Voice/"), longClip = voice || assetPath.Contains("/Music/") || assetPath.Contains("/Ambience/");
+            bool longClip = assetPath.Contains("/Music/") || assetPath.Contains("/Ambience/");
             AudioImporterSampleSettings s = ai.defaultSampleSettings;
             s.loadType = longClip ? AudioClipLoadType.Streaming : AudioClipLoadType.DecompressOnLoad;
             s.compressionFormat = longClip ? AudioCompressionFormat.Vorbis : AudioCompressionFormat.ADPCM;
-            s.quality = voice ? 0.5f : 0.7f;
+            s.quality = 0.7f;
             s.preloadAudioData = !longClip;
             ai.defaultSampleSettings = s;
             ai.loadInBackground = longClip;

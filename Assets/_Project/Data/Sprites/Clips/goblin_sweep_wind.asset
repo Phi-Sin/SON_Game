@@ -21,3 +21,4 @@ MonoBehaviour:
   fps: 8
   loop: 0
   source: son-sprites/goblin_sweep_wind
+  hands: []

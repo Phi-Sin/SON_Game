@@ -347,7 +347,7 @@ TextureImporter:
       npc_badong_idle_009: 562210078
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData: 3595b6b62e96ef020a23e016ad2ca8bf
+  userData: 645eee288310fadcd1e37f0de6e44096
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -7,7 +7,7 @@ const { solid, box, circ, seg, poly, uni, cutBy, both, turn, rough, T_, lit, riv
 const ST = ramp(0x120e16, 0x2c252e, 0x54484a, 0x86746a, 0xc8b094), IR = ramp(0x101018, 0x272a36, 0x4c505e, 0x807f82, 0xcfc4b0), BR = ramp(0x22120e, 0x583418, 0x9c6a30, 0xdca654, 0xfff0b8), RU = ramp(0x1c0c0e, 0x4c2018, 0x8c4228, 0xcc7e44, 0xffcc88), MO = ramp(0x16281c, 0x2e4e26, 0x5e7e34, 0xa8bc54), BN = ramp(0x2e2224, 0x6e5a50, 0xb09a80, 0xf0e2c0);
 const F = hex(0xff9438), E = hex(0xff5420), GO = hex(0xffd878), VI = hex(0x7cf4ff), st = (s, k = 0.6) => T_.stone(s, k), mt = T_.metal;
 /** Khe nứt nham thạch chảy trong đá. */
-const lava = (s, k = 0.016, w = 0.03) => (c, x, y) => { const r = ridge(x * k, y * k, s, 3), m = fbm(x * 0.006, y * 0.006, s + 3, 2); const q = clamp((r - 0.86 + w + (m - 0.5) * 0.12) / w); return q > 0 ? mix(c, mix(E, GO, clamp(q * 1.2 - 0.3)), q) : null; };
+const lava = (s, k = 0.016, w = 0.03) => (c, x, y) => { const r = ridge(x * k, y * k, s, 3), m = fbm(x * 0.006, y * 0.006, s + 3, 2); const q = (r - 0.86 + w + (m - 0.5) * 0.12) / w; return q > 0.12 ? (q < 0.45 ? mix(c, [0.34, 0.04, 0.06], 0.88) : q < 1.7 ? mix([0.86, 0.2, 0.07], [1, 0.48, 0.12], (q - 0.45) / 1.25) : mix(F, GO, clamp((q - 1.7) * 0.8))) : null; };
 const { add, publish } = parts({ moss: MO, rim: hex(0xffd8a0) });
 const plate = (b, pts, pal, bb, o = {}) => solid(b, bb, rough(poly(pts), 4, 0.05, pts.length), pal, { bev: 14, t: 0.42, tex: mt(4), ...o });
 const mir = (cx, pts) => pts.map(([x, y]) => [2 * cx - x, y]).reverse();

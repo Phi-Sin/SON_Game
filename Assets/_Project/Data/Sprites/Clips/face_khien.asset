@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: -1168160577, guid: 32e4e413d0ca6be4c9c3e8da73fb3095, type: 3}
-  - {fileID: 1636628637, guid: 32e4e413d0ca6be4c9c3e8da73fb3095, type: 3}
-  - {fileID: -492489550, guid: 32e4e413d0ca6be4c9c3e8da73fb3095, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_khien
   hands: []

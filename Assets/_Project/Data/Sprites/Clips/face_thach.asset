@@ -14,9 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: SON.Gameplay::SON.VFX.VfxClipSO
   frames:
   - {fileID: 617301299, guid: 43103b52b00bd0a48b2b15589ae0688b, type: 3}
-  - {fileID: 1948469969, guid: 43103b52b00bd0a48b2b15589ae0688b, type: 3}
-  - {fileID: 1999432786, guid: 43103b52b00bd0a48b2b15589ae0688b, type: 3}
-  fps: 8
-  loop: 1
+  fps: 1
+  loop: 0
   source: son-sprites/face_thach
   hands: []

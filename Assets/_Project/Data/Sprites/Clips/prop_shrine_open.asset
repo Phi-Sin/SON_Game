@@ -22,3 +22,4 @@ MonoBehaviour:
   fps: 7
   loop: 1
   source: son-sprites/prop_shrine_open
+  hands: []

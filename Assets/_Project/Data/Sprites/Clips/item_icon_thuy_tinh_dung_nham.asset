@@ -17,3 +17,4 @@ MonoBehaviour:
   fps: 1
   loop: 1
   source: son-sprites/item_icon_thuy_tinh_dung_nham
+  hands: []
